@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-11-28 16:03 UTC",
+ "actualizado": "2026-11-29 03:16 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-11-28T02:30:00Z",
+ "datos_hasta": "2026-11-28T23:00:00Z",
  "total": {
-  "n": 1603,
-  "aciertos": 1093,
-  "acierto": 0.6818,
+  "n": 1605,
+  "aciertos": 1094,
+  "acierto": 0.6816,
   "ic": [
-   0.6586,
-   0.7042
+   0.6584,
+   0.704
   ],
-  "brier": 0.2085
+  "brier": 0.2087
  },
  "base_local": {
-  "n": 1603,
-  "acierto": 0.5477
+  "n": 1605,
+  "acierto": 0.547
  },
  "base_balance": {
-  "n": 1420,
-  "acierto": 0.6725,
-  "nuestro": 0.6887
+  "n": 1422,
+  "acierto": 0.6723,
+  "nuestro": 0.6885
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1140,
+   "n": 1142,
    "conf": 0.7339,
-   "acierto": 0.7211,
+   "acierto": 0.7207,
    "ic": [
-    0.6943,
-    0.7463
+    0.6939,
+    0.7459
    ]
   },
   {
    "min": 0.7,
-   "n": 664,
-   "conf": 0.7941,
-   "acierto": 0.7696,
+   "n": 665,
+   "conf": 0.7942,
+   "acierto": 0.7684,
    "ic": [
-    0.7361,
-    0.8
+    0.7349,
+    0.7989
    ]
   },
   {
    "min": 0.8,
-   "n": 280,
-   "conf": 0.8578,
-   "acierto": 0.85,
+   "n": 281,
+   "conf": 0.8577,
+   "acierto": 0.847,
    "ic": [
-    0.8035,
-    0.8871
+    0.8002,
+    0.8844
    ]
   }
  ],
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 476,
+   "n": 477,
    "prometido": 0.6498,
-   "real": 0.6534
+   "real": 0.6541
   },
   {
    "desde": 70,
@@ -79,9 +79,9 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 232,
-   "prometido": 0.8451,
-   "real": 0.8319
+   "n": 233,
+   "prometido": 0.845,
+   "real": 0.8283
   },
   {
    "desde": 90,
@@ -103,26 +103,26 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 281,
-   "aciertos": 186,
-   "acierto": 0.6619,
+   "n": 283,
+   "aciertos": 187,
+   "acierto": 0.6608,
    "ic": [
-    0.6048,
-    0.7147
+    0.6038,
+    0.7135
    ],
-   "brier": 0.2161
+   "brier": 0.2174
   }
  },
  "fases": {
   "regular": {
-   "n": 1518,
-   "aciertos": 1039,
-   "acierto": 0.6845,
+   "n": 1520,
+   "aciertos": 1040,
+   "acierto": 0.6842,
    "ic": [
-    0.6606,
-    0.7073
+    0.6604,
+    0.7071
    ],
-   "brier": 0.2077
+   "brier": 0.2079
   },
   "playoff": {
    "n": 85,
@@ -137,27 +137,45 @@
  },
  "elige": {
   "local": {
-   "n": 1014,
+   "n": 1015,
    "aciertos": 691,
-   "acierto": 0.6815,
+   "acierto": 0.6808,
    "ic": [
-    0.6521,
-    0.7094
+    0.6515,
+    0.7087
    ],
-   "brier": 0.2095
+   "brier": 0.21
   },
   "visitante": {
-   "n": 589,
-   "aciertos": 402,
-   "acierto": 0.6825,
+   "n": 590,
+   "aciertos": 403,
+   "acierto": 0.6831,
    "ic": [
-    0.6438,
-    0.7188
+    0.6444,
+    0.7193
    ],
-   "brier": 0.2067
+   "brier": 0.2065
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-11-28T23:00:00Z",
+   "local": "Charlotte Hornets",
+   "visitante": "Brooklyn Nets",
+   "marcador": "116-118",
+   "fav": "Charlotte Hornets",
+   "pp": 0.8274,
+   "ok": false
+  },
+  {
+   "fecha": "2026-11-28T22:00:00Z",
+   "local": "Washington Wizards",
+   "visitante": "Orlando Magic",
+   "marcador": "91-116",
+   "fav": "Orlando Magic",
+   "pp": 0.6398,
+   "ok": true
+  },
   {
    "fecha": "2026-11-28T02:30:00Z",
    "local": "Portland Trail Blazers",
@@ -364,24 +382,6 @@
    "fav": "Detroit Pistons",
    "pp": 0.6442,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-24T03:00:00Z",
-   "local": "Sacramento Kings",
-   "visitante": "San Antonio Spurs",
-   "marcador": "107-123",
-   "fav": "San Antonio Spurs",
-   "pp": 0.8754,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-24T03:00:00Z",
-   "local": "Los Angeles Lakers",
-   "visitante": "Utah Jazz",
-   "marcador": "109-94",
-   "fav": "Los Angeles Lakers",
-   "pp": 0.905,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 16.035,
+  "sd": 16.037,
   "motor": {
-   "n": 1603,
-   "acierto": 0.6818,
-   "brier": 0.2085,
-   "logloss": 0.6045
+   "n": 1605,
+   "acierto": 0.6816,
+   "brier": 0.2087,
+   "logloss": 0.6051
   },
   "elo_basico": {
-   "n": 1603,
-   "acierto": 0.6687,
-   "brier": 0.2131,
-   "logloss": 0.6166
+   "n": 1605,
+   "acierto": 0.6685,
+   "brier": 0.2134,
+   "logloss": 0.6171
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1603,
-   "acierto": 0.5477
+   "n": 1605,
+   "acierto": 0.547
   },
   "temporadas_prueba": [
    2026,
