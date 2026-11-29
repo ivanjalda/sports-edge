@@ -1,0 +1,306 @@
+# -*- coding: utf-8 -*-
+"""SportEVLab - MOTOR DE MEJORA DIARIA (solo libreria estandar).
+
+Cada dia hace crecer la web sin que nadie toque nada:
+  1. Crea una pagina nueva "Pronosticos de hoy" (diario/AAAA-MM-DD.html) con los favoritos del dia,
+     los resultados de ayer y el acierto en directo. Es contenido nuevo cada dia para Google y Bing,
+     con el logo y con la invitacion a Premium.
+  2. Rehace el indice del diario (diario/index.html) con todas las paginas.
+  3. Rehace el mapa del sitio (sitemap.xml) con todas las paginas y su fecha.
+  4. Avisa a Bing, Yandex y Seznam (IndexNow, gratis) de las paginas nuevas o cambiadas para que
+     las indexen en minutos y no en semanas.
+  5. Deja un informe en data/mejora.json que se ve en "Mi cuenta -> Panel"."""
+import glob
+import json
+import os
+import sys
+import urllib.request
+from datetime import datetime, timezone, timedelta
+from html import escape
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import telegram as T  # noqa: E402  (reutiliza la lectura de pronosticos del resumen de Telegram)
+
+WEB = "https://sportevlab.com/"
+DIR = "diario"
+INFORME = os.path.join("data", "mejora.json")
+CLAVE_INDEXNOW = "5e7a1c94b3d24f8e9a6c0d2f71b8e4a3"   # publica por diseno: es el archivo de la raiz con este nombre
+AHORA = datetime.now(timezone.utc)
+try:
+    from zoneinfo import ZoneInfo
+    TZ = ZoneInfo("Europe/Madrid")
+except Exception:
+    TZ = timezone(timedelta(hours=1))
+HOY = AHORA.astimezone(TZ)
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre"]
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+NOM = {"futbol": "Fútbol", "tenis": "Tenis", "baloncesto": "Baloncesto", "hockey": "Hockey",
+       "americano": "Fútbol americano", "mma": "MMA", "beisbol": "Béisbol", "voleibol": "Voleibol",
+       "rugby": "Rugby", "esports": "Esports"}
+IC = {"futbol": "⚽", "tenis": "🎾", "baloncesto": "🏀", "hockey": "🏒", "americano": "🏈", "mma": "🥋",
+      "beisbol": "⚾", "voleibol": "🏐", "rugby": "🏉", "esports": "🎮"}
+PAG_DEP = {"futbol": "futbol.html", "tenis": "tenis.html"}
+FREE = 8   # favoritos que se ven gratis en la pagina del dia
+
+
+def pc(x):
+    return ("%.0f %%" % (x * 100)) if x is not None else "—"
+
+
+def fecha_larga(d):
+    return "%s %d de %s de %d" % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.year)
+
+
+def hora(s):
+    f = T.fecha(s)
+    return f.astimezone(TZ).strftime("%H:%M") if f else ""
+
+
+def cuota(x):
+    c = (x.get("cuota") or "").replace("<b>", "").replace("</b>", "")
+    return escape(c.strip(" ·"))
+
+
+CSS = """:root{--bg:#0b0f17;--card:#121826;--card2:#0f1522;--line:#1f2937;--txt:#e5e7eb;--mut:#8b95a7;--acc:#22c55e;--blue:#38bdf8;--gold:#e9b949}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+main{padding:22px 28px 10px}
+.hero{background:radial-gradient(1200px 400px at 0% 0%,rgba(34,197,94,.13),transparent 60%),radial-gradient(900px 400px at 100% 100%,rgba(233,185,73,.12),transparent 60%),var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 34px;display:flex;gap:26px;align-items:center}
+.hero img{width:86px;height:86px;border-radius:18px;flex:none}
+.tag{display:inline-block;background:rgba(56,189,248,.12);color:var(--blue);border:1px solid rgba(56,189,248,.3);border-radius:20px;padding:3px 12px;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+h1{font-size:34px;line-height:1.15;margin:10px 0 8px;letter-spacing:-.4px}
+.lead{color:var(--mut);font-size:16.5px;margin:0}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--blue);margin:28px 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:26px;font-weight:900}.kpi .k{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
+th{background:var(--card2);color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+tr:last-child td{border-bottom:0}td.n{text-align:right;font-weight:800;color:var(--acc);white-space:nowrap}
+td.h{color:var(--mut);white-space:nowrap}.lock td{color:var(--mut);filter:blur(3px);user-select:none}
+.prem{margin:22px 0;background:linear-gradient(135deg,rgba(233,185,73,.16),rgba(34,197,94,.1));border:1px solid rgba(233,185,73,.4);border-radius:16px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.prem b{font-size:20px}.prem p{margin:4px 0 0;color:var(--mut)}
+.btn{display:inline-block;border-radius:12px;padding:13px 22px;font-weight:800;text-decoration:none;background:var(--acc);color:#04130a}
+.btn.g{background:var(--gold);color:#1a1300}
+.deps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.deps a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--txt);text-decoration:none;font-weight:700}
+.deps a:hover{border-color:var(--acc)}.deps a small{display:block;color:var(--mut);font-weight:500}
+.lista{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.lista a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--txt);text-decoration:none}
+.lista a:hover{border-color:var(--acc)}.lista small{color:var(--mut)}
+.aviso{color:var(--mut);font-size:13px;margin-top:22px}
+footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top:1px solid var(--line);margin-top:30px}
+@media(max-width:700px){main{padding:14px}.hero{flex-direction:column;align-items:flex-start;padding:22px}h1{font-size:27px}th,td{padding:10px;font-size:13.5px}}"""
+
+
+def cabeza(titulo, desc, url, extra=""):
+    return """<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/">
+<title>%(t)s</title>
+<meta name="description" content="%(d)s">
+<link rel="canonical" href="%(u)s">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0f17">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SportEVLab">
+<meta property="og:title" content="%(t)s">
+<meta property="og:description" content="%(d)s">
+<meta property="og:url" content="%(u)s">
+<meta property="og:image" content="https://sportevlab.com/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+%(x)s<style>%(c)s</style>
+</head>
+<body>
+<header id="top"></header>
+<main>
+""" % {"t": escape(titulo), "d": escape(desc), "u": url, "x": extra, "c": CSS}
+
+
+PIE = """</main>
+<footer id="foot">🔞 Solo para mayores de 18 años. Probabilidades estadísticas, no garantías. Juega con responsabilidad.</footer>
+<script src="/nav.js"></script>
+<script>
+var lang="es";try{lang=localStorage.getItem("lang")||"es";}catch(e){}
+function setLang(l){try{localStorage.setItem("lang",l)}catch(e){} lang=l; if(window.navRender) navRender(l,"diario");}
+if(window.navRender) navRender(lang,"diario");
+</script>
+</body>
+</html>
+"""
+
+
+def pagina_hoy():
+    px = T.partidos(AHORA)
+    res = T.resultados(AHORA)
+    rec = T.record()
+    cuenta = {}
+    for x in px:
+        cuenta[x["dep"]] = cuenta.get(x["dep"], 0) + 1
+    # favoritos: maximo 3 por deporte para que haya variedad
+    top, porDep = [], {}
+    for x in sorted(px, key=lambda y: -y["prob"]):
+        porDep[x["dep"]] = porDep.get(x["dep"], 0) + 1
+        if porDep[x["dep"]] <= 3:
+            top.append(x)
+    resto = len(px) - min(len(top), FREE)
+    nombre = HOY.strftime("%Y-%m-%d")
+    url = WEB + DIR + "/" + nombre + ".html"
+    titulo = "Pronósticos deportivos de hoy %s · SportEVLab" % HOY.strftime("%d/%m/%Y")
+    deps_txt = ", ".join(NOM[d].lower() for d in cuenta) or "varios deportes"
+    desc = ("Pronósticos para el %s: %d partidos analizados de %s. Favoritos con su probabilidad, "
+            "resultados de ayer y acierto real publicado." % (fecha_larga(HOY), len(px), deps_txt))[:300]
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc,
+          "datePublished": AHORA.strftime("%Y-%m-%dT%H:%M:%SZ"), "dateModified": AHORA.strftime("%Y-%m-%dT%H:%M:%SZ"),
+          "inLanguage": "es", "mainEntityOfPage": url, "image": WEB + "img/og-image.jpg",
+          "author": {"@type": "Organization", "name": "SportEVLab", "url": WEB},
+          "publisher": {"@type": "Organization", "name": "SportEVLab", "logo": {"@type": "ImageObject", "url": WEB + "img/favicon-512.png"}}}
+    h = [cabeza(titulo, desc, url, '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False))]
+    h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
+             '<span class="tag">📰 Diario · %s</span><h1>Pronósticos deportivos de hoy</h1>'
+             '<p class="lead">%s. Hemos analizado <b>%d partidos</b> de las próximas 24 horas con nuestros %s. '
+             'Cada probabilidad sale de resultados reales y todos los aciertos y fallos quedan publicados.</p></div></section>'
+             % (HOY.strftime("%d/%m/%Y"), fecha_larga(HOY).capitalize(), len(px), "26 motores propios"))
+    k = ['<div class="kpi"><div class="v">%d</div><div class="k">partidos analizados hoy</div></div>' % len(px)]
+    for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
+        k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM.get(d, d)))
+    h.append('<div class="kpis">%s</div>' % "".join(k))
+
+    h.append('<h2>⭐ Favoritos más claros de hoy</h2>')
+    if top:
+        filas = ['<tr><th>Hora</th><th>Partido</th><th>Pronóstico</th><th style="text-align:right">Probabilidad</th></tr>']
+        for i, x in enumerate(top[:FREE + 4]):
+            cls = ' class="lock"' if i >= FREE else ""
+            filas.append('<tr%s><td class="h">%s %s</td><td>%s – %s<br><small style="color:var(--mut)">%s</small></td><td><b>%s</b> <small style="color:var(--mut)">%s</small></td><td class="n">%s</td></tr>'
+                         % (cls, x["ic"], hora(x["fecha"]), escape(x["a"]), escape(x["b"]), escape(x["comp"]),
+                            escape(x["pick"]), cuota(x), pc(x["prob"])))
+        h.append("<table>%s</table>" % "".join(filas))
+    else:
+        h.append('<p class="lead">Hoy no hay partidos en las próximas horas. Mañana publicamos los siguientes.</p>')
+
+    h.append('<div class="prem"><div><b>💎 %s</b><p>Premium: todos los pronósticos del día en Telegram, resultados en directo y correo cada mañana. 5 € al mes, cancelas cuando quieras.</p></div>'
+             '<a class="btn g" href="premium.html">Ver Premium</a></div>'
+             % ("Ver los %d pronósticos restantes de hoy" % resto if resto > 0 else "Recibe cada pronóstico al momento"))
+
+    if res:
+        h.append('<h2>✅ Resultados de ayer</h2><table><tr><th>Deporte</th><th style="text-align:right">Aciertos</th></tr>')
+        for d, (a, n) in sorted(res.items(), key=lambda z: -z[1][1]):
+            h.append('<tr><td>%s %s</td><td class="n">%d de %d (%s)</td></tr>' % (IC.get(d, ""), NOM.get(d, d), a, n, pc(a / float(n))))
+        h.append("</table>")
+    if rec:
+        h.append('<h2>📊 Acierto en directo acumulado</h2><table><tr><th>Deporte</th><th style="text-align:right">Acierto</th><th style="text-align:right">Predicciones</th></tr>')
+        for d, (ac, n) in sorted(rec.items(), key=lambda z: -z[1][1]):
+            h.append('<tr><td>%s %s</td><td class="n">%s</td><td class="n" style="color:var(--mut)">%d</td></tr>' % (IC.get(d, ""), NOM.get(d, d), pc(ac), n))
+        h.append("</table>")
+
+    h.append('<h2>🔎 Todos los pronósticos por deporte</h2><div class="deps">')
+    for d in cuenta:
+        h.append('<a href="%s">%s %s<small>%d partidos hoy →</small></a>' % (
+            PAG_DEP.get(d, "equipos.html?dep=" + d), IC.get(d, ""), NOM.get(d, d), cuenta[d]))
+    h.append('<a href="directo.html">🔴 En directo<small>Marcadores y pronósticos →</small></a>'
+             '<a href="diario/">📰 Días anteriores<small>Todo el diario →</small></a></div>')
+    h.append('<p class="aviso">Probabilidades calculadas por SportEVLab con datos reales. No son garantías ni consejos de apuesta. '
+             'Si apuestas, hazlo con responsabilidad y solo si eres mayor de 18 años.</p>')
+    h.append(PIE)
+    os.makedirs(DIR, exist_ok=True)
+    ruta = os.path.join(DIR, nombre + ".html")
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write("".join(h))
+    return ruta, len(px), len(top)
+
+
+def indice():
+    pags = sorted((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(DIR, "20??-??-??.html"))), reverse=True)
+    titulo = "Diario de pronósticos deportivos · SportEVLab"
+    desc = "Cada día, una página nueva con los pronósticos deportivos del día, los resultados de ayer y el acierto real publicado."
+    h = [cabeza(titulo, desc, WEB + DIR + "/")]
+    h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
+             '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p></div></section>' % desc)
+    h.append('<div class="prem"><div><b>💎 Todos los pronósticos, cada día</b><p>Telegram privado y correo cada mañana por 5 € al mes.</p></div><a class="btn g" href="premium.html">Ver Premium</a></div>')
+    h.append('<h2>Todos los días</h2><ul class="lista">')
+    for p in pags:
+        d = datetime.strptime(p, "%Y-%m-%d")
+        h.append('<li><a href="diario/%s.html"><b>Pronósticos del %s</b><br><small>%s</small></a></li>' % (p, d.strftime("%d/%m/%Y"), fecha_larga(d).capitalize()))
+    h.append("</ul>")
+    h.append(PIE)
+    with open(os.path.join(DIR, "index.html"), "w", encoding="utf-8") as f:
+        f.write("".join(h))
+    return pags
+
+
+def sitemap(pags):
+    """Mantiene las entradas fijas del mapa y anade las paginas del diario con su fecha."""
+    fijas = []
+    try:
+        for linea in open("sitemap.xml", encoding="utf-8"):
+            if "<url>" in linea and "/diario/" not in linea:
+                fijas.append(linea.rstrip("\n"))
+    except Exception:
+        pass
+    hoy = HOY.strftime("%Y-%m-%d")
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    out += fijas
+    out.append('  <url><loc>%sdiario/</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>' % (WEB, hoy))
+    for p in pags[:400]:
+        out.append('  <url><loc>%sdiario/%s.html</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>'
+                   % (WEB, p, p, "daily" if p == hoy else "monthly", "0.8" if p == hoy else "0.5"))
+    out.append("</urlset>")
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+    return len(out) - 3
+
+
+def indexnow(urls):
+    """Avisa a Bing (y a los buscadores de IndexNow) de las paginas nuevas. Gratis y sin cuenta."""
+    with open(CLAVE_INDEXNOW + ".txt", "w") as f:
+        f.write(CLAVE_INDEXNOW)
+    cuerpo = json.dumps({"host": "sportevlab.com", "key": CLAVE_INDEXNOW,
+                         "keyLocation": WEB + CLAVE_INDEXNOW + ".txt", "urlList": urls}).encode()
+    req = urllib.request.Request("https://api.indexnow.org/indexnow", data=cuerpo,
+                                 headers={"Content-Type": "application/json; charset=utf-8"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status
+    except urllib.error.HTTPError as ex:
+        return ex.code
+    except Exception as ex:
+        print("IndexNow: %s" % ex)
+        return None
+
+
+def main():
+    try:
+        inf = json.load(open(INFORME, encoding="utf-8"))
+    except Exception:
+        inf = {"historial": []}
+    ruta, n, top = pagina_hoy()
+    pags = indice()
+    total = sitemap(pags)
+    hoy = HOY.strftime("%Y-%m-%d")
+    urls = [WEB + "diario/" + hoy + ".html", WEB + "diario/", WEB, WEB + "premium.html", WEB + "directo.html",
+            WEB + "futbol.html", WEB + "tenis.html", WEB + "estadisticas.html"]
+    # el aviso a los buscadores solo funciona cuando la clave ya esta publicada en la web
+    estado = indexnow(urls) if os.environ.get("INDEXNOW", "1") == "1" else None
+    hechos = ["Página nueva del día: %s (%d partidos, %d favoritos)" % (ruta, n, top),
+              "Diario con %d páginas en total" % len(pags),
+              "Mapa del sitio rehecho con %d páginas" % total,
+              ("Bing y buscadores avisados de %d páginas (respuesta %s)" % (len(urls), estado)) if estado in (200, 202)
+              else "Aviso a Bing pendiente (respuesta %s): se repite mañana" % estado]
+    for x in hechos:
+        print(x)
+    hist = [h for h in inf.get("historial", []) if h.get("dia") != hoy]
+    hist.append({"dia": hoy, "paginas": len(pags), "partidos": n, "indexnow": estado})
+    inf = {"fecha": AHORA.strftime("%Y-%m-%d %H:%M UTC"), "hechos": hechos, "paginas_diario": len(pags),
+           "paginas_sitemap": total, "historial": hist[-90:]}
+    with open(INFORME, "w", encoding="utf-8") as f:
+        json.dump(inf, f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
