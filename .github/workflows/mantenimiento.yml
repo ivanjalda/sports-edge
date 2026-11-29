@@ -1,0 +1,40 @@
+name: Mantenimiento
+
+# Motor de mantenimiento automatico: cada 2 horas busca fallos y arregla solo lo que se puede arreglar
+# sin riesgo (relanza tareas que fallaron, arranca las que se pararon y recupera archivos estropeados).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: mantenimiento
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 60
+
+      - name: Buscar y arreglar fallos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -u scripts/mantenimiento.py
+
+      - name: Guardar el informe
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "Mantenimiento automatico"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1

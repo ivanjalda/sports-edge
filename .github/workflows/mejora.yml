@@ -1,0 +1,35 @@
+name: Mejora diaria
+
+# Motor de mejora diaria: cada manana crea la pagina nueva del dia (diario), rehace el indice y el mapa
+# del sitio y avisa a Bing y a los buscadores de IndexNow para que lo indexen en minutos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 8 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mejora
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Crear la pagina del dia y avisar a los buscadores
+        run: python3 -u scripts/mejora.py
+
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add diario/ sitemap.xml data/mejora.json *.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Mejora diaria: pagina del dia"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1
