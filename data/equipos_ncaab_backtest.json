@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-11-29 03:16 UTC",
+ "actualizado": "2026-11-29 16:06 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-11-29T01:00:00Z",
+ "datos_hasta": "2026-11-29T03:30:00Z",
  "total": {
-  "n": 7145,
-  "aciertos": 5182,
+  "n": 7147,
+  "aciertos": 5184,
   "acierto": 0.7253,
   "ic": [
-   0.7148,
-   0.7355
+   0.7149,
+   0.7356
   ],
   "brier": 0.1796
  },
  "base_local": {
-  "n": 7145,
-  "acierto": 0.656
+  "n": 7147,
+  "acierto": 0.6559
  },
  "base_balance": {
-  "n": 4865,
-  "acierto": 0.6641,
-  "nuestro": 0.7017
+  "n": 4867,
+  "acierto": 0.6639,
+  "nuestro": 0.7019
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1509,
+   "n": 1511,
    "prometido": 0.5492,
-   "real": 0.5434
+   "real": 0.544
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.1827
   },
   "2027": {
-   "n": 1301,
-   "aciertos": 969,
-   "acierto": 0.7448,
+   "n": 1303,
+   "aciertos": 971,
+   "acierto": 0.7452,
    "ic": [
-    0.7204,
-    0.7678
+    0.7208,
+    0.7681
    ],
-   "brier": 0.1655
+   "brier": 0.1656
   }
  },
  "fases": {
   "regular": {
-   "n": 7040,
-   "aciertos": 5115,
+   "n": 7042,
+   "aciertos": 5117,
    "acierto": 0.7266,
    "ic": [
-    0.716,
-    0.7368
+    0.7161,
+    0.7369
    ],
    "brier": 0.1792
   },
@@ -137,27 +137,45 @@
  },
  "elige": {
   "local": {
-   "n": 5432,
-   "aciertos": 4078,
-   "acierto": 0.7507,
+   "n": 5433,
+   "aciertos": 4079,
+   "acierto": 0.7508,
    "ic": [
     0.7391,
     0.7621
    ],
-   "brier": 0.1678
+   "brier": 0.1679
   },
   "visitante": {
-   "n": 1713,
-   "aciertos": 1104,
-   "acierto": 0.6445,
+   "n": 1714,
+   "aciertos": 1105,
+   "acierto": 0.6447,
    "ic": [
-    0.6215,
-    0.6668
+    0.6217,
+    0.667
    ],
    "brier": 0.2169
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-11-29T03:30:00Z",
+   "local": "Creighton Bluejays",
+   "visitante": "Louisville Cardinals",
+   "marcador": "69-96",
+   "fav": "Louisville Cardinals",
+   "pp": 0.5886,
+   "ok": true
+  },
+  {
+   "fecha": "2026-11-29T03:00:00Z",
+   "local": "UC San Diego Tritons",
+   "visitante": "Loyola Marymount Lions",
+   "marcador": "84-77",
+   "fav": "UC San Diego Tritons",
+   "pp": 0.5398,
+   "ok": true
+  },
   {
    "fecha": "2026-11-29T01:00:00Z",
    "local": "Notre Dame Fighting Irish",
@@ -263,7 +281,7 @@
    "visitante": "Trinity College of Jacksonville Eagles",
    "marcador": "96-60",
    "fav": "Jacksonville Dolphins",
-   "pp": 0.8966,
+   "pp": 0.8965,
    "ok": true
   },
   {
@@ -364,24 +382,6 @@
    "fav": "Furman Paladins",
    "pp": 0.8473,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-28T21:00:00Z",
-   "local": "Utah Valley Wolverines",
-   "visitante": "San José State Spartans",
-   "marcador": "66-81",
-   "fav": "Utah Valley Wolverines",
-   "pp": 0.8653,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-28T21:00:00Z",
-   "local": "Stony Brook Seawolves",
-   "visitante": "Delaware Blue Hens",
-   "marcador": "74-69",
-   "fav": "Stony Brook Seawolves",
-   "pp": 0.7781,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 16.039,
+  "sd": 16.04,
   "motor": {
-   "n": 7145,
+   "n": 7147,
    "acierto": 0.7253,
    "brier": 0.1796,
    "logloss": 0.5317
   },
   "elo_basico": {
-   "n": 7145,
-   "acierto": 0.7124,
+   "n": 7147,
+   "acierto": 0.7125,
    "brier": 0.1872,
-   "logloss": 0.5543
+   "logloss": 0.5542
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 7145,
-   "acierto": 0.656
+   "n": 7147,
+   "acierto": 0.6559
   },
   "temporadas_prueba": [
    2026,

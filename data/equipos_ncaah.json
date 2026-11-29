@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29 03:16 UTC",
+ "actualizado": "2026-11-29 16:06 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-11-29T00:30:00Z",
+ "datos_hasta": "2026-11-29T01:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-11-29T19:00:00Z",
  "predicciones": [
-  {
-   "id": "401904901",
-   "fecha": "2026-11-29T01:00:00Z",
-   "local": "Colorado College Tigers",
-   "visitante": "Alaska Bulldogs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6664,
-   "pv": 0.3336,
-   "elo_l": 1526,
-   "elo_v": 1476,
-   "bal_l": [
-    7,
-    6
-   ],
-   "bal_v": [
-    4,
-    8
-   ],
-   "creada": "2026-11-27 04:31 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401905122",
    "fecha": "2026-11-29T19:00:00Z",
@@ -150,6 +127,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401904901",
+   "fecha": "2026-11-29T01:00:00Z",
+   "local": "Colorado College Tigers",
+   "visitante": "Alaska Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6664,
+   "pv": 0.3336,
+   "elo_l": 1526,
+   "elo_v": 1476,
+   "bal_l": [
+    7,
+    6
+   ],
+   "bal_v": [
+    4,
+    8
+   ],
+   "creada": "2026-11-27 04:31 UTC",
+   "resultado": "L",
+   "marcador": "4-1"
+  },
   {
    "id": "401905146",
    "fecha": "2026-11-29T00:30:00Z",
@@ -586,41 +586,18 @@
    "creada": "2026-11-28 04:13 UTC",
    "resultado": "L",
    "marcador": "3-1"
-  },
-  {
-   "id": "401904747",
-   "fecha": "2026-11-28T17:00:00Z",
-   "local": "Cornell Big Red",
-   "visitante": "Maine Black Bears",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.4835,
-   "pv": 0.5165,
-   "elo_l": 1540,
-   "elo_v": 1547,
-   "bal_l": [
-    3,
-    5
-   ],
-   "bal_v": [
-    6,
-    7
-   ],
-   "creada": "2026-11-26 17:37 UTC",
-   "resultado": "L",
-   "marcador": "3-2"
   }
  ],
  "directo": {
   "total": 159,
-  "resueltas": 153,
-  "aciertos": 86,
-  "acierto": 0.5621,
+  "resueltas": 154,
+  "aciertos": 87,
+  "acierto": 0.5649,
   "ic": [
-   0.4829,
-   0.6382
+   0.486,
+   0.6407
   ],
-  "brier": 0.2143,
+  "brier": 0.2136,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -759,6 +736,12 @@
    "p": 0
   },
   {
+   "equipo": "Colorado College Tigers",
+   "elo": 1527,
+   "g": 8,
+   "p": 7
+  },
+  {
    "equipo": "Clarkson Golden Knights",
    "elo": 1525,
    "g": 7,
@@ -769,12 +752,6 @@
    "elo": 1522,
    "g": 5,
    "p": 9
-  },
-  {
-   "equipo": "Colorado College Tigers",
-   "elo": 1522,
-   "g": 7,
-   "p": 7
   },
   {
    "equipo": "Minnesota Golden Gophers",
@@ -879,12 +856,6 @@
    "p": 5
   },
   {
-   "equipo": "Alaska Bulldogs",
-   "elo": 1481,
-   "g": 5,
-   "p": 8
-  },
-  {
    "equipo": "Robert Morris Colonials",
    "elo": 1480,
    "g": 7,
@@ -901,6 +872,12 @@
    "elo": 1478,
    "g": 6,
    "p": 11
+  },
+  {
+   "equipo": "Alaska Bulldogs",
+   "elo": 1476,
+   "g": 5,
+   "p": 9
   },
   {
    "equipo": "St. Cloud State Huskies",

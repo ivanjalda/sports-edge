@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-11-29 03:16 UTC",
+ "actualizado": "2026-11-29 16:06 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-11-29T01:00:00Z",
+ "datos_hasta": "2026-11-29T03:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-11-29T03:30:00Z",
+ "proximo": "2026-11-29T17:00:00Z",
  "predicciones": [
-  {
-   "id": "401917551",
-   "fecha": "2026-11-29T03:00:00Z",
-   "local": "UC San Diego Tritons",
-   "visitante": "Loyola Marymount Lions",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5397,
-   "pv": 0.4603,
-   "elo_l": 1534,
-   "elo_v": 1521,
-   "bal_l": [
-    2,
-    3
-   ],
-   "bal_v": [
-    5,
-    3
-   ],
-   "creada": "2026-11-27 04:31 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401920536",
-   "fecha": "2026-11-29T03:30:00Z",
-   "local": "Creighton Bluejays",
-   "visitante": "Louisville Cardinals",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.4114,
-   "pv": 0.5886,
-   "elo_l": 1677,
-   "elo_v": 1743,
-   "bal_l": [
-    7,
-    1
-   ],
-   "bal_v": [
-    6,
-    1
-   ],
-   "creada": "2026-11-28 16:03 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401923306",
    "fecha": "2026-11-29T17:00:00Z",
@@ -1320,9 +1274,78 @@
    "creada": "2026-11-29 03:16 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401917906",
+   "fecha": "2026-12-01T16:00:00Z",
+   "local": "West Georgia Wolves",
+   "visitante": "Southern Indiana Screaming Eagles",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6651,
+   "pv": 0.3349,
+   "elo_l": 1346,
+   "elo_v": 1296,
+   "bal_l": [
+    0,
+    5
+   ],
+   "bal_v": [
+    0,
+    7
+   ],
+   "creada": "2026-11-29 16:06 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401920536",
+   "fecha": "2026-11-29T03:30:00Z",
+   "local": "Creighton Bluejays",
+   "visitante": "Louisville Cardinals",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4114,
+   "pv": 0.5886,
+   "elo_l": 1677,
+   "elo_v": 1743,
+   "bal_l": [
+    7,
+    1
+   ],
+   "bal_v": [
+    6,
+    1
+   ],
+   "creada": "2026-11-28 16:03 UTC",
+   "resultado": "V",
+   "marcador": "69-96"
+  },
+  {
+   "id": "401917551",
+   "fecha": "2026-11-29T03:00:00Z",
+   "local": "UC San Diego Tritons",
+   "visitante": "Loyola Marymount Lions",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5397,
+   "pv": 0.4603,
+   "elo_l": 1534,
+   "elo_v": 1521,
+   "bal_l": [
+    2,
+    3
+   ],
+   "bal_v": [
+    5,
+    3
+   ],
+   "creada": "2026-11-27 04:31 UTC",
+   "resultado": "L",
+   "marcador": "84-77"
+  },
   {
    "id": "401919851",
    "fecha": "2026-11-29T01:00:00Z",
@@ -1736,62 +1759,16 @@
    "creada": "2026-11-27 04:31 UTC",
    "resultado": "V",
    "marcador": "61-67"
-  },
-  {
-   "id": "401917548",
-   "fecha": "2026-11-28T22:00:00Z",
-   "local": "Seattle U Redhawks",
-   "visitante": "UC Irvine Anteaters",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6589,
-   "pv": 0.3411,
-   "elo_l": 1587,
-   "elo_v": 1597,
-   "bal_l": [
-    5,
-    2
-   ],
-   "bal_v": [
-    2,
-    3
-   ],
-   "creada": "2026-11-27 04:31 UTC",
-   "resultado": "V",
-   "marcador": "80-83"
-  },
-  {
-   "id": "401923305",
-   "fecha": "2026-11-28T21:30:00Z",
-   "local": "Lafayette Leopards",
-   "visitante": "Maine Black Bears",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6733,
-   "pv": 0.3267,
-   "elo_l": 1348,
-   "elo_v": 1348,
-   "bal_l": [
-    1,
-    4
-   ],
-   "bal_v": [
-    2,
-    5
-   ],
-   "creada": "2026-11-27 04:31 UTC",
-   "resultado": "V",
-   "marcador": "73-82"
   }
  ],
  "directo": {
-  "total": 901,
-  "resueltas": 839,
-  "aciertos": 594,
-  "acierto": 0.708,
+  "total": 902,
+  "resueltas": 841,
+  "aciertos": 596,
+  "acierto": 0.7087,
   "ic": [
-   0.6763,
-   0.7377
+   0.6771,
+   0.7384
   ],
   "brier": 0.1856,
   "apuestas": 0,
@@ -1878,6 +1855,12 @@
    "p": 4
   },
   {
+   "equipo": "Louisville Cardinals",
+   "elo": 1765,
+   "g": 7,
+   "p": 1
+  },
+  {
    "equipo": "Saint Mary's Gaels",
    "elo": 1762,
    "g": 6,
@@ -1905,12 +1888,6 @@
    "equipo": "Kansas Jayhawks",
    "elo": 1746,
    "g": 7,
-   "p": 1
-  },
-  {
-   "equipo": "Louisville Cardinals",
-   "elo": 1743,
-   "g": 6,
    "p": 1
   },
   {
@@ -2010,12 +1987,6 @@
    "p": 2
   },
   {
-   "equipo": "Creighton Bluejays",
-   "elo": 1677,
-   "g": 7,
-   "p": 1
-  },
-  {
    "equipo": "Wichita State Shockers",
    "elo": 1676,
    "g": 6,
@@ -2103,6 +2074,12 @@
    "equipo": "Nevada Wolf Pack",
    "elo": 1656,
    "g": 5,
+   "p": 2
+  },
+  {
+   "equipo": "Creighton Bluejays",
+   "elo": 1655,
+   "g": 7,
    "p": 2
   },
   {
@@ -2676,6 +2653,12 @@
    "p": 2
   },
   {
+   "equipo": "UC San Diego Tritons",
+   "elo": 1541,
+   "g": 3,
+   "p": 3
+  },
+  {
    "equipo": "Kent State Golden Flashes",
    "elo": 1540,
    "g": 2,
@@ -2716,12 +2699,6 @@
    "elo": 1534,
    "g": 4,
    "p": 2
-  },
-  {
-   "equipo": "UC San Diego Tritons",
-   "elo": 1534,
-   "g": 2,
-   "p": 3
   },
   {
    "equipo": "Northwestern Wildcats",
@@ -2778,12 +2755,6 @@
    "p": 2
   },
   {
-   "equipo": "Loyola Marymount Lions",
-   "elo": 1521,
-   "g": 5,
-   "p": 3
-  },
-  {
    "equipo": "Austin Peay Governors",
    "elo": 1520,
    "g": 0,
@@ -2835,6 +2806,12 @@
    "equipo": "Quinnipiac Bobcats",
    "elo": 1514,
    "g": 2,
+   "p": 4
+  },
+  {
+   "equipo": "Loyola Marymount Lions",
+   "elo": 1514,
+   "g": 5,
    "p": 4
   },
   {
