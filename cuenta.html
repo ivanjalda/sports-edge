@@ -210,6 +210,10 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
         <div class="box"><h2>🩺 Revisión diaria</h2><div id="pn-rev"></div></div>
         <div class="box"><h2>🏆 Deportes favoritos de los usuarios</h2><ul class="pn-l" id="pn-deps"></ul></div>
       </div>
+      <div class="pn-g" style="grid-template-columns:1fr 1fr;margin-top:16px">
+        <div class="box"><h2>🔧 Mantenimiento automático</h2><div class="nota" style="margin-bottom:8px">Cada 2 horas busca fallos y los arregla solo.</div><div id="pn-mant"></div></div>
+        <div class="box"><h2>🚀 Mejora diaria</h2><div class="nota" style="margin-bottom:8px">Cada mañana: página nueva del día, mapa del sitio y aviso a Bing.</div><div id="pn-mej"></div></div>
+      </div>
       <div class="box"><h2>🔗 Accesos rápidos</h2><div class="pn-acc">
         <a href="https://github.com/ivanjalda/sports-edge/actions" target="_blank" rel="noopener">GitHub Actions<small>Tareas automáticas</small></a>
         <a href="https://dash.cloudflare.com/?to=/:account/web-analytics" target="_blank" rel="noopener">Cloudflare<small>Visitas de la web</small></a>
@@ -472,10 +476,13 @@ function pc(x){ return x==null?"—":(x*100).toFixed(1).replace(".",",")+" %"; }
 function nf(x){ return x==null?"—":Number(x).toLocaleString("es-ES"); }
 function hace(s){ if(!s) return "—"; var d=new Date(String(s).replace(" UTC","Z").replace(" ","T")); if(isNaN(d)) return esc(s);
   var m=Math.round((Date.now()-d)/60000); if(m<1) return "ahora"; if(m<60) return "hace "+m+" min"; var h=Math.round(m/60); if(h<48) return "hace "+h+" h"; return "hace "+Math.round(h/24)+" días"; }
+var MANT=null, MEJ=null;
 function cargarPanel(){
   if(Date.now()-PANEL_T<120000&&PANEL){ pintarPanel(); return; }
   PANEL_T=Date.now();
   fetch("data/panel.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ PANEL=d; pintarPanel(); }).catch(function(){ PANEL={}; pintarPanel(); });
+  fetch("data/mantenimiento.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ MANT=d; pintarPanel(); }).catch(function(){});
+  fetch("data/mejora.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ MEJ=d; pintarPanel(); }).catch(function(){});
   fetch("https://api.github.com/repos/ivanjalda/sports-edge/actions/runs?per_page=60").then(function(r){ return r.json(); })
     .then(function(d){ GH=d.workflow_runs||[]; pintarPanel(); }).catch(function(){ GH=[]; pintarPanel(); });
 }
@@ -548,6 +555,16 @@ function pintarPanel(){
   $("pn-rev").innerHTML='<div style="margin-bottom:8px"><span class="bdg '+revc+'">'+(rev.estado==="ok"?"Todo bien":(rev.estado==="error"?"Hay errores":"Hay avisos"))+'</span> <span class="nota">'+hace(rev.fecha)+'</span></div>'
     +((er.length||av.length)?'<ul class="pn-err">'+er.slice(0,8).map(function(x){ return '<li>🔴 '+esc(x)+'</li>'; }).join("")+av.slice(0,6).map(function(x){ return '<li>🟡 '+esc(x)+'</li>'; }).join("")+'</ul>':'')
     +'<ul class="pn-l" style="margin-top:6px">'+(rev.bien||[]).map(function(x){ return '<li><span>✅ '+esc(x)+'</span><span></span></li>'; }).join("")+'</ul>';
+  var M=MANT||{}, mc=M.estado==="pendiente"?"a":"v";
+  $("pn-mant").innerHTML=!MANT?'<div class="nota">Primer turno en menos de 2 horas.</div>':
+    '<div style="margin-bottom:8px"><span class="bdg '+mc+'">'+(M.estado==="pendiente"?"Hay cosas pendientes":(M.estado==="arreglado"?"Fallos arreglados":"Todo bien"))+'</span> <span class="nota">'+hace(M.fecha)+' · '+(M.arreglos_7d||0)+' arreglos en 7 días</span></div>'
+    +'<ul class="pn-err">'+(M.arreglos||[]).map(function(x){ return '<li>🔧 '+esc(x)+'</li>'; }).join("")+(M.pendientes||[]).slice(0,8).map(function(x){ return '<li>🟡 '+esc(x)+'</li>'; }).join("")+'</ul>'
+    +'<ul class="pn-l" style="margin-top:6px">'+(M.comprobado||[]).slice(0,8).map(function(x){ return '<li><span>✅ '+esc(x)+'</span><span></span></li>'; }).join("")+'</ul>';
+  var J=MEJ||{};
+  $("pn-mej").innerHTML=!MEJ?'<div class="nota">Primer turno mañana a las 9:13.</div>':
+    '<div style="margin-bottom:8px"><span class="bdg v">'+(J.paginas_diario||0)+' páginas del diario</span> <span class="nota">'+hace(J.fecha)+' · '+(J.paginas_sitemap||0)+' páginas en el mapa del sitio</span></div>'
+    +'<ul class="pn-l">'+(J.hechos||[]).map(function(x){ return '<li><span>✅ '+esc(x)+'</span><span></span></li>'; }).join("")+'</ul>'
+    +'<div class="nota" style="margin-top:8px"><a href="diario/" target="_blank" style="color:var(--blue)">Ver el diario →</a></div>';
 }
 
 /* Pantalla que se ve al pulsar el enlace del correo (confirmar cuenta, cambiar contrasena...) */
