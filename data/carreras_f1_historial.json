@@ -495,7 +495,18 @@
     }
    ],
    "datos_completos": true,
-   "resultado": null
+   "resultado": {
+    "ganador": "antonelli",
+    "ganador_n": "Andrea Kimi Antonelli",
+    "podio_n": [
+     "Andrea Kimi Antonelli",
+     "George Russell",
+     "Oscar Piastri"
+    ],
+    "acierto": false,
+    "p_ganador": 0.1683,
+    "podio_acertados": 1
+   }
   },
   {
    "id": "f1-2026-22",
@@ -662,6 +673,187 @@
      "pw": 0.0,
      "pp": 0.0002,
      "p10": 0.0112
+    }
+   ],
+   "datos_completos": true,
+   "resultado": {
+    "ganador": "antonelli",
+    "ganador_n": "Andrea Kimi Antonelli",
+    "podio_n": [
+     "Andrea Kimi Antonelli",
+     "George Russell",
+     "Oscar Piastri"
+    ],
+    "acierto": true,
+    "p_ganador": 0.2968,
+    "podio_acertados": 2
+   }
+  },
+  {
+   "id": "f1-2026-23",
+   "nombre": "Abu Dhabi Grand Prix",
+   "fecha": "2026-12-06T13:00:00Z",
+   "tipo": "previa",
+   "creada": "2026-11-30 03:45 UTC",
+   "fav": {
+    "id": "max_verstappen",
+    "n": "Max Verstappen",
+    "pw": 0.3555
+   },
+   "pilotos": [
+    {
+     "id": "max_verstappen",
+     "n": "Max Verstappen",
+     "pw": 0.3555,
+     "pp": 0.7623,
+     "p10": 0.8758
+    },
+    {
+     "id": "antonelli",
+     "n": "Andrea Kimi Antonelli",
+     "pw": 0.2523,
+     "pp": 0.6818,
+     "p10": 0.8717
+    },
+    {
+     "id": "norris",
+     "n": "Lando Norris",
+     "pw": 0.1703,
+     "pp": 0.5585,
+     "p10": 0.876
+    },
+    {
+     "id": "russell",
+     "n": "George Russell",
+     "pw": 0.0607,
+     "pp": 0.261,
+     "p10": 0.8728
+    },
+    {
+     "id": "hamilton",
+     "n": "Lewis Hamilton",
+     "pw": 0.0503,
+     "pp": 0.221,
+     "p10": 0.8727
+    },
+    {
+     "id": "leclerc",
+     "n": "Charles Leclerc",
+     "pw": 0.046,
+     "pp": 0.2065,
+     "p10": 0.8718
+    },
+    {
+     "id": "piastri",
+     "n": "Oscar Piastri",
+     "pw": 0.0343,
+     "pp": 0.158,
+     "p10": 0.8702
+    },
+    {
+     "id": "hadjar",
+     "n": "Isack Hadjar",
+     "pw": 0.0167,
+     "pp": 0.073,
+     "p10": 0.8373
+    },
+    {
+     "id": "lawson",
+     "n": "Liam Lawson",
+     "pw": 0.0058,
+     "pp": 0.0293,
+     "p10": 0.6797
+    },
+    {
+     "id": "arvid_lindblad",
+     "n": "Arvid Lindblad",
+     "pw": 0.0017,
+     "pp": 0.0085,
+     "p10": 0.3872
+    },
+    {
+     "id": "hulkenberg",
+     "n": "Nico Hülkenberg",
+     "pw": 0.0015,
+     "pp": 0.0093,
+     "p10": 0.4408
+    },
+    {
+     "id": "colapinto",
+     "n": "Franco Colapinto",
+     "pw": 0.0013,
+     "pp": 0.0065,
+     "p10": 0.3637
+    },
+    {
+     "id": "bortoleto",
+     "n": "Gabriel Bortoleto",
+     "pw": 0.0013,
+     "pp": 0.006,
+     "p10": 0.2905
+    },
+    {
+     "id": "gasly",
+     "n": "Pierre Gasly",
+     "pw": 0.001,
+     "pp": 0.007,
+     "p10": 0.3682
+    },
+    {
+     "id": "alonso",
+     "n": "Fernando Alonso",
+     "pw": 0.0005,
+     "pp": 0.0015,
+     "p10": 0.0702
+    },
+    {
+     "id": "sainz",
+     "n": "Carlos Sainz",
+     "pw": 0.0002,
+     "pp": 0.0027,
+     "p10": 0.1088
+    },
+    {
+     "id": "bearman",
+     "n": "Oliver Bearman",
+     "pw": 0.0002,
+     "pp": 0.0025,
+     "p10": 0.1565
+    },
+    {
+     "id": "rafael_camara",
+     "n": "Rafael Camara",
+     "pw": 0.0002,
+     "pp": 0.0023,
+     "p10": 0.0888
+    },
+    {
+     "id": "albon",
+     "n": "Alexander Albon",
+     "pw": 0.0002,
+     "pp": 0.0012,
+     "p10": 0.0488
+    },
+    {
+     "id": "stroll",
+     "n": "Lance Stroll",
+     "pw": 0.0,
+     "pp": 0.0007,
+     "p10": 0.0368
+    },
+    {
+     "id": "perez",
+     "n": "Sergio Pérez",
+     "pw": 0.0,
+     "pp": 0.0003,
+     "p10": 0.009
+    },
+    {
+     "id": "bottas",
+     "n": "Valtteri Bottas",
+     "pw": 0.0,
+     "pp": 0.0,
+     "p10": 0.0027
     }
    ],
    "datos_completos": true,

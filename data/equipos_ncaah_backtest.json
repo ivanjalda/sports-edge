@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-11-29 16:06 UTC",
+ "actualizado": "2026-11-30 03:44 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-11-29T01:00:00Z",
+ "datos_hasta": "2026-11-29T23:00:00Z",
  "total": {
-  "n": 1451,
-  "aciertos": 956,
-  "acierto": 0.6589,
+  "n": 1455,
+  "aciertos": 958,
+  "acierto": 0.6584,
   "ic": [
-   0.6341,
-   0.6828
+   0.6337,
+   0.6823
   ],
-  "brier": 0.219
+  "brier": 0.2191
  },
  "base_local": {
-  "n": 1451,
-  "acierto": 0.5596
+  "n": 1455,
+  "acierto": 0.5608
  },
  "base_balance": {
-  "n": 1054,
-  "acierto": 0.6233,
-  "nuestro": 0.6755
+  "n": 1058,
+  "acierto": 0.6229,
+  "nuestro": 0.6749
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 946,
-   "conf": 0.7132,
-   "acierto": 0.7061,
+   "n": 950,
+   "conf": 0.7133,
+   "acierto": 0.7053,
    "ic": [
-    0.6763,
-    0.7343
+    0.6755,
+    0.7334
    ]
   },
   {
    "min": 0.7,
-   "n": 472,
+   "n": 475,
    "conf": 0.7785,
-   "acierto": 0.7373,
+   "acierto": 0.7368,
    "ic": [
-    0.6958,
-    0.775
+    0.6955,
+    0.7744
    ]
   },
   {
    "min": 0.8,
-   "n": 155,
+   "n": 156,
    "conf": 0.8484,
-   "acierto": 0.8323,
+   "acierto": 0.8333,
    "ic": [
-    0.7656,
-    0.8829
+    0.767,
+    0.8837
    ]
   }
  ],
@@ -65,23 +65,23 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 474,
+   "n": 475,
    "prometido": 0.6481,
-   "real": 0.6751
+   "real": 0.6737
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 317,
+   "n": 319,
    "prometido": 0.7443,
-   "real": 0.6909
+   "real": 0.6897
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 137,
-   "prometido": 0.8388,
-   "real": 0.8175
+   "n": 138,
+   "prometido": 0.8389,
+   "real": 0.8188
   },
   {
    "desde": 90,
@@ -103,26 +103,26 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 404,
-   "aciertos": 265,
-   "acierto": 0.6559,
+   "n": 408,
+   "aciertos": 267,
+   "acierto": 0.6544,
    "ic": [
-    0.6083,
-    0.7006
+    0.607,
+    0.6989
    ],
-   "brier": 0.2238
+   "brier": 0.2242
   }
  },
  "fases": {
   "regular": {
-   "n": 1436,
-   "aciertos": 945,
-   "acierto": 0.6581,
+   "n": 1440,
+   "aciertos": 947,
+   "acierto": 0.6576,
    "ic": [
-    0.6332,
-    0.6822
+    0.6327,
+    0.6817
    ],
-   "brier": 0.2189
+   "brier": 0.2191
   },
   "playoff": {
    "n": 15,
@@ -137,27 +137,63 @@
  },
  "elige": {
   "local": {
-   "n": 907,
-   "aciertos": 612,
-   "acierto": 0.6748,
+   "n": 909,
+   "aciertos": 614,
+   "acierto": 0.6755,
    "ic": [
-    0.6436,
-    0.7044
+    0.6443,
+    0.7051
    ],
-   "brier": 0.2123
+   "brier": 0.2119
   },
   "visitante": {
-   "n": 544,
+   "n": 546,
    "aciertos": 344,
-   "acierto": 0.6324,
+   "acierto": 0.63,
    "ic": [
-    0.591,
-    0.6718
+    0.5888,
+    0.6695
    ],
-   "brier": 0.2302
+   "brier": 0.2311
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-11-29T23:00:00Z",
+   "local": "Wisconsin Badgers",
+   "visitante": "Canisius Golden Griffins",
+   "marcador": "8-0",
+   "fav": "Wisconsin Badgers",
+   "pp": 0.8641,
+   "ok": true
+  },
+  {
+   "fecha": "2026-11-29T21:00:00Z",
+   "local": "Harvard Crimson",
+   "visitante": "Boston College Eagles",
+   "marcador": "4-3",
+   "fav": "Boston College Eagles",
+   "pp": 0.7377,
+   "ok": false
+  },
+  {
+   "fecha": "2026-11-29T21:00:00Z",
+   "local": "Princeton Tigers",
+   "visitante": "Quinnipiac Bobcats",
+   "marcador": "2-0",
+   "fav": "Quinnipiac Bobcats",
+   "pp": 0.6618,
+   "ok": false
+  },
+  {
+   "fecha": "2026-11-29T20:00:00Z",
+   "local": "Bentley Falcons",
+   "visitante": "Long Island University Long Island University",
+   "marcador": "5-2",
+   "fav": "Bentley Falcons",
+   "pp": 0.753,
+   "ok": true
+  },
   {
    "fecha": "2026-11-29T01:00:00Z",
    "local": "Colorado College Tigers",
@@ -200,7 +236,7 @@
    "visitante": "St. Cloud State Huskies",
    "marcador": "1-2",
    "fav": "Vermont Catamounts",
-   "pp": 0.6636,
+   "pp": 0.6635,
    "ok": false
   },
   {
@@ -263,7 +299,7 @@
    "visitante": "Canisius Golden Griffins",
    "marcador": "7-2",
    "fav": "Wisconsin Badgers",
-   "pp": 0.8292,
+   "pp": 0.8291,
    "ok": true
   },
   {
@@ -272,7 +308,7 @@
    "visitante": "Denver Pioneers",
    "marcador": "3-2",
    "fav": "Denver Pioneers",
-   "pp": 0.6331,
+   "pp": 0.633,
    "ok": false
   },
   {
@@ -299,7 +335,7 @@
    "visitante": "Rensselaer Engineers",
    "marcador": "6-2",
    "fav": "Army Black Knights",
-   "pp": 0.7867,
+   "pp": 0.7866,
    "ok": true
   },
   {
@@ -335,7 +371,7 @@
    "visitante": "UConn Huskies",
    "marcador": "3-1",
    "fav": "Providence Friars",
-   "pp": 0.7466,
+   "pp": 0.7465,
    "ok": true
   },
   {
@@ -345,42 +381,6 @@
    "marcador": "3-2",
    "fav": "Maine Black Bears",
    "pp": 0.5165,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-28T15:00:00Z",
-   "local": "Minnesota Duluth Bulldogs",
-   "visitante": "Colgate Raiders",
-   "marcador": "7-1",
-   "fav": "Minnesota Duluth Bulldogs",
-   "pp": 0.6825,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-28T02:00:00Z",
-   "local": "Arizona State Sun Devils",
-   "visitante": "Alaska Anchorage Seawolves",
-   "marcador": "8-7",
-   "fav": "Arizona State Sun Devils",
-   "pp": 0.7649,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-28T02:00:00Z",
-   "local": "Colorado College Tigers",
-   "visitante": "Alaska Bulldogs",
-   "marcador": "1-2",
-   "fav": "Colorado College Tigers",
-   "pp": 0.6664,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-28T01:07:00Z",
-   "local": "North Dakota Fighting Hawks",
-   "visitante": "Lindenwood Lions",
-   "marcador": "2-3",
-   "fav": "North Dakota Fighting Hawks",
-   "pp": 0.8736,
    "ok": false
   }
  ],
@@ -394,18 +394,18 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 2.882,
+  "sd": 2.883,
   "motor": {
-   "n": 1451,
-   "acierto": 0.6589,
-   "brier": 0.219,
-   "logloss": 0.6282
+   "n": 1455,
+   "acierto": 0.6584,
+   "brier": 0.2191,
+   "logloss": 0.6284
   },
   "elo_basico": {
-   "n": 1451,
-   "acierto": 0.6423,
+   "n": 1455,
+   "acierto": 0.6419,
    "brier": 0.2249,
-   "logloss": 0.6411
+   "logloss": 0.641
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1451,
-   "acierto": 0.5596
+   "n": 1455,
+   "acierto": 0.5608
   },
   "temporadas_prueba": [
    2026,
