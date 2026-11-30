@@ -1,18 +1,65 @@
 {
- "actualizado": "2026-11-30 03:44 UTC",
+ "actualizado": "2026-11-30 20:03 UTC",
  "liga": "United Rugby Championship",
  "datos_hasta": "2026-10-31T19:45:00Z",
- "dias_desde_datos": 29,
+ "dias_desde_datos": 30,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
  "proximo": "2026-12-04T19:45:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "604072",
+   "fecha": "2026-12-04T19:45:00Z",
+   "local": "Ospreys",
+   "visitante": "Leinster",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.1802,
+   "pv": 0.8198,
+   "elo_l": 1440,
+   "elo_v": 1694,
+   "bal_l": [
+    2,
+    3
+   ],
+   "bal_v": [
+    3,
+    2
+   ],
+   "creada": "2026-11-30 20:03 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604073",
+   "fecha": "2026-12-04T19:45:00Z",
+   "local": "Edinburgh",
+   "visitante": "Dragons",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8687,
+   "pv": 0.1313,
+   "elo_l": 1512,
+   "elo_v": 1337,
+   "bal_l": [
+    4,
+    1
+   ],
+   "bal_v": [
+    2,
+    2
+   ],
+   "creada": "2026-11-30 20:03 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [],
  "directo": {
-  "total": 0,
+  "total": 2,
   "resueltas": 0,
   "aciertos": 0,
   "acierto": null,

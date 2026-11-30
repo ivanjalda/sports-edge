@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-11-30 03:44 UTC",
+ "actualizado": "2026-11-30 20:03 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-11-30T01:00:00Z",
+ "datos_hasta": "2026-11-30T17:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-11-30T17:00:00Z",
+ "proximo": "2026-11-30T23:30:00Z",
  "predicciones": [
   {
    "id": "401920687",
@@ -1596,6 +1596,52 @@
    "creada": "2026-11-30 03:44 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401912233",
+   "fecha": "2026-12-02T16:00:00Z",
+   "local": "Army Black Knights",
+   "visitante": "UMBC Retrievers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5829,
+   "pv": 0.4171,
+   "elo_l": 1346,
+   "elo_v": 1502,
+   "bal_l": [
+    3,
+    5
+   ],
+   "bal_v": [
+    2,
+    6
+   ],
+   "creada": "2026-11-30 20:03 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401918989",
+   "fecha": "2026-12-02T17:00:00Z",
+   "local": "Memphis Tigers",
+   "visitante": "Jackson State Tigers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.9306,
+   "pv": 0.0694,
+   "elo_l": 1579,
+   "elo_v": 1389,
+   "bal_l": [
+    6,
+    2
+   ],
+   "bal_v": [
+    2,
+    5
+   ],
+   "creada": "2026-11-30 20:03 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
@@ -2061,7 +2107,7 @@
   }
  ],
  "directo": {
-  "total": 959,
+  "total": 961,
   "resueltas": 885,
   "aciertos": 627,
   "acierto": 0.7085,
@@ -2077,7 +2123,7 @@
  "ranking": [
   {
    "equipo": "Arizona Wildcats",
-   "elo": 1866,
+   "elo": 1867,
    "g": 7,
    "p": 1
   },
@@ -2137,7 +2183,7 @@
   },
   {
    "equipo": "Gonzaga Bulldogs",
-   "elo": 1776,
+   "elo": 1777,
    "g": 5,
    "p": 2
   },
@@ -2203,7 +2249,7 @@
   },
   {
    "equipo": "Texas Tech Red Raiders",
-   "elo": 1724,
+   "elo": 1725,
    "g": 7,
    "p": 1
   },
@@ -2257,7 +2303,7 @@
   },
   {
    "equipo": "BYU Cougars",
-   "elo": 1696,
+   "elo": 1697,
    "g": 7,
    "p": 1
   },
@@ -2286,8 +2332,14 @@
    "p": 2
   },
   {
+   "equipo": "McNeese Cowboys",
+   "elo": 1677,
+   "g": 3,
+   "p": 2
+  },
+  {
    "equipo": "Wichita State Shockers",
-   "elo": 1676,
+   "elo": 1677,
    "g": 6,
    "p": 1
   },
@@ -2298,22 +2350,16 @@
    "p": 2
   },
   {
-   "equipo": "McNeese Cowboys",
-   "elo": 1675,
-   "g": 3,
-   "p": 2
+   "equipo": "South Florida Bulls",
+   "elo": 1674,
+   "g": 5,
+   "p": 3
   },
   {
    "equipo": "Wisconsin Badgers",
    "elo": 1674,
    "g": 5,
    "p": 2
-  },
-  {
-   "equipo": "South Florida Bulls",
-   "elo": 1674,
-   "g": 5,
-   "p": 3
   },
   {
    "equipo": "New Mexico Lobos",
@@ -2329,7 +2375,7 @@
   },
   {
    "equipo": "Akron Zips",
-   "elo": 1672,
+   "elo": 1673,
    "g": 3,
    "p": 3
   },
@@ -2340,16 +2386,16 @@
    "p": 3
   },
   {
-   "equipo": "Indiana Hoosiers",
-   "elo": 1669,
-   "g": 8,
-   "p": 0
-  },
-  {
    "equipo": "Ohio State Buckeyes",
    "elo": 1669,
    "g": 5,
    "p": 3
+  },
+  {
+   "equipo": "Indiana Hoosiers",
+   "elo": 1669,
+   "g": 8,
+   "p": 0
   },
   {
    "equipo": "North Carolina Tar Heels",
@@ -2383,7 +2429,7 @@
   },
   {
    "equipo": "Georgia Bulldogs",
-   "elo": 1651,
+   "elo": 1652,
    "g": 6,
    "p": 2
   },
@@ -2436,20 +2482,20 @@
    "p": 3
   },
   {
+   "equipo": "Stephen F. Austin Lumberjacks",
+   "elo": 1635,
+   "g": 4,
+   "p": 1
+  },
+  {
    "equipo": "Seton Hall Pirates",
    "elo": 1633,
    "g": 7,
    "p": 1
   },
   {
-   "equipo": "Stephen F. Austin Lumberjacks",
-   "elo": 1632,
-   "g": 4,
-   "p": 1
-  },
-  {
    "equipo": "Texas State Bobcats",
-   "elo": 1630,
+   "elo": 1631,
    "g": 9,
    "p": 0
   },
@@ -2503,7 +2549,7 @@
   },
   {
    "equipo": "LSU Tigers",
-   "elo": 1623,
+   "elo": 1624,
    "g": 8,
    "p": 0
   },
@@ -2563,7 +2609,7 @@
   },
   {
    "equipo": "SMU Mustangs",
-   "elo": 1610,
+   "elo": 1611,
    "g": 6,
    "p": 2
   },
@@ -2574,16 +2620,16 @@
    "p": 3
   },
   {
-   "equipo": "Tulsa Golden Hurricane",
-   "elo": 1607,
-   "g": 4,
-   "p": 3
-  },
-  {
    "equipo": "Utah Valley Wolverines",
-   "elo": 1607,
+   "elo": 1608,
    "g": 4,
    "p": 2
+  },
+  {
+   "equipo": "Tulsa Golden Hurricane",
+   "elo": 1608,
+   "g": 4,
+   "p": 3
   },
   {
    "equipo": "UC Santa Barbara Gauchos",
@@ -2593,7 +2639,7 @@
   },
   {
    "equipo": "Illinois State Redbirds",
-   "elo": 1601,
+   "elo": 1602,
    "g": 2,
    "p": 4
   },
@@ -2623,7 +2669,7 @@
   },
   {
    "equipo": "Marquette Golden Eagles",
-   "elo": 1593,
+   "elo": 1594,
    "g": 4,
    "p": 4
   },
@@ -2659,7 +2705,7 @@
   },
   {
    "equipo": "St. Thomas Tommies",
-   "elo": 1587,
+   "elo": 1588,
    "g": 4,
    "p": 6
   },
@@ -2730,16 +2776,16 @@
    "p": 3
   },
   {
+   "equipo": "Seattle U Redhawks",
+   "elo": 1577,
+   "g": 5,
+   "p": 3
+  },
+  {
    "equipo": "Notre Dame Fighting Irish",
    "elo": 1576,
    "g": 8,
    "p": 1
-  },
-  {
-   "equipo": "Seattle U Redhawks",
-   "elo": 1576,
-   "g": 5,
-   "p": 3
   },
   {
    "equipo": "Sam Houston Bearkats",
@@ -2755,8 +2801,14 @@
   },
   {
    "equipo": "North Texas Mean Green",
-   "elo": 1572,
+   "elo": 1573,
    "g": 4,
+   "p": 3
+  },
+  {
+   "equipo": "UNLV Rebels",
+   "elo": 1572,
+   "g": 5,
    "p": 3
   },
   {
@@ -2764,12 +2816,6 @@
    "elo": 1571,
    "g": 5,
    "p": 2
-  },
-  {
-   "equipo": "UNLV Rebels",
-   "elo": 1571,
-   "g": 5,
-   "p": 3
   },
   {
    "equipo": "UIC Flames",
@@ -2785,7 +2831,7 @@
   },
   {
    "equipo": "Towson Tigers",
-   "elo": 1568,
+   "elo": 1569,
    "g": 5,
    "p": 4
   },
@@ -2809,7 +2855,7 @@
   },
   {
    "equipo": "UAB Blazers",
-   "elo": 1563,
+   "elo": 1564,
    "g": 4,
    "p": 3
   },
@@ -2881,13 +2927,13 @@
   },
   {
    "equipo": "Kennesaw State Owls",
-   "elo": 1552,
+   "elo": 1553,
    "g": 4,
    "p": 3
   },
   {
    "equipo": "Samford Bulldogs",
-   "elo": 1551,
+   "elo": 1552,
    "g": 3,
    "p": 2
   },
@@ -2916,8 +2962,8 @@
    "p": 1
   },
   {
-   "equipo": "Western Kentucky Hilltoppers",
-   "elo": 1548,
+   "equipo": "UT Rio Grande Valley Vaqueros",
+   "elo": 1550,
    "g": 3,
    "p": 3
   },
@@ -2928,15 +2974,15 @@
    "p": 2
   },
   {
-   "equipo": "Mississippi State Bulldogs",
-   "elo": 1547,
-   "g": 5,
+   "equipo": "Western Kentucky Hilltoppers",
+   "elo": 1548,
+   "g": 3,
    "p": 3
   },
   {
-   "equipo": "UT Rio Grande Valley Vaqueros",
-   "elo": 1545,
-   "g": 3,
+   "equipo": "Mississippi State Bulldogs",
+   "elo": 1547,
+   "g": 5,
    "p": 3
   },
   {
@@ -2977,7 +3023,7 @@
   },
   {
    "equipo": "UT Arlington Mavericks",
-   "elo": 1537,
+   "elo": 1539,
    "g": 5,
    "p": 2
   },
@@ -3025,13 +3071,13 @@
   },
   {
    "equipo": "Colgate Raiders",
-   "elo": 1529,
+   "elo": 1530,
    "g": 3,
    "p": 4
   },
   {
    "equipo": "Louisiana Tech Bulldogs",
-   "elo": 1525,
+   "elo": 1526,
    "g": 4,
    "p": 3
   },
@@ -3055,32 +3101,38 @@
   },
   {
    "equipo": "Tennessee Tech Golden Eagles",
-   "elo": 1521,
+   "elo": 1522,
    "g": 5,
    "p": 2
   },
   {
    "equipo": "Hofstra Pride",
-   "elo": 1520,
+   "elo": 1521,
    "g": 2,
    "p": 5
   },
   {
    "equipo": "Austin Peay Governors",
-   "elo": 1520,
+   "elo": 1521,
    "g": 0,
+   "p": 4
+  },
+  {
+   "equipo": "Texas A&M-Corpus Christi Islanders",
+   "elo": 1519,
+   "g": 3,
+   "p": 5
+  },
+  {
+   "equipo": "Cal State Northridge Matadors",
+   "elo": 1518,
+   "g": 1,
    "p": 4
   },
   {
    "equipo": "Navy Midshipmen",
    "elo": 1518,
    "g": 4,
-   "p": 4
-  },
-  {
-   "equipo": "Cal State Northridge Matadors",
-   "elo": 1518,
-   "g": 1,
    "p": 4
   },
   {
@@ -3157,7 +3209,7 @@
   },
   {
    "equipo": "Lamar Cardinals",
-   "elo": 1507,
+   "elo": 1509,
    "g": 2,
    "p": 2
   },
@@ -3210,8 +3262,14 @@
    "p": 6
   },
   {
+   "equipo": "Rice Owls",
+   "elo": 1501,
+   "g": 6,
+   "p": 3
+  },
+  {
    "equipo": "Lipscomb Bisons",
-   "elo": 1500,
+   "elo": 1501,
    "g": 3,
    "p": 6
   },
@@ -3220,12 +3278,6 @@
    "elo": 1500,
    "g": 5,
    "p": 2
-  },
-  {
-   "equipo": "Rice Owls",
-   "elo": 1500,
-   "g": 6,
-   "p": 3
   },
   {
    "equipo": "North Dakota State Bison",
@@ -3240,14 +3292,8 @@
    "p": 2
   },
   {
-   "equipo": "Texas A&M-Corpus Christi Islanders",
-   "elo": 1498,
-   "g": 2,
-   "p": 5
-  },
-  {
    "equipo": "Harvard Crimson",
-   "elo": 1496,
+   "elo": 1497,
    "g": 1,
    "p": 6
   },
@@ -3264,16 +3310,16 @@
    "p": 1
   },
   {
+   "equipo": "South Alabama Jaguars",
+   "elo": 1496,
+   "g": 4,
+   "p": 5
+  },
+  {
    "equipo": "Massachusetts Minutemen",
    "elo": 1495,
    "g": 4,
    "p": 2
-  },
-  {
-   "equipo": "South Alabama Jaguars",
-   "elo": 1495,
-   "g": 4,
-   "p": 5
   },
   {
    "equipo": "Robert Morris Colonials",
@@ -3366,32 +3412,32 @@
    "p": 5
   },
   {
+   "equipo": "Southern Miss Golden Eagles",
+   "elo": 1484,
+   "g": 4,
+   "p": 4
+  },
+  {
    "equipo": "San Diego Toreros",
    "elo": 1484,
    "g": 6,
    "p": 1
   },
   {
-   "equipo": "Southern Miss Golden Eagles",
-   "elo": 1483,
-   "g": 4,
-   "p": 4
-  },
-  {
    "equipo": "San José State Spartans",
-   "elo": 1483,
+   "elo": 1484,
    "g": 5,
    "p": 3
   },
   {
    "equipo": "Temple Owls",
-   "elo": 1482,
+   "elo": 1483,
    "g": 3,
    "p": 4
   },
   {
    "equipo": "Purdue Fort Wayne Mastodons",
-   "elo": 1481,
+   "elo": 1482,
    "g": 4,
    "p": 2
   },
@@ -3403,13 +3449,13 @@
   },
   {
    "equipo": "Montana Grizzlies",
-   "elo": 1478,
+   "elo": 1479,
    "g": 1,
    "p": 3
   },
   {
    "equipo": "SIU Edwardsville Cougars",
-   "elo": 1477,
+   "elo": 1478,
    "g": 1,
    "p": 5
   },
@@ -3433,13 +3479,13 @@
   },
   {
    "equipo": "Missouri State Bears",
-   "elo": 1471,
+   "elo": 1472,
    "g": 2,
    "p": 1
   },
   {
    "equipo": "South Dakota State Jackrabbits",
-   "elo": 1471,
+   "elo": 1472,
    "g": 3,
    "p": 4
   },
@@ -3456,6 +3502,12 @@
    "p": 4
   },
   {
+   "equipo": "California Baptist Lancers",
+   "elo": 1468,
+   "g": 2,
+   "p": 5
+  },
+  {
    "equipo": "Longwood Lancers",
    "elo": 1467,
    "g": 3,
@@ -3466,12 +3518,6 @@
    "elo": 1467,
    "g": 4,
    "p": 3
-  },
-  {
-   "equipo": "California Baptist Lancers",
-   "elo": 1467,
-   "g": 2,
-   "p": 5
   },
   {
    "equipo": "Green Bay Phoenix",
@@ -3546,6 +3592,12 @@
    "p": 3
   },
   {
+   "equipo": "Utah Tech Trailblazers",
+   "elo": 1452,
+   "g": 1,
+   "p": 6
+  },
+  {
    "equipo": "Iona Gaels",
    "elo": 1452,
    "g": 3,
@@ -3553,7 +3605,7 @@
   },
   {
    "equipo": "Northern Kentucky Norse",
-   "elo": 1451,
+   "elo": 1452,
    "g": 2,
    "p": 5
   },
@@ -3564,34 +3616,28 @@
    "p": 5
   },
   {
-   "equipo": "Utah Tech Trailblazers",
-   "elo": 1451,
-   "g": 1,
-   "p": 6
+   "equipo": "Houston Christian Huskies",
+   "elo": 1450,
+   "g": 4,
+   "p": 1
+  },
+  {
+   "equipo": "Tarleton State Texans",
+   "elo": 1449,
+   "g": 3,
+   "p": 3
+  },
+  {
+   "equipo": "Pepperdine Waves",
+   "elo": 1449,
+   "g": 5,
+   "p": 3
   },
   {
    "equipo": "Utah Utes",
    "elo": 1448,
    "g": 3,
    "p": 3
-  },
-  {
-   "equipo": "Pepperdine Waves",
-   "elo": 1448,
-   "g": 5,
-   "p": 3
-  },
-  {
-   "equipo": "Tarleton State Texans",
-   "elo": 1448,
-   "g": 3,
-   "p": 3
-  },
-  {
-   "equipo": "Houston Christian Huskies",
-   "elo": 1447,
-   "g": 4,
-   "p": 1
   },
   {
    "equipo": "Central Michigan Chippewas",
@@ -3618,28 +3664,34 @@
    "p": 6
   },
   {
+   "equipo": "Abilene Christian Wildcats",
+   "elo": 1445,
+   "g": 3,
+   "p": 3
+  },
+  {
    "equipo": "Bellarmine Knights",
-   "elo": 1442,
+   "elo": 1443,
    "g": 3,
    "p": 6
   },
   {
    "equipo": "Tulane Green Wave",
-   "elo": 1440,
+   "elo": 1441,
    "g": 3,
    "p": 5
+  },
+  {
+   "equipo": "LSU New Orleans Privateers",
+   "elo": 1440,
+   "g": 2,
+   "p": 4
   },
   {
    "equipo": "Lindenwood Lions",
    "elo": 1437,
    "g": 1,
    "p": 6
-  },
-  {
-   "equipo": "LSU New Orleans Privateers",
-   "elo": 1437,
-   "g": 2,
-   "p": 4
   },
   {
    "equipo": "Southern Jaguars",
@@ -3666,6 +3718,12 @@
    "p": 5
   },
   {
+   "equipo": "Omaha Mavericks",
+   "elo": 1435,
+   "g": 2,
+   "p": 5
+  },
+  {
    "equipo": "UNC Greensboro Spartans",
    "elo": 1435,
    "g": 2,
@@ -3678,28 +3736,22 @@
    "p": 3
   },
   {
-   "equipo": "Omaha Mavericks",
-   "elo": 1434,
-   "g": 2,
-   "p": 5
-  },
-  {
    "equipo": "North Carolina A&T Aggies",
-   "elo": 1433,
+   "elo": 1434,
    "g": 4,
    "p": 2
-  },
-  {
-   "equipo": "Dartmouth Big Green",
-   "elo": 1431,
-   "g": 2,
-   "p": 4
   },
   {
    "equipo": "Prairie View A&M Panthers",
    "elo": 1431,
    "g": 1,
    "p": 6
+  },
+  {
+   "equipo": "Dartmouth Big Green",
+   "elo": 1431,
+   "g": 2,
+   "p": 4
   },
   {
    "equipo": "Eastern Kentucky Colonels",
@@ -3714,12 +3766,6 @@
    "p": 2
   },
   {
-   "equipo": "Abilene Christian Wildcats",
-   "elo": 1428,
-   "g": 2,
-   "p": 3
-  },
-  {
    "equipo": "Jacksonville Dolphins",
    "elo": 1428,
    "g": 3,
@@ -3727,7 +3773,7 @@
   },
   {
    "equipo": "East Carolina Pirates",
-   "elo": 1427,
+   "elo": 1428,
    "g": 3,
    "p": 4
   },
@@ -3738,13 +3784,13 @@
    "p": 3
   },
   {
-   "equipo": "Ball State Cardinals",
+   "equipo": "Indiana State Sycamores",
    "elo": 1424,
    "g": 2,
    "p": 4
   },
   {
-   "equipo": "Indiana State Sycamores",
+   "equipo": "Ball State Cardinals",
    "elo": 1424,
    "g": 2,
    "p": 4
@@ -3757,8 +3803,14 @@
   },
   {
    "equipo": "Buffalo Bulls",
-   "elo": 1423,
+   "elo": 1424,
    "g": 1,
+   "p": 4
+  },
+  {
+   "equipo": "SE Louisiana Lions",
+   "elo": 1422,
+   "g": 3,
    "p": 4
   },
   {
@@ -3766,12 +3818,6 @@
    "elo": 1420,
    "g": 0,
    "p": 1
-  },
-  {
-   "equipo": "SE Louisiana Lions",
-   "elo": 1420,
-   "g": 3,
-   "p": 4
   },
   {
    "equipo": "UNC Asheville Bulldogs",
@@ -3786,6 +3832,12 @@
    "p": 4
   },
   {
+   "equipo": "Nicholls Colonels",
+   "elo": 1417,
+   "g": 1,
+   "p": 6
+  },
+  {
    "equipo": "South Dakota Coyotes",
    "elo": 1417,
    "g": 2,
@@ -3793,7 +3845,7 @@
   },
   {
    "equipo": "Little Rock Trojans",
-   "elo": 1416,
+   "elo": 1417,
    "g": 2,
    "p": 4
   },
@@ -3816,12 +3868,6 @@
    "p": 5
   },
   {
-   "equipo": "Nicholls Colonels",
-   "elo": 1414,
-   "g": 1,
-   "p": 6
-  },
-  {
    "equipo": "Milwaukee Panthers",
    "elo": 1413,
    "g": 1,
@@ -3829,7 +3875,7 @@
   },
   {
    "equipo": "Delaware Blue Hens",
-   "elo": 1410,
+   "elo": 1411,
    "g": 2,
    "p": 4
   },
@@ -3871,7 +3917,7 @@
   },
   {
    "equipo": "North Carolina Central Eagles",
-   "elo": 1396,
+   "elo": 1397,
    "g": 2,
    "p": 6
   },
@@ -3888,10 +3934,10 @@
    "p": 5
   },
   {
-   "equipo": "Saint Peter's Peacocks",
+   "equipo": "Southern Utah Thunderbirds",
    "elo": 1394,
-   "g": 0,
-   "p": 7
+   "g": 1,
+   "p": 6
   },
   {
    "equipo": "Southern New Orleans Knights",
@@ -3900,10 +3946,16 @@
    "p": 2
   },
   {
-   "equipo": "Southern Utah Thunderbirds",
-   "elo": 1393,
+   "equipo": "Saint Peter's Peacocks",
+   "elo": 1394,
+   "g": 0,
+   "p": 7
+  },
+  {
+   "equipo": "Louisiana Ragin' Cajuns",
+   "elo": 1392,
    "g": 1,
-   "p": 6
+   "p": 5
   },
   {
    "equipo": "New Hampshire Wildcats",
@@ -3916,12 +3968,6 @@
    "elo": 1391,
    "g": 0,
    "p": 1
-  },
-  {
-   "equipo": "Louisiana Ragin' Cajuns",
-   "elo": 1391,
-   "g": 1,
-   "p": 5
   },
   {
    "equipo": "Wagner Seahawks",
@@ -3943,7 +3989,7 @@
   },
   {
    "equipo": "Fairleigh Dickinson Knights",
-   "elo": 1388,
+   "elo": 1389,
    "g": 3,
    "p": 3
   },
@@ -3954,16 +4000,16 @@
    "p": 1
   },
   {
-   "equipo": "Brescia Bearcats",
-   "elo": 1387,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Denver Pioneers",
    "elo": 1387,
    "g": 0,
    "p": 6
+  },
+  {
+   "equipo": "Brescia Bearcats",
+   "elo": 1387,
+   "g": 0,
+   "p": 1
   },
   {
    "equipo": "Northeastern Huskies",
@@ -3985,25 +4031,25 @@
   },
   {
    "equipo": "East Texas A&M Lions",
-   "elo": 1384,
+   "elo": 1386,
    "g": 3,
    "p": 4
   },
   {
    "equipo": "South Carolina State Bulldogs",
-   "elo": 1383,
+   "elo": 1384,
    "g": 2,
    "p": 5
   },
   {
    "equipo": "Northwestern State Demons",
-   "elo": 1381,
+   "elo": 1383,
    "g": 0,
    "p": 5
   },
   {
    "equipo": "North Florida Ospreys",
-   "elo": 1380,
+   "elo": 1381,
    "g": 3,
    "p": 4
   },
@@ -4080,6 +4126,12 @@
    "p": 4
   },
   {
+   "equipo": "Southwestern Adventist Knights",
+   "elo": 1367,
+   "g": 0,
+   "p": 2
+  },
+  {
    "equipo": "Northern Arizona Lumberjacks",
    "elo": 1363,
    "g": 1,
@@ -4099,7 +4151,7 @@
   },
   {
    "equipo": "Maine Black Bears",
-   "elo": 1360,
+   "elo": 1361,
    "g": 4,
    "p": 6
   },
@@ -4134,16 +4186,16 @@
    "p": 5
   },
   {
+   "equipo": "UTSA Roadrunners",
+   "elo": 1356,
+   "g": 4,
+   "p": 4
+  },
+  {
    "equipo": "Fisk Bulldogs",
    "elo": 1355,
    "g": 0,
    "p": 3
-  },
-  {
-   "equipo": "UTSA Roadrunners",
-   "elo": 1354,
-   "g": 4,
-   "p": 4
   },
   {
    "equipo": "Carolina University Bruins",
@@ -4177,13 +4229,19 @@
   },
   {
    "equipo": "Army Black Knights",
-   "elo": 1345,
+   "elo": 1346,
    "g": 3,
    "p": 5
   },
   {
+   "equipo": "Incarnate Word Cardinals",
+   "elo": 1341,
+   "g": 0,
+   "p": 7
+  },
+  {
    "equipo": "Florida A&M Rattlers",
-   "elo": 1340,
+   "elo": 1341,
    "g": 0,
    "p": 6
   },
@@ -4198,12 +4256,6 @@
    "elo": 1339,
    "g": 0,
    "p": 4
-  },
-  {
-   "equipo": "Incarnate Word Cardinals",
-   "elo": 1339,
-   "g": 0,
-   "p": 7
   },
   {
    "equipo": "Midway Eagles",
@@ -4273,7 +4325,7 @@
   },
   {
    "equipo": "Saint Francis Red Wolves",
-   "elo": 1311,
+   "elo": 1312,
    "g": 0,
    "p": 0
   },
@@ -4285,7 +4337,7 @@
   },
   {
    "equipo": "Dallas Christian Crusaders",
-   "elo": 1303,
+   "elo": 1305,
    "g": 0,
    "p": 3
   },
@@ -4303,7 +4355,7 @@
   },
   {
    "equipo": "East West Phantoms",
-   "elo": 1297,
+   "elo": 1298,
    "g": 0,
    "p": 2
   },
@@ -4363,7 +4415,7 @@
   },
   {
    "equipo": "Ecclesia Royals",
-   "elo": 1271,
+   "elo": 1272,
    "g": 0,
    "p": 3
   },
@@ -4375,7 +4427,7 @@
   },
   {
    "equipo": "College of Biblical Studies Ambassadors",
-   "elo": 1268,
+   "elo": 1271,
    "g": 0,
    "p": 5
   },
@@ -4393,7 +4445,7 @@
   },
   {
    "equipo": "Mississippi Valley State Delta Devils",
-   "elo": 1169,
+   "elo": 1170,
    "g": 0,
    "p": 6
   },

@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-30 03:44 UTC",
+ "actualizado": "2026-11-30 20:03 UTC",
  "liga": "NFL",
- "datos_hasta": "2026-11-29T21:25:00Z",
+ "datos_hasta": "2026-11-30T01:20:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,6 +10,112 @@
  "con_cuotas": true,
  "proximo": "2026-12-01T01:15:00Z",
  "predicciones": [
+  {
+   "id": "401873094",
+   "fecha": "2026-12-01T01:15:00Z",
+   "local": "Tampa Bay Buccaneers",
+   "visitante": "Carolina Panthers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5939,
+   "pv": 0.4061,
+   "elo_l": 1486,
+   "elo_v": 1449,
+   "bal_l": [
+    3,
+    7
+   ],
+   "bal_v": [
+    5,
+    5
+   ],
+   "creada": "2026-11-27 04:31 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.7,
+      "casa": "Matchbook"
+     },
+     "L": {
+      "c": 1.58,
+      "casa": "Matchbook"
+     }
+    },
+    "mercado": {
+     "L": 0.6257,
+     "V": 0.3743
+    },
+    "casas": 21,
+    "ev": {
+     "L": -0.0616,
+     "V": 0.0965
+    },
+    "valor": [],
+    "actualizado": "2026-11-30 20:03 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-11-27 17:20 UTC",
+    "valor": [],
+    "L": 1.71,
+    "V": 2.48
+   }
+  },
+  {
+   "id": "401873096",
+   "fecha": "2026-12-04T01:15:00Z",
+   "local": "Los Angeles Rams",
+   "visitante": "Kansas City Chiefs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6163,
+   "pv": 0.3837,
+   "elo_l": 1656,
+   "elo_v": 1602,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-11-30 03:44 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.83,
+      "casa": "Unibet (NL)"
+     },
+     "L": {
+      "c": 2.2,
+      "casa": "Matchbook"
+     }
+    },
+    "mercado": {
+     "L": 0.461,
+     "V": 0.539
+    },
+    "casas": 20,
+    "ev": {
+     "L": 0.3559,
+     "V": -0.2978
+    },
+    "valor": [],
+    "actualizado": "2026-11-30 20:03 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-11-30 20:03 UTC",
+    "valor": [],
+    "L": 2.2,
+    "V": 1.83
+   }
+  }
+ ],
+ "recientes": [
   {
    "id": "401873086",
    "fecha": "2026-11-30T01:20:00Z",
@@ -30,8 +136,8 @@
     7
    ],
    "creada": "2026-11-26 04:23 UTC",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "V",
+   "marcador": "13-16",
    "cuota": {
     "mejor": {
      "L": {
@@ -62,83 +168,6 @@
     "V": 3.1
    }
   },
-  {
-   "id": "401873094",
-   "fecha": "2026-12-01T01:15:00Z",
-   "local": "Tampa Bay Buccaneers",
-   "visitante": "Carolina Panthers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5939,
-   "pv": 0.4061,
-   "elo_l": 1486,
-   "elo_v": 1449,
-   "bal_l": [
-    3,
-    7
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-27 04:31 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 2.52,
-      "casa": "Matchbook"
-     },
-     "L": {
-      "c": 1.64,
-      "casa": "Unibet (SE)"
-     }
-    },
-    "mercado": {
-     "L": 0.6012,
-     "V": 0.3988
-    },
-    "casas": 21,
-    "ev": {
-     "L": -0.026,
-     "V": 0.0234
-    },
-    "valor": [],
-    "actualizado": "2026-11-29 16:06 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-27 17:20 UTC",
-    "valor": [],
-    "L": 1.71,
-    "V": 2.48
-   }
-  },
-  {
-   "id": "401873096",
-   "fecha": "2026-12-04T01:15:00Z",
-   "local": "Los Angeles Rams",
-   "visitante": "Kansas City Chiefs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6163,
-   "pv": 0.3837,
-   "elo_l": 1656,
-   "elo_v": 1602,
-   "bal_l": [
-    7,
-    4
-   ],
-   "bal_v": [
-    8,
-    3
-   ],
-   "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
   {
    "id": "401873092",
    "fecha": "2026-11-29T21:25:00Z",
@@ -1126,70 +1155,18 @@
     "L": 1.71,
     "V": 2.46
    }
-  },
-  {
-   "id": "401873070",
-   "fecha": "2026-11-22T18:00:00Z",
-   "local": "Buffalo Bills",
-   "visitante": "Miami Dolphins",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.928,
-   "pv": 0.072,
-   "elo_l": 1739,
-   "elo_v": 1323,
-   "bal_l": [
-    8,
-    1
-   ],
-   "bal_v": [
-    1,
-    8
-   ],
-   "creada": "2026-11-19 00:02 UTC",
-   "resultado": "L",
-   "marcador": "26-9",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.08,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 12.0,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.9035,
-     "V": 0.0965
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.0022,
-     "V": -0.136
-    },
-    "valor": [],
-    "actualizado": "2026-11-21 15:11 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-19 00:02 UTC",
-    "valor": [],
-    "L": 1.08,
-    "V": 12.0
-   }
   }
  ],
  "directo": {
   "total": 43,
-  "resueltas": 40,
+  "resueltas": 41,
   "aciertos": 28,
-  "acierto": 0.7,
+  "acierto": 0.6829,
   "ic": [
-   0.5457,
-   0.8193
+   0.5302,
+   0.8044
   ],
-  "brier": 0.1853,
+  "brier": 0.1912,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1304,12 +1281,6 @@
    "p": 5
   },
   {
-   "equipo": "Cleveland Browns",
-   "elo": 1465,
-   "g": 6,
-   "p": 4
-  },
-  {
    "equipo": "Carolina Panthers",
    "elo": 1449,
    "g": 5,
@@ -1318,6 +1289,18 @@
   {
    "equipo": "Dallas Cowboys",
    "elo": 1445,
+   "g": 5,
+   "p": 7
+  },
+  {
+   "equipo": "Cleveland Browns",
+   "elo": 1439,
+   "g": 6,
+   "p": 5
+  },
+  {
+   "equipo": "Las Vegas Raiders",
+   "elo": 1410,
    "g": 5,
    "p": 7
   },
@@ -1336,12 +1319,6 @@
   {
    "equipo": "Philadelphia Eagles",
    "elo": 1387,
-   "g": 4,
-   "p": 7
-  },
-  {
-   "equipo": "Las Vegas Raiders",
-   "elo": 1383,
    "g": 4,
    "p": 7
   },
