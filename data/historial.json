@@ -15608,8 +15608,8 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "Getafe CF",
    "creada": "2026-11-24T06:17:36Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "0-0",
    "p_local": 0.4407,
    "p_empate": 0.3271,
    "p_visitante": 0.2322,
@@ -15665,8 +15665,8 @@
    "local": "Cagliari Calcio",
    "visitante": "AC Milan",
    "creada": "2026-11-24T06:17:36Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "0-1",
    "p_local": 0.2084,
    "p_empate": 0.2657,
    "p_visitante": 0.5259,
@@ -15727,8 +15727,8 @@
    "local": "Casa Pia AC",
    "visitante": "Sporting Clube de Braga",
    "creada": "2026-11-24T06:17:36Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.178,
    "p_empate": 0.2607,
    "p_visitante": 0.5613,
@@ -15784,8 +15784,8 @@
    "local": "Sport Lisboa e Benfica",
    "visitante": "FC Famalicão",
    "creada": "2026-11-24T06:17:36Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "4-0",
    "p_local": 0.6757,
    "p_empate": 0.211,
    "p_visitante": 0.1133,
@@ -22677,7 +22677,161 @@
     "ht_gol": null
    },
    "modelo": "SE"
+  },
+  {
+   "id": 564769,
+   "liga": "LaLiga",
+   "fecha": "2026-12-07T20:00:00Z",
+   "local": "Sevilla FC",
+   "visitante": "Málaga CF",
+   "creada": "2026-12-01T11:08:23Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5917,
+   "p_empate": 0.2371,
+   "p_visitante": 0.1712,
+   "xg_local": 1.94,
+   "xg_visitante": 0.96,
+   "n_partidos": 14,
+   "mercados": {
+    "over15": 0.7954,
+    "over25": 0.5536,
+    "over35": 0.3299,
+    "btts": 0.5386,
+    "marcador": "1-1",
+    "p_marcador": 0.1128,
+    "ht_local": 0.4362,
+    "ht_empate": 0.3911,
+    "ht_visitante": 0.1726,
+    "ht_gol": 0.7183
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Isaac",
+      "g": 4,
+      "p": 0.2972
+     },
+     {
+      "n": "Félix Correia",
+      "g": 3,
+      "p": 0.2324
+     },
+     {
+      "n": "Miguel Ángel Sierra",
+      "g": 2,
+      "p": 0.1617
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Adrián",
+      "g": 7,
+      "p": 0.4288
+     },
+     {
+      "n": "Carlos Dotor",
+      "g": 2,
+      "p": 0.1479
+     }
+    ]
+   }
+  },
+  {
+   "id": 567367,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-07T20:15:00Z",
+   "local": "FC Alverca",
+   "visitante": "Moreirense FC",
+   "creada": "2026-12-01T11:08:23Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4365,
+   "p_empate": 0.2937,
+   "p_visitante": 0.2698,
+   "xg_local": 1.4,
+   "xg_visitante": 1.05,
+   "n_partidos": 46,
+   "mercados": {
+    "over15": 0.7145,
+    "over25": 0.4426,
+    "over35": 0.2313,
+    "btts": 0.502,
+    "marcador": "1-1",
+    "p_marcador": 0.1396,
+    "ht_local": 0.3263,
+    "ht_empate": 0.4474,
+    "ht_visitante": 0.2263,
+    "ht_gol": 0.6552
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Dawda Camara",
+      "g": 4,
+      "p": 0.2953
+     },
+     {
+      "n": "Ian Luccas",
+      "g": 3,
+      "p": 0.2309
+     },
+     {
+      "n": "Vivaldo Semedo",
+      "g": 3,
+      "p": 0.2309
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Nile John",
+      "g": 3,
+      "p": 0.2152
+     },
+     {
+      "n": "Manuel Mendonça",
+      "g": 2,
+      "p": 0.1492
+     },
+     {
+      "n": "Tiago Andrade",
+      "g": 2,
+      "p": 0.1492
+     }
+    ]
+   }
+  },
+  {
+   "id": "espn-401937455",
+   "liga": "MLS",
+   "fecha": "2026-12-06T17:00:00Z",
+   "local": "Charlotte FC",
+   "visitante": "FC Cincinnati",
+   "creada": "2026-12-01T11:08:23Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5145,
+   "p_empate": 0.2346,
+   "p_visitante": 0.2508,
+   "xg_local": 2.01,
+   "xg_visitante": 1.37,
+   "n_partidos": 179,
+   "mercados": {
+    "over15": 0.8602,
+    "over25": 0.6562,
+    "over35": 0.4371,
+    "btts": 0.6551,
+    "marcador": "1-1",
+    "p_marcador": 0.1031,
+    "ht_local": null,
+    "ht_empate": null,
+    "ht_visitante": null,
+    "ht_gol": null
+   },
+   "modelo": "SE"
   }
  ],
- "actualizado": "2026-11-30 19:58 UTC"
+ "actualizado": "2026-12-01 11:08 UTC"
 }

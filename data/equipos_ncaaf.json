@@ -1,15 +1,131 @@
 {
- "actualizado": "2026-11-30 20:03 UTC",
+ "actualizado": "2026-12-01 11:13 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-11-29T04:00:00Z",
- "dias_desde_datos": 1,
+ "dias_desde_datos": 2,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
  "proximo": "2026-12-04T23:00:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "401869535",
+   "fecha": "2026-12-04T23:00:00Z",
+   "local": "Liberty Flames",
+   "visitante": "Jacksonville State Gamecocks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7779,
+   "pv": 0.2221,
+   "elo_l": 1677,
+   "elo_v": 1598,
+   "bal_l": [
+    11,
+    1
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869546",
+   "fecha": "2026-12-05T00:00:00Z",
+   "local": "Georgia Southern Eagles",
+   "visitante": "Louisiana Tech Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7295,
+   "pv": 0.2705,
+   "elo_l": 1667,
+   "elo_v": 1595,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869533",
+   "fecha": "2026-12-05T01:00:00Z",
+   "local": "Utah Utes",
+   "visitante": "Texas Tech Red Raiders",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5844,
+   "pv": 0.4156,
+   "elo_l": 1855,
+   "elo_v": 1794,
+   "bal_l": [
+    12,
+    0
+   ],
+   "bal_v": [
+    10,
+    1
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869542",
+   "fecha": "2026-12-05T01:00:00Z",
+   "local": "Boise State Broncos",
+   "visitante": "San Diego State Aztecs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8967,
+   "pv": 0.1033,
+   "elo_l": 1717,
+   "elo_v": 1476,
+   "bal_l": [
+    10,
+    2
+   ],
+   "bal_v": [
+    6,
+    6
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874049",
+   "fecha": "2026-12-05T02:00:00Z",
+   "local": "New Mexico Lobos",
+   "visitante": "North Dakota State Bison",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6107,
+   "pv": 0.3893,
+   "elo_l": 1696,
+   "elo_v": 1700,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    9,
+    2
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "401864547",
@@ -473,7 +589,7 @@
   }
  ],
  "directo": {
-  "total": 195,
+  "total": 200,
   "resueltas": 195,
   "aciertos": 142,
   "acierto": 0.7282,

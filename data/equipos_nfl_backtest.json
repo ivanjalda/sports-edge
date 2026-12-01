@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-11-30 20:03 UTC",
+ "actualizado": "2026-12-01 11:13 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-11-30T01:20:00Z",
+ "datos_hasta": "2026-12-01T01:15:00Z",
  "total": {
-  "n": 461,
+  "n": 462,
   "aciertos": 300,
-  "acierto": 0.6508,
+  "acierto": 0.6494,
   "ic": [
-   0.6062,
-   0.6929
+   0.6048,
+   0.6915
   ],
-  "brier": 0.2181
+  "brier": 0.2184
  },
  "base_local": {
-  "n": 461,
-  "acierto": 0.5271
+  "n": 462,
+  "acierto": 0.526
  },
  "base_balance": {
-  "n": 269,
-  "acierto": 0.7063,
-  "nuestro": 0.684
+  "n": 270,
+  "acierto": 0.7074,
+  "nuestro": 0.6815
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 162,
-   "prometido": 0.5505,
-   "real": 0.5556
+   "n": 163,
+   "prometido": 0.5508,
+   "real": 0.5521
   },
   {
    "desde": 60,
@@ -103,26 +103,26 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 177,
+   "n": 178,
    "aciertos": 114,
-   "acierto": 0.6441,
+   "acierto": 0.6404,
    "ic": [
-    0.5712,
-    0.7109
+    0.5677,
+    0.7073
    ],
-   "brier": 0.2134
+   "brier": 0.2142
   }
  },
  "fases": {
   "regular": {
-   "n": 448,
+   "n": 449,
    "aciertos": 291,
-   "acierto": 0.6496,
+   "acierto": 0.6481,
    "ic": [
-    0.6043,
-    0.6923
+    0.6028,
+    0.6909
    ],
-   "brier": 0.2192
+   "brier": 0.2195
   },
   "playoff": {
    "n": 13,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 264,
+   "n": 265,
    "aciertos": 173,
-   "acierto": 0.6553,
+   "acierto": 0.6528,
    "ic": [
-    0.5961,
-    0.71
+    0.5937,
+    0.7076
    ],
-   "brier": 0.2121
+   "brier": 0.2127
   },
   "visitante": {
    "n": 197,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-01T01:15:00Z",
+   "local": "Tampa Bay Buccaneers",
+   "visitante": "Carolina Panthers",
+   "marcador": "20-38",
+   "fav": "Tampa Bay Buccaneers",
+   "pp": 0.5939,
+   "ok": false
+  },
   {
    "fecha": "2026-11-30T01:20:00Z",
    "local": "Cleveland Browns",
@@ -373,15 +382,6 @@
    "fav": "Detroit Lions",
    "pp": 0.7269,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-22T18:00:00Z",
-   "local": "Dallas Cowboys",
-   "visitante": "Tennessee Titans",
-   "marcador": "51-30",
-   "fav": "Dallas Cowboys",
-   "pp": 0.7444,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.22,
+  "sd": 14.227,
   "motor": {
-   "n": 461,
-   "acierto": 0.6508,
-   "brier": 0.2181,
-   "logloss": 0.6249
+   "n": 462,
+   "acierto": 0.6494,
+   "brier": 0.2184,
+   "logloss": 0.6255
   },
   "elo_basico": {
-   "n": 461,
-   "acierto": 0.6421,
-   "brier": 0.2199,
-   "logloss": 0.6282
+   "n": 462,
+   "acierto": 0.6407,
+   "brier": 0.2202,
+   "logloss": 0.6289
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 461,
-   "acierto": 0.5271
+   "n": 462,
+   "acierto": 0.526
   },
   "temporadas_prueba": [
    2025,

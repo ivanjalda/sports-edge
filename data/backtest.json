@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-30 20:02 UTC",
+ "actualizado": "2026-12-01 11:13 UTC",
  "total": {
-  "n": 964,
-  "aciertos": 497,
-  "acierto": 0.5156,
+  "n": 969,
+  "aciertos": 500,
+  "acierto": 0.516,
   "ic": [
-   0.484,
-   0.547
+   0.4845,
+   0.5473
   ],
-  "brier": 0.6043,
+  "brier": 0.604,
   "brier_azar": 0.6667,
-  "siempre_local": 0.4544,
-  "over25": 0.5446,
-  "btts": 0.5446
+  "siempre_local": 0.453,
+  "over25": 0.5459,
+  "btts": 0.5449
  },
  "ligas": {
   "Premier League": {
@@ -30,32 +30,32 @@
    "btts": 0.4429
   },
   "LaLiga": {
-   "n": 87,
+   "n": 88,
    "aciertos": 44,
-   "acierto": 0.5057,
+   "acierto": 0.5,
    "ic": [
-    0.4027,
-    0.6083
+    0.3977,
+    0.6023
    ],
-   "brier": 0.5952,
+   "brier": 0.598,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3908,
-   "over25": 0.5977,
-   "btts": 0.5517
+   "siempre_local": 0.3864,
+   "over25": 0.6023,
+   "btts": 0.5568
   },
   "Serie A": {
-   "n": 78,
-   "aciertos": 49,
-   "acierto": 0.6282,
+   "n": 80,
+   "aciertos": 51,
+   "acierto": 0.6375,
    "ic": [
-    0.5173,
-    0.7271
+    0.5281,
+    0.7343
    ],
-   "brier": 0.5251,
+   "brier": 0.5202,
    "brier_azar": 0.6667,
-   "siempre_local": 0.5128,
-   "over25": 0.5769,
-   "btts": 0.5385
+   "siempre_local": 0.5,
+   "over25": 0.575,
+   "btts": 0.55
   },
   "Bundesliga": {
    "n": 54,
@@ -86,18 +86,18 @@
    "btts": 0.6508
   },
   "Primeira Liga": {
-   "n": 59,
-   "aciertos": 32,
-   "acierto": 0.5424,
+   "n": 61,
+   "aciertos": 33,
+   "acierto": 0.541,
    "ic": [
-    0.4166,
-    0.663
+    0.4172,
+    0.6599
    ],
-   "brier": 0.5581,
+   "brier": 0.5591,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3559,
-   "over25": 0.4576,
-   "btts": 0.5763
+   "siempre_local": 0.3607,
+   "over25": 0.4754,
+   "btts": 0.5574
   },
   "Eredivisie": {
    "n": 80,
@@ -145,21 +145,21 @@
  "tramos": [
   {
    "min": 0.45,
-   "n": 639,
+   "n": 644,
    "conf": 0.5737,
-   "acierto": 0.5571,
+   "acierto": 0.5575,
    "ic": [
-    0.5184,
-    0.5952
+    0.5189,
+    0.5954
    ]
   },
   {
    "min": 0.55,
-   "n": 326,
-   "conf": 0.6478,
-   "acierto": 0.6442,
+   "n": 329,
+   "conf": 0.6475,
+   "acierto": 0.6444,
    "ic": [
-    0.5908,
+    0.5913,
     0.6942
    ]
   },
@@ -185,16 +185,16 @@
   {
    "desde": 10,
    "hasta": 20,
-   "n": 398,
-   "prometido": 0.1642,
-   "real": 0.1859
+   "n": 403,
+   "prometido": 0.1643,
+   "real": 0.1836
   },
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1138,
-   "prometido": 0.2479,
-   "real": 0.2469
+   "n": 1143,
+   "prometido": 0.248,
+   "real": 0.2476
   },
   {
    "desde": 30,
@@ -206,23 +206,23 @@
   {
    "desde": 40,
    "hasta": 50,
-   "n": 364,
-   "prometido": 0.4496,
-   "real": 0.467
+   "n": 365,
+   "prometido": 0.4497,
+   "real": 0.4685
   },
   {
    "desde": 50,
    "hasta": 60,
-   "n": 241,
-   "prometido": 0.5467,
-   "real": 0.5104
+   "n": 243,
+   "prometido": 0.5469,
+   "real": 0.5103
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 144,
-   "prometido": 0.6416,
-   "real": 0.6458
+   "n": 146,
+   "prometido": 0.6414,
+   "real": 0.6438
   },
   {
    "desde": 70,
@@ -247,6 +247,56 @@
   }
  ],
  "ejemplos": [
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-11-30T20:15:00Z",
+   "local": "Sport Lisboa e Benfica",
+   "visitante": "FC Famalicão",
+   "marcador": "4-0",
+   "pick": "1",
+   "pp": 0.6326,
+   "res": "1"
+  },
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-11-30T20:15:00Z",
+   "local": "Casa Pia AC",
+   "visitante": "Sporting Clube de Braga",
+   "marcador": "1-1",
+   "pick": "2",
+   "pp": 0.621,
+   "res": "X"
+  },
+  {
+   "liga": "LaLiga",
+   "fecha": "2026-11-30T20:00:00Z",
+   "local": "RCD Espanyol de Barcelona",
+   "visitante": "Getafe CF",
+   "marcador": "0-0",
+   "pick": "1",
+   "pp": 0.5477,
+   "res": "X"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-11-30T19:45:00Z",
+   "local": "Cagliari Calcio",
+   "visitante": "AC Milan",
+   "marcador": "0-1",
+   "pick": "2",
+   "pp": 0.5941,
+   "res": "2"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-11-30T17:30:00Z",
+   "local": "US Lecce",
+   "visitante": "Atalanta BC",
+   "marcador": "1-2",
+   "pick": "2",
+   "pp": 0.4811,
+   "res": "2"
+  },
   {
    "liga": "Brasileirão",
    "fecha": "2026-11-29T22:30:00Z",
@@ -445,56 +495,6 @@
    "marcador": "1-5",
    "pick": "2",
    "pp": 0.713,
-   "res": "2"
-  },
-  {
-   "liga": "Bundesliga",
-   "fecha": "2026-11-29T14:30:00Z",
-   "local": "SC Freiburg",
-   "visitante": "RB Leipzig",
-   "marcador": "2-2",
-   "pick": "1",
-   "pp": 0.5282,
-   "res": "X"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-11-29T14:05:00Z",
-   "local": "Crystal Palace FC",
-   "visitante": "Hull City AFC",
-   "marcador": "2-3",
-   "pick": "2",
-   "pp": 0.5136,
-   "res": "2"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-11-29T14:05:00Z",
-   "local": "Sunderland AFC",
-   "visitante": "Tottenham Hotspur FC",
-   "marcador": "0-2",
-   "pick": "2",
-   "pp": 0.4149,
-   "res": "2"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-11-29T14:05:00Z",
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Newcastle United FC",
-   "marcador": "0-1",
-   "pick": "1",
-   "pp": 0.7702,
-   "res": "2"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-11-29T14:05:00Z",
-   "local": "Fulham FC",
-   "visitante": "AFC Bournemouth",
-   "marcador": "1-2",
-   "pick": "2",
-   "pp": 0.366,
    "res": "2"
   }
  ]
