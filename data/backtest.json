@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-01 11:13 UTC",
+ "actualizado": "2026-12-02 04:03 UTC",
  "total": {
-  "n": 969,
-  "aciertos": 500,
-  "acierto": 0.516,
+  "n": 970,
+  "aciertos": 501,
+  "acierto": 0.5165,
   "ic": [
-   0.4845,
-   0.5473
+   0.485,
+   0.5478
   ],
-  "brier": 0.604,
+  "brier": 0.6039,
   "brier_azar": 0.6667,
-  "siempre_local": 0.453,
-  "over25": 0.5459,
-  "btts": 0.5449
+  "siempre_local": 0.4536,
+  "over25": 0.5454,
+  "btts": 0.5443
  },
  "ligas": {
   "Premier League": {
-   "n": 70,
-   "aciertos": 33,
-   "acierto": 0.4714,
+   "n": 71,
+   "aciertos": 34,
+   "acierto": 0.4789,
    "ic": [
-    0.359,
-    0.5868
+    0.3668,
+    0.5931
    ],
-   "brier": 0.6432,
+   "brier": 0.6418,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4571,
-   "over25": 0.5429,
-   "btts": 0.4429
+   "siempre_local": 0.4648,
+   "over25": 0.5352,
+   "btts": 0.4366
   },
   "LaLiga": {
    "n": 88,
@@ -192,23 +192,23 @@
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1143,
+   "n": 1144,
    "prometido": 0.248,
-   "real": 0.2476
+   "real": 0.2474
   },
   {
    "desde": 30,
    "hasta": 40,
-   "n": 480,
+   "n": 481,
    "prometido": 0.3485,
-   "real": 0.3417
+   "real": 0.341
   },
   {
    "desde": 40,
    "hasta": 50,
-   "n": 365,
-   "prometido": 0.4497,
-   "real": 0.4685
+   "n": 366,
+   "prometido": 0.4496,
+   "real": 0.4699
   },
   {
    "desde": 50,
@@ -247,6 +247,16 @@
   }
  ],
  "ejemplos": [
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-01T20:00:00Z",
+   "local": "Coventry City FC",
+   "visitante": "Ipswich Town FC",
+   "marcador": "2-0",
+   "pick": "1",
+   "pp": 0.4018,
+   "res": "1"
+  },
   {
    "liga": "Primeira Liga",
    "fecha": "2026-11-30T20:15:00Z",
@@ -486,16 +496,6 @@
    "pick": "2",
    "pp": 0.6623,
    "res": "X"
-  },
-  {
-   "liga": "LaLiga",
-   "fecha": "2026-11-29T15:15:00Z",
-   "local": "RC Deportivo La Coruña",
-   "visitante": "FC Barcelona",
-   "marcador": "1-5",
-   "pick": "2",
-   "pp": 0.713,
-   "res": "2"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01 11:13 UTC",
+ "actualizado": "2026-12-02 04:04 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-11-29T04:00:00Z",
- "dias_desde_datos": 2,
+ "dias_desde_datos": 3,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -122,6 +122,121 @@
     2
    ],
    "creada": "2026-12-01 11:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401858318",
+   "fecha": "2026-12-05T17:00:00Z",
+   "local": "Miami Hurricanes",
+   "visitante": "Wake Forest Demon Deacons",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5262,
+   "pv": 0.4738,
+   "elo_l": 1839,
+   "elo_v": 1787,
+   "bal_l": [
+    10,
+    1
+   ],
+   "bal_v": [
+    10,
+    1
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869536",
+   "fecha": "2026-12-05T17:00:00Z",
+   "local": "Buffalo Bulls",
+   "visitante": "Toledo Rockets",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.3871,
+   "pv": 0.6129,
+   "elo_l": 1568,
+   "elo_v": 1625,
+   "bal_l": [
+    7,
+    3
+   ],
+   "bal_v": [
+    9,
+    2
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869545",
+   "fecha": "2026-12-05T21:00:00Z",
+   "local": "Georgia Bulldogs",
+   "visitante": "Texas Longhorns",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.6974,
+   "pv": 0.3026,
+   "elo_l": 1885,
+   "elo_v": 1808,
+   "bal_l": [
+    10,
+    1
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869534",
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "Indiana Hoosiers",
+   "visitante": "UCLA Bruins",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.8011,
+   "pv": 0.1989,
+   "elo_l": 1840,
+   "elo_v": 1636,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401869532",
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "UTSA Roadrunners",
+   "visitante": "North Texas Mean Green",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6757,
+   "pv": 0.3243,
+   "elo_l": 1663,
+   "elo_v": 1596,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    7,
+    4
+   ],
+   "creada": "2026-12-02 04:04 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -589,7 +704,7 @@
   }
  ],
  "directo": {
-  "total": 200,
+  "total": 205,
   "resueltas": 195,
   "aciertos": 142,
   "acierto": 0.7282,

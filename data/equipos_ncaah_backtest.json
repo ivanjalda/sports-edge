@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-01 11:13 UTC",
+ "actualizado": "2026-12-02 04:04 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-11-29T23:00:00Z",
+ "datos_hasta": "2026-12-02T00:00:00Z",
  "total": {
-  "n": 1455,
-  "aciertos": 958,
-  "acierto": 0.6584,
+  "n": 1456,
+  "aciertos": 959,
+  "acierto": 0.6587,
   "ic": [
-   0.6337,
-   0.6823
+   0.6339,
+   0.6826
   ],
   "brier": 0.2191
  },
  "base_local": {
-  "n": 1455,
-  "acierto": 0.5608
+  "n": 1456,
+  "acierto": 0.5604
  },
  "base_balance": {
-  "n": 1058,
-  "acierto": 0.6229,
-  "nuestro": 0.6749
+  "n": 1059,
+  "acierto": 0.6232,
+  "nuestro": 0.6752
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 505,
+   "n": 506,
    "prometido": 0.548,
-   "real": 0.5703
+   "real": 0.5711
   },
   {
    "desde": 60,
@@ -103,26 +103,26 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 408,
-   "aciertos": 267,
-   "acierto": 0.6544,
+   "n": 409,
+   "aciertos": 268,
+   "acierto": 0.6553,
    "ic": [
-    0.607,
-    0.6989
+    0.6079,
+    0.6997
    ],
-   "brier": 0.2242
+   "brier": 0.224
   }
  },
  "fases": {
   "regular": {
-   "n": 1440,
-   "aciertos": 947,
-   "acierto": 0.6576,
+   "n": 1441,
+   "aciertos": 948,
+   "acierto": 0.6579,
    "ic": [
-    0.6327,
-    0.6817
+    0.633,
+    0.6819
    ],
-   "brier": 0.2191
+   "brier": 0.219
   },
   "playoff": {
    "n": 15,
@@ -147,24 +147,33 @@
    "brier": 0.2119
   },
   "visitante": {
-   "n": 546,
-   "aciertos": 344,
-   "acierto": 0.63,
+   "n": 547,
+   "aciertos": 345,
+   "acierto": 0.6307,
    "ic": [
-    0.5888,
-    0.6695
+    0.5895,
+    0.6701
    ],
-   "brier": 0.2311
+   "brier": 0.231
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-02T00:00:00Z",
+   "local": "Brown Bears",
+   "visitante": "Sacred Heart Pioneers",
+   "marcador": "1-3",
+   "fav": "Sacred Heart Pioneers",
+   "pp": 0.5846,
+   "ok": true
+  },
   {
    "fecha": "2026-11-29T23:00:00Z",
    "local": "Wisconsin Badgers",
    "visitante": "Canisius Golden Griffins",
    "marcador": "8-0",
    "fav": "Wisconsin Badgers",
-   "pp": 0.8641,
+   "pp": 0.8642,
    "ok": true
   },
   {
@@ -236,7 +245,7 @@
    "visitante": "St. Cloud State Huskies",
    "marcador": "1-2",
    "fav": "Vermont Catamounts",
-   "pp": 0.6635,
+   "pp": 0.6636,
    "ok": false
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Providence Friars",
    "pp": 0.7465,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-28T17:00:00Z",
-   "local": "Cornell Big Red",
-   "visitante": "Maine Black Bears",
-   "marcador": "3-2",
-   "fav": "Maine Black Bears",
-   "pp": 0.5165,
-   "ok": false
   }
  ],
  "motor": {
@@ -396,14 +396,14 @@
   },
   "sd": 2.883,
   "motor": {
-   "n": 1455,
-   "acierto": 0.6584,
+   "n": 1456,
+   "acierto": 0.6587,
    "brier": 0.2191,
    "logloss": 0.6284
   },
   "elo_basico": {
-   "n": 1455,
-   "acierto": 0.6419,
+   "n": 1456,
+   "acierto": 0.6422,
    "brier": 0.2249,
    "logloss": 0.641
   },
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1455,
-   "acierto": 0.5608
+   "n": 1456,
+   "acierto": 0.5604
   },
   "temporadas_prueba": [
    2026,

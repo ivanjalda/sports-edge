@@ -7311,8 +7311,8 @@
     14
    ],
    "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "V",
+   "marcador": "107-124"
   },
   {
    "id": "401910069",
@@ -7334,8 +7334,8 @@
     6
    ],
    "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "103-97"
   },
   {
    "id": "401910070",
@@ -7357,8 +7357,8 @@
     6
    ],
    "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "105-100"
   },
   {
    "id": "401910071",
@@ -7380,8 +7380,8 @@
     8
    ],
    "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "123-117"
   },
   {
    "id": "401910072",
@@ -7403,8 +7403,8 @@
     11
    ],
    "creada": "2026-11-30 03:44 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "119-114"
   },
   {
    "id": "401910073",
@@ -7542,7 +7542,36 @@
    ],
    "creada": "2026-12-01 11:13 UTC",
    "resultado": null,
-   "marcador": null
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.18,
+      "casa": "Matchbook"
+     },
+     "V": {
+      "c": 6.4,
+      "casa": "Matchbook"
+     }
+    },
+    "mercado": {
+     "L": 0.8221,
+     "V": 0.1779
+    },
+    "casas": 20,
+    "ev": {
+     "L": -0.0562,
+     "V": 0.2813
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.18,
+    "V": 6.4
+   }
   },
   {
    "id": "401910079",
@@ -7565,7 +7594,36 @@
    ],
    "creada": "2026-12-01 11:13 UTC",
    "resultado": null,
-   "marcador": null
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.91,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 2.06,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.5172,
+     "V": 0.4828
+    },
+    "casas": 20,
+    "ev": {
+     "L": -0.126,
+     "V": 0.1173
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.91,
+    "V": 2.06
+   }
   },
   {
    "id": "401910080",
@@ -7634,7 +7692,36 @@
    ],
    "creada": "2026-12-01 11:13 UTC",
    "resultado": null,
-   "marcador": null
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 5.6,
+      "casa": "Betfair"
+     },
+     "L": {
+      "c": 1.2,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.8065,
+     "V": 0.1935
+    },
+    "casas": 20,
+    "ev": {
+     "L": 0.0589,
+     "V": -0.3414
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.2,
+    "V": 5.6
+   }
   },
   {
    "id": "401910085",
@@ -7727,7 +7814,76 @@
    "creada": "2026-12-01 11:13 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401910086",
+   "fecha": "2026-12-04T00:30:00Z",
+   "local": "Miami Heat",
+   "visitante": "Washington Wizards",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8342,
+   "pv": 0.1658,
+   "elo_l": 1557,
+   "elo_v": 1332,
+   "bal_l": [
+    13,
+    7
+   ],
+   "bal_v": [
+    7,
+    14
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910087",
+   "fecha": "2026-12-04T01:00:00Z",
+   "local": "Chicago Bulls",
+   "visitante": "Cleveland Cavaliers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.476,
+   "pv": 0.524,
+   "elo_l": 1430,
+   "elo_v": 1522,
+   "bal_l": [
+    8,
+    12
+   ],
+   "bal_v": [
+    9,
+    12
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910089",
+   "fecha": "2026-12-04T03:00:00Z",
+   "local": "Portland Trail Blazers",
+   "visitante": "Utah Jazz",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8559,
+   "pv": 0.1441,
+   "elo_l": 1585,
+   "elo_v": 1353,
+   "bal_l": [
+    14,
+    6
+   ],
+   "bal_v": [
+    4,
+    17
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
- "actualizado": "2026-12-01 11:13 UTC"
+ "actualizado": "2026-12-02 04:04 UTC"
 }

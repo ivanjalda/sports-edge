@@ -1,15 +1,218 @@
 {
- "actualizado": "2026-12-01 11:13 UTC",
+ "actualizado": "2026-12-02 04:04 UTC",
  "liga": "UFC",
  "datos_hasta": "2026-11-21T18:00:00Z",
- "dias_desde_datos": 9,
+ "dias_desde_datos": 10,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
  "proximo": "2026-12-05T15:00:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "401933603",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Marco Tulio",
+   "visitante": "JunYong Park",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4144,
+   "pv": 0.5856,
+   "elo_l": 1518,
+   "elo_v": 1563,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933601",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Bruno Silva",
+   "visitante": "Jafel Filho",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.3611,
+   "pv": 0.6389,
+   "elo_l": 1405,
+   "elo_v": 1505,
+   "bal_l": [
+    0,
+    2
+   ],
+   "bal_v": [
+    0,
+    1
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.2,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.81,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.4498,
+     "V": 0.5502
+    },
+    "casas": 10,
+    "ev": {
+     "L": -0.2056,
+     "V": 0.1564
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 2.2,
+    "V": 1.81
+   }
+  },
+  {
+   "id": "401936473",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Mateusz Rębecki",
+   "visitante": "Elves Brener",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5474,
+   "pv": 0.4526,
+   "elo_l": 1510,
+   "elo_v": 1477,
+   "bal_l": [
+    1,
+    1
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401936244",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Luke Riley",
+   "visitante": "Gabriel Santos",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5982,
+   "pv": 0.4018,
+   "elo_l": 1566,
+   "elo_v": 1512,
+   "bal_l": [
+    2,
+    0
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.16,
+      "casa": "Betfair"
+     },
+     "L": {
+      "c": 1.84,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.541,
+     "V": 0.459
+    },
+    "casas": 13,
+    "ev": {
+     "L": 0.1007,
+     "V": -0.1321
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.84,
+    "V": 2.16
+   }
+  },
+  {
+   "id": "401933595",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Israel Adesanya",
+   "visitante": "Shara Magomedov",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.2995,
+   "pv": 0.7005,
+   "elo_l": 1476,
+   "elo_v": 1594,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    1,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.65,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 2.52,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.5928,
+     "V": 0.4072
+    },
+    "casas": 12,
+    "ev": {
+     "L": -0.5058,
+     "V": 0.7653
+    },
+    "valor": [],
+    "actualizado": "2026-12-02 04:04 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.65,
+    "V": 2.52
+   }
+  }
+ ],
  "recientes": [
   {
    "id": "401927851",
@@ -764,7 +967,7 @@
   }
  ],
  "directo": {
-  "total": 16,
+  "total": 21,
   "resueltas": 15,
   "aciertos": 8,
   "acierto": 0.5333,
@@ -3587,13 +3790,13 @@
    "p": 0
   },
   {
-   "equipo": "Silvana Gomez Juarez",
+   "equipo": "Holly Holm",
    "elo": 1484,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Holly Holm",
+   "equipo": "Silvana Gomez Juarez",
    "elo": 1484,
    "g": 0,
    "p": 0
@@ -4289,13 +4492,13 @@
    "p": 1
   },
   {
-   "equipo": "Victoria Leonardo",
+   "equipo": "Maria Oliveira",
    "elo": 1465,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Maria Oliveira",
+   "equipo": "Victoria Leonardo",
    "elo": 1465,
    "g": 0,
    "p": 0
@@ -5009,13 +5212,13 @@
    "p": 0
   },
   {
-   "equipo": "Jessica-Rose Clark",
+   "equipo": "Dan Argueta",
    "elo": 1442,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Dan Argueta",
+   "equipo": "Jay Perrin",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5033,13 +5236,13 @@
    "p": 0
   },
   {
-   "equipo": "David Dvorak",
+   "equipo": "Jessica-Rose Clark",
    "elo": 1442,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Jay Perrin",
+   "equipo": "David Dvorak",
    "elo": 1442,
    "g": 0,
    "p": 0
