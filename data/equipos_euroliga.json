@@ -1,107 +1,15 @@
 {
- "actualizado": "2026-12-03 08:48 UTC",
+ "actualizado": "2026-12-03 21:48 UTC",
  "liga": "Euroliga",
- "datos_hasta": "2026-11-25T19:45:00Z",
- "dias_desde_datos": 7,
+ "datos_hasta": "2026-12-03T19:00:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
  },
  "con_cuotas": true,
- "proximo": "2026-12-03T17:30:00Z",
+ "proximo": "2026-12-04T17:00:00Z",
  "predicciones": [
-  {
-   "id": "E2026_142",
-   "fecha": "2026-12-03T17:30:00Z",
-   "local": "Anadolu Efes Istanbul",
-   "visitante": "Valencia Basket",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4724,
-   "pv": 0.5276,
-   "elo_l": 1490,
-   "elo_v": 1609,
-   "bal_l": [
-    6,
-    8
-   ],
-   "bal_v": [
-    10,
-    4
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_144",
-   "fecha": "2026-12-03T17:45:00Z",
-   "local": "Fenerbahce Tarfin Istanbul",
-   "visitante": "Crvena Zvezda Meridianbet Belgrade",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6757,
-   "pv": 0.3243,
-   "elo_l": 1548,
-   "elo_v": 1521,
-   "bal_l": [
-    9,
-    5
-   ],
-   "bal_v": [
-    8,
-    6
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_141",
-   "fecha": "2026-12-03T18:45:00Z",
-   "local": "Hapoel IBI Tel Aviv",
-   "visitante": "Armani Olimpia Milan",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7339,
-   "pv": 0.2661,
-   "elo_l": 1538,
-   "elo_v": 1461,
-   "bal_l": [
-    7,
-    7
-   ],
-   "bal_v": [
-    4,
-    10
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_143",
-   "fecha": "2026-12-03T19:00:00Z",
-   "local": "FC Bayern Munich",
-   "visitante": "Paris Basketball",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5282,
-   "pv": 0.4718,
-   "elo_l": 1440,
-   "elo_v": 1521,
-   "bal_l": [
-    4,
-    10
-   ],
-   "bal_v": [
-    8,
-    6
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "E2026_145",
    "fecha": "2026-12-03T19:45:00Z",
@@ -242,6 +150,98 @@
   }
  ],
  "recientes": [
+  {
+   "id": "E2026_143",
+   "fecha": "2026-12-03T19:00:00Z",
+   "local": "FC Bayern Munich",
+   "visitante": "Paris Basketball",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5282,
+   "pv": 0.4718,
+   "elo_l": 1440,
+   "elo_v": 1521,
+   "bal_l": [
+    4,
+    10
+   ],
+   "bal_v": [
+    8,
+    6
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "77-87"
+  },
+  {
+   "id": "E2026_141",
+   "fecha": "2026-12-03T18:45:00Z",
+   "local": "Hapoel IBI Tel Aviv",
+   "visitante": "Armani Olimpia Milan",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7339,
+   "pv": 0.2661,
+   "elo_l": 1538,
+   "elo_v": 1461,
+   "bal_l": [
+    7,
+    7
+   ],
+   "bal_v": [
+    4,
+    10
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "74-83"
+  },
+  {
+   "id": "E2026_144",
+   "fecha": "2026-12-03T17:45:00Z",
+   "local": "Fenerbahce Tarfin Istanbul",
+   "visitante": "Crvena Zvezda Meridianbet Belgrade",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6757,
+   "pv": 0.3243,
+   "elo_l": 1548,
+   "elo_v": 1521,
+   "bal_l": [
+    9,
+    5
+   ],
+   "bal_v": [
+    8,
+    6
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "95-85"
+  },
+  {
+   "id": "E2026_142",
+   "fecha": "2026-12-03T17:30:00Z",
+   "local": "Anadolu Efes Istanbul",
+   "visitante": "Valencia Basket",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4724,
+   "pv": 0.5276,
+   "elo_l": 1490,
+   "elo_v": 1609,
+   "bal_l": [
+    6,
+    8
+   ],
+   "bal_v": [
+    10,
+    4
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "78-79"
+  },
   {
    "id": "E2026_139",
    "fecha": "2026-11-25T19:45:00Z",
@@ -667,139 +667,18 @@
     "L": 1.53,
     "V": 2.61
    }
-  },
-  {
-   "id": "E2026_123",
-   "fecha": "2026-11-19T19:30:00Z",
-   "local": "Armani Olimpia Milan",
-   "visitante": "Fenerbahce Tarfin Istanbul",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4993,
-   "pv": 0.5007,
-   "elo_l": 1446,
-   "elo_v": 1546,
-   "bal_l": [
-    2,
-    10
-   ],
-   "bal_v": [
-    8,
-    4
-   ],
-   "creada": "2026-11-18 03:53 UTC",
-   "resultado": "L",
-   "marcador": "78-70"
-  },
-  {
-   "id": "E2026_124",
-   "fecha": "2026-11-19T19:00:00Z",
-   "local": "FC Bayern Munich",
-   "visitante": "Kosner Baskonia Vitoria-Gasteiz",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7222,
-   "pv": 0.2778,
-   "elo_l": 1446,
-   "elo_v": 1380,
-   "bal_l": [
-    3,
-    9
-   ],
-   "bal_v": [
-    1,
-    11
-   ],
-   "creada": "2026-11-18 03:53 UTC",
-   "resultado": "L",
-   "marcador": "100-81"
-  },
-  {
-   "id": "E2026_121",
-   "fecha": "2026-11-19T18:00:00Z",
-   "local": "Zalgiris Kaunas",
-   "visitante": "Panathinaikos AKTOR Athens",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6441,
-   "pv": 0.3559,
-   "elo_l": 1570,
-   "elo_v": 1567,
-   "bal_l": [
-    8,
-    4
-   ],
-   "bal_v": [
-    8,
-    4
-   ],
-   "creada": "2026-11-18 03:53 UTC",
-   "resultado": "V",
-   "marcador": "72-87"
-  },
-  {
-   "id": "E2026_122",
-   "fecha": "2026-11-19T17:15:00Z",
-   "local": "Maccabi Rapyd Tel Aviv",
-   "visitante": "Dubai Basketball",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4834,
-   "pv": 0.5166,
-   "elo_l": 1439,
-   "elo_v": 1551,
-   "bal_l": [
-    3,
-    9
-   ],
-   "bal_v": [
-    8,
-    4
-   ],
-   "creada": "2026-11-18 03:53 UTC",
-   "resultado": "V",
-   "marcador": "74-80",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.66,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 2.44,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4105,
-     "V": 0.5895
-    },
-    "casas": 21,
-    "ev": {
-     "L": 0.1795,
-     "V": -0.1424
-    },
-    "valor": [],
-    "actualizado": "2026-11-19 16:23 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-18 16:16 UTC",
-    "valor": [],
-    "L": 2.61,
-    "V": 1.53
-   }
   }
  ],
  "directo": {
   "total": 50,
-  "resueltas": 40,
-  "aciertos": 22,
-  "acierto": 0.55,
+  "resueltas": 44,
+  "aciertos": 24,
+  "acierto": 0.5455,
   "ic": [
-   0.3983,
-   0.6929
+   0.4007,
+   0.6829
   ],
-  "brier": 0.2326,
+  "brier": 0.2375,
   "apuestas": 1,
   "ganadas": 1,
   "roi": 1.96
@@ -819,8 +698,8 @@
   },
   {
    "equipo": "Valencia Basket",
-   "elo": 1609,
-   "g": 10,
+   "elo": 1613,
+   "g": 11,
    "p": 4
   },
   {
@@ -837,8 +716,8 @@
   },
   {
    "equipo": "Fenerbahce Tarfin Istanbul",
-   "elo": 1548,
-   "g": 9,
+   "elo": 1554,
+   "g": 10,
    "p": 5
   },
   {
@@ -866,22 +745,22 @@
    "p": 5
   },
   {
+   "equipo": "Paris Basketball",
+   "elo": 1532,
+   "g": 9,
+   "p": 6
+  },
+  {
    "equipo": "Hapoel IBI Tel Aviv",
-   "elo": 1538,
+   "elo": 1521,
    "g": 7,
-   "p": 7
+   "p": 8
   },
   {
    "equipo": "Crvena Zvezda Meridianbet Belgrade",
-   "elo": 1521,
+   "elo": 1515,
    "g": 8,
-   "p": 6
-  },
-  {
-   "equipo": "Paris Basketball",
-   "elo": 1521,
-   "g": 8,
-   "p": 6
+   "p": 7
   },
   {
    "equipo": "Cazoo Baskonia Vitoria-Gasteiz",
@@ -903,9 +782,9 @@
   },
   {
    "equipo": "Anadolu Efes Istanbul",
-   "elo": 1490,
+   "elo": 1486,
    "g": 6,
-   "p": 8
+   "p": 9
   },
   {
    "equipo": "Panathinaikos Athens",
@@ -920,6 +799,12 @@
    "p": 0
   },
   {
+   "equipo": "Armani Olimpia Milan",
+   "elo": 1478,
+   "g": 5,
+   "p": 10
+  },
+  {
    "equipo": "Besiktas Fuzul Istanbul",
    "elo": 1477,
    "g": 6,
@@ -930,12 +815,6 @@
    "elo": 1474,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Armani Olimpia Milan",
-   "elo": 1461,
-   "g": 4,
-   "p": 10
   },
   {
    "equipo": "Virtus Segafredo Bologna",
@@ -957,9 +836,9 @@
   },
   {
    "equipo": "FC Bayern Munich",
-   "elo": 1440,
+   "elo": 1429,
    "g": 4,
-   "p": 10
+   "p": 11
   },
   {
    "equipo": "Kosner Baskonia Vitoria-Gasteiz",

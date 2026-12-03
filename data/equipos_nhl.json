@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 08:48 UTC",
+ "actualizado": "2026-12-03 21:48 UTC",
  "liga": "NHL",
  "datos_hasta": "2026-12-03T02:30:00Z",
  "dias_desde_datos": 0,
@@ -723,6 +723,121 @@
     13
    ],
    "creada": "2026-12-03 08:48 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401892859",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Boston Bruins",
+   "visitante": "Detroit Red Wings",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6215,
+   "pv": 0.3785,
+   "elo_l": 1514,
+   "elo_v": 1478,
+   "bal_l": [
+    15,
+    11
+   ],
+   "bal_v": [
+    10,
+    17
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401892860",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Montreal Canadiens",
+   "visitante": "Florida Panthers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5398,
+   "pv": 0.4602,
+   "elo_l": 1521,
+   "elo_v": 1524,
+   "bal_l": [
+    13,
+    15
+   ],
+   "bal_v": [
+    15,
+    12
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401892861",
+   "fecha": "2026-12-05T19:00:00Z",
+   "local": "Nashville Predators",
+   "visitante": "Columbus Blue Jackets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5957,
+   "pv": 0.4043,
+   "elo_l": 1503,
+   "elo_v": 1486,
+   "bal_l": [
+    14,
+    13
+   ],
+   "bal_v": [
+    10,
+    15
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401892862",
+   "fecha": "2026-12-05T20:00:00Z",
+   "local": "Pittsburgh Penguins",
+   "visitante": "New Jersey Devils",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4623,
+   "pv": 0.5377,
+   "elo_l": 1477,
+   "elo_v": 1533,
+   "bal_l": [
+    9,
+    18
+   ],
+   "bal_v": [
+    20,
+    8
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401892863",
+   "fecha": "2026-12-05T20:30:00Z",
+   "local": "Calgary Flames",
+   "visitante": "Washington Capitals",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4958,
+   "pv": 0.5042,
+   "elo_l": 1463,
+   "elo_v": 1516,
+   "bal_l": [
+    12,
+    17
+   ],
+   "bal_v": [
+    13,
+    12
+   ],
+   "creada": "2026-12-03 21:48 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -1741,7 +1856,7 @@
   }
  ],
  "directo": {
-  "total": 171,
+  "total": 176,
   "resueltas": 155,
   "aciertos": 77,
   "acierto": 0.4968,
