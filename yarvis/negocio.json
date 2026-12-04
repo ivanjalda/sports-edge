@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "repo": "sports-edge",
+  "url": "https://ivanjalda.github.io/sports-edge/",
+  "nombre": "SportEVLab",
+  "marca": {
+    "nombre": "SportEVLab",
+    "logo": "https://sportevlab.com/img/favicon-512.png",
+    "colores": [
+      "#0b0f17",
+      "#121826",
+      "#22c55e",
+      "#38bdf8",
+      "#ef4444",
+      "#f59e0b"
+    ]
+  },
+  "tipo": "contenido",
+  "descripcion": "Pronósticos deportivos diarios calculados con datos reales y modelos propios de probabilidad, dirigidos a aficionados a las apuestas y los deportes.",
+  "productos": [],
+  "enlaces_pago": [],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [],
+  "publico": "Aficionados a los deportes y a las apuestas deportivas",
+  "llamada_a_la_accion": "",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "sports-edge"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "correo.yml",
+    "engine.yml",
+    "mantenimiento.yml",
+    "mejora.yml",
+    "premium.yml",
+    "resultados.yml",
+    "revision.yml",
+    "telegram.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
