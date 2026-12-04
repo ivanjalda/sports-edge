@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-03 21:48 UTC",
+ "actualizado": "2026-12-04 11:17 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-12-02T00:00:00Z",
+ "datos_hasta": "2026-12-04T01:00:00Z",
  "total": {
-  "n": 1456,
-  "aciertos": 959,
-  "acierto": 0.6587,
+  "n": 1457,
+  "aciertos": 960,
+  "acierto": 0.6589,
   "ic": [
-   0.6339,
-   0.6826
+   0.6342,
+   0.6828
   ],
-  "brier": 0.2191
+  "brier": 0.219
  },
  "base_local": {
-  "n": 1456,
-  "acierto": 0.5604
+  "n": 1457,
+  "acierto": 0.5601
  },
  "base_balance": {
-  "n": 1059,
-  "acierto": 0.6232,
-  "nuestro": 0.6752
+  "n": 1060,
+  "acierto": 0.6236,
+  "nuestro": 0.6755
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 950,
-   "conf": 0.7133,
-   "acierto": 0.7053,
+   "n": 951,
+   "conf": 0.7132,
+   "acierto": 0.7056,
    "ic": [
-    0.6755,
-    0.7334
+    0.6758,
+    0.7337
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 475,
+   "n": 476,
    "prometido": 0.6481,
-   "real": 0.6737
+   "real": 0.6744
   },
   {
    "desde": 70,
@@ -103,24 +103,24 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 409,
-   "aciertos": 268,
-   "acierto": 0.6553,
+   "n": 410,
+   "aciertos": 269,
+   "acierto": 0.6561,
    "ic": [
-    0.6079,
-    0.6997
+    0.6089,
+    0.7004
    ],
-   "brier": 0.224
+   "brier": 0.2238
   }
  },
  "fases": {
   "regular": {
-   "n": 1441,
-   "aciertos": 948,
-   "acierto": 0.6579,
+   "n": 1442,
+   "aciertos": 949,
+   "acierto": 0.6581,
    "ic": [
-    0.633,
-    0.6819
+    0.6332,
+    0.6821
    ],
    "brier": 0.219
   },
@@ -147,17 +147,26 @@
    "brier": 0.2119
   },
   "visitante": {
-   "n": 547,
-   "aciertos": 345,
-   "acierto": 0.6307,
+   "n": 548,
+   "aciertos": 346,
+   "acierto": 0.6314,
    "ic": [
-    0.5895,
-    0.6701
+    0.5902,
+    0.6707
    ],
-   "brier": 0.231
+   "brier": 0.2308
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-04T01:00:00Z",
+   "local": "Ohio State Buckeyes",
+   "visitante": "Michigan State Spartans",
+   "marcador": "3-4",
+   "fav": "Michigan State Spartans",
+   "pp": 0.6299,
+   "ok": true
+  },
   {
    "fecha": "2026-12-02T00:00:00Z",
    "local": "Brown Bears",
@@ -200,7 +209,7 @@
    "visitante": "Long Island University Long Island University",
    "marcador": "5-2",
    "fav": "Bentley Falcons",
-   "pp": 0.753,
+   "pp": 0.7531,
    "ok": true
   },
   {
@@ -308,7 +317,7 @@
    "visitante": "Canisius Golden Griffins",
    "marcador": "7-2",
    "fav": "Wisconsin Badgers",
-   "pp": 0.8291,
+   "pp": 0.8292,
    "ok": true
   },
   {
@@ -317,7 +326,7 @@
    "visitante": "Denver Pioneers",
    "marcador": "3-2",
    "fav": "Denver Pioneers",
-   "pp": 0.633,
+   "pp": 0.6331,
    "ok": false
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Bentley Falcons",
    "pp": 0.7321,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-28T19:00:00Z",
-   "local": "Providence Friars",
-   "visitante": "UConn Huskies",
-   "marcador": "3-1",
-   "fav": "Providence Friars",
-   "pp": 0.7465,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,14 +396,14 @@
   },
   "sd": 2.883,
   "motor": {
-   "n": 1456,
-   "acierto": 0.6587,
-   "brier": 0.2191,
-   "logloss": 0.6284
+   "n": 1457,
+   "acierto": 0.6589,
+   "brier": 0.219,
+   "logloss": 0.6283
   },
   "elo_basico": {
-   "n": 1456,
-   "acierto": 0.6422,
+   "n": 1457,
+   "acierto": 0.6424,
    "brier": 0.2249,
    "logloss": 0.641
   },
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1456,
-   "acierto": 0.5604
+   "n": 1457,
+   "acierto": 0.5601
   },
   "temporadas_prueba": [
    2026,

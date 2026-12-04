@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-03 21:48 UTC",
+ "actualizado": "2026-12-04 11:17 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-12-01T01:15:00Z",
+ "datos_hasta": "2026-12-04T01:15:00Z",
  "total": {
-  "n": 462,
+  "n": 463,
   "aciertos": 300,
-  "acierto": 0.6494,
+  "acierto": 0.6479,
   "ic": [
-   0.6048,
-   0.6915
+   0.6034,
+   0.6901
   ],
-  "brier": 0.2184
+  "brier": 0.2188
  },
  "base_local": {
-  "n": 462,
-  "acierto": 0.526
+  "n": 463,
+  "acierto": 0.5248
  },
  "base_balance": {
-  "n": 270,
-  "acierto": 0.7074,
-  "nuestro": 0.6815
+  "n": 271,
+  "acierto": 0.7085,
+  "nuestro": 0.679
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 299,
-   "conf": 0.7351,
-   "acierto": 0.7023,
+   "n": 300,
+   "conf": 0.7347,
+   "acierto": 0.7,
    "ic": [
-    0.6482,
-    0.7513
+    0.6459,
+    0.7491
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 120,
-   "prometido": 0.6518,
-   "real": 0.6
+   "n": 121,
+   "prometido": 0.6515,
+   "real": 0.595
   },
   {
    "desde": 70,
@@ -103,26 +103,26 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 178,
+   "n": 179,
    "aciertos": 114,
-   "acierto": 0.6404,
+   "acierto": 0.6369,
    "ic": [
-    0.5677,
-    0.7073
+    0.5642,
+    0.7038
    ],
-   "brier": 0.2142
+   "brier": 0.2151
   }
  },
  "fases": {
   "regular": {
-   "n": 449,
+   "n": 450,
    "aciertos": 291,
-   "acierto": 0.6481,
+   "acierto": 0.6467,
    "ic": [
-    0.6028,
-    0.6909
+    0.6014,
+    0.6894
    ],
-   "brier": 0.2195
+   "brier": 0.2199
   },
   "playoff": {
    "n": 13,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 265,
+   "n": 266,
    "aciertos": 173,
-   "acierto": 0.6528,
+   "acierto": 0.6504,
    "ic": [
-    0.5937,
-    0.7076
+    0.5913,
+    0.7052
    ],
-   "brier": 0.2127
+   "brier": 0.2133
   },
   "visitante": {
    "n": 197,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-04T01:15:00Z",
+   "local": "Los Angeles Rams",
+   "visitante": "Kansas City Chiefs",
+   "marcador": "10-17",
+   "fav": "Los Angeles Rams",
+   "pp": 0.6163,
+   "ok": false
+  },
   {
    "fecha": "2026-12-01T01:15:00Z",
    "local": "Tampa Bay Buccaneers",
@@ -373,15 +382,6 @@
    "fav": "Kansas City Chiefs",
    "pp": 0.8237,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-22T18:00:00Z",
-   "local": "Detroit Lions",
-   "visitante": "Tampa Bay Buccaneers",
-   "marcador": "31-21",
-   "fav": "Detroit Lions",
-   "pp": 0.7269,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.227,
+  "sd": 14.223,
   "motor": {
-   "n": 462,
-   "acierto": 0.6494,
-   "brier": 0.2184,
-   "logloss": 0.6255
+   "n": 463,
+   "acierto": 0.6479,
+   "brier": 0.2188,
+   "logloss": 0.6262
   },
   "elo_basico": {
-   "n": 462,
-   "acierto": 0.6407,
-   "brier": 0.2202,
-   "logloss": 0.6289
+   "n": 463,
+   "acierto": 0.6393,
+   "brier": 0.2206,
+   "logloss": 0.6297
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 462,
-   "acierto": 0.526
+   "n": 463,
+   "acierto": 0.5248
   },
   "temporadas_prueba": [
    2025,

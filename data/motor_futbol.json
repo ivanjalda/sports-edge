@@ -1,5 +1,5 @@
 {
- "ajustado": "2026-11-27 04:26 UTC",
+ "ajustado": "2026-12-04 11:11 UTC",
  "params": {
   "wa": 0.5,
   "wb": 0.25,
@@ -13,325 +13,325 @@
  "prueba": {
   "total": {
    "motor": {
-    "n": 6154,
-    "acierto": 0.4966,
-    "brier": 0.6075,
-    "logloss": 1.0145
+    "n": 6281,
+    "acierto": 0.4975,
+    "brier": 0.6077,
+    "logloss": 1.0148
    },
    "anterior": {
-    "n": 6154,
-    "acierto": 0.4776,
-    "brier": 0.6222,
-    "logloss": 1.0363
+    "n": 6281,
+    "acierto": 0.4791,
+    "brier": 0.6221,
+    "logloss": 1.0362
    },
    "mercado": {
-    "n": 6154,
+    "n": 6281,
     "acierto": 0.5088,
-    "brier": 0.5967,
+    "brier": 0.5968,
     "logloss": 0.9982
    },
    "local": {
-    "n": 6154,
-    "acierto": 0.4396,
-    "brier": 1.1209,
+    "n": 6281,
+    "acierto": 0.4394,
+    "brier": 1.1212,
     "logloss": null
    }
   },
   "ligas": {
    "Premier League": {
     "motor": {
-     "n": 441,
-     "acierto": 0.4921,
-     "brier": 0.6148,
-     "logloss": 1.0232
+     "n": 460,
+     "acierto": 0.4891,
+     "brier": 0.614,
+     "logloss": 1.0222
     },
     "anterior": {
-     "n": 441,
-     "acierto": 0.4739,
-     "brier": 0.6376,
-     "logloss": 1.0561
+     "n": 460,
+     "acierto": 0.4783,
+     "brier": 0.6354,
+     "logloss": 1.0536
     },
     "mercado": {
-     "n": 441,
-     "acierto": 0.4898,
-     "brier": 0.6113,
-     "logloss": 1.017
+     "n": 460,
+     "acierto": 0.4913,
+     "brier": 0.6111,
+     "logloss": 1.0168
     },
     "local": {
-     "n": 441,
-     "acierto": 0.424,
-     "brier": 1.1519,
+     "n": 460,
+     "acierto": 0.4239,
+     "brier": 1.1522,
      "logloss": null
     }
    },
    "LaLiga": {
     "motor": {
-     "n": 454,
-     "acierto": 0.5374,
-     "brier": 0.5752,
-     "logloss": 0.972
+     "n": 466,
+     "acierto": 0.5343,
+     "brier": 0.577,
+     "logloss": 0.9752
     },
     "anterior": {
-     "n": 454,
-     "acierto": 0.5044,
-     "brier": 0.5981,
-     "logloss": 1.0032
+     "n": 466,
+     "acierto": 0.5021,
+     "brier": 0.5987,
+     "logloss": 1.0041
     },
     "mercado": {
-     "n": 454,
-     "acierto": 0.5529,
-     "brier": 0.5613,
-     "logloss": 0.9492
+     "n": 466,
+     "acierto": 0.5494,
+     "brier": 0.5625,
+     "logloss": 0.9516
     },
     "local": {
-     "n": 454,
-     "acierto": 0.478,
-     "brier": 1.0441,
+     "n": 466,
+     "acierto": 0.4678,
+     "brier": 1.0644,
      "logloss": null
     }
    },
    "Serie A": {
     "motor": {
-     "n": 457,
-     "acierto": 0.5405,
-     "brier": 0.5815,
-     "logloss": 0.9775
+     "n": 467,
+     "acierto": 0.546,
+     "brier": 0.5788,
+     "logloss": 0.9735
     },
     "anterior": {
-     "n": 457,
-     "acierto": 0.5274,
-     "brier": 0.5931,
-     "logloss": 0.9927
+     "n": 467,
+     "acierto": 0.5332,
+     "brier": 0.5896,
+     "logloss": 0.9876
     },
     "mercado": {
-     "n": 457,
-     "acierto": 0.5558,
-     "brier": 0.5715,
-     "logloss": 0.9631
+     "n": 467,
+     "acierto": 0.5589,
+     "brier": 0.5684,
+     "logloss": 0.9587
     },
     "local": {
-     "n": 457,
-     "acierto": 0.4114,
-     "brier": 1.1772,
+     "n": 467,
+     "acierto": 0.4133,
+     "brier": 1.1734,
      "logloss": null
     }
    },
    "Bundesliga": {
     "motor": {
-     "n": 347,
-     "acierto": 0.5706,
-     "brier": 0.571,
-     "logloss": 0.9639
+     "n": 356,
+     "acierto": 0.5646,
+     "brier": 0.5765,
+     "logloss": 0.9714
     },
     "anterior": {
-     "n": 347,
-     "acierto": 0.536,
-     "brier": 0.5918,
-     "logloss": 0.9982
+     "n": 356,
+     "acierto": 0.5309,
+     "brier": 0.5983,
+     "logloss": 1.0069
     },
     "mercado": {
-     "n": 347,
-     "acierto": 0.5764,
-     "brier": 0.5642,
-     "logloss": 0.9545
+     "n": 356,
+     "acierto": 0.5674,
+     "brier": 0.5689,
+     "logloss": 0.9608
     },
     "local": {
-     "n": 347,
-     "acierto": 0.4467,
-     "brier": 1.1066,
+     "n": 356,
+     "acierto": 0.4438,
+     "brier": 1.1124,
      "logloss": null
     }
    },
    "Ligue 1": {
     "motor": {
-     "n": 359,
-     "acierto": 0.5125,
-     "brier": 0.596,
-     "logloss": 0.9963
+     "n": 368,
+     "acierto": 0.519,
+     "brier": 0.5935,
+     "logloss": 0.9929
     },
     "anterior": {
-     "n": 359,
-     "acierto": 0.4819,
-     "brier": 0.617,
-     "logloss": 1.0262
+     "n": 368,
+     "acierto": 0.4891,
+     "brier": 0.6136,
+     "logloss": 1.0217
     },
     "mercado": {
-     "n": 359,
-     "acierto": 0.5404,
-     "brier": 0.5824,
-     "logloss": 0.9767
+     "n": 368,
+     "acierto": 0.5435,
+     "brier": 0.5796,
+     "logloss": 0.9729
     },
     "local": {
-     "n": 359,
-     "acierto": 0.454,
-     "brier": 1.0919,
+     "n": 368,
+     "acierto": 0.4565,
+     "brier": 1.087,
      "logloss": null
     }
    },
    "Primeira Liga": {
     "motor": {
-     "n": 357,
-     "acierto": 0.5742,
-     "brier": 0.5484,
-     "logloss": 0.9273
+     "n": 366,
+     "acierto": 0.5738,
+     "brier": 0.5507,
+     "logloss": 0.9302
     },
     "anterior": {
-     "n": 357,
-     "acierto": 0.5518,
-     "brier": 0.5665,
-     "logloss": 0.9518
+     "n": 366,
+     "acierto": 0.5519,
+     "brier": 0.5661,
+     "logloss": 0.9509
     },
     "mercado": {
-     "n": 357,
-     "acierto": 0.5686,
-     "brier": 0.5385,
-     "logloss": 0.9111
+     "n": 366,
+     "acierto": 0.5656,
+     "brier": 0.5407,
+     "logloss": 0.9139
     },
     "local": {
-     "n": 357,
-     "acierto": 0.4146,
-     "brier": 1.1709,
+     "n": 366,
+     "acierto": 0.4126,
+     "brier": 1.1749,
      "logloss": null
     }
    },
    "Eredivisie": {
     "motor": {
-     "n": 377,
-     "acierto": 0.504,
-     "brier": 0.589,
-     "logloss": 0.9872
+     "n": 386,
+     "acierto": 0.5052,
+     "brier": 0.5906,
+     "logloss": 0.9893
     },
     "anterior": {
-     "n": 377,
-     "acierto": 0.5013,
-     "brier": 0.6084,
-     "logloss": 1.0188
+     "n": 386,
+     "acierto": 0.5,
+     "brier": 0.6102,
+     "logloss": 1.0214
     },
     "mercado": {
-     "n": 377,
-     "acierto": 0.5225,
-     "brier": 0.589,
-     "logloss": 0.9875
+     "n": 386,
+     "acierto": 0.5233,
+     "brier": 0.5906,
+     "logloss": 0.9895
     },
     "local": {
-     "n": 377,
-     "acierto": 0.4164,
-     "brier": 1.1671,
+     "n": 386,
+     "acierto": 0.4119,
+     "brier": 1.1762,
      "logloss": null
     }
    },
    "Championship": {
     "motor": {
-     "n": 699,
-     "acierto": 0.4392,
-     "brier": 0.6405,
-     "logloss": 1.0608
+     "n": 711,
+     "acierto": 0.4402,
+     "brier": 0.6401,
+     "logloss": 1.0603
     },
     "anterior": {
-     "n": 699,
-     "acierto": 0.4363,
-     "brier": 0.6407,
-     "logloss": 1.0611
+     "n": 711,
+     "acierto": 0.4374,
+     "brier": 0.6411,
+     "logloss": 1.0619
     },
     "mercado": {
-     "n": 699,
-     "acierto": 0.4807,
-     "brier": 0.6227,
-     "logloss": 1.0338
+     "n": 711,
+     "acierto": 0.4796,
+     "brier": 0.6236,
+     "logloss": 1.0349
     },
     "local": {
-     "n": 699,
-     "acierto": 0.4278,
-     "brier": 1.1445,
+     "n": 711,
+     "acierto": 0.429,
+     "brier": 1.1421,
      "logloss": null
     }
    },
    "Brasileirão": {
     "motor": {
-     "n": 687,
-     "acierto": 0.5197,
-     "brier": 0.5953,
-     "logloss": 0.9946
+     "n": 708,
+     "acierto": 0.5198,
+     "brier": 0.5987,
+     "logloss": 0.9994
     },
     "anterior": {
-     "n": 687,
-     "acierto": 0.5066,
-     "brier": 0.6053,
-     "logloss": 1.0091
+     "n": 708,
+     "acierto": 0.5056,
+     "brier": 0.6082,
+     "logloss": 1.0132
     },
     "mercado": {
-     "n": 687,
-     "acierto": 0.5342,
-     "brier": 0.5816,
-     "logloss": 0.9753
+     "n": 708,
+     "acierto": 0.5353,
+     "brier": 0.5819,
+     "logloss": 0.9759
     },
     "local": {
-     "n": 687,
-     "acierto": 0.4978,
-     "brier": 1.0044,
+     "n": 708,
+     "acierto": 0.4986,
+     "brier": 1.0028,
      "logloss": null
     }
    },
    "Liga Profesional": {
     "motor": {
-     "n": 961,
-     "acierto": 0.4391,
-     "brier": 0.6399,
+     "n": 966,
+     "acierto": 0.4389,
+     "brier": 0.64,
      "logloss": 1.0614
     },
     "anterior": {
-     "n": 961,
-     "acierto": 0.4017,
-     "brier": 0.6552,
-     "logloss": 1.0837
+     "n": 966,
+     "acierto": 0.4006,
+     "brier": 0.6555,
+     "logloss": 1.084
     },
     "mercado": {
-     "n": 961,
-     "acierto": 0.4277,
-     "brier": 0.6335,
-     "logloss": 1.0512
+     "n": 966,
+     "acierto": 0.4275,
+     "brier": 0.6338,
+     "logloss": 1.0514
     },
     "local": {
-     "n": 961,
-     "acierto": 0.4152,
-     "brier": 1.1696,
+     "n": 966,
+     "acierto": 0.4141,
+     "brier": 1.1718,
      "logloss": null
     }
    },
    "MLS": {
     "motor": {
-     "n": 1015,
-     "acierto": 0.4778,
-     "brier": 0.6297,
-     "logloss": 1.0482
+     "n": 1027,
+     "acierto": 0.481,
+     "brier": 0.6283,
+     "logloss": 1.0463
     },
     "anterior": {
-     "n": 1015,
-     "acierto": 0.469,
-     "brier": 0.6438,
-     "logloss": 1.0715
+     "n": 1027,
+     "acierto": 0.4732,
+     "brier": 0.6423,
+     "logloss": 1.0694
     },
     "mercado": {
-     "n": 1015,
-     "acierto": 0.4946,
-     "brier": 0.6146,
-     "logloss": 1.0257
+     "n": 1027,
+     "acierto": 0.4956,
+     "brier": 0.6139,
+     "logloss": 1.0246
     },
     "local": {
-     "n": 1015,
-     "acierto": 0.4433,
-     "brier": 1.1133,
+     "n": 1027,
+     "acierto": 0.4479,
+     "brier": 1.1042,
      "logloss": null
     }
    }
   },
   "valor": {
-   "apuestas": 5524,
-   "ganadas": 1354,
-   "roi": -0.0857,
+   "apuestas": 5661,
+   "ganadas": 1390,
+   "roi": -0.0839,
    "ic_roi": [
-    -0.1324,
-    -0.0389
+    -0.1301,
+    -0.0377
    ]
   },
   "regla_valor": {
@@ -355,16 +355,16 @@
     "roi": -0.0118
    },
    "prueba": {
-    "apuestas": 336,
-    "roi": -0.021,
-    "ganadas": 106,
+    "apuestas": 341,
+    "roi": -0.016,
+    "ganadas": 108,
     "ic_roi": [
-     -0.1768,
-     0.1349
+     -0.171,
+     0.1391
     ]
    }
   },
-  "segundos": 6
+  "segundos": 5
  },
  "ligas": [
   "Premier League",
@@ -379,5 +379,5 @@
   "Liga Profesional",
   "MLS"
  ],
- "actualizado": "2026-12-03 21:43 UTC"
+ "actualizado": "2026-12-04 11:11 UTC"
 }

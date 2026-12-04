@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-03 21:48 UTC",
+ "actualizado": "2026-12-04 11:16 UTC",
  "total": {
-  "n": 990,
+  "n": 991,
   "aciertos": 515,
-  "acierto": 0.5202,
+  "acierto": 0.5197,
   "ic": [
-   0.4891,
-   0.5512
+   0.4886,
+   0.5506
   ],
-  "brier": 0.6029,
+  "brier": 0.6031,
   "brier_azar": 0.6667,
-  "siempre_local": 0.4566,
-  "over25": 0.5465,
-  "btts": 0.5404
+  "siempre_local": 0.4561,
+  "over25": 0.5469,
+  "btts": 0.5399
  },
  "ligas": {
   "Premier League": {
-   "n": 79,
+   "n": 80,
    "aciertos": 39,
-   "acierto": 0.4937,
+   "acierto": 0.4875,
    "ic": [
-    0.3863,
-    0.6016
+    0.3811,
+    0.5951
    ],
-   "brier": 0.6279,
+   "brier": 0.6301,
    "brier_azar": 0.6667,
-   "siempre_local": 0.481,
-   "over25": 0.5443,
-   "btts": 0.4304
+   "siempre_local": 0.475,
+   "over25": 0.55,
+   "btts": 0.425
   },
   "LaLiga": {
    "n": 90,
@@ -145,12 +145,12 @@
  "tramos": [
   {
    "min": 0.45,
-   "n": 658,
-   "conf": 0.5744,
-   "acierto": 0.5593,
+   "n": 659,
+   "conf": 0.5743,
+   "acierto": 0.5584,
    "ic": [
-    0.5211,
-    0.5968
+    0.5203,
+    0.5959
    ]
   },
   {
@@ -192,9 +192,9 @@
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1167,
+   "n": 1169,
    "prometido": 0.2481,
-   "real": 0.2459
+   "real": 0.2464
   },
   {
    "desde": 30,
@@ -213,9 +213,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 248,
-   "prometido": 0.5471,
-   "real": 0.5161
+   "n": 249,
+   "prometido": 0.5469,
+   "real": 0.5141
   },
   {
    "desde": 60,
@@ -247,6 +247,16 @@
   }
  ],
  "ejemplos": [
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-03T20:00:00Z",
+   "local": "Tottenham Hotspur FC",
+   "visitante": "Fulham FC",
+   "marcador": "1-1",
+   "pick": "1",
+   "pp": 0.5034,
+   "res": "X"
+  },
   {
    "liga": "Brasileirão",
    "fecha": "2026-12-03T00:30:00Z",
@@ -486,16 +496,6 @@
    "pick": "1",
    "pp": 0.5477,
    "res": "X"
-  },
-  {
-   "liga": "Serie A",
-   "fecha": "2026-11-30T19:45:00Z",
-   "local": "Cagliari Calcio",
-   "visitante": "AC Milan",
-   "marcador": "0-1",
-   "pick": "2",
-   "pp": 0.5941,
-   "res": "2"
   }
  ]
 }
