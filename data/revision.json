@@ -1,16 +1,14 @@
 {
- "fecha": "2026-12-04 11:20 UTC",
- "estado": "error",
- "errores": [
-  "carreras_motogp_historial.json: Grand Prix of Portugal -  se jugo hace 11 dias y sigue sin resultado anotado."
- ],
+ "fecha": "2026-12-04 11:28 UTC",
+ "estado": "aviso",
+ "errores": [],
  "avisos": [
   "carreras_motogp_historial.json: Grand Prix of Valencia -  se jugo hace 4 dias y aun no tiene resultado."
  ],
  "bien": [
   "112 archivos de datos leidos sin problemas",
   "396 probabilidades publicadas revisadas",
-  "historial revisado",
+  "2743 predicciones resueltas del historial publico comprobadas (ninguna borrada ni cambiada)",
   "vigilante de Telegram revisado",
   "web publicada respondiendo",
   "14 paginas, el menu y los archivos que usan revisados",
