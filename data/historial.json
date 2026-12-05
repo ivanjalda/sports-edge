@@ -17735,8 +17735,8 @@
    "local": "Deportivo Alavés",
    "visitante": "RCD Espanyol de Barcelona",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "2-2",
    "p_local": 0.4722,
    "p_empate": 0.2911,
    "p_visitante": 0.2368,
@@ -17792,8 +17792,8 @@
    "local": "Bologna FC 1909",
    "visitante": "AS Roma",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "1-0",
    "p_local": 0.2679,
    "p_empate": 0.2823,
    "p_visitante": 0.4498,
@@ -17859,8 +17859,8 @@
    "local": "FC Bayern München",
    "visitante": "SC Paderborn 07",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "1-0",
    "p_local": 0.8482,
    "p_empate": 0.107,
    "p_visitante": 0.0448,
@@ -17915,8 +17915,8 @@
    "local": "Toulouse FC",
    "visitante": "Paris Saint-Germain FC",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "0-2",
    "p_local": 0.2114,
    "p_empate": 0.2448,
    "p_visitante": 0.5438,
@@ -17987,8 +17987,8 @@
    "local": "Sporting Clube de Portugal",
    "visitante": "CS Marítimo",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "3-2",
    "p_local": 0.8558,
    "p_empate": 0.1009,
    "p_visitante": 0.0432,
@@ -18036,8 +18036,8 @@
    "local": "Telstar 1963",
    "visitante": "FC Groningen",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.3661,
    "p_empate": 0.2474,
    "p_visitante": 0.3865,
@@ -18103,8 +18103,8 @@
    "local": "Sheffield United FC",
    "visitante": "West Ham United FC",
    "creada": "2026-11-28T04:08:44Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.406,
    "p_empate": 0.2503,
    "p_visitante": 0.3436,
@@ -23905,7 +23905,352 @@
     "X": 5.55,
     "2": 7.3
    }
+  },
+  {
+   "id": 564783,
+   "liga": "LaLiga",
+   "fecha": "2026-12-11T20:00:00Z",
+   "local": "Elche CF",
+   "visitante": "Sevilla FC",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4061,
+   "p_empate": 0.2769,
+   "p_visitante": 0.317,
+   "xg_local": 1.48,
+   "xg_visitante": 1.29,
+   "n_partidos": 90,
+   "mercados": {
+    "over15": 0.7758,
+    "over25": 0.5235,
+    "over35": 0.3015,
+    "btts": 0.5716,
+    "marcador": "1-1",
+    "p_marcador": 0.1315,
+    "ht_local": 0.3182,
+    "ht_empate": 0.4177,
+    "ht_visitante": 0.2641,
+    "ht_gol": 0.7009
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Fer Niño",
+      "g": 6,
+      "p": 0.4069
+     },
+     {
+      "n": "Buba",
+      "g": 2,
+      "p": 0.1598
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Isaac",
+      "g": 4,
+      "p": 0.2091
+     },
+     {
+      "n": "Félix Correia",
+      "g": 3,
+      "p": 0.1613
+     },
+     {
+      "n": "Miguel Ángel Sierra",
+      "g": 2,
+      "p": 0.1107
+     }
+    ]
+   }
+  },
+  {
+   "id": 558491,
+   "liga": "Serie A",
+   "fecha": "2026-12-11T19:45:00Z",
+   "local": "Udinese Calcio",
+   "visitante": "Frosinone Calcio",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3243,
+   "p_empate": 0.2504,
+   "p_visitante": 0.4253,
+   "xg_local": 1.51,
+   "xg_visitante": 1.75,
+   "n_partidos": 51,
+   "mercados": {
+    "over15": 0.8468,
+    "over25": 0.6328,
+    "over35": 0.4111,
+    "btts": 0.6541,
+    "marcador": "1-1",
+    "p_marcador": 0.1115,
+    "ht_local": 0.2797,
+    "ht_empate": 0.3782,
+    "ht_visitante": 0.3421,
+    "ht_gol": 0.7595
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jurgen Ekkelenkamp",
+      "g": 3,
+      "p": 0.2764
+     },
+     {
+      "n": "Hassane Kamara",
+      "g": 2,
+      "p": 0.194
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Antonio Raimondo",
+      "g": 8,
+      "p": 0.3935
+     },
+     {
+      "n": "Giacomo Calò",
+      "g": 5,
+      "p": 0.2684
+     },
+     {
+      "n": "Giorgi Kvernadze",
+      "g": 3,
+      "p": 0.171
+     }
+    ]
+   }
+  },
+  {
+   "id": 565888,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-11T19:30:00Z",
+   "local": "Hamburger SV",
+   "visitante": "FC Schalke 04",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5076,
+   "p_empate": 0.2764,
+   "p_visitante": 0.2159,
+   "xg_local": 1.58,
+   "xg_visitante": 0.95,
+   "n_partidos": 45,
+   "mercados": {
+    "over15": 0.731,
+    "over25": 0.4641,
+    "over35": 0.249,
+    "btts": 0.4995,
+    "marcador": "1-1",
+    "p_marcador": 0.1316,
+    "ht_local": 0.3749,
+    "ht_empate": 0.4294,
+    "ht_visitante": 0.1957,
+    "ht_gol": 0.674
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Miro Muheim",
+      "g": 3,
+      "p": 0.3775
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Adil Aouchiche",
+      "g": 2,
+      "p": 0.2714
+     }
+    ]
+   }
+  },
+  {
+   "id": 559602,
+   "liga": "Ligue 1",
+   "fecha": "2026-12-11T19:45:00Z",
+   "local": "AJ Auxerre",
+   "visitante": "Toulouse FC",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3198,
+   "p_empate": 0.287,
+   "p_visitante": 0.3932,
+   "xg_local": 1.23,
+   "xg_visitante": 1.39,
+   "n_partidos": 118,
+   "mercados": {
+    "over15": 0.7479,
+    "over25": 0.4852,
+    "over35": 0.2672,
+    "btts": 0.5429,
+    "marcador": "1-1",
+    "p_marcador": 0.1371,
+    "ht_local": 0.2621,
+    "ht_empate": 0.4315,
+    "ht_visitante": 0.3065,
+    "ht_gol": 0.681
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Cameron Archer",
+      "g": 6,
+      "p": 0.4097
+     },
+     {
+      "n": "Daniel Namaso",
+      "g": 3,
+      "p": 0.2317
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Casper Tengstedt",
+      "g": 6,
+      "p": 0.3553
+     },
+     {
+      "n": "Thomas Jørgensen",
+      "g": 4,
+      "p": 0.2537
+     },
+     {
+      "n": "Jacen Russell-Rowe",
+      "g": 3,
+      "p": 0.1971
+     }
+    ]
+   }
+  },
+  {
+   "id": 567375,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-11T20:15:00Z",
+   "local": "Académico de Viseu FC",
+   "visitante": "FC Arouca",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4118,
+   "p_empate": 0.2831,
+   "p_visitante": 0.3051,
+   "xg_local": 1.44,
+   "xg_visitante": 1.21,
+   "n_partidos": 12,
+   "mercados": {
+    "over15": 0.7559,
+    "over25": 0.4961,
+    "over35": 0.2767,
+    "btts": 0.5494,
+    "marcador": "1-1",
+    "p_marcador": 0.1351,
+    "ht_local": 0.3182,
+    "ht_empate": 0.428,
+    "ht_visitante": 0.2538,
+    "ht_gol": 0.6854
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "André Clovis",
+      "g": 5,
+      "p": 0.3624
+     },
+     {
+      "n": "Soufiane Messeguem",
+      "g": 3,
+      "p": 0.2366
+     },
+     {
+      "n": "João Guilherme",
+      "g": 3,
+      "p": 0.2366
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Barbero",
+      "g": 5,
+      "p": 0.3721
+     },
+     {
+      "n": "José Fontán",
+      "g": 2,
+      "p": 0.1699
+     },
+     {
+      "n": "Dylan Nandín",
+      "g": 2,
+      "p": 0.1699
+     }
+    ]
+   }
+  },
+  {
+   "id": 562006,
+   "liga": "Championship",
+   "fecha": "2026-12-11T20:00:00Z",
+   "local": "Bolton Wanderers FC",
+   "visitante": "Wrexham AFC",
+   "creada": "2026-12-05T03:45:29Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3827,
+   "p_empate": 0.2551,
+   "p_visitante": 0.3621,
+   "xg_local": 1.62,
+   "xg_visitante": 1.58,
+   "n_partidos": 18,
+   "mercados": {
+    "over15": 0.8391,
+    "over25": 0.6199,
+    "over35": 0.3973,
+    "btts": 0.6472,
+    "marcador": "1-1",
+    "p_marcador": 0.1148,
+    "ht_local": 0.3212,
+    "ht_empate": 0.3707,
+    "ht_visitante": 0.3081,
+    "ht_gol": 0.7719
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Sam Dalby",
+      "g": 7,
+      "p": 0.3535
+     },
+     {
+      "n": "Ruben Rodrigues",
+      "g": 4,
+      "p": 0.2206
+     },
+     {
+      "n": "Thierry Gale",
+      "g": 3,
+      "p": 0.1705
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Kieffer Moore",
+      "g": 5,
+      "p": 0.3135
+     }
+    ]
+   }
   }
  ],
- "actualizado": "2026-12-04 15:41 UTC"
+ "actualizado": "2026-12-05 03:45 UTC"
 }

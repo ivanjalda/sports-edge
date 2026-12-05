@@ -1,37 +1,38 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "Euroliga",
- "datos_hasta": "2026-12-03T20:00:00Z",
+ "datos_hasta": "2026-12-04T19:15:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
  },
  "con_cuotas": true,
- "proximo": "2026-12-04T17:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-10T17:45:00Z",
+ "predicciones": [],
+ "recientes": [
   {
-   "id": "E2026_146",
-   "fecha": "2026-12-04T17:00:00Z",
-   "local": "Besiktas Fuzul Istanbul",
-   "visitante": "Panathinaikos AKTOR Athens",
+   "id": "E2026_150",
+   "fecha": "2026-12-04T19:15:00Z",
+   "local": "Olympiacos Piraeus",
+   "visitante": "LDLC ASVEL Villeurbanne",
    "neutral": false,
    "playoff": false,
-   "pl": 0.4743,
-   "pv": 0.5257,
-   "elo_l": 1477,
-   "elo_v": 1595,
+   "pl": 0.9262,
+   "pv": 0.0738,
+   "elo_l": 1698,
+   "elo_v": 1358,
    "bal_l": [
-    6,
-    8
+    11,
+    3
    ],
    "bal_v": [
-    10,
-    4
+    4,
+    10
    ],
-   "creada": "2026-12-02 17:51 UTC",
-   "resultado": null,
-   "marcador": null
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "L",
+   "marcador": "97-81"
   },
   {
    "id": "E2026_147",
@@ -53,34 +54,32 @@
     5
    ],
    "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "V",
+   "marcador": "90-109"
   },
   {
-   "id": "E2026_150",
-   "fecha": "2026-12-04T19:15:00Z",
-   "local": "Olympiacos Piraeus",
-   "visitante": "LDLC ASVEL Villeurbanne",
+   "id": "E2026_146",
+   "fecha": "2026-12-04T17:00:00Z",
+   "local": "Besiktas Fuzul Istanbul",
+   "visitante": "Panathinaikos AKTOR Athens",
    "neutral": false,
    "playoff": false,
-   "pl": 0.9262,
-   "pv": 0.0738,
-   "elo_l": 1698,
-   "elo_v": 1358,
+   "pl": 0.4743,
+   "pv": 0.5257,
+   "elo_l": 1477,
+   "elo_v": 1595,
    "bal_l": [
-    11,
-    3
+    6,
+    8
    ],
    "bal_v": [
-    4,
-    10
+    10,
+    4
    ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "creada": "2026-12-02 17:51 UTC",
+   "resultado": "V",
+   "marcador": "72-84"
+  },
   {
    "id": "E2026_149",
    "fecha": "2026-12-03T20:00:00Z",
@@ -471,87 +470,18 @@
    "creada": "2026-11-23 19:04 UTC",
    "resultado": "V",
    "marcador": "76-88"
-  },
-  {
-   "id": "E2026_129",
-   "fecha": "2026-11-20T19:45:00Z",
-   "local": "Partizan Mozzart Bet Belgrade",
-   "visitante": "Besiktas Istanbul",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6237,
-   "pv": 0.3763,
-   "elo_l": 1485,
-   "elo_v": 1497,
-   "bal_l": [
-    6,
-    6
-   ],
-   "bal_v": [
-    6,
-    6
-   ],
-   "creada": "2026-11-19 00:02 UTC",
-   "resultado": "L",
-   "marcador": "91-87"
-  },
-  {
-   "id": "E2026_128",
-   "fecha": "2026-11-20T19:30:00Z",
-   "local": "FC Barcelona",
-   "visitante": "Crvena Zvezda Meridianbet Belgrade",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6509,
-   "pv": 0.3491,
-   "elo_l": 1558,
-   "elo_v": 1550,
-   "bal_l": [
-    8,
-    4
-   ],
-   "bal_v": [
-    7,
-    5
-   ],
-   "creada": "2026-11-19 00:02 UTC",
-   "resultado": "V",
-   "marcador": "100-103"
-  },
-  {
-   "id": "E2026_130",
-   "fecha": "2026-11-20T19:15:00Z",
-   "local": "Olympiacos Piraeus",
-   "visitante": "Real Madrid",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.713,
-   "pv": 0.287,
-   "elo_l": 1684,
-   "elo_v": 1626,
-   "bal_l": [
-    9,
-    3
-   ],
-   "bal_v": [
-    7,
-    5
-   ],
-   "creada": "2026-11-19 00:02 UTC",
-   "resultado": "L",
-   "marcador": "92-76"
   }
  ],
  "directo": {
   "total": 50,
-  "resueltas": 47,
-  "aciertos": 26,
-  "acierto": 0.5532,
+  "resueltas": 50,
+  "aciertos": 28,
+  "acierto": 0.56,
   "ic": [
-   0.4125,
-   0.6859
+   0.4231,
+   0.6884
   ],
-  "brier": 0.2348,
+  "brier": 0.2338,
   "apuestas": 1,
   "ganadas": 1,
   "roi": 1.96
@@ -559,8 +489,8 @@
  "ranking": [
   {
    "equipo": "Olympiacos Piraeus",
-   "elo": 1698,
-   "g": 11,
+   "elo": 1699,
+   "g": 12,
    "p": 3
   },
   {
@@ -577,8 +507,8 @@
   },
   {
    "equipo": "Panathinaikos AKTOR Athens",
-   "elo": 1595,
-   "g": 10,
+   "elo": 1605,
+   "g": 11,
    "p": 4
   },
   {
@@ -588,28 +518,22 @@
    "p": 0
   },
   {
+   "equipo": "Dubai Basketball",
+   "elo": 1560,
+   "g": 10,
+   "p": 5
+  },
+  {
    "equipo": "Fenerbahce Tarfin Istanbul",
    "elo": 1554,
    "g": 10,
    "p": 5
   },
   {
-   "equipo": "Zalgiris Kaunas",
-   "elo": 1545,
-   "g": 8,
-   "p": 6
-  },
-  {
    "equipo": "AS Monaco",
    "elo": 1539,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Dubai Basketball",
-   "elo": 1538,
-   "g": 9,
-   "p": 5
   },
   {
    "equipo": "FC Barcelona",
@@ -622,6 +546,12 @@
    "elo": 1532,
    "g": 9,
    "p": 6
+  },
+  {
+   "equipo": "Zalgiris Kaunas",
+   "elo": 1522,
+   "g": 8,
+   "p": 7
   },
   {
    "equipo": "Hapoel IBI Tel Aviv",
@@ -678,16 +608,16 @@
    "p": 10
   },
   {
-   "equipo": "Besiktas Fuzul Istanbul",
-   "elo": 1477,
-   "g": 6,
-   "p": 8
-  },
-  {
    "equipo": "Maccabi Playtika Tel Aviv",
    "elo": 1474,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Besiktas Fuzul Istanbul",
+   "elo": 1466,
+   "g": 6,
+   "p": 9
   },
   {
    "equipo": "Virtus Segafredo Bologna",
@@ -721,9 +651,9 @@
   },
   {
    "equipo": "LDLC ASVEL Villeurbanne",
-   "elo": 1358,
+   "elo": 1357,
    "g": 4,
-   "p": 10
+   "p": 11
   },
   {
    "equipo": "ALBA Berlin",

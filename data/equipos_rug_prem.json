@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "Premiership",
- "datos_hasta": "2026-10-31T17:30:00Z",
- "dias_desde_datos": 33,
+ "datos_hasta": "2026-12-04T19:45:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-04T19:45:00Z",
+ "proximo": "2026-12-05T15:00:00Z",
  "predicciones": [
-  {
-   "id": "604639",
-   "fecha": "2026-12-04T19:45:00Z",
-   "local": "Bath Rugby",
-   "visitante": "Bristol Rugby",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6767,
-   "pv": 0.3233,
-   "elo_l": 1585,
-   "elo_v": 1536,
-   "bal_l": [
-    3,
-    2
-   ],
-   "bal_v": [
-    3,
-    2
-   ],
-   "creada": "2026-11-30 20:03 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604640",
    "fecha": "2026-12-05T15:00:00Z",
@@ -126,14 +103,41 @@
    "marcador": null
   }
  ],
- "recientes": [],
+ "recientes": [
+  {
+   "id": "604639",
+   "fecha": "2026-12-04T19:45:00Z",
+   "local": "Bath Rugby",
+   "visitante": "Bristol Rugby",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6767,
+   "pv": 0.3233,
+   "elo_l": 1585,
+   "elo_v": 1536,
+   "bal_l": [
+    3,
+    2
+   ],
+   "bal_v": [
+    3,
+    2
+   ],
+   "creada": "2026-11-30 20:03 UTC",
+   "resultado": "V",
+   "marcador": "26-38"
+  }
+ ],
  "directo": {
   "total": 5,
-  "resueltas": 0,
+  "resueltas": 1,
   "aciertos": 0,
-  "acierto": null,
-  "ic": null,
-  "brier": null,
+  "acierto": 0.0,
+  "ic": [
+   0.0,
+   0.7935
+  ],
+  "brier": 0.4579,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -152,20 +156,20 @@
    "p": 2
   },
   {
-   "equipo": "Bath Rugby",
-   "elo": 1585,
-   "g": 3,
+   "equipo": "Bristol Rugby",
+   "elo": 1561,
+   "g": 4,
    "p": 2
+  },
+  {
+   "equipo": "Bath Rugby",
+   "elo": 1560,
+   "g": 3,
+   "p": 3
   },
   {
    "equipo": "Saracens",
    "elo": 1543,
-   "g": 3,
-   "p": 2
-  },
-  {
-   "equipo": "Bristol Rugby",
-   "elo": 1536,
    "g": 3,
    "p": 2
   },

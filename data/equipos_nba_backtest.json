@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-12-04T03:00:00Z",
+ "datos_hasta": "2026-12-05T00:00:00Z",
  "total": {
-  "n": 1647,
-  "aciertos": 1121,
-  "acierto": 0.6806,
+  "n": 1648,
+  "aciertos": 1122,
+  "acierto": 0.6808,
   "ic": [
-   0.6577,
-   0.7027
+   0.6579,
+   0.7029
   ],
-  "brier": 0.2102
+  "brier": 0.2101
  },
  "base_local": {
-  "n": 1647,
-  "acierto": 0.5477
+  "n": 1648,
+  "acierto": 0.5479
  },
  "base_balance": {
-  "n": 1464,
-  "acierto": 0.6687,
-  "nuestro": 0.6872
+  "n": 1465,
+  "acierto": 0.6683,
+  "nuestro": 0.6874
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 471,
-   "prometido": 0.5471,
-   "real": 0.5902
+   "n": 472,
+   "prometido": 0.5472,
+   "real": 0.5911
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 325,
-   "aciertos": 214,
-   "acierto": 0.6585,
+   "n": 326,
+   "aciertos": 215,
+   "acierto": 0.6595,
    "ic": [
-    0.6053,
-    0.7079
+    0.6065,
+    0.7088
    ],
-   "brier": 0.2237
+   "brier": 0.2235
   }
  },
  "fases": {
   "regular": {
-   "n": 1562,
-   "aciertos": 1067,
-   "acierto": 0.6831,
+   "n": 1563,
+   "aciertos": 1068,
+   "acierto": 0.6833,
    "ic": [
-    0.6596,
-    0.7057
+    0.6598,
+    0.7059
    ],
    "brier": 0.2095
   },
@@ -137,12 +137,12 @@
  },
  "elige": {
   "local": {
-   "n": 1042,
-   "aciertos": 709,
-   "acierto": 0.6804,
+   "n": 1043,
+   "aciertos": 710,
+   "acierto": 0.6807,
    "ic": [
-    0.6515,
-    0.708
+    0.6518,
+    0.7083
    ],
    "brier": 0.2108
   },
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-05T00:00:00Z",
+   "local": "Atlanta Hawks",
+   "visitante": "Philadelphia 76ers",
+   "marcador": "107-98",
+   "fav": "Atlanta Hawks",
+   "pp": 0.5878,
+   "ok": true
+  },
   {
    "fecha": "2026-12-04T03:00:00Z",
    "local": "Portland Trail Blazers",
@@ -373,15 +382,6 @@
    "fav": "San Antonio Spurs",
    "pp": 0.8608,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-01T01:00:00Z",
-   "local": "Dallas Mavericks",
-   "visitante": "Boston Celtics",
-   "marcador": "101-125",
-   "fav": "Boston Celtics",
-   "pp": 0.5693,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 16.003,
+  "sd": 16.002,
   "motor": {
-   "n": 1647,
-   "acierto": 0.6806,
-   "brier": 0.2102,
-   "logloss": 0.6087
+   "n": 1648,
+   "acierto": 0.6808,
+   "brier": 0.2101,
+   "logloss": 0.6086
   },
   "elo_basico": {
-   "n": 1647,
-   "acierto": 0.6661,
+   "n": 1648,
+   "acierto": 0.6663,
    "brier": 0.2148,
-   "logloss": 0.6208
+   "logloss": 0.6207
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1647,
-   "acierto": 0.5477
+   "n": 1648,
+   "acierto": 0.5479
   },
   "temporadas_prueba": [
    2026,

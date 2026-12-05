@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "Euroliga",
  "desde": "20250930",
- "datos_hasta": "2026-12-03T20:00:00Z",
+ "datos_hasta": "2026-12-04T19:15:00Z",
  "total": {
-  "n": 549,
-  "aciertos": 344,
-  "acierto": 0.6266,
+  "n": 552,
+  "aciertos": 346,
+  "acierto": 0.6268,
   "ic": [
-   0.5854,
-   0.666
+   0.5857,
+   0.6662
   ],
   "brier": 0.2241
  },
  "base_local": {
-  "n": 549,
-  "acierto": 0.6084
+  "n": 552,
+  "acierto": 0.6069
  },
  "base_balance": {
-  "n": 403,
-  "acierto": 0.5682,
-  "nuestro": 0.6452
+  "n": 406,
+  "acierto": 0.5714,
+  "nuestro": 0.6453
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 364,
-   "conf": 0.7031,
-   "acierto": 0.6703,
+   "n": 366,
+   "conf": 0.7036,
+   "acierto": 0.6694,
    "ic": [
-    0.6205,
-    0.7166
+    0.6197,
+    0.7156
    ]
   },
   {
    "min": 0.7,
-   "n": 183,
-   "conf": 0.758,
-   "acierto": 0.765,
+   "n": 184,
+   "conf": 0.7589,
+   "acierto": 0.7663,
    "ic": [
-    0.6985,
-    0.8206
+    0.7001,
+    0.8216
    ]
   },
   {
    "min": 0.8,
-   "n": 30,
-   "conf": 0.831,
-   "acierto": 0.9,
+   "n": 31,
+   "conf": 0.834,
+   "acierto": 0.9032,
    "ic": [
-    0.7438,
-    0.9654
+    0.751,
+    0.9665
    ]
   }
  ],
@@ -58,16 +58,16 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 185,
-   "prometido": 0.5478,
-   "real": 0.5405
+   "n": 186,
+   "prometido": 0.5476,
+   "real": 0.543
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 181,
+   "n": 182,
    "prometido": 0.6476,
-   "real": 0.5746
+   "real": 0.5714
   },
   {
    "desde": 70,
@@ -86,9 +86,9 @@
   {
    "desde": 90,
    "hasta": 100,
-   "n": 0,
-   "prometido": null,
-   "real": null
+   "n": 1,
+   "prometido": 0.9262,
+   "real": 1.0
   }
  ],
  "temporadas": {
@@ -103,26 +103,26 @@
    "brier": 0.2203
   },
   "2027": {
-   "n": 147,
-   "aciertos": 85,
-   "acierto": 0.5782,
+   "n": 150,
+   "aciertos": 87,
+   "acierto": 0.58,
    "ic": [
-    0.4974,
-    0.6551
+    0.5,
+    0.656
    ],
-   "brier": 0.2345
+   "brier": 0.2341
   }
  },
  "fases": {
   "regular": {
-   "n": 530,
-   "aciertos": 331,
-   "acierto": 0.6245,
+   "n": 533,
+   "aciertos": 333,
+   "acierto": 0.6248,
    "ic": [
-    0.5825,
-    0.6647
+    0.5829,
+    0.6648
    ],
-   "brier": 0.2245
+   "brier": 0.2244
   },
   "playoff": {
    "n": 19,
@@ -137,27 +137,54 @@
  },
  "elige": {
   "local": {
-   "n": 465,
-   "aciertos": 297,
-   "acierto": 0.6387,
+   "n": 467,
+   "aciertos": 298,
+   "acierto": 0.6381,
    "ic": [
-    0.5941,
-    0.6811
+    0.5936,
+    0.6804
    ],
    "brier": 0.2224
   },
   "visitante": {
-   "n": 84,
-   "aciertos": 47,
-   "acierto": 0.5595,
+   "n": 85,
+   "aciertos": 48,
+   "acierto": 0.5647,
    "ic": [
-    0.4531,
-    0.6608
+    0.4588,
+    0.665
    ],
-   "brier": 0.2336
+   "brier": 0.2335
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-04T19:15:00Z",
+   "local": "Olympiacos Piraeus",
+   "visitante": "LDLC ASVEL Villeurbanne",
+   "marcador": "97-81",
+   "fav": "Olympiacos Piraeus",
+   "pp": 0.9262,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-04T18:00:00Z",
+   "local": "Zalgiris Kaunas",
+   "visitante": "Dubai Basketball",
+   "marcador": "90-109",
+   "fav": "Zalgiris Kaunas",
+   "pp": 0.6493,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-04T17:00:00Z",
+   "local": "Besiktas Fuzul Istanbul",
+   "visitante": "Panathinaikos AKTOR Athens",
+   "marcador": "72-84",
+   "fav": "Panathinaikos AKTOR Athens",
+   "pp": 0.5257,
+   "ok": true
+  },
   {
    "fecha": "2026-12-03T20:00:00Z",
    "local": "Kosner Baskonia Vitoria-Gasteiz",
@@ -355,33 +382,6 @@
    "fav": "Valencia Basket",
    "pp": 0.847,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-19T19:45:00Z",
-   "local": "Paris Basketball",
-   "visitante": "Hapoel IBI Tel Aviv",
-   "marcador": "97-96",
-   "fav": "Paris Basketball",
-   "pp": 0.5778,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-19T19:30:00Z",
-   "local": "Armani Olimpia Milan",
-   "visitante": "Fenerbahce Tarfin Istanbul",
-   "marcador": "78-70",
-   "fav": "Fenerbahce Tarfin Istanbul",
-   "pp": 0.5007,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-19T19:00:00Z",
-   "local": "FC Bayern Munich",
-   "visitante": "Kosner Baskonia Vitoria-Gasteiz",
-   "marcador": "100-81",
-   "fav": "FC Bayern Munich",
-   "pp": 0.7222,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 12.367,
+  "sd": 12.379,
   "motor": {
-   "n": 549,
-   "acierto": 0.6211,
-   "brier": 0.225,
-   "logloss": 0.6398
+   "n": 552,
+   "acierto": 0.6214,
+   "brier": 0.2249,
+   "logloss": 0.6394
   },
   "elo_basico": {
-   "n": 549,
-   "acierto": 0.6266,
+   "n": 552,
+   "acierto": 0.6268,
    "brier": 0.2241,
-   "logloss": 0.638
+   "logloss": 0.6378
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 549,
-   "acierto": 0.6084
+   "n": 552,
+   "acierto": 0.6069
   },
   "temporadas_prueba": [
    2026,

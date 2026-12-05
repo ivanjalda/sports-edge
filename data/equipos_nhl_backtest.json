@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "NHL",
  "desde": "20251007",
- "datos_hasta": "2026-12-04T03:00:00Z",
+ "datos_hasta": "2026-12-05T01:00:00Z",
  "total": {
-  "n": 1845,
-  "aciertos": 1005,
+  "n": 1847,
+  "aciertos": 1006,
   "acierto": 0.5447,
   "ic": [
    0.5219,
@@ -14,23 +14,23 @@
   "brier": 0.2475
  },
  "base_local": {
-  "n": 1845,
-  "acierto": 0.5182
+  "n": 1847,
+  "acierto": 0.5181
  },
  "base_balance": {
-  "n": 1611,
-  "acierto": 0.5556,
-  "nuestro": 0.5419
+  "n": 1613,
+  "acierto": 0.5555,
+  "nuestro": 0.5418
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 715,
-   "conf": 0.6503,
-   "acierto": 0.6028,
+   "n": 717,
+   "conf": 0.6504,
+   "acierto": 0.6025,
    "ic": [
-    0.5665,
-    0.638
+    0.5662,
+    0.6377
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 632,
-   "prometido": 0.6398,
-   "real": 0.5918
+   "n": 634,
+   "prometido": 0.6399,
+   "real": 0.5915
   },
   {
    "desde": 70,
@@ -103,24 +103,24 @@
    "brier": 0.2492
   },
   "2027": {
-   "n": 451,
-   "aciertos": 257,
-   "acierto": 0.5698,
+   "n": 453,
+   "aciertos": 258,
+   "acierto": 0.5695,
    "ic": [
-    0.5238,
-    0.6148
+    0.5235,
+    0.6144
    ],
-   "brier": 0.242
+   "brier": 0.2421
   }
  },
  "fases": {
   "regular": {
-   "n": 1763,
-   "aciertos": 962,
-   "acierto": 0.5457,
+   "n": 1765,
+   "aciertos": 963,
+   "acierto": 0.5456,
    "ic": [
     0.5223,
-    0.5688
+    0.5687
    ],
    "brier": 0.2475
   },
@@ -137,12 +137,12 @@
  },
  "elige": {
   "local": {
-   "n": 1536,
-   "aciertos": 826,
-   "acierto": 0.5378,
+   "n": 1538,
+   "aciertos": 827,
+   "acierto": 0.5377,
    "ic": [
-    0.5128,
-    0.5626
+    0.5127,
+    0.5625
    ],
    "brier": 0.2486
   },
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-05T01:00:00Z",
+   "local": "St. Louis Blues",
+   "visitante": "Chicago Blackhawks",
+   "marcador": "3-0",
+   "fav": "St. Louis Blues",
+   "pp": 0.6968,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T00:00:00Z",
+   "local": "New York Islanders",
+   "visitante": "San Jose Sharks",
+   "marcador": "2-3",
+   "fav": "New York Islanders",
+   "pp": 0.6513,
+   "ok": false
+  },
   {
    "fecha": "2026-12-04T03:00:00Z",
    "local": "Los Angeles Kings",
@@ -364,24 +382,6 @@
    "fav": "New York Islanders",
    "pp": 0.5397,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-02T00:00:00Z",
-   "local": "Detroit Red Wings",
-   "visitante": "Calgary Flames",
-   "marcador": "1-3",
-   "fav": "Detroit Red Wings",
-   "pp": 0.6055,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-01T02:30:00Z",
-   "local": "Utah Mammoth",
-   "visitante": "Montreal Canadiens",
-   "marcador": "1-0",
-   "fav": "Utah Mammoth",
-   "pp": 0.516,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 2.608,
+  "sd": 2.607,
   "motor": {
-   "n": 1845,
+   "n": 1847,
    "acierto": 0.5447,
    "brier": 0.2475,
    "logloss": 0.6881
   },
   "elo_basico": {
-   "n": 1845,
-   "acierto": 0.5469,
+   "n": 1847,
+   "acierto": 0.5468,
    "brier": 0.2477,
-   "logloss": 0.6885
+   "logloss": 0.6886
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1845,
-   "acierto": 0.5182
+   "n": 1847,
+   "acierto": 0.5181
   },
   "temporadas_prueba": [
    2026,

@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-04 15:46 UTC",
+ "actualizado": "2026-12-05 03:49 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-11-29T04:00:00Z",
- "dias_desde_datos": 5,
+ "datos_hasta": "2026-12-05T00:00:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-04T23:00:00Z",
+ "proximo": "2026-12-05T17:00:00Z",
  "predicciones": [
-  {
-   "id": "401869535",
-   "fecha": "2026-12-04T23:00:00Z",
-   "local": "Liberty Flames",
-   "visitante": "Jacksonville State Gamecocks",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7779,
-   "pv": 0.2221,
-   "elo_l": 1677,
-   "elo_v": 1598,
-   "bal_l": [
-    11,
-    1
-   ],
-   "bal_v": [
-    8,
-    3
-   ],
-   "creada": "2026-12-01 11:13 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401869546",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Georgia Southern Eagles",
-   "visitante": "Louisiana Tech Bulldogs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7295,
-   "pv": 0.2705,
-   "elo_l": 1667,
-   "elo_v": 1595,
-   "bal_l": [
-    7,
-    4
-   ],
-   "bal_v": [
-    8,
-    3
-   ],
-   "creada": "2026-12-01 11:13 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401869533",
    "fecha": "2026-12-05T01:00:00Z",
@@ -242,6 +196,52 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401869546",
+   "fecha": "2026-12-05T00:00:00Z",
+   "local": "Georgia Southern Eagles",
+   "visitante": "Louisiana Tech Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7295,
+   "pv": 0.2705,
+   "elo_l": 1667,
+   "elo_v": 1595,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": "L",
+   "marcador": "41-17"
+  },
+  {
+   "id": "401869535",
+   "fecha": "2026-12-04T23:00:00Z",
+   "local": "Liberty Flames",
+   "visitante": "Jacksonville State Gamecocks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7779,
+   "pv": 0.2221,
+   "elo_l": 1677,
+   "elo_v": 1598,
+   "bal_l": [
+    11,
+    1
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-12-01 11:13 UTC",
+   "resultado": "V",
+   "marcador": "17-20"
+  },
   {
    "id": "401864547",
    "fecha": "2026-11-29T04:00:00Z",
@@ -655,64 +655,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "L",
    "marcador": "63-0"
-  },
-  {
-   "id": "401858312",
-   "fecha": "2026-11-28T20:30:00Z",
-   "local": "Wake Forest Demon Deacons",
-   "visitante": "Duke Blue Devils",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8527,
-   "pv": 0.1473,
-   "elo_l": 1770,
-   "elo_v": 1613,
-   "bal_l": [
-    9,
-    1
-   ],
-   "bal_v": [
-    6,
-    4
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "31-7"
-  },
-  {
-   "id": "401858543",
-   "fecha": "2026-11-28T20:30:00Z",
-   "local": "UCLA Bruins",
-   "visitante": "USC Trojans",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6546,
-   "pv": 0.3454,
-   "elo_l": 1700,
-   "elo_v": 1689,
-   "bal_l": [
-    10,
-    1
-   ],
-   "bal_v": [
-    8,
-    3
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "V",
-   "marcador": "10-45"
   }
  ],
  "directo": {
   "total": 205,
-  "resueltas": 195,
-  "aciertos": 142,
-  "acierto": 0.7282,
+  "resueltas": 197,
+  "aciertos": 143,
+  "acierto": 0.7259,
   "ic": [
-   0.6618,
-   0.7858
+   0.6597,
+   0.7834
   ],
-  "brier": 0.1873,
+  "brier": 0.1889,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -839,16 +793,16 @@
    "p": 2
   },
   {
-   "equipo": "Oklahoma Sooners",
-   "elo": 1686,
+   "equipo": "Georgia Southern Eagles",
+   "elo": 1693,
    "g": 8,
    "p": 4
   },
   {
-   "equipo": "Liberty Flames",
-   "elo": 1677,
-   "g": 11,
-   "p": 1
+   "equipo": "Oklahoma Sooners",
+   "elo": 1686,
+   "g": 8,
+   "p": 4
   },
   {
    "equipo": "Ole Miss Rebels",
@@ -858,12 +812,6 @@
   },
   {
    "equipo": "Louisville Cardinals",
-   "elo": 1667,
-   "g": 7,
-   "p": 4
-  },
-  {
-   "equipo": "Georgia Southern Eagles",
    "elo": 1667,
    "g": 7,
    "p": 4
@@ -887,6 +835,12 @@
    "p": 3
   },
   {
+   "equipo": "Liberty Flames",
+   "elo": 1648,
+   "g": 11,
+   "p": 2
+  },
+  {
    "equipo": "UCLA Bruins",
    "elo": 1636,
    "g": 10,
@@ -896,6 +850,12 @@
    "equipo": "Houston Cougars",
    "elo": 1634,
    "g": 8,
+   "p": 3
+  },
+  {
+   "equipo": "Jacksonville State Gamecocks",
+   "elo": 1627,
+   "g": 9,
    "p": 3
   },
   {
@@ -935,12 +895,6 @@
    "p": 4
   },
   {
-   "equipo": "Jacksonville State Gamecocks",
-   "elo": 1598,
-   "g": 8,
-   "p": 3
-  },
-  {
    "equipo": "North Texas Mean Green",
    "elo": 1596,
    "g": 7,
@@ -963,12 +917,6 @@
    "elo": 1595,
    "g": 6,
    "p": 5
-  },
-  {
-   "equipo": "Louisiana Tech Bulldogs",
-   "elo": 1595,
-   "g": 8,
-   "p": 3
   },
   {
    "equipo": "Florida Gators",
@@ -1035,6 +983,12 @@
    "elo": 1571,
    "g": 9,
    "p": 3
+  },
+  {
+   "equipo": "Louisiana Tech Bulldogs",
+   "elo": 1569,
+   "g": 8,
+   "p": 4
   },
   {
    "equipo": "Buffalo Bulls",
