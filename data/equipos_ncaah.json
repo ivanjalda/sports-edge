@@ -1,130 +1,15 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-05T01:07:00Z",
+ "datos_hasta": "2026-12-05T04:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-05T04:00:00Z",
+ "proximo": "2026-12-05T21:00:00Z",
  "predicciones": [
-  {
-   "id": "401923166",
-   "fecha": "2026-12-05T01:30:00Z",
-   "local": "Michigan Wolverines",
-   "visitante": "Wisconsin Badgers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4897,
-   "pv": 0.5103,
-   "elo_l": 1625,
-   "elo_v": 1596,
-   "bal_l": [
-    13,
-    2
-   ],
-   "bal_v": [
-    12,
-    1
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401904353",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Air Force Falcons",
-   "visitante": "Niagara Purple Eagles",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5029,
-   "pv": 0.4971,
-   "elo_l": 1472,
-   "elo_v": 1470,
-   "bal_l": [
-    6,
-    10
-   ],
-   "bal_v": [
-    9,
-    6
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401904872",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Denver Pioneers",
-   "visitante": "North Dakota Fighting Hawks",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.578,
-   "pv": 0.422,
-   "elo_l": 1626,
-   "elo_v": 1607,
-   "bal_l": [
-    10,
-    4
-   ],
-   "bal_v": [
-    10,
-    4
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401904902",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Arizona State Sun Devils",
-   "visitante": "Colorado College Tigers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4979,
-   "pv": 0.5021,
-   "elo_l": 1503,
-   "elo_v": 1527,
-   "bal_l": [
-    7,
-    7
-   ],
-   "bal_v": [
-    8,
-    7
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401905072",
-   "fecha": "2026-12-05T04:00:00Z",
-   "local": "Alaska Anchorage Seawolves",
-   "visitante": "Alaska Bulldogs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.34,
-   "pv": 0.66,
-   "elo_l": 1363,
-   "elo_v": 1476,
-   "bal_l": [
-    1,
-    15
-   ],
-   "bal_v": [
-    5,
-    9
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904385",
    "fecha": "2026-12-05T21:00:00Z",
@@ -772,6 +657,121 @@
  ],
  "recientes": [
   {
+   "id": "401905072",
+   "fecha": "2026-12-05T04:00:00Z",
+   "local": "Alaska Anchorage Seawolves",
+   "visitante": "Alaska Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.34,
+   "pv": 0.66,
+   "elo_l": 1363,
+   "elo_v": 1476,
+   "bal_l": [
+    1,
+    15
+   ],
+   "bal_v": [
+    5,
+    9
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "L",
+   "marcador": "4-2"
+  },
+  {
+   "id": "401904353",
+   "fecha": "2026-12-05T02:00:00Z",
+   "local": "Air Force Falcons",
+   "visitante": "Niagara Purple Eagles",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5029,
+   "pv": 0.4971,
+   "elo_l": 1472,
+   "elo_v": 1470,
+   "bal_l": [
+    6,
+    10
+   ],
+   "bal_v": [
+    9,
+    6
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "0-3"
+  },
+  {
+   "id": "401904872",
+   "fecha": "2026-12-05T02:00:00Z",
+   "local": "Denver Pioneers",
+   "visitante": "North Dakota Fighting Hawks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.578,
+   "pv": 0.422,
+   "elo_l": 1626,
+   "elo_v": 1607,
+   "bal_l": [
+    10,
+    4
+   ],
+   "bal_v": [
+    10,
+    4
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "2-3"
+  },
+  {
+   "id": "401904902",
+   "fecha": "2026-12-05T02:00:00Z",
+   "local": "Arizona State Sun Devils",
+   "visitante": "Colorado College Tigers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4979,
+   "pv": 0.5021,
+   "elo_l": 1503,
+   "elo_v": 1527,
+   "bal_l": [
+    7,
+    7
+   ],
+   "bal_v": [
+    8,
+    7
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "3-5"
+  },
+  {
+   "id": "401923166",
+   "fecha": "2026-12-05T01:30:00Z",
+   "local": "Michigan Wolverines",
+   "visitante": "Wisconsin Badgers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4897,
+   "pv": 0.5103,
+   "elo_l": 1625,
+   "elo_v": 1596,
+   "bal_l": [
+    13,
+    2
+   ],
+   "bal_v": [
+    12,
+    1
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "1-3"
+  },
+  {
    "id": "401904529",
    "fecha": "2026-12-05T01:07:00Z",
    "local": "Augustana (SD) Vikings",
@@ -1115,133 +1115,18 @@
    "creada": "2026-12-03 08:48 UTC",
    "resultado": "L",
    "marcador": "9-2"
-  },
-  {
-   "id": "401905097",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Rensselaer Engineers",
-   "visitante": "Harvard Crimson",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.402,
-   "pv": 0.598,
-   "elo_l": 1429,
-   "elo_v": 1487,
-   "bal_l": [
-    5,
-    10
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "V",
-   "marcador": "5-6"
-  },
-  {
-   "id": "401905123",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Union Dutchmen",
-   "visitante": "Dartmouth Big Green",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3066,
-   "pv": 0.6934,
-   "elo_l": 1528,
-   "elo_v": 1596,
-   "bal_l": [
-    8,
-    7
-   ],
-   "bal_v": [
-    7,
-    0
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "V",
-   "marcador": "2-8"
-  },
-  {
-   "id": "401905147",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Princeton Tigers",
-   "visitante": "Clarkson Golden Knights",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5478,
-   "pv": 0.4522,
-   "elo_l": 1512,
-   "elo_v": 1525,
-   "bal_l": [
-    5,
-    4
-   ],
-   "bal_v": [
-    7,
-    6
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "3-2"
-  },
-  {
-   "id": "401923167",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Notre Dame Fighting Irish",
-   "visitante": "Minnesota Golden Gophers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3822,
-   "pv": 0.6178,
-   "elo_l": 1463,
-   "elo_v": 1522,
-   "bal_l": [
-    7,
-    8
-   ],
-   "bal_v": [
-    7,
-    4
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "4-2"
-  },
-  {
-   "id": "401923168",
-   "fecha": "2026-12-04T23:00:00Z",
-   "local": "Ohio State Buckeyes",
-   "visitante": "Michigan State Spartans",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3701,
-   "pv": 0.6299,
-   "elo_l": 1504,
-   "elo_v": 1607,
-   "bal_l": [
-    5,
-    9
-   ],
-   "bal_v": [
-    7,
-    4
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "V",
-   "marcador": "4-5"
   }
  ],
  "directo": {
   "total": 214,
-  "resueltas": 181,
-  "aciertos": 102,
-  "acierto": 0.5635,
+  "resueltas": 186,
+  "aciertos": 104,
+  "acierto": 0.5591,
   "ic": [
-   0.4907,
-   0.6337
+   0.4873,
+   0.6286
   ],
-  "brier": 0.2167,
+  "brier": 0.219,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1249,15 +1134,15 @@
  "ranking": [
   {
    "equipo": "Denver Pioneers",
-   "elo": 1626,
+   "elo": 1622,
    "g": 10,
-   "p": 4
+   "p": 5
   },
   {
    "equipo": "Michigan Wolverines",
-   "elo": 1625,
+   "elo": 1619,
    "g": 13,
-   "p": 2
+   "p": 3
   },
   {
    "equipo": "Providence Friars",
@@ -1272,15 +1157,15 @@
    "p": 4
   },
   {
-   "equipo": "Western Michigan Broncos",
-   "elo": 1608,
-   "g": 9,
+   "equipo": "North Dakota Fighting Hawks",
+   "elo": 1611,
+   "g": 11,
    "p": 4
   },
   {
-   "equipo": "North Dakota Fighting Hawks",
-   "elo": 1607,
-   "g": 10,
+   "equipo": "Western Michigan Broncos",
+   "elo": 1608,
+   "g": 9,
    "p": 4
   },
   {
@@ -1290,16 +1175,16 @@
    "p": 0
   },
   {
+   "equipo": "Wisconsin Badgers",
+   "elo": 1602,
+   "g": 13,
+   "p": 1
+  },
+  {
    "equipo": "Quinnipiac Bobcats",
    "elo": 1601,
    "g": 10,
    "p": 4
-  },
-  {
-   "equipo": "Wisconsin Badgers",
-   "elo": 1596,
-   "g": 12,
-   "p": 1
   },
   {
    "equipo": "Minnesota Duluth Bulldogs",
@@ -1368,16 +1253,16 @@
    "p": 1
   },
   {
+   "equipo": "Colorado College Tigers",
+   "elo": 1532,
+   "g": 9,
+   "p": 7
+  },
+  {
    "equipo": "St. Thomas - Minnesota Tommies",
    "elo": 1527,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Colorado College Tigers",
-   "elo": 1527,
-   "g": 8,
-   "p": 7
   },
   {
    "equipo": "Massachusetts Minutemen",
@@ -1452,12 +1337,6 @@
    "p": 9
   },
   {
-   "equipo": "Arizona State Sun Devils",
-   "elo": 1503,
-   "g": 7,
-   "p": 7
-  },
-  {
    "equipo": "St. Thomas Tommies",
    "elo": 1502,
    "g": 7,
@@ -1480,6 +1359,12 @@
    "elo": 1499,
    "g": 5,
    "p": 11
+  },
+  {
+   "equipo": "Arizona State Sun Devils",
+   "elo": 1497,
+   "g": 7,
+   "p": 8
   },
   {
    "equipo": "Penn State Nittany Lions",
@@ -1518,10 +1403,10 @@
    "p": 9
   },
   {
-   "equipo": "Alaska Bulldogs",
-   "elo": 1476,
-   "g": 5,
-   "p": 9
+   "equipo": "Niagara Purple Eagles",
+   "elo": 1477,
+   "g": 10,
+   "p": 6
   },
   {
    "equipo": "St. Cloud State Huskies",
@@ -1530,22 +1415,22 @@
    "p": 10
   },
   {
-   "equipo": "Air Force Falcons",
-   "elo": 1472,
-   "g": 6,
-   "p": 10
-  },
-  {
-   "equipo": "Niagara Purple Eagles",
-   "elo": 1470,
-   "g": 9,
-   "p": 6
-  },
-  {
    "equipo": "Notre Dame Fighting Irish",
    "elo": 1469,
    "g": 8,
    "p": 8
+  },
+  {
+   "equipo": "Alaska Bulldogs",
+   "elo": 1469,
+   "g": 5,
+   "p": 10
+  },
+  {
+   "equipo": "Air Force Falcons",
+   "elo": 1464,
+   "g": 6,
+   "p": 11
   },
   {
    "equipo": "Canisius Golden Griffins",
@@ -1645,8 +1530,8 @@
   },
   {
    "equipo": "Alaska Anchorage Seawolves",
-   "elo": 1363,
-   "g": 1,
+   "elo": 1370,
+   "g": 2,
    "p": 15
   }
  ]

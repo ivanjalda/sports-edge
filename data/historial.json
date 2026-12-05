@@ -18510,8 +18510,8 @@
    "local": "Real Racing Club de Santander",
    "visitante": "RC Deportivo La Coruña",
    "creada": "2026-11-28T15:58:52Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "1-2",
    "p_local": 0.4005,
    "p_empate": 0.2472,
    "p_visitante": 0.3522,
@@ -19185,8 +19185,8 @@
    "local": "Bristol City FC",
    "visitante": "Swansea City AFC",
    "creada": "2026-11-28T15:58:52Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "2-4",
    "p_local": 0.3853,
    "p_empate": 0.2941,
    "p_visitante": 0.3205,
@@ -19252,8 +19252,8 @@
    "local": "Bolton Wanderers FC",
    "visitante": "Blackburn Rovers FC",
    "creada": "2026-11-28T15:58:52Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "3-1",
    "p_local": 0.3735,
    "p_empate": 0.276,
    "p_visitante": 0.3505,
@@ -19319,8 +19319,8 @@
    "local": "Watford FC",
    "visitante": "Millwall FC",
    "creada": "2026-11-28T15:58:52Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "1-2",
    "p_local": 0.3256,
    "p_empate": 0.3013,
    "p_visitante": 0.3731,
@@ -19376,8 +19376,8 @@
    "local": "Middlesbrough FC",
    "visitante": "Derby County FC",
    "creada": "2026-11-28T15:58:52Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.6505,
    "p_empate": 0.2165,
    "p_visitante": 0.133,
@@ -22788,7 +22788,14 @@
     "ht_visitante": null,
     "ht_gol": null
    },
-   "modelo": "SE"
+   "modelo": "SE",
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.1,
+    "X": 3.1,
+    "2": 2.62
+   }
   },
   {
    "id": 564769,
@@ -23964,6 +23971,13 @@
       "p": 0.1107
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.4,
+    "X": 3.57,
+    "2": 2.3
    }
   },
   {
@@ -24024,6 +24038,13 @@
       "p": 0.171
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.96,
+    "X": 4.0,
+    "2": 2.38
    }
   },
   {
@@ -24069,6 +24090,13 @@
       "p": 0.2714
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.38,
+    "X": 3.72,
+    "2": 3.19
    }
   },
   {
@@ -24129,6 +24157,13 @@
       "p": 0.1971
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 4.1,
+    "X": 3.82,
+    "2": 2.0
    }
   },
   {
@@ -24194,6 +24229,13 @@
       "p": 0.1699
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.56,
+    "X": 3.33,
+    "2": 2.71
    }
   },
   {
@@ -24249,8 +24291,1479 @@
       "p": 0.3135
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.0,
+    "X": 3.45,
+    "2": 2.43
+   }
+  },
+  {
+   "id": 560686,
+   "liga": "Premier League",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Ipswich Town FC",
+   "visitante": "Newcastle United FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.2615,
+   "p_empate": 0.2457,
+   "p_visitante": 0.4928,
+   "xg_local": 1.33,
+   "xg_visitante": 1.87,
+   "n_partidos": 51,
+   "mercados": {
+    "over15": 0.8388,
+    "over25": 0.6198,
+    "over35": 0.3972,
+    "btts": 0.6317,
+    "marcador": "1-1",
+    "p_marcador": 0.1115,
+    "ht_local": 0.2392,
+    "ht_empate": 0.3776,
+    "ht_visitante": 0.3832,
+    "ht_gol": 0.7548
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Emersonn",
+      "g": 3,
+      "p": 0.2092
+     },
+     {
+      "n": "Leif Davis",
+      "g": 3,
+      "p": 0.2092
+     },
+     {
+      "n": "Jack Clarke",
+      "g": 2,
+      "p": 0.1448
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Harvey Barnes",
+      "g": 6,
+      "p": 0.4638
+     },
+     {
+      "n": "Anthony Elanga",
+      "g": 2,
+      "p": 0.1876
+     },
+     {
+      "n": "Joe Willock",
+      "g": 2,
+      "p": 0.1876
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.12,
+    "X": 3.9,
+    "2": 2.3
+   }
+  },
+  {
+   "id": 560690,
+   "liga": "Premier League",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Liverpool FC",
+   "visitante": "Leeds United FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5577,
+   "p_empate": 0.2482,
+   "p_visitante": 0.1941,
+   "xg_local": 1.84,
+   "xg_visitante": 1.01,
+   "n_partidos": 89,
+   "mercados": {
+    "over15": 0.7885,
+    "over25": 0.543,
+    "over35": 0.3197,
+    "btts": 0.546,
+    "marcador": "1-1",
+    "p_marcador": 0.1182,
+    "ht_local": 0.4145,
+    "ht_empate": 0.3977,
+    "ht_visitante": 0.1878,
+    "ht_gol": 0.7145
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Alexander Isak",
+      "g": 7,
+      "p": 0.4585
+     },
+     {
+      "n": "Dominik Szoboszlai",
+      "g": 3,
+      "p": 0.2311
+     },
+     {
+      "n": "Víctor Muñoz",
+      "g": 3,
+      "p": 0.2311
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Dominic Calvert-Lewin",
+      "g": 6,
+      "p": 0.2999
+     },
+     {
+      "n": "Noah Okafor",
+      "g": 4,
+      "p": 0.2115
+     },
+     {
+      "n": "Jayden Bogle",
+      "g": 2,
+      "p": 0.112
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.86,
+    "X": 4.0,
+    "2": 4.75
+   }
+  },
+  {
+   "id": 560691,
+   "liga": "Premier League",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Fulham FC",
+   "visitante": "Brentford FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3617,
+   "p_empate": 0.2849,
+   "p_visitante": 0.3535,
+   "xg_local": 1.34,
+   "xg_visitante": 1.32,
+   "n_partidos": 165,
+   "mercados": {
+    "over15": 0.7572,
+    "over25": 0.4976,
+    "over35": 0.2781,
+    "btts": 0.5542,
+    "marcador": "1-1",
+    "p_marcador": 0.1359,
+    "ht_local": 0.2896,
+    "ht_empate": 0.4258,
+    "ht_visitante": 0.2846,
+    "ht_gol": 0.6899
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Rodrigo Muniz",
+      "g": 4,
+      "p": 0.3379
+     },
+     {
+      "n": "Joshua King",
+      "g": 2,
+      "p": 0.1863
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Keane Lewis-Potter",
+      "g": 4,
+      "p": 0.1904
+     },
+     {
+      "n": "Kevin Schade",
+      "g": 4,
+      "p": 0.1904
+     },
+     {
+      "n": "Vitaly Janelt",
+      "g": 3,
+      "p": 0.1465
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.73,
+    "X": 3.7,
+    "2": 2.7
+   }
+  },
+  {
+   "id": 564782,
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T13:00:00Z",
+   "local": "Levante UD",
+   "visitante": "Deportivo Alavés",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3846,
+   "p_empate": 0.2841,
+   "p_visitante": 0.3313,
+   "xg_local": 1.39,
+   "xg_visitante": 1.28,
+   "n_partidos": 52,
+   "mercados": {
+    "over15": 0.758,
+    "over25": 0.4987,
+    "over35": 0.2791,
+    "btts": 0.5542,
+    "marcador": "1-1",
+    "p_marcador": 0.1355,
+    "ht_local": 0.3024,
+    "ht_empate": 0.4273,
+    "ht_visitante": 0.2703,
+    "ht_gol": 0.6874
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Brugui",
+      "g": 5,
+      "p": 0.3203
+     },
+     {
+      "n": "Iván Romero",
+      "g": 4,
+      "p": 0.2657
+     },
+     {
+      "n": "Adrián de la Fuente",
+      "g": 2,
+      "p": 0.1431
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Lucas Boyé",
+      "g": 7,
+      "p": 0.3345
+     },
+     {
+      "n": "Mariano Díaz",
+      "g": 4,
+      "p": 0.2076
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.75,
+    "X": 3.57,
+    "2": 2.86
+   }
+  },
+  {
+   "id": 564784,
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T15:15:00Z",
+   "local": "Villarreal CF",
+   "visitante": "Rayo Vallecano de Madrid",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5445,
+   "p_empate": 0.2532,
+   "p_visitante": 0.2024,
+   "xg_local": 1.8,
+   "xg_visitante": 1.02,
+   "n_partidos": 165,
+   "mercados": {
+    "over15": 0.7826,
+    "over25": 0.5344,
+    "over35": 0.3116,
+    "btts": 0.5444,
+    "marcador": "1-1",
+    "p_marcador": 0.1206,
+    "ht_local": 0.4035,
+    "ht_empate": 0.4044,
+    "ht_visitante": 0.1921,
+    "ht_gol": 0.7068
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Georges Mikautadze",
+      "g": 5,
+      "p": 0.3486
+     },
+     {
+      "n": "Pape Gueye",
+      "g": 3,
+      "p": 0.2267
+     },
+     {
+      "n": "Nicolas Pépé",
+      "g": 2,
+      "p": 0.1575
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Sergio Camello",
+      "g": 7,
+      "p": 0.36
+     },
+     {
+      "n": "Jorge de Frutos",
+      "g": 4,
+      "p": 0.2251
+     },
+     {
+      "n": "Álvaro García",
+      "g": 3,
+      "p": 0.1741
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.72,
+    "X": 4.42,
+    "2": 5.2
+   }
+  },
+  {
+   "id": 558494,
+   "liga": "Serie A",
+   "fecha": "2026-12-12T14:00:00Z",
+   "local": "Cagliari Calcio",
+   "visitante": "Venezia FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4813,
+   "p_empate": 0.2965,
+   "p_visitante": 0.2223,
+   "xg_local": 1.41,
+   "xg_visitante": 0.88,
+   "n_partidos": 51,
+   "mercados": {
+    "over15": 0.6805,
+    "over25": 0.4026,
+    "over35": 0.1996,
+    "btts": 0.4559,
+    "marcador": "1-1",
+    "p_marcador": 0.1382,
+    "ht_local": 0.348,
+    "ht_empate": 0.4596,
+    "ht_visitante": 0.1925,
+    "ht_gol": 0.633
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Daniel Maldini",
+      "g": 5,
+      "p": 0.5059
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Akor Adams",
+      "g": 2,
+      "p": 0.1975
+     },
+     {
+      "n": "Antoine Hainaut",
+      "g": 2,
+      "p": 0.1975
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.65,
+    "X": 3.45,
+    "2": 2.9
+   }
+  },
+  {
+   "id": 565884,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-12T14:30:00Z",
+   "local": "SC Paderborn 07",
+   "visitante": "SV 07 Elversberg",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5052,
+   "p_empate": 0.2382,
+   "p_visitante": 0.2566,
+   "xg_local": 1.97,
+   "xg_visitante": 1.36,
+   "n_partidos": 11,
+   "mercados": {
+    "over15": 0.8545,
+    "over25": 0.6464,
+    "over35": 0.4261,
+    "btts": 0.6498,
+    "marcador": "1-1",
+    "p_marcador": 0.1056,
+    "ht_local": 0.3952,
+    "ht_empate": 0.366,
+    "ht_visitante": 0.2388,
+    "ht_gol": 0.7712
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Stefano Marino",
+      "g": 5,
+      "p": 0.4597
+     },
+     {
+      "n": "Steffen Tigges",
+      "g": 3,
+      "p": 0.3088
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Maurice Krattenmacher",
+      "g": 4,
+      "p": 0.2739
+     },
+     {
+      "n": "Lukas Petkov",
+      "g": 2,
+      "p": 0.1479
+     },
+     {
+      "n": "Cole Campbell",
+      "g": 2,
+      "p": 0.1479
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.3,
+    "X": 4.0,
+    "2": 3.21
+   }
+  },
+  {
+   "id": 565886,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-12T14:30:00Z",
+   "local": "VfB Stuttgart",
+   "visitante": "1. FC Union Berlin",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.6632,
+   "p_empate": 0.2001,
+   "p_visitante": 0.1368,
+   "xg_local": 2.31,
+   "xg_visitante": 0.98,
+   "n_partidos": 147,
+   "mercados": {
+    "over15": 0.8487,
+    "over25": 0.6386,
+    "over35": 0.4174,
+    "btts": 0.5712,
+    "marcador": "2-0",
+    "p_marcador": 0.0994,
+    "ht_local": 0.4972,
+    "ht_empate": 0.3483,
+    "ht_visitante": 0.1545,
+    "ht_gol": 0.7672
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Ermedin Demirovic",
+      "g": 5,
+      "p": 0.4931
+     },
+     {
+      "n": "Josha Vagnoman",
+      "g": 2,
+      "p": 0.238
+     },
+     {
+      "n": "Bilal El Khannouss",
+      "g": 2,
+      "p": 0.238
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Janik Haberer",
+      "g": 3,
+      "p": 0.2787
+     },
+     {
+      "n": "Tim Skarke",
+      "g": 2,
+      "p": 0.1957
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.37,
+    "X": 6.25,
+    "2": 8.5
+   }
+  },
+  {
+   "id": 565887,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-12T14:30:00Z",
+   "local": "Borussia Dortmund",
+   "visitante": "FC Augsburg",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.6466,
+   "p_empate": 0.2058,
+   "p_visitante": 0.1476,
+   "xg_local": 2.27,
+   "xg_visitante": 1.02,
+   "n_partidos": 147,
+   "mercados": {
+    "over15": 0.848,
+    "over25": 0.6371,
+    "over35": 0.4157,
+    "btts": 0.5806,
+    "marcador": "2-1",
+    "p_marcador": 0.098,
+    "ht_local": 0.4858,
+    "ht_empate": 0.3516,
+    "ht_visitante": 0.1626,
+    "ht_gol": 0.7665
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Felix Kalu Nmecha",
+      "g": 6,
+      "p": 0.5308
+     },
+     {
+      "n": "Sehrou Guirassy",
+      "g": 3,
+      "p": 0.315
+     },
+     {
+      "n": "Fábio Silva",
+      "g": 3,
+      "p": 0.315
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Michael Gregoritsch",
+      "g": 7,
+      "p": 0.2324
+     },
+     {
+      "n": "Robin Fellhauer",
+      "g": 3,
+      "p": 0.1071
+     },
+     {
+      "n": "Fabian Rieder",
+      "g": 3,
+      "p": 0.1071
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.49,
+    "X": 5.5,
+    "2": 6.75
+   }
+  },
+  {
+   "id": 565890,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-12T14:30:00Z",
+   "local": "1. FC Köln",
+   "visitante": "RB Leipzig",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.2807,
+   "p_empate": 0.2437,
+   "p_visitante": 0.4756,
+   "xg_local": 1.42,
+   "xg_visitante": 1.88,
+   "n_partidos": 113,
+   "mercados": {
+    "over15": 0.8514,
+    "over25": 0.6408,
+    "over35": 0.4198,
+    "btts": 0.6523,
+    "marcador": "1-1",
+    "p_marcador": 0.1082,
+    "ht_local": 0.254,
+    "ht_empate": 0.37,
+    "ht_visitante": 0.376,
+    "ht_gol": 0.7683
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Said El Mala",
+      "g": 5,
+      "p": 0.3584
+     },
+     {
+      "n": "Marius Bülter",
+      "g": 3,
+      "p": 0.2338
+     },
+     {
+      "n": "Thijs Dallinga",
+      "g": 2,
+      "p": 0.1626
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Christopher Nkunku",
+      "g": 6,
+      "p": 0.2823
+     },
+     {
+      "n": "Romulo Cruz",
+      "g": 6,
+      "p": 0.2823
+     },
+     {
+      "n": "Antonio Nusa",
+      "g": 5,
+      "p": 0.2415
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 4.0,
+    "X": 4.5,
+    "2": 1.9
+   }
+  },
+  {
+   "id": 567380,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-12T15:30:00Z",
+   "local": "GD Estoril Praia",
+   "visitante": "CD Santa Clara",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.296,
+   "p_empate": 0.2983,
+   "p_visitante": 0.4057,
+   "xg_local": 1.1,
+   "xg_visitante": 1.33,
+   "n_partidos": 114,
+   "mercados": {
+    "over15": 0.7105,
+    "over25": 0.4377,
+    "over35": 0.2272,
+    "btts": 0.5033,
+    "marcador": "1-1",
+    "p_marcador": 0.1417,
+    "ht_local": 0.2418,
+    "ht_empate": 0.4507,
+    "ht_visitante": 0.3075,
+    "ht_gol": 0.6523
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Yanis Begraoui",
+      "g": 3,
+      "p": 0.4231
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Gonçalo Paciência",
+      "g": 5,
+      "p": 0.3089
+     },
+     {
+      "n": "Brenner",
+      "g": 3,
+      "p": 0.1988
+     },
+     {
+      "n": "Tiago Ribeiro",
+      "g": 2,
+      "p": 0.1374
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.77,
+    "X": 3.15,
+    "2": 2.4
+   }
+  },
+  {
+   "id": 558804,
+   "liga": "Eredivisie",
+   "fecha": "2026-12-12T15:30:00Z",
+   "local": "FC Utrecht",
+   "visitante": "Fortuna Sittard",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5045,
+   "p_empate": 0.243,
+   "p_visitante": 0.2525,
+   "xg_local": 1.91,
+   "xg_visitante": 1.31,
+   "n_partidos": 150,
+   "mercados": {
+    "over15": 0.8411,
+    "over25": 0.6238,
+    "over35": 0.4014,
+    "btts": 0.6318,
+    "marcador": "1-1",
+    "p_marcador": 0.1101,
+    "ht_local": 0.3925,
+    "ht_empate": 0.3731,
+    "ht_visitante": 0.2343,
+    "ht_gol": 0.7602
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Artem Stepanov",
+      "g": 8,
+      "p": 0.4322
+     },
+     {
+      "n": "Yoann Cathline",
+      "g": 5,
+      "p": 0.2979
+     },
+     {
+      "n": "Angel Alarcon",
+      "g": 4,
+      "p": 0.2465
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Anthony Descotte",
+      "g": 6,
+      "p": 0.3004
+     },
+     {
+      "n": "Mohammed Ihattaren",
+      "g": 4,
+      "p": 0.2119
+     },
+     {
+      "n": "Lequincio Zeefuik",
+      "g": 3,
+      "p": 0.1636
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.91,
+    "X": 4.25,
+    "2": 4.25
+   }
+  },
+  {
+   "id": 562003,
+   "liga": "Championship",
+   "fecha": "2026-12-12T12:30:00Z",
+   "local": "Preston North End FC",
+   "visitante": "Middlesbrough FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.2382,
+   "p_empate": 0.2714,
+   "p_visitante": 0.4905,
+   "xg_local": 1.06,
+   "xg_visitante": 1.62,
+   "n_partidos": 202,
+   "mercados": {
+    "over15": 0.7599,
+    "over25": 0.502,
+    "over35": 0.282,
+    "btts": 0.537,
+    "marcador": "1-1",
+    "p_marcador": 0.1296,
+    "ht_local": 0.217,
+    "ht_empate": 0.4063,
+    "ht_visitante": 0.3768,
+    "ht_gol": 0.7104
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Callum Lang",
+      "g": 4,
+      "p": 0.2
+     }
+    ],
+    "visitante": [
+     {
+      "n": "William Lankshear",
+      "g": 15,
+      "p": 0.5006
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 7.5,
+    "X": 5.0,
+    "2": 1.43
+   }
+  },
+  {
+   "id": 562004,
+   "liga": "Championship",
+   "fecha": "2026-12-12T12:30:00Z",
+   "local": "Queens Park Rangers FC",
+   "visitante": "Watford FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5254,
+   "p_empate": 0.2701,
+   "p_visitante": 0.2046,
+   "xg_local": 1.63,
+   "xg_visitante": 0.94,
+   "n_partidos": 202,
+   "mercados": {
+    "over15": 0.7392,
+    "over25": 0.475,
+    "over35": 0.2583,
+    "btts": 0.5019,
+    "marcador": "1-1",
+    "p_marcador": 0.1287,
+    "ht_local": 0.3954,
+    "ht_empate": 0.4127,
+    "ht_visitante": 0.1919,
+    "ht_gol": 0.6955
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Richard Kone",
+      "g": 5,
+      "p": 0.2606
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Amin Nabizada",
+      "g": 3,
+      "p": 0.1824
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.62,
+    "X": 4.3,
+    "2": 5.5
+   }
+  },
+  {
+   "id": 562005,
+   "liga": "Championship",
+   "fecha": "2026-12-12T12:30:00Z",
+   "local": "Stoke City FC",
+   "visitante": "West Bromwich Albion FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3502,
+   "p_empate": 0.3151,
+   "p_visitante": 0.3347,
+   "xg_local": 1.13,
+   "xg_visitante": 1.1,
+   "n_partidos": 202,
+   "mercados": {
+    "over15": 0.6676,
+    "over25": 0.3871,
+    "over35": 0.1879,
+    "btts": 0.4664,
+    "marcador": "1-1",
+    "p_marcador": 0.1469,
+    "ht_local": 0.2761,
+    "ht_empate": 0.4573,
+    "ht_visitante": 0.2666,
+    "ht_gol": 0.6442
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "George Hirst",
+      "g": 5,
+      "p": 0.1888
+     },
+     {
+      "n": "Jack McGlynn",
+      "g": 5,
+      "p": 0.1888
+     },
+     {
+      "n": "Ethan Galbraith",
+      "g": 4,
+      "p": 0.1541
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Jimmy Morgan",
+      "g": 7,
+      "p": 0.2332
+     },
+     {
+      "n": "Isaac Price",
+      "g": 7,
+      "p": 0.2332
+     },
+     {
+      "n": "Aune Heggebø",
+      "g": 5,
+      "p": 0.1728
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.65,
+    "X": 3.35,
+    "2": 2.8
+   }
+  },
+  {
+   "id": 562001,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Charlton Athletic FC",
+   "visitante": "Swansea City AFC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3138,
+   "p_empate": 0.3044,
+   "p_visitante": 0.3818,
+   "xg_local": 1.11,
+   "xg_visitante": 1.25,
+   "n_partidos": 64,
+   "mercados": {
+    "over15": 0.6968,
+    "over25": 0.4209,
+    "over35": 0.2138,
+    "btts": 0.4924,
+    "marcador": "1-1",
+    "p_marcador": 0.144,
+    "ht_local": 0.2575,
+    "ht_empate": 0.4428,
+    "ht_visitante": 0.2997,
+    "ht_gol": 0.6646
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Tyreece Campbell",
+      "g": 5,
+      "p": 0.2653
+     },
+     {
+      "n": "Karlan Grant",
+      "g": 3,
+      "p": 0.1689
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Joseph Opoku",
+      "g": 5,
+      "p": 0.1774
+     },
+     {
+      "n": "Zan Vipotnik",
+      "g": 5,
+      "p": 0.1774
+     },
+     {
+      "n": "Adam Idah",
+      "g": 4,
+      "p": 0.1447
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.4,
+    "X": 3.45,
+    "2": 2.23
+   }
+  },
+  {
+   "id": 562002,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "West Ham United FC",
+   "visitante": "Bristol City FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.598,
+   "p_empate": 0.2219,
+   "p_visitante": 0.1801,
+   "xg_local": 2.13,
+   "xg_visitante": 1.11,
+   "n_partidos": 18,
+   "mercados": {
+    "over15": 0.8425,
+    "over25": 0.6271,
+    "over35": 0.405,
+    "btts": 0.5988,
+    "marcador": "1-1",
+    "p_marcador": 0.102,
+    "ht_local": 0.4609,
+    "ht_empate": 0.3521,
+    "ht_visitante": 0.187,
+    "ht_gol": 0.7756
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jarrod Bowen",
+      "g": 7,
+      "p": 0.3112
+     },
+     {
+      "n": "Konstantinos Mavropanos",
+      "g": 7,
+      "p": 0.3112
+     },
+     {
+      "n": "Joël Piroe",
+      "g": 4,
+      "p": 0.1918
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Scott Twine",
+      "g": 5,
+      "p": 0.2533
+     },
+     {
+      "n": "Dominic Ballard",
+      "g": 4,
+      "p": 0.2084
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.54,
+    "X": 4.5,
+    "2": 6.25
+   }
+  },
+  {
+   "id": 562008,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Blackburn Rovers FC",
+   "visitante": "Derby County FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4887,
+   "p_empate": 0.2884,
+   "p_visitante": 0.2229,
+   "xg_local": 1.48,
+   "xg_visitante": 0.92,
+   "n_partidos": 110,
+   "mercados": {
+    "over15": 0.7031,
+    "over25": 0.4293,
+    "over35": 0.2205,
+    "btts": 0.4765,
+    "marcador": "1-1",
+    "p_marcador": 0.1361,
+    "ht_local": 0.3665,
+    "ht_empate": 0.4335,
+    "ht_visitante": 0.1999,
+    "ht_gol": 0.6695
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Andri Guðjohnsen",
+      "g": 11,
+      "p": 0.4528
+     },
+     {
+      "n": "Todd Cantwell",
+      "g": 5,
+      "p": 0.2397
+     },
+     {
+      "n": "Oladapo Afolayan",
+      "g": 5,
+      "p": 0.2397
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Lars-Jörgen Salvesen",
+      "g": 4,
+      "p": 0.2176
+     },
+     {
+      "n": "Samuel Szmodics",
+      "g": 3,
+      "p": 0.1681
+     },
+     {
+      "n": "Bobby Clark",
+      "g": 3,
+      "p": 0.1681
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.0,
+    "X": 3.6,
+    "2": 3.95
+   }
+  },
+  {
+   "id": 562009,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Portsmouth FC",
+   "visitante": "Birmingham City FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3515,
+   "p_empate": 0.3,
+   "p_visitante": 0.3486,
+   "xg_local": 1.22,
+   "xg_visitante": 1.22,
+   "n_partidos": 110,
+   "mercados": {
+    "over15": 0.7129,
+    "over25": 0.4404,
+    "over35": 0.2295,
+    "btts": 0.5095,
+    "marcador": "1-1",
+    "p_marcador": 0.1427,
+    "ht_local": 0.2832,
+    "ht_empate": 0.4354,
+    "ht_visitante": 0.2814,
+    "ht_gol": 0.6759
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Terry Devlin",
+      "g": 4,
+      "p": 0.1989
+     },
+     {
+      "n": "Marko Milovanovic",
+      "g": 3,
+      "p": 0.1533
+     }
+    ],
+    "visitante": [
+     {
+      "n": "August Priske",
+      "g": 8,
+      "p": 0.2629
+     },
+     {
+      "n": "Jay Stansfield",
+      "g": 4,
+      "p": 0.1414
+     },
+     {
+      "n": "Liam Millar",
+      "g": 4,
+      "p": 0.1414
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 3.0,
+    "X": 3.4,
+    "2": 2.48
+   }
+  },
+  {
+   "id": 562010,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Sheffield United FC",
+   "visitante": "Burnley FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4391,
+   "p_empate": 0.279,
+   "p_visitante": 0.2819,
+   "xg_local": 1.51,
+   "xg_visitante": 1.17,
+   "n_partidos": 110,
+   "mercados": {
+    "over15": 0.7601,
+    "over25": 0.5019,
+    "over35": 0.2819,
+    "btts": 0.5497,
+    "marcador": "1-1",
+    "p_marcador": 0.1332,
+    "ht_local": 0.3446,
+    "ht_empate": 0.4098,
+    "ht_visitante": 0.2456,
+    "ht_gol": 0.7104
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Patrick Bamford",
+      "g": 7,
+      "p": 0.3144
+     },
+     {
+      "n": "Sydie Peck",
+      "g": 6,
+      "p": 0.2764
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Largie Ramazani",
+      "g": 5,
+      "p": 0.2086
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.02,
+    "X": 3.7,
+    "2": 3.7
+   }
+  },
+  {
+   "id": 562011,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Wolverhampton Wanderers FC",
+   "visitante": "Millwall FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5226,
+   "p_empate": 0.2694,
+   "p_visitante": 0.208,
+   "xg_local": 1.64,
+   "xg_visitante": 0.96,
+   "n_partidos": 18,
+   "mercados": {
+    "over15": 0.7439,
+    "over25": 0.481,
+    "over35": 0.2635,
+    "btts": 0.5082,
+    "marcador": "1-1",
+    "p_marcador": 0.1285,
+    "ht_local": 0.3944,
+    "ht_empate": 0.4108,
+    "ht_visitante": 0.1948,
+    "ht_gol": 0.6989
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Adam Armstrong",
+      "g": 8,
+      "p": 0.3451
+     },
+     {
+      "n": "Fer López",
+      "g": 6,
+      "p": 0.272
+     },
+     {
+      "n": "Raúl Jiménez",
+      "g": 3,
+      "p": 0.1468
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Josh Coburn",
+      "g": 4,
+      "p": 0.1373
+     },
+     {
+      "n": "Lyndon Dykes",
+      "g": 4,
+      "p": 0.1373
+     },
+     {
+      "n": "Taïryk Arconte",
+      "g": 3,
+      "p": 0.1049
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 1.56,
+    "X": 4.4,
+    "2": 6.1
+   }
+  },
+  {
+   "id": 562012,
+   "liga": "Championship",
+   "fecha": "2026-12-12T15:00:00Z",
+   "local": "Cardiff City FC",
+   "visitante": "Southampton FC",
+   "creada": "2026-12-05T16:07:27Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.2339,
+   "p_empate": 0.2341,
+   "p_visitante": 0.532,
+   "xg_local": 1.3,
+   "xg_visitante": 2.02,
+   "n_partidos": 110,
+   "mercados": {
+    "over15": 0.8526,
+    "over25": 0.6433,
+    "over35": 0.4226,
+    "btts": 0.6392,
+    "marcador": "1-1",
+    "p_marcador": 0.1047,
+    "ht_local": 0.2259,
+    "ht_empate": 0.355,
+    "ht_visitante": 0.4191,
+    "ht_gol": 0.7837
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jack Moylan",
+      "g": 12,
+      "p": 0.4272
+     },
+     {
+      "n": "Yousef Salech",
+      "g": 6,
+      "p": 0.2431
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Cyle Larin",
+      "g": 8,
+      "p": 0.3783
+     },
+     {
+      "n": "Finn Azaz",
+      "g": 4,
+      "p": 0.2115
+     },
+     {
+      "n": "Kuryu Matsuki",
+      "g": 4,
+      "p": 0.2115
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "1": 2.7,
+    "X": 3.9,
+    "2": 2.45
    }
   }
  ],
- "actualizado": "2026-12-05 03:45 UTC"
+ "actualizado": "2026-12-05 16:07 UTC"
 }

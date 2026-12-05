@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NHL",
- "datos_hasta": "2026-12-05T01:00:00Z",
+ "datos_hasta": "2026-12-05T03:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -11,57 +11,943 @@
  "proximo": "2026-12-05T18:00:00Z",
  "predicciones": [
   {
-   "id": "401892857",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Vancouver Canucks",
-   "visitante": "Buffalo Sabres",
+   "id": "401892859",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Boston Bruins",
+   "visitante": "Detroit Red Wings",
    "neutral": false,
    "playoff": false,
-   "pl": 0.3852,
-   "pv": 0.6148,
-   "elo_l": 1389,
-   "elo_v": 1521,
+   "pl": 0.6215,
+   "pv": 0.3785,
+   "elo_l": 1514,
+   "elo_v": 1478,
    "bal_l": [
-    5,
-    24
+    15,
+    11
    ],
    "bal_v": [
-    11,
-    16
+    10,
+    17
    ],
-   "creada": "2026-12-03 08:48 UTC",
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.06,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 3.3,
+      "casa": "Unibet (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.6022,
+     "V": 0.3978
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.2803,
+     "V": 0.249
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.06,
+    "V": 3.3
+   }
+  },
+  {
+   "id": "401892860",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Montreal Canadiens",
+   "visitante": "Florida Panthers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5398,
+   "pv": 0.4602,
+   "elo_l": 1521,
+   "elo_v": 1524,
+   "bal_l": [
+    13,
+    15
+   ],
+   "bal_v": [
+    15,
+    12
+   ],
+   "creada": "2026-12-03 21:48 UTC",
    "resultado": null,
    "marcador": null,
    "cuota": {
     "mejor": {
      "V": {
-      "c": 1.84,
+      "c": 2.65,
+      "casa": "Unibet (SE)"
+     },
+     "L": {
+      "c": 2.45,
+      "casa": "Tipico"
+     }
+    },
+    "mercado": {
+     "L": 0.5155,
+     "V": 0.4845
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.3225,
+     "V": 0.2195
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.45,
+    "V": 2.65
+   }
+  },
+  {
+   "id": "401892861",
+   "fecha": "2026-12-05T19:00:00Z",
+   "local": "Nashville Predators",
+   "visitante": "Columbus Blue Jackets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5957,
+   "pv": 0.4043,
+   "elo_l": 1503,
+   "elo_v": 1486,
+   "bal_l": [
+    14,
+    13
+   ],
+   "bal_v": [
+    10,
+    15
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.9,
       "casa": "1xBet"
      },
      "L": {
-      "c": 3.85,
+      "c": 2.23,
+      "casa": "Unibet (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.5537,
+     "V": 0.4463
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.3284,
+     "V": 0.1725
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.23,
+    "V": 2.9
+   }
+  },
+  {
+   "id": "401892862",
+   "fecha": "2026-12-05T20:00:00Z",
+   "local": "Pittsburgh Penguins",
+   "visitante": "New Jersey Devils",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4623,
+   "pv": 0.5377,
+   "elo_l": 1477,
+   "elo_v": 1533,
+   "bal_l": [
+    9,
+    18
+   ],
+   "bal_v": [
+    20,
+    8
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.16,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 3.05,
+      "casa": "Unibet (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.428,
+     "V": 0.572
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.41,
+     "V": 0.1614
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 3.05,
+    "V": 2.16
+   }
+  },
+  {
+   "id": "401892863",
+   "fecha": "2026-12-05T20:30:00Z",
+   "local": "Calgary Flames",
+   "visitante": "Washington Capitals",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4958,
+   "pv": 0.5042,
+   "elo_l": 1463,
+   "elo_v": 1516,
+   "bal_l": [
+    12,
+    17
+   ],
+   "bal_v": [
+    13,
+    12
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 3.35,
+      "casa": "Unibet (SE)"
+     },
+     "V": {
+      "c": 2.07,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.3979,
+     "V": 0.6021
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.6609,
+     "V": 0.0437
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 3.35,
+    "V": 2.07
+   }
+  },
+  {
+   "id": "401892864",
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Ottawa Senators",
+   "visitante": "Tampa Bay Lightning",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5124,
+   "pv": 0.4876,
+   "elo_l": 1534,
+   "elo_v": 1556,
+   "bal_l": [
+    18,
+    12
+   ],
+   "bal_v": [
+    17,
+    10
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.25,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 2.9,
+      "casa": "Unibet (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.5518,
+     "V": 0.4482
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.1529,
+     "V": 0.414
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.25,
+    "V": 2.9
+   }
+  },
+  {
+   "id": "401892865",
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "New York Rangers",
+   "visitante": "Colorado Avalanche",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4491,
+   "pv": 0.5509,
+   "elo_l": 1501,
+   "elo_v": 1586,
+   "bal_l": [
+    15,
+    12
+   ],
+   "bal_v": [
+    17,
+    10
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.14,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 3.02,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.4219,
+     "V": 0.5781
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.3563,
+     "V": 0.1789
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 3.02,
+    "V": 2.14
+   }
+  },
+  {
+   "id": "401892866",
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Carolina Hurricanes",
+   "visitante": "Toronto Maple Leafs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7631,
+   "pv": 0.2369,
+   "elo_l": 1617,
+   "elo_v": 1464,
+   "bal_l": [
+    21,
+    6
+   ],
+   "bal_v": [
+    10,
+    18
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.64,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 5.3,
+      "casa": "Tipico"
+     }
+    },
+    "mercado": {
+     "L": 0.7286,
+     "V": 0.2714
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.2515,
+     "V": 0.2556
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 1.64,
+    "V": 5.3
+   }
+  },
+  {
+   "id": "401892867",
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Vegas Golden Knights",
+   "visitante": "Winnipeg Jets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.596,
+   "pv": 0.404,
+   "elo_l": 1536,
+   "elo_v": 1498,
+   "bal_l": [
+    16,
+    13
+   ],
+   "bal_v": [
+    14,
+    16
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.09,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 3.25,
       "casa": "LeoVegas (SE)"
      }
     },
     "mercado": {
-     "L": 0.3388,
-     "V": 0.6612
+     "L": 0.5985,
+     "V": 0.4015
     },
     "casas": 23,
     "ev": {
-     "L": 0.483,
-     "V": 0.1312
+     "L": 0.2456,
+     "V": 0.313
     },
     "valor": [],
-    "actualizado": "2026-12-04 15:46 UTC"
+    "actualizado": "2026-12-05 16:12 UTC"
    },
    "cuota_guardada": {
-    "fecha": "2026-12-04 15:46 UTC",
+    "fecha": "2026-12-05 16:12 UTC",
     "valor": [],
-    "L": 3.85,
-    "V": 1.84
+    "L": 2.09,
+    "V": 3.25
    }
   },
+  {
+   "id": "401892868",
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "Minnesota Wild",
+   "visitante": "Philadelphia Flyers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6899,
+   "pv": 0.3101,
+   "elo_l": 1571,
+   "elo_v": 1482,
+   "bal_l": [
+    20,
+    11
+   ],
+   "bal_v": [
+    10,
+    20
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.83,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 4.1,
+      "casa": "Unibet (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.6676,
+     "V": 0.3324
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.2625,
+     "V": 0.2714
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 1.83,
+    "V": 4.1
+   }
+  },
+  {
+   "id": "401892869",
+   "fecha": "2026-12-06T03:00:00Z",
+   "local": "Los Angeles Kings",
+   "visitante": "Utah Mammoth",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5336,
+   "pv": 0.4664,
+   "elo_l": 1480,
+   "elo_v": 1507,
+   "bal_l": [
+    11,
+    14
+   ],
+   "bal_v": [
+    16,
+    15
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.48,
+      "casa": "Unibet (SE)"
+     },
+     "V": {
+      "c": 2.58,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.5076,
+     "V": 0.4924
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.3233,
+     "V": 0.2033
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.48,
+    "V": 2.58
+   }
+  },
+  {
+   "id": "401892870",
+   "fecha": "2026-12-06T03:00:00Z",
+   "local": "Vancouver Canucks",
+   "visitante": "Dallas Stars",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3859,
+   "pv": 0.6141,
+   "elo_l": 1389,
+   "elo_v": 1540,
+   "bal_l": [
+    5,
+    24
+   ],
+   "bal_v": [
+    17,
+    11
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.51,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 6.0,
+      "casa": "LeoVegas (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.2265,
+     "V": 0.7735
+    },
+    "casas": 23,
+    "ev": {
+     "L": 1.3154,
+     "V": -0.0727
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 6.0,
+    "V": 1.51
+   }
+  },
+  {
+   "id": "401892871",
+   "fecha": "2026-12-06T20:00:00Z",
+   "local": "Pittsburgh Penguins",
+   "visitante": "San Jose Sharks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6769,
+   "pv": 0.3231,
+   "elo_l": 1477,
+   "elo_v": 1439,
+   "bal_l": [
+    9,
+    18
+   ],
+   "bal_v": [
+    13,
+    19
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.25,
+      "casa": "Tipico"
+     },
+     "V": {
+      "c": 2.95,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.5528,
+     "V": 0.4472
+    },
+    "casas": 10,
+    "ev": {
+     "L": 0.523,
+     "V": -0.0469
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.25,
+    "V": 2.95
+   }
+  },
+  {
+   "id": "401892872",
+   "fecha": "2026-12-06T22:00:00Z",
+   "local": "St. Louis Blues",
+   "visitante": "Nashville Predators",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5518,
+   "pv": 0.4482,
+   "elo_l": 1513,
+   "elo_v": 1507,
+   "bal_l": [
+    15,
+    14
+   ],
+   "bal_v": [
+    15,
+    13
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.95,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 2.25,
+      "casa": "Tipico"
+     }
+    },
+    "mercado": {
+     "L": 0.5585,
+     "V": 0.4415
+    },
+    "casas": 10,
+    "ev": {
+     "L": 0.2415,
+     "V": 0.3222
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.25,
+    "V": 2.95
+   }
+  },
+  {
+   "id": "401892873",
+   "fecha": "2026-12-07T00:00:00Z",
+   "local": "Montreal Canadiens",
+   "visitante": "Ottawa Senators",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5532,
+   "pv": 0.4468,
+   "elo_l": 1521,
+   "elo_v": 1534,
+   "bal_l": [
+    13,
+    15
+   ],
+   "bal_v": [
+    18,
+    12
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.49,
+      "casa": "1xBet"
+     },
+     "V": {
+      "c": 2.6,
+      "casa": "Tipico"
+     }
+    },
+    "mercado": {
+     "L": 0.5208,
+     "V": 0.4792
+    },
+    "casas": 10,
+    "ev": {
+     "L": 0.3775,
+     "V": 0.1617
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.49,
+    "V": 2.6
+   }
+  },
+  {
+   "id": "401892874",
+   "fecha": "2026-12-07T00:00:00Z",
+   "local": "Chicago Blackhawks",
+   "visitante": "Edmonton Oilers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3856,
+   "pv": 0.6144,
+   "elo_l": 1433,
+   "elo_v": 1544,
+   "bal_l": [
+    12,
+    17
+   ],
+   "bal_v": [
+    20,
+    10
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 3.7,
+      "casa": "Tipico"
+     },
+     "V": {
+      "c": 1.9,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.3471,
+     "V": 0.6529
+    },
+    "casas": 12,
+    "ev": {
+     "L": 0.4267,
+     "V": 0.1674
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 3.7,
+    "V": 1.9
+   }
+  },
+  {
+   "id": "401892875",
+   "fecha": "2026-12-07T01:00:00Z",
+   "local": "Anaheim Ducks",
+   "visitante": "Winnipeg Jets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5368,
+   "pv": 0.4632,
+   "elo_l": 1474,
+   "elo_v": 1498,
+   "bal_l": [
+    12,
+    17
+   ],
+   "bal_v": [
+    14,
+    16
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.25,
+      "casa": "Tipico"
+     },
+     "V": {
+      "c": 2.87,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.5531,
+     "V": 0.4469
+    },
+    "casas": 9,
+    "ev": {
+     "L": 0.2078,
+     "V": 0.3294
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 2.25,
+    "V": 2.87
+   }
+  },
+  {
+   "id": "401892876",
+   "fecha": "2026-12-07T01:00:00Z",
+   "local": "Seattle Kraken",
+   "visitante": "Buffalo Sabres",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4917,
+   "pv": 0.5083,
+   "elo_l": 1470,
+   "elo_v": 1526,
+   "bal_l": [
+    13,
+    13
+   ],
+   "bal_v": [
+    12,
+    16
+   ],
+   "creada": "2026-12-05 03:49 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.2,
+      "casa": "Tipico"
+     },
+     "L": {
+      "c": 3.04,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.434,
+     "V": 0.566
+    },
+    "casas": 11,
+    "ev": {
+     "L": 0.4948,
+     "V": 0.1183
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-05 16:12 UTC",
+    "valor": [],
+    "L": 3.04,
+    "V": 2.2
+   }
+  }
+ ],
+ "recientes": [
   {
    "id": "401892858",
    "fecha": "2026-12-05T03:00:00Z",
@@ -82,8 +968,8 @@
     13
    ],
    "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "L",
+   "marcador": "7-4",
    "cuota": {
     "mejor": {
      "L": {
@@ -115,421 +1001,57 @@
    }
   },
   {
-   "id": "401892859",
-   "fecha": "2026-12-05T18:00:00Z",
-   "local": "Boston Bruins",
-   "visitante": "Detroit Red Wings",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6215,
-   "pv": 0.3785,
-   "elo_l": 1514,
-   "elo_v": 1478,
-   "bal_l": [
-    15,
-    11
-   ],
-   "bal_v": [
-    10,
-    17
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892860",
-   "fecha": "2026-12-05T18:00:00Z",
-   "local": "Montreal Canadiens",
-   "visitante": "Florida Panthers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5398,
-   "pv": 0.4602,
-   "elo_l": 1521,
-   "elo_v": 1524,
-   "bal_l": [
-    13,
-    15
-   ],
-   "bal_v": [
-    15,
-    12
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892861",
-   "fecha": "2026-12-05T19:00:00Z",
-   "local": "Nashville Predators",
-   "visitante": "Columbus Blue Jackets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5957,
-   "pv": 0.4043,
-   "elo_l": 1503,
-   "elo_v": 1486,
-   "bal_l": [
-    14,
-    13
-   ],
-   "bal_v": [
-    10,
-    15
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892862",
-   "fecha": "2026-12-05T20:00:00Z",
-   "local": "Pittsburgh Penguins",
-   "visitante": "New Jersey Devils",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4623,
-   "pv": 0.5377,
-   "elo_l": 1477,
-   "elo_v": 1533,
-   "bal_l": [
-    9,
-    18
-   ],
-   "bal_v": [
-    20,
-    8
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892863",
-   "fecha": "2026-12-05T20:30:00Z",
-   "local": "Calgary Flames",
-   "visitante": "Washington Capitals",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4958,
-   "pv": 0.5042,
-   "elo_l": 1463,
-   "elo_v": 1516,
-   "bal_l": [
-    12,
-    17
-   ],
-   "bal_v": [
-    13,
-    12
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892864",
-   "fecha": "2026-12-06T00:00:00Z",
-   "local": "Ottawa Senators",
-   "visitante": "Tampa Bay Lightning",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5124,
-   "pv": 0.4876,
-   "elo_l": 1534,
-   "elo_v": 1556,
-   "bal_l": [
-    18,
-    12
-   ],
-   "bal_v": [
-    17,
-    10
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892865",
-   "fecha": "2026-12-06T00:00:00Z",
-   "local": "New York Rangers",
-   "visitante": "Colorado Avalanche",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4491,
-   "pv": 0.5509,
-   "elo_l": 1501,
-   "elo_v": 1586,
-   "bal_l": [
-    15,
-    12
-   ],
-   "bal_v": [
-    17,
-    10
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892866",
-   "fecha": "2026-12-06T00:00:00Z",
-   "local": "Carolina Hurricanes",
-   "visitante": "Toronto Maple Leafs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7631,
-   "pv": 0.2369,
-   "elo_l": 1617,
-   "elo_v": 1464,
-   "bal_l": [
-    21,
-    6
-   ],
-   "bal_v": [
-    10,
-    18
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892867",
-   "fecha": "2026-12-06T00:00:00Z",
-   "local": "Vegas Golden Knights",
-   "visitante": "Winnipeg Jets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.596,
-   "pv": 0.404,
-   "elo_l": 1536,
-   "elo_v": 1498,
-   "bal_l": [
-    16,
-    13
-   ],
-   "bal_v": [
-    14,
-    16
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892868",
-   "fecha": "2026-12-06T01:00:00Z",
-   "local": "Minnesota Wild",
-   "visitante": "Philadelphia Flyers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6899,
-   "pv": 0.3101,
-   "elo_l": 1571,
-   "elo_v": 1482,
-   "bal_l": [
-    20,
-    11
-   ],
-   "bal_v": [
-    10,
-    20
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892869",
-   "fecha": "2026-12-06T03:00:00Z",
-   "local": "Los Angeles Kings",
-   "visitante": "Utah Mammoth",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5336,
-   "pv": 0.4664,
-   "elo_l": 1480,
-   "elo_v": 1507,
-   "bal_l": [
-    11,
-    14
-   ],
-   "bal_v": [
-    16,
-    15
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892870",
-   "fecha": "2026-12-06T03:00:00Z",
+   "id": "401892857",
+   "fecha": "2026-12-05T02:00:00Z",
    "local": "Vancouver Canucks",
-   "visitante": "Dallas Stars",
+   "visitante": "Buffalo Sabres",
    "neutral": false,
    "playoff": false,
-   "pl": 0.3859,
-   "pv": 0.6141,
+   "pl": 0.3852,
+   "pv": 0.6148,
    "elo_l": 1389,
-   "elo_v": 1540,
+   "elo_v": 1521,
    "bal_l": [
     5,
     24
    ],
    "bal_v": [
-    17,
-    11
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892871",
-   "fecha": "2026-12-06T20:00:00Z",
-   "local": "Pittsburgh Penguins",
-   "visitante": "San Jose Sharks",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6769,
-   "pv": 0.3231,
-   "elo_l": 1477,
-   "elo_v": 1439,
-   "bal_l": [
-    9,
-    18
-   ],
-   "bal_v": [
-    13,
-    19
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892872",
-   "fecha": "2026-12-06T22:00:00Z",
-   "local": "St. Louis Blues",
-   "visitante": "Nashville Predators",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5518,
-   "pv": 0.4482,
-   "elo_l": 1513,
-   "elo_v": 1507,
-   "bal_l": [
-    15,
-    14
-   ],
-   "bal_v": [
-    15,
-    13
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892873",
-   "fecha": "2026-12-07T00:00:00Z",
-   "local": "Montreal Canadiens",
-   "visitante": "Ottawa Senators",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5532,
-   "pv": 0.4468,
-   "elo_l": 1521,
-   "elo_v": 1534,
-   "bal_l": [
-    13,
-    15
-   ],
-   "bal_v": [
-    18,
-    12
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892874",
-   "fecha": "2026-12-07T00:00:00Z",
-   "local": "Chicago Blackhawks",
-   "visitante": "Edmonton Oilers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3856,
-   "pv": 0.6144,
-   "elo_l": 1433,
-   "elo_v": 1544,
-   "bal_l": [
-    12,
-    17
-   ],
-   "bal_v": [
-    20,
-    10
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401892875",
-   "fecha": "2026-12-07T01:00:00Z",
-   "local": "Anaheim Ducks",
-   "visitante": "Winnipeg Jets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5368,
-   "pv": 0.4632,
-   "elo_l": 1474,
-   "elo_v": 1498,
-   "bal_l": [
-    12,
-    17
-   ],
-   "bal_v": [
-    14,
+    11,
     16
    ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "4-6",
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.84,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 3.85,
+      "casa": "LeoVegas (SE)"
+     }
+    },
+    "mercado": {
+     "L": 0.3388,
+     "V": 0.6612
+    },
+    "casas": 23,
+    "ev": {
+     "L": 0.483,
+     "V": 0.1312
+    },
+    "valor": [],
+    "actualizado": "2026-12-04 15:46 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-04 15:46 UTC",
+    "valor": [],
+    "L": 3.85,
+    "V": 1.84
+   }
   },
-  {
-   "id": "401892876",
-   "fecha": "2026-12-07T01:00:00Z",
-   "local": "Seattle Kraken",
-   "visitante": "Buffalo Sabres",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4917,
-   "pv": 0.5083,
-   "elo_l": 1470,
-   "elo_v": 1526,
-   "bal_l": [
-    13,
-    13
-   ],
-   "bal_v": [
-    12,
-    16
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
   {
    "id": "401892856",
    "fecha": "2026-12-05T01:00:00Z",
@@ -1465,122 +1987,18 @@
     "L": 3.25,
     "V": 2.04
    }
-  },
-  {
-   "id": "401892839",
-   "fecha": "2026-12-02T03:00:00Z",
-   "local": "Los Angeles Kings",
-   "visitante": "Vegas Golden Knights",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.496,
-   "pv": 0.504,
-   "elo_l": 1481,
-   "elo_v": 1534,
-   "bal_l": [
-    10,
-    13
-   ],
-   "bal_v": [
-    15,
-    12
-   ],
-   "creada": "2026-11-30 03:44 UTC",
-   "resultado": "L",
-   "marcador": "4-3",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 2.75,
-      "casa": "Unibet (SE)"
-     },
-     "V": {
-      "c": 2.33,
-      "casa": "1xBet"
-     }
-    },
-    "mercado": {
-     "L": 0.4625,
-     "V": 0.5375
-    },
-    "casas": 14,
-    "ev": {
-     "L": 0.364,
-     "V": 0.1743
-    },
-    "valor": [],
-    "actualizado": "2026-11-30 20:03 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-30 20:03 UTC",
-    "valor": [],
-    "L": 2.75,
-    "V": 2.33
-   }
-  },
-  {
-   "id": "401892837",
-   "fecha": "2026-12-02T02:40:00Z",
-   "local": "Seattle Kraken",
-   "visitante": "Dallas Stars",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4736,
-   "pv": 0.5264,
-   "elo_l": 1471,
-   "elo_v": 1539,
-   "bal_l": [
-    12,
-    12
-   ],
-   "bal_v": [
-    16,
-    10
-   ],
-   "creada": "2026-11-30 03:44 UTC",
-   "resultado": "V",
-   "marcador": "2-4",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 2.19,
-      "casa": "1xBet"
-     },
-     "L": {
-      "c": 3.35,
-      "casa": "Unibet (SE)"
-     }
-    },
-    "mercado": {
-     "L": 0.3936,
-     "V": 0.6064
-    },
-    "casas": 16,
-    "ev": {
-     "L": 0.5866,
-     "V": 0.1528
-    },
-    "valor": [],
-    "actualizado": "2026-11-30 20:03 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-30 20:03 UTC",
-    "valor": [],
-    "L": 3.35,
-    "V": 2.19
-   }
   }
  ],
  "directo": {
   "total": 189,
-  "resueltas": 169,
-  "aciertos": 85,
-  "acierto": 0.503,
+  "resueltas": 171,
+  "aciertos": 87,
+  "acierto": 0.5088,
   "ic": [
-   0.4284,
-   0.5774
+   0.4345,
+   0.5827
   ],
-  "brier": 0.2562,
+  "brier": 0.2551,
   "apuestas": 17,
   "ganadas": 5,
   "roi": -0.2582
@@ -1641,16 +2059,16 @@
    "p": 12
   },
   {
+   "equipo": "Buffalo Sabres",
+   "elo": 1528,
+   "g": 13,
+   "p": 16
+  },
+  {
    "equipo": "Florida Panthers",
    "elo": 1526,
    "g": 16,
    "p": 12
-  },
-  {
-   "equipo": "Buffalo Sabres",
-   "elo": 1526,
-   "g": 12,
-   "p": 16
   },
   {
    "equipo": "Montreal Canadiens",
@@ -1737,16 +2155,16 @@
    "p": 14
   },
   {
+   "equipo": "Anaheim Ducks",
+   "elo": 1478,
+   "g": 13,
+   "p": 17
+  },
+  {
    "equipo": "Pittsburgh Penguins",
    "elo": 1477,
    "g": 9,
    "p": 18
-  },
-  {
-   "equipo": "Anaheim Ducks",
-   "elo": 1474,
-   "g": 12,
-   "p": 17
   },
   {
    "equipo": "Detroit Red Wings",
@@ -1756,9 +2174,9 @@
   },
   {
    "equipo": "Seattle Kraken",
-   "elo": 1470,
+   "elo": 1466,
    "g": 13,
-   "p": 13
+   "p": 14
   },
   {
    "equipo": "Toronto Maple Leafs",
@@ -1786,9 +2204,9 @@
   },
   {
    "equipo": "Vancouver Canucks",
-   "elo": 1389,
+   "elo": 1387,
    "g": 5,
-   "p": 24
+   "p": 25
   }
  ]
 }

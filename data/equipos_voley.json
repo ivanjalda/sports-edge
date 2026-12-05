@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-05T02:00:00Z",
  "dias_desde_datos": 0,
@@ -10,52 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-05T23:00:00Z",
  "predicciones": [
-  {
-   "id": "401933339",
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "Wisconsin Badgers",
-   "visitante": "Creighton Bluejays",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.5924,
-   "pv": 0.4076,
-   "elo_l": 1907,
-   "elo_v": 1843,
-   "bal_l": [
-    23,
-    8
-   ],
-   "bal_v": [
-    22,
-    9
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401933338",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "BYU Cougars",
-   "visitante": "Texas A&M Aggies",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7928,
-   "pv": 0.2072,
-   "elo_l": 1911,
-   "elo_v": 1786,
-   "bal_l": [
-    26,
-    2
-   ],
-   "bal_v": [
-    17,
-    12
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401933342",
    "fecha": "2026-12-05T23:00:00Z",
@@ -243,6 +197,29 @@
    "marcador": "3-0"
   },
   {
+   "id": "401933338",
+   "fecha": "2026-12-05T02:00:00Z",
+   "local": "BYU Cougars",
+   "visitante": "Texas A&M Aggies",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.7928,
+   "pv": 0.2072,
+   "elo_l": 1911,
+   "elo_v": 1786,
+   "bal_l": [
+    26,
+    2
+   ],
+   "bal_v": [
+    17,
+    12
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": "L",
+   "marcador": "3-2"
+  },
+  {
    "id": "401933315",
    "fecha": "2026-12-05T01:00:00Z",
    "local": "SMU Mustangs",
@@ -333,6 +310,29 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "L",
    "marcador": "3-0"
+  },
+  {
+   "id": "401933339",
+   "fecha": "2026-12-05T01:00:00Z",
+   "local": "Wisconsin Badgers",
+   "visitante": "Creighton Bluejays",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.5924,
+   "pv": 0.4076,
+   "elo_l": 1907,
+   "elo_v": 1843,
+   "bal_l": [
+    23,
+    8
+   ],
+   "bal_v": [
+    22,
+    9
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": "L",
+   "marcador": "3-2"
   },
   {
    "id": "401933334",
@@ -632,64 +632,18 @@
    "creada": "2026-12-03 08:48 UTC",
    "resultado": "V",
    "marcador": "1-3"
-  },
-  {
-   "id": "401933294",
-   "fecha": "2026-12-04T22:00:00Z",
-   "local": "Illinois Fighting Illini",
-   "visitante": "Colorado Buffaloes",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.3972,
-   "pv": 0.6028,
-   "elo_l": 1710,
-   "elo_v": 1752,
-   "bal_l": [
-    19,
-    11
-   ],
-   "bal_v": [
-    20,
-    8
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
-  },
-  {
-   "id": "401933326",
-   "fecha": "2026-12-04T21:30:00Z",
-   "local": "Baylor Bears",
-   "visitante": "Eastern Kentucky Colonels",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.3373,
-   "pv": 0.6627,
-   "elo_l": 1758,
-   "elo_v": 1783,
-   "bal_l": [
-    18,
-    10
-   ],
-   "bal_v": [
-    28,
-    2
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "V",
-   "marcador": "2-3"
   }
  ],
  "directo": {
   "total": 598,
-  "resueltas": 586,
-  "aciertos": 460,
-  "acierto": 0.785,
+  "resueltas": 588,
+  "aciertos": 462,
+  "acierto": 0.7857,
   "ic": [
-   0.7499,
-   0.8163
+   0.7507,
+   0.817
   ],
-  "brier": 0.1477,
+  "brier": 0.1475,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -726,21 +680,21 @@
    "p": 4
   },
   {
+   "equipo": "BYU Cougars",
+   "elo": 1917,
+   "g": 27,
+   "p": 2
+  },
+  {
    "equipo": "SMU Mustangs",
    "elo": 1917,
    "g": 26,
    "p": 5
   },
   {
-   "equipo": "BYU Cougars",
-   "elo": 1911,
-   "g": 26,
-   "p": 2
-  },
-  {
    "equipo": "Wisconsin Badgers",
-   "elo": 1907,
-   "g": 23,
+   "elo": 1915,
+   "g": 24,
    "p": 8
   },
   {
@@ -768,12 +722,6 @@
    "p": 7
   },
   {
-   "equipo": "Creighton Bluejays",
-   "elo": 1843,
-   "g": 22,
-   "p": 9
-  },
-  {
    "equipo": "Oregon Ducks",
    "elo": 1840,
    "g": 25,
@@ -790,6 +738,12 @@
    "elo": 1836,
    "g": 21,
    "p": 9
+  },
+  {
+   "equipo": "Creighton Bluejays",
+   "elo": 1836,
+   "g": 22,
+   "p": 10
   },
   {
    "equipo": "Stanford Cardinal",
@@ -834,16 +788,16 @@
    "p": 12
   },
   {
-   "equipo": "Texas A&M Aggies",
-   "elo": 1786,
-   "g": 17,
-   "p": 12
-  },
-  {
    "equipo": "TCU Horned Frogs",
    "elo": 1783,
    "g": 22,
    "p": 8
+  },
+  {
+   "equipo": "Texas A&M Aggies",
+   "elo": 1780,
+   "g": 17,
+   "p": 13
   },
   {
    "equipo": "Marquette Golden Eagles",

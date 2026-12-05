@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "UFC",
  "desde": "20250111",
- "datos_hasta": "2026-11-21T18:00:00Z",
+ "datos_hasta": "2026-12-05T14:50:00Z",
  "total": {
-  "n": 872,
-  "aciertos": 535,
-  "acierto": 0.6135,
+  "n": 873,
+  "aciertos": 536,
+  "acierto": 0.614,
   "ic": [
-   0.5808,
-   0.6453
+   0.5812,
+   0.6457
   ],
   "brier": 0.2383
  },
  "base_local": {
-  "n": 872,
-  "acierto": 0.555
+  "n": 873,
+  "acierto": 0.5544
  },
  "base_balance": {
   "n": 0,
@@ -55,9 +55,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 691,
-   "prometido": 0.5445,
-   "real": 0.5977
+   "n": 692,
+   "prometido": 0.5446,
+   "real": 0.5983
   },
   {
    "desde": 60,
@@ -100,24 +100,24 @@
    "brier": 0.2369
   },
   "2026": {
-   "n": 394,
-   "aciertos": 235,
-   "acierto": 0.5964,
+   "n": 395,
+   "aciertos": 236,
+   "acierto": 0.5975,
    "ic": [
-    0.5473,
-    0.6437
+    0.5484,
+    0.6447
    ],
-   "brier": 0.2401
+   "brier": 0.2399
   }
  },
  "fases": {
   "regular": {
-   "n": 872,
-   "aciertos": 535,
-   "acierto": 0.6135,
+   "n": 873,
+   "aciertos": 536,
+   "acierto": 0.614,
    "ic": [
-    0.5808,
-    0.6453
+    0.5812,
+    0.6457
    ],
    "brier": 0.2383
   }
@@ -134,17 +134,26 @@
    "brier": 0.2324
   },
   "visitante": {
-   "n": 425,
-   "aciertos": 238,
-   "acierto": 0.56,
+   "n": 426,
+   "aciertos": 239,
+   "acierto": 0.561,
    "ic": [
-    0.5125,
-    0.6064
+    0.5136,
+    0.6074
    ],
-   "brier": 0.2446
+   "brier": 0.2444
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-05T14:50:00Z",
+   "local": "Marco Tulio",
+   "visitante": "JunYong Park",
+   "marcador": "0-1",
+   "fav": "JunYong Park",
+   "pp": 0.5856,
+   "ok": true
+  },
   {
    "fecha": "2026-11-21T18:00:00Z",
    "local": "Jiří Procházka",
@@ -360,15 +369,6 @@
    "fav": "Elijah Smith",
    "pp": 0.598,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-08T01:00:00Z",
-   "local": "Billy Elekana",
-   "visitante": "Lucas Fernando",
-   "marcador": "0-1",
-   "fav": "Billy Elekana",
-   "pp": 0.5629,
-   "ok": false
   }
  ],
  "motor": {
@@ -383,16 +383,16 @@
   },
   "sd": 0.993,
   "motor": {
-   "n": 872,
-   "acierto": 0.6135,
+   "n": 873,
+   "acierto": 0.614,
    "brier": 0.2383,
-   "logloss": 0.6695
+   "logloss": 0.6693
   },
   "elo_basico": {
-   "n": 872,
-   "acierto": 0.6158,
+   "n": 873,
+   "acierto": 0.6163,
    "brier": 0.2406,
-   "logloss": 0.6742
+   "logloss": 0.6741
   },
   "escalas": {
    "temporada": true,
@@ -402,8 +402,8 @@
    "descanso": false
   },
   "local": {
-   "n": 872,
-   "acierto": 0.555
+   "n": 873,
+   "acierto": 0.5544
   },
   "temporadas_prueba": [
    2025,

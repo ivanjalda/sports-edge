@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-12-05T01:30:00Z",
+ "datos_hasta": "2026-12-05T03:00:00Z",
  "total": {
-  "n": 7387,
+  "n": 7388,
   "aciertos": 5357,
-  "acierto": 0.7252,
+  "acierto": 0.7251,
   "ic": [
-   0.7149,
-   0.7353
+   0.7148,
+   0.7352
   ],
-  "brier": 0.1792
+  "brier": 0.1793
  },
  "base_local": {
-  "n": 7387,
-  "acierto": 0.6583
+  "n": 7388,
+  "acierto": 0.6582
  },
  "base_balance": {
-  "n": 5059,
+  "n": 5060,
   "acierto": 0.664,
-  "nuestro": 0.7021
+  "nuestro": 0.702
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 5829,
-   "conf": 0.7873,
-   "acierto": 0.7739,
+   "n": 5830,
+   "conf": 0.7872,
+   "acierto": 0.7738,
    "ic": [
-    0.763,
-    0.7844
+    0.7628,
+    0.7843
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 1591,
+   "n": 1592,
    "prometido": 0.6504,
-   "real": 0.6411
+   "real": 0.6407
   },
   {
    "desde": 70,
@@ -103,24 +103,24 @@
    "brier": 0.1826
   },
   "2027": {
-   "n": 1535,
+   "n": 1536,
    "aciertos": 1136,
-   "acierto": 0.7401,
+   "acierto": 0.7396,
    "ic": [
-    0.7175,
-    0.7614
+    0.7171,
+    0.7609
    ],
-   "brier": 0.1663
+   "brier": 0.1665
   }
  },
  "fases": {
   "regular": {
-   "n": 7282,
+   "n": 7283,
    "aciertos": 5290,
-   "acierto": 0.7264,
+   "acierto": 0.7263,
    "ic": [
-    0.7161,
-    0.7366
+    0.716,
+    0.7365
    ],
    "brier": 0.1789
   },
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 5649,
+   "n": 5650,
    "aciertos": 4241,
-   "acierto": 0.7508,
+   "acierto": 0.7506,
    "ic": [
-    0.7393,
-    0.7619
+    0.7392,
+    0.7617
    ],
-   "brier": 0.1674
+   "brier": 0.1675
   },
   "visitante": {
    "n": 1738,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-05T03:00:00Z",
+   "local": "Loyola Marymount Lions",
+   "visitante": "Hawai'i Rainbow Warriors",
+   "marcador": "56-61",
+   "fav": "Loyola Marymount Lions",
+   "pp": 0.6648,
+   "ok": false
+  },
   {
    "fecha": "2026-12-05T01:30:00Z",
    "local": "Norfolk State Spartans",
@@ -373,15 +382,6 @@
    "fav": "UC Santa Barbara Gauchos",
    "pp": 0.7929,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-04T02:00:00Z",
-   "local": "Utah Tech Trailblazers",
-   "visitante": "Weber State Wildcats",
-   "marcador": "82-77",
-   "fav": "Utah Tech Trailblazers",
-   "pp": 0.8335,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,16 +396,16 @@
   },
   "sd": 16.124,
   "motor": {
-   "n": 7387,
-   "acierto": 0.7252,
-   "brier": 0.1792,
-   "logloss": 0.5305
+   "n": 7388,
+   "acierto": 0.7251,
+   "brier": 0.1793,
+   "logloss": 0.5306
   },
   "elo_basico": {
-   "n": 7387,
-   "acierto": 0.7137,
+   "n": 7388,
+   "acierto": 0.7136,
    "brier": 0.1868,
-   "logloss": 0.5532
+   "logloss": 0.5533
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 7387,
-   "acierto": 0.6583
+   "n": 7388,
+   "acierto": 0.6582
   },
   "temporadas_prueba": [
    2026,

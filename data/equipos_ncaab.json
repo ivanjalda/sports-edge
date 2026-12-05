@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-05T01:30:00Z",
+ "datos_hasta": "2026-12-05T03:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-05T17:00:00Z",
  "predicciones": [
-  {
-   "id": "401917557",
-   "fecha": "2026-12-05T03:00:00Z",
-   "local": "Loyola Marymount Lions",
-   "visitante": "Hawai'i Rainbow Warriors",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6648,
-   "pv": 0.3352,
-   "elo_l": 1514,
-   "elo_v": 1530,
-   "bal_l": [
-    5,
-    4
-   ],
-   "bal_v": [
-    4,
-    3
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401909745",
    "fecha": "2026-12-05T17:00:00Z",
@@ -3417,6 +3394,29 @@
  ],
  "recientes": [
   {
+   "id": "401917557",
+   "fecha": "2026-12-05T03:00:00Z",
+   "local": "Loyola Marymount Lions",
+   "visitante": "Hawai'i Rainbow Warriors",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6648,
+   "pv": 0.3352,
+   "elo_l": 1514,
+   "elo_v": 1530,
+   "bal_l": [
+    5,
+    4
+   ],
+   "bal_v": [
+    4,
+    3
+   ],
+   "creada": "2026-12-03 08:48 UTC",
+   "resultado": "V",
+   "marcador": "56-61"
+  },
+  {
    "id": "401925899",
    "fecha": "2026-12-05T01:30:00Z",
    "local": "Norfolk State Spartans",
@@ -3852,41 +3852,18 @@
    "creada": "2026-12-02 04:04 UTC",
    "resultado": "L",
    "marcador": "96-92"
-  },
-  {
-   "id": "401917376",
-   "fecha": "2026-12-04T03:00:00Z",
-   "local": "UC Irvine Anteaters",
-   "visitante": "UC Riverside Highlanders",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8542,
-   "pv": 0.1458,
-   "elo_l": 1608,
-   "elo_v": 1435,
-   "bal_l": [
-    3,
-    3
-   ],
-   "bal_v": [
-    3,
-    3
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": "L",
-   "marcador": "87-78"
   }
  ],
  "directo": {
   "total": 1212,
-  "resueltas": 1058,
+  "resueltas": 1059,
   "aciertos": 751,
-  "acierto": 0.7098,
+  "acierto": 0.7092,
   "ic": [
-   0.6818,
-   0.7364
+   0.6811,
+   0.7357
   ],
-  "brier": 0.1821,
+  "brier": 0.1824,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -4769,6 +4746,12 @@
    "p": 3
   },
   {
+   "equipo": "Hawai'i Rainbow Warriors",
+   "elo": 1543,
+   "g": 5,
+   "p": 3
+  },
+  {
    "equipo": "Pennsylvania Quakers",
    "elo": 1542,
    "g": 4,
@@ -4827,12 +4810,6 @@
    "elo": 1531,
    "g": 6,
    "p": 2
-  },
-  {
-   "equipo": "Hawai'i Rainbow Warriors",
-   "elo": 1530,
-   "g": 4,
-   "p": 3
   },
   {
    "equipo": "Colgate Raiders",
@@ -4937,12 +4914,6 @@
    "p": 5
   },
   {
-   "equipo": "Loyola Marymount Lions",
-   "elo": 1514,
-   "g": 5,
-   "p": 4
-  },
-  {
    "equipo": "Louisiana Tech Bulldogs",
    "elo": 1514,
    "g": 4,
@@ -5036,6 +5007,12 @@
    "equipo": "Mercer Bears",
    "elo": 1501,
    "g": 3,
+   "p": 5
+  },
+  {
+   "equipo": "Loyola Marymount Lions",
+   "elo": 1501,
+   "g": 5,
    "p": 5
   },
   {

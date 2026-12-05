@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "UFC",
- "datos_hasta": "2026-11-21T18:00:00Z",
- "dias_desde_datos": 13,
+ "datos_hasta": "2026-12-05T14:50:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-05T15:00:00Z",
+ "proximo": "2026-12-05T18:00:00Z",
  "predicciones": [
-  {
-   "id": "401933603",
-   "fecha": "2026-12-05T15:00:00Z",
-   "local": "Marco Tulio",
-   "visitante": "JunYong Park",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.4144,
-   "pv": 0.5856,
-   "elo_l": 1518,
-   "elo_v": 1563,
-   "bal_l": [
-    0,
-    1
-   ],
-   "bal_v": [
-    0,
-    0
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401933601",
    "fecha": "2026-12-05T15:00:00Z",
@@ -137,21 +114,21 @@
       "casa": "Nordic Bet"
      },
      "L": {
-      "c": 1.85,
+      "c": 1.87,
       "casa": "Betfair"
      }
     },
     "mercado": {
-     "L": 0.5378,
-     "V": 0.4622
+     "L": 0.5344,
+     "V": 0.4656
     },
     "casas": 15,
     "ev": {
-     "L": 0.1067,
+     "L": 0.1186,
      "V": -0.1241
     },
     "valor": [],
-    "actualizado": "2026-12-04 15:46 UTC"
+    "actualizado": "2026-12-05 16:12 UTC"
    },
    "cuota_guardada": {
     "fecha": "2026-12-02 04:04 UTC",
@@ -237,25 +214,25 @@
    "cuota": {
     "mejor": {
      "L": {
-      "c": 1.6,
-      "casa": "Coolbet"
+      "c": 1.65,
+      "casa": "Matchbook"
      },
      "V": {
       "c": 2.5,
-      "casa": "1xBet"
+      "casa": "Matchbook"
      }
     },
     "mercado": {
-     "L": 0.6115,
-     "V": 0.3885
+     "L": 0.6014,
+     "V": 0.3986
     },
     "casas": 15,
     "ev": {
-     "L": -0.4931,
+     "L": -0.4773,
      "V": 0.708
     },
     "valor": [],
-    "actualizado": "2026-12-04 15:46 UTC"
+    "actualizado": "2026-12-05 16:12 UTC"
    },
    "cuota_guardada": {
     "fecha": "2026-12-04 15:46 UTC",
@@ -266,6 +243,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401933603",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Marco Tulio",
+   "visitante": "JunYong Park",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4144,
+   "pv": 0.5856,
+   "elo_l": 1518,
+   "elo_v": 1563,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "0-1"
+  },
   {
    "id": "401927851",
    "fecha": "2026-11-21T18:00:00Z",
@@ -1020,14 +1020,14 @@
  ],
  "directo": {
   "total": 22,
-  "resueltas": 15,
-  "aciertos": 8,
-  "acierto": 0.5333,
+  "resueltas": 16,
+  "aciertos": 9,
+  "acierto": 0.5625,
   "ic": [
-   0.3012,
-   0.7519
+   0.3318,
+   0.769
   ],
-  "brier": 0.2441,
+  "brier": 0.2395,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1526,6 +1526,12 @@
    "p": 0
   },
   {
+   "equipo": "JunYong Park",
+   "elo": 1582,
+   "g": 1,
+   "p": 0
+  },
+  {
    "equipo": "Dominick Reyes",
    "elo": 1582,
    "g": 2,
@@ -1800,12 +1806,6 @@
    "elo": 1563,
    "g": 1,
    "p": 1
-  },
-  {
-   "equipo": "JunYong Park",
-   "elo": 1563,
-   "g": 0,
-   "p": 0
   },
   {
    "equipo": "Manon Fiorot",
@@ -2822,12 +2822,6 @@
    "p": 0
   },
   {
-   "equipo": "Marco Tulio",
-   "elo": 1518,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Javid Basharat",
    "elo": 1518,
    "g": 0,
@@ -3446,6 +3440,12 @@
    "p": 0
   },
   {
+   "equipo": "Marco Tulio",
+   "elo": 1499,
+   "g": 0,
+   "p": 2
+  },
+  {
    "equipo": "Alberto Montes",
    "elo": 1499,
    "g": 1,
@@ -3842,13 +3842,13 @@
    "p": 0
   },
   {
-   "equipo": "Holly Holm",
+   "equipo": "Silvana Gomez Juarez",
    "elo": 1484,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Silvana Gomez Juarez",
+   "equipo": "Holly Holm",
    "elo": 1484,
    "g": 0,
    "p": 0
@@ -4010,16 +4010,16 @@
    "p": 1
   },
   {
-   "equipo": "Nick Maximov",
-   "elo": 1481,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Ding Meng",
    "elo": 1481,
    "g": 0,
    "p": 1
+  },
+  {
+   "equipo": "Nick Maximov",
+   "elo": 1481,
+   "g": 0,
+   "p": 0
   },
   {
    "equipo": "Blagoy Ivanov",
@@ -5264,7 +5264,19 @@
    "p": 0
   },
   {
-   "equipo": "Jessica-Rose Clark",
+   "equipo": "David Dvorak",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Denys Bondar",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Ramona Pascual",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5282,19 +5294,7 @@
    "p": 0
   },
   {
-   "equipo": "Ramona Pascual",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Denys Bondar",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "David Dvorak",
+   "equipo": "Jessica-Rose Clark",
    "elo": 1442,
    "g": 0,
    "p": 0

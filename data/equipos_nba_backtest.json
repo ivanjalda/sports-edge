@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-12-05T00:00:00Z",
+ "datos_hasta": "2026-12-05T02:30:00Z",
  "total": {
-  "n": 1648,
-  "aciertos": 1122,
-  "acierto": 0.6808,
+  "n": 1649,
+  "aciertos": 1123,
+  "acierto": 0.681,
   "ic": [
-   0.6579,
-   0.7029
+   0.6581,
+   0.7031
   ],
-  "brier": 0.2101
+  "brier": 0.21
  },
  "base_local": {
-  "n": 1648,
-  "acierto": 0.5479
+  "n": 1649,
+  "acierto": 0.5476
  },
  "base_balance": {
-  "n": 1465,
-  "acierto": 0.6683,
-  "nuestro": 0.6874
+  "n": 1466,
+  "acierto": 0.6685,
+  "nuestro": 0.6876
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1176,
+   "n": 1177,
    "conf": 0.7342,
-   "acierto": 0.7168,
+   "acierto": 0.7171,
    "ic": [
-    0.6904,
-    0.7418
+    0.6907,
+    0.7421
    ]
   },
   {
    "min": 0.7,
-   "n": 689,
-   "conf": 0.7939,
-   "acierto": 0.7605,
+   "n": 690,
+   "conf": 0.7938,
+   "acierto": 0.7609,
    "ic": [
-    0.7273,
-    0.7909
+    0.7277,
+    0.7912
    ]
   },
   {
@@ -72,9 +72,9 @@
   {
    "desde": 70,
    "hasta": 80,
-   "n": 400,
+   "n": 401,
    "prometido": 0.7479,
-   "real": 0.705
+   "real": 0.7057
   },
   {
    "desde": 80,
@@ -103,26 +103,26 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 326,
-   "aciertos": 215,
-   "acierto": 0.6595,
+   "n": 327,
+   "aciertos": 216,
+   "acierto": 0.6606,
    "ic": [
-    0.6065,
-    0.7088
+    0.6076,
+    0.7097
    ],
-   "brier": 0.2235
+   "brier": 0.223
   }
  },
  "fases": {
   "regular": {
-   "n": 1563,
-   "aciertos": 1068,
-   "acierto": 0.6833,
+   "n": 1564,
+   "aciertos": 1069,
+   "acierto": 0.6835,
    "ic": [
-    0.6598,
-    0.7059
+    0.66,
+    0.7061
    ],
-   "brier": 0.2095
+   "brier": 0.2094
   },
   "playoff": {
    "n": 85,
@@ -147,17 +147,26 @@
    "brier": 0.2108
   },
   "visitante": {
-   "n": 605,
-   "aciertos": 412,
-   "acierto": 0.681,
+   "n": 606,
+   "aciertos": 413,
+   "acierto": 0.6815,
    "ic": [
-    0.6428,
-    0.7169
+    0.6434,
+    0.7174
    ],
-   "brier": 0.209
+   "brier": 0.2088
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-05T02:30:00Z",
+   "local": "Dallas Mavericks",
+   "visitante": "San Antonio Spurs",
+   "marcador": "122-129",
+   "fav": "San Antonio Spurs",
+   "pp": 0.749,
+   "ok": true
+  },
   {
    "fecha": "2026-12-05T00:00:00Z",
    "local": "Atlanta Hawks",
@@ -373,15 +382,6 @@
    "fav": "New Orleans Pelicans",
    "pp": 0.5469,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-01T01:00:00Z",
-   "local": "Milwaukee Bucks",
-   "visitante": "San Antonio Spurs",
-   "marcador": "132-125",
-   "fav": "San Antonio Spurs",
-   "pp": 0.8608,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 16.002,
+  "sd": 16.001,
   "motor": {
-   "n": 1648,
-   "acierto": 0.6808,
-   "brier": 0.2101,
-   "logloss": 0.6086
+   "n": 1649,
+   "acierto": 0.681,
+   "brier": 0.21,
+   "logloss": 0.6085
   },
   "elo_basico": {
-   "n": 1648,
-   "acierto": 0.6663,
-   "brier": 0.2148,
-   "logloss": 0.6207
+   "n": 1649,
+   "acierto": 0.6665,
+   "brier": 0.2147,
+   "logloss": 0.6205
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1648,
-   "acierto": 0.5479
+   "n": 1649,
+   "acierto": 0.5476
   },
   "temporadas_prueba": [
    2026,

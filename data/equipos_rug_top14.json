@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "Top 14",
- "datos_hasta": "2026-11-29T20:05:00Z",
- "dias_desde_datos": 5,
+ "datos_hasta": "2026-12-05T13:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-05T13:30:00Z",
+ "proximo": "2026-12-05T20:00:00Z",
  "predicciones": [
-  {
-   "id": "604437",
-   "fecha": "2026-12-05T13:30:00Z",
-   "local": "Stade Toulousain",
-   "visitante": "Racing 92",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8589,
-   "pv": 0.1411,
-   "elo_l": 1638,
-   "elo_v": 1525,
-   "bal_l": [
-    7,
-    3
-   ],
-   "bal_v": [
-    4,
-    6
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604431",
    "fecha": "2026-12-05T15:35:00Z",
@@ -173,6 +150,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "604437",
+   "fecha": "2026-12-05T13:30:00Z",
+   "local": "Stade Toulousain",
+   "visitante": "Racing 92",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8589,
+   "pv": 0.1411,
+   "elo_l": 1638,
+   "elo_v": 1525,
+   "bal_l": [
+    7,
+    3
+   ],
+   "bal_v": [
+    4,
+    6
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "29-12"
+  },
   {
    "id": "604426",
    "fecha": "2026-11-29T20:05:00Z",
@@ -337,14 +337,14 @@
  ],
  "directo": {
   "total": 14,
-  "resueltas": 7,
-  "aciertos": 5,
-  "acierto": 0.7143,
+  "resueltas": 8,
+  "aciertos": 6,
+  "acierto": 0.75,
   "ic": [
-   0.3589,
-   0.9178
+   0.4093,
+   0.9285
   ],
-  "brier": 0.1189,
+  "brier": 0.1065,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -352,8 +352,8 @@
  "ranking": [
   {
    "equipo": "Stade Toulousain",
-   "elo": 1638,
-   "g": 7,
+   "elo": 1646,
+   "g": 8,
    "p": 3
   },
   {
@@ -400,9 +400,9 @@
   },
   {
    "equipo": "Racing 92",
-   "elo": 1525,
+   "elo": 1517,
    "g": 4,
-   "p": 6
+   "p": 7
   },
   {
    "equipo": "Toulon",

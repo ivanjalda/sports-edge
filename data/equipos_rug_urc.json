@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-05 03:49 UTC",
+ "actualizado": "2026-12-05 16:12 UTC",
  "liga": "United Rugby Championship",
- "datos_hasta": "2026-12-04T19:45:00Z",
+ "datos_hasta": "2026-12-05T12:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-05T12:30:00Z",
+ "proximo": "2026-12-05T17:15:00Z",
  "predicciones": [
-  {
-   "id": "604074",
-   "fecha": "2026-12-05T12:30:00Z",
-   "local": "Lions",
-   "visitante": "Bulls",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.2874,
-   "pv": 0.7126,
-   "elo_l": 1516,
-   "elo_v": 1641,
-   "bal_l": [
-    2,
-    3
-   ],
-   "bal_v": [
-    4,
-    1
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604075",
    "fecha": "2026-12-05T15:00:00Z",
@@ -151,6 +128,29 @@
  ],
  "recientes": [
   {
+   "id": "604074",
+   "fecha": "2026-12-05T12:30:00Z",
+   "local": "Lions",
+   "visitante": "Bulls",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2874,
+   "pv": 0.7126,
+   "elo_l": 1516,
+   "elo_v": 1641,
+   "bal_l": [
+    2,
+    3
+   ],
+   "bal_v": [
+    4,
+    1
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "39-30"
+  },
+  {
    "id": "604072",
    "fecha": "2026-12-04T19:45:00Z",
    "local": "Ospreys",
@@ -199,14 +199,14 @@
  ],
  "directo": {
   "total": 8,
-  "resueltas": 2,
+  "resueltas": 3,
   "aciertos": 2,
-  "acierto": 1.0,
+  "acierto": 0.6667,
   "ic": [
-   0.3424,
-   1.0
+   0.2077,
+   0.9385
   ],
-  "brier": 0.0249,
+  "brier": 0.1858,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -225,12 +225,6 @@
    "p": 0
   },
   {
-   "equipo": "Bulls",
-   "elo": 1641,
-   "g": 4,
-   "p": 1
-  },
-  {
    "equipo": "Stormers",
    "elo": 1630,
    "g": 4,
@@ -243,6 +237,18 @@
    "p": 1
   },
   {
+   "equipo": "Bulls",
+   "elo": 1615,
+   "g": 4,
+   "p": 2
+  },
+  {
+   "equipo": "Lions",
+   "elo": 1541,
+   "g": 3,
+   "p": 3
+  },
+  {
    "equipo": "Cardiff Blues",
    "elo": 1522,
    "g": 3,
@@ -253,12 +259,6 @@
    "elo": 1517,
    "g": 5,
    "p": 1
-  },
-  {
-   "equipo": "Lions",
-   "elo": 1516,
-   "g": 2,
-   "p": 3
   },
   {
    "equipo": "Munster",
