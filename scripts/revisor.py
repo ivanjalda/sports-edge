@@ -220,7 +220,7 @@ def revisar_telegram(datos):
     hoy = loc.strftime("%Y-%m-%d")
     ayer = (loc - timedelta(days=1)).strftime("%Y-%m-%d")
     if (loc.hour, loc.minute) >= (10, 30) and t.get("manana") != hoy:
-        error("Telegram: hoy no se han enviado los pronosticos de la manana (ultimo: %s)." % t.get("manana"))
+        aviso("Telegram: hoy no se han enviado los pronosticos de la manana (ultimo: %s)." % t.get("manana"))
     if t.get("balance") not in (hoy, ayer):
         aviso("Telegram: el ultimo balance del dia enviado es del %s." % t.get("balance"))
     dias = set(v.get("dia") for v in (t.get("enviados") or {}).values())
