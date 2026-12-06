@@ -407,9 +407,11 @@ def usuarios():
                                                          "data", "premium.json"), encoding="utf-8")).get("activo"))
     except Exception:
         solo_premium = False
+    # Lista privada de socios (la escribe scripts/premium.py con los pagos de Stripe; el navegador no puede tocarla)
+    socios = {x.id for x in db.collection("socios").where("activo", "==", True).stream()} if solo_premium else set()
     for d in db.collection("usuarios").where("email_diario", "==", True).stream():
         u = d.to_dict()
-        if solo_premium and u.get("premium") is not True:
+        if solo_premium and (d.id not in socios if socios else u.get("premium") is not True):
             continue
         u["_ref"] = d.reference
         try:
