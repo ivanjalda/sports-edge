@@ -103,6 +103,24 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
  .it .mt .mb{display:block}
 }
 @media(min-width:901px){ .it .mt .mb{display:none} }
+.oferta{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:center;margin:14px 0 6px;padding:20px 24px;border-radius:16px;border:1px solid rgba(233,185,73,.45);background:radial-gradient(900px 300px at 0% 0%,rgba(34,197,94,.14),transparent 60%),radial-gradient(700px 300px at 100% 100%,rgba(233,185,73,.14),transparent 60%),var(--card)}
+.oferta .tg{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#e9b949;margin-bottom:4px}
+.oferta h3{margin:0 0 6px;font-size:20px;line-height:1.25}
+.oferta ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:14px}
+.oferta .bt{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.oferta .cp{display:block;text-align:center;padding:14px 18px;border-radius:12px;background:#e9b949;color:#1a1300;font-weight:900;font-size:17px;text-decoration:none}
+.oferta .cp:hover{filter:brightness(1.07)}
+.oferta .cf{display:block;text-align:center;padding:11px 18px;border-radius:12px;border:1px solid var(--line);color:var(--txt);font-weight:700;text-decoration:none}
+.oferta .cf:hover{border-color:var(--acc)}
+.oferta .mn{font-size:12px;color:var(--mut);text-align:center}
+.redes{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.redes a{color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+.redes a:hover{color:var(--txt);border-color:var(--acc)}
+.hist{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.hist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--txt);text-decoration:none}
+.hist a:hover{border-color:var(--acc)} .hist b{font-size:22px;display:block} .hist span{color:var(--mut);font-size:12.5px}
+.hist .tot{border-color:rgba(34,197,94,.5)}
+@media(max-width:860px){ .oferta{grid-template-columns:1fr} }
 @media(max-width:720px){ main{padding:12px 8px} .hero h1{font-size:22px} }
 /* Franja en directo */
 .lvs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:4px 0 14px;width:100%}
@@ -131,9 +149,24 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
   <section class="hero">
     <h1 id="h1"></h1>
     <p id="sub"></p>
+    <div class="oferta" id="oferta">
+      <div>
+        <span class="tg">💎 SportEVLab Premium</span>
+        <h3 id="of-h">Todos los pronósticos del día en tu Telegram privado y en tu correo</h3>
+        <ul id="of-l"><li>Todos los partidos de 12 deportes, no solo los 3 gratis</li><li>Tu Telegram personal con los pronósticos de tus deportes</li><li>Resultados en directo y balance de cada noche</li><li>Historial público: cada acierto y cada fallo, sin promesas de ganancias</li></ul>
+      </div>
+      <div class="bt">
+        <a class="cp" id="of-b" href="https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J">Hazte Premium · 5 €/mes</a>
+        <a class="cf" id="of-f" href="cuenta.html">Crear cuenta gratis</a>
+        <div class="mn" id="of-n">Pago seguro con Stripe · cancelas cuando quieras · solo +18</div>
+      </div>
+    </div>
+    <div class="redes" id="redes"><a href="https://www.instagram.com/sportevlab/" target="_blank" rel="noopener">📸 Instagram</a><a href="https://www.facebook.com/profile.php?id=61597202183637" target="_blank" rel="noopener">👍 Facebook</a><a href="https://t.me/sportevlab" target="_blank" rel="noopener">📲 Telegram</a><a href="diario/">📰 Diario</a></div>
   </section>
   <div class="lvs" id="lvs" style="display:none"></div>
   <div class="kpis" id="kpis"></div>
+  <h2 id="h-hist">Nuestro historial real: aciertos y fallos</h2><div class="note" id="n-hist"></div>
+  <div class="hist" id="hist"></div>
   <div class="clocks" id="clocks"></div>
 
   <h2 id="h-top"></h2><div class="note" id="n-top"></div>
@@ -174,6 +207,10 @@ es:{h1:'Predicciones deportivas con <span>datos reales</span>',
  h_news:"Noticias de deportes",n_news:"Titulares de los principales medios deportivos, actualizados automáticamente cada día. Pulsa para leer la noticia completa en la web del medio.",
  nonews:"Todavía no hay noticias. Se cargan con la próxima actualización del motor.",
  n_all:"Todas",n_futbol:"Fútbol",n_tenis:"Tenis",n_baloncesto:"Baloncesto",n_hockey:"Hockey",n_general:"Otros deportes",more:"Ver más noticias",ago_h:"hace %d h",ago_m:"hace %d min",
+ of_h:"Todos los pronósticos del día en tu Telegram privado y en tu correo",of_l:["Todos los partidos de 12 deportes, no solo los 3 gratis","Tu Telegram personal con los pronósticos de tus deportes","Resultados en directo y balance de cada noche","Historial público: cada acierto y cada fallo, sin promesas de ganancias"],
+ of_b:"Hazte Premium · %s/mes",of_f:"Crear cuenta gratis",of_f2:"Mi cuenta y mis avisos",of_n:"Pago seguro con Stripe · cancelas cuando quieras · solo +18",
+ h_hist:"Nuestro historial real: aciertos y fallos",n_hist:"Predicciones publicadas antes de cada partido y ya resueltas. No se borra ni se cambia ninguna. Acertar el favorito no significa ganar dinero apostando: no prometemos ganancias.",
+ hist_tot:"en total",hist_res:"resueltas",hist_ver:"Ver cada acierto y cada fallo →",
  foot:"Solo para mayores de 18 años. Las probabilidades son estimaciones estadísticas y no garantizan resultados. Juega con responsabilidad."},
 en:{h1:'Sports predictions built on <span>real data</span>',
  sub:"We calculate the probability of every outcome with our own models fed only with real results, compare it with the bookmakers' odds and publish every hit and every miss. Nothing is deleted or edited.",
@@ -193,6 +230,10 @@ en:{h1:'Sports predictions built on <span>real data</span>',
  h_news:"Sports news",n_news:"Headlines from leading sports media, updated automatically every day. Tap to read the full story on the publisher's site.",
  nonews:"No news yet. It loads with the next engine update.",
  n_all:"All",n_futbol:"Football",n_tenis:"Tennis",n_baloncesto:"Basketball",n_hockey:"Hockey",n_general:"Other sports",more:"More news",ago_h:"%dh ago",ago_m:"%d min ago",
+ of_h:"Every prediction of the day in your private Telegram and your inbox",of_l:["Every game across 12 sports, not just the 3 free picks","Your personal Telegram with the picks for your sports","Live results and a nightly balance","Public record: every hit and every miss, no profit promises"],
+ of_b:"Go Premium · %s/month",of_f:"Create a free account",of_f2:"My account and alerts",of_n:"Secure payment with Stripe · cancel any time · 18+ only",
+ h_hist:"Our real track record: hits and misses",n_hist:"Predictions published before each game and already settled. None is ever deleted or edited. Picking the favourite does not mean making money betting: we promise no profits.",
+ hist_tot:"overall",hist_res:"settled",hist_ver:"See every hit and every miss →",
  foot:"18+ only. Probabilities are statistical estimates and do not guarantee results. Please gamble responsibly."}
 };
 var DEP={
@@ -321,6 +362,7 @@ function render(){
   ["sub","h-top","n-top","h-val","n-val","h-sp","n-sp","h-soon","n-soon","h-how"].forEach(function(id){
     document.getElementById(id).textContent=t(id.replace("-","_")); });
   document.getElementById("foot").textContent=t("foot");
+  pintarOferta(); pintarHist();
   var deps=["futbol","tenis","baloncesto","hockey","americano","mma","beisbol","voleibol","rugby","motor","golf"], R={}, totN=0, totUp=0, comp=0;
   deps.forEach(function(d){ R[d]=resumenDep(d); totN+=R[d].n||0; totUp+=R[d].up||0; comp+=DEP[d].n; });
   var upd=(D.f_stats&&D.f_stats.actualizado)||(D.t&&D.t.actualizado)||"";
@@ -379,6 +421,37 @@ var cargas=[load("predicciones.json","f_pred"),load("estadisticas.json","f_stats
 render();
 Promise.all(cargas).then(render);
 setInterval(tickClocks,30000);
+
+/* Oferta Premium y historial real (datos de data/premium.json y data/panel.json) */
+var PREM={precio:"5 €",precio_en:"€5",enlace_pago:"https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J"}, PANEL=null;
+function dentroCuenta(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
+function pintarOferta(){
+  var dentro=dentroCuenta();
+  document.getElementById("of-h").textContent=t("of_h");
+  document.getElementById("of-l").innerHTML=t("of_l").map(function(x){ return "<li>"+x+"</li>"; }).join("");
+  var b=document.getElementById("of-b");
+  b.textContent=t("of_b").replace("%s",lang==="es"?PREM.precio:PREM.precio_en);
+  /* con cuenta se paga desde Mi cuenta: asi el pago queda unido a la cuenta y al Telegram personal */
+  b.href=dentro?"cuenta.html#avisos":(PREM.enlace_pago+"?locale="+(lang==="es"?"es":"en"));
+  var f=document.getElementById("of-f"); f.textContent=dentro?t("of_f2"):t("of_f"); f.href=dentro?"cuenta.html#avisos":"cuenta.html";
+  document.getElementById("of-n").textContent=t("of_n");
+}
+function pintarHist(){
+  document.getElementById("h-hist").textContent=t("h_hist");
+  document.getElementById("n-hist").textContent=t("n_hist");
+  var el=document.getElementById("hist"); if(!PANEL){ el.innerHTML=""; return; }
+  var m=(PANEL.motores||[]).filter(function(x){ return x.directo&&x.directo.resueltas>=20&&x.directo.acierto!=null&&x.dep!=="motor"&&x.dep!=="golf"; });
+  var por={}; m.forEach(function(x){ var d=por[x.dep]||(por[x.dep]={n:0,a:0}); d.n+=x.directo.resueltas; d.a+=x.directo.resueltas*x.directo.acierto; });
+  var tn=0, ta=0, deps=Object.keys(por).sort(function(a,b){ return por[b].n-por[a].n; });
+  deps.forEach(function(d){ tn+=por[d].n; ta+=por[d].a; });
+  function pc(x){ return (x*100).toFixed(1).replace(".",lang==="es"?",":".")+" %"; }
+  var h=tn?'<a class="tot" href="estadisticas.html"><b>'+pc(ta/tn)+'</b><span>'+tn.toLocaleString(loc())+' '+t("hist_res")+' · '+t("hist_tot")+'</span></a>':"";
+  deps.forEach(function(d){ var x=DEP[d]||{}; h+='<a href="'+(x.url||"estadisticas.html")+'"><b>'+pc(por[d].a/por[d].n)+'</b><span>'+(x.ic||"")+" "+(x[lang]||d)+' · '+por[d].n.toLocaleString(loc())+' '+t("hist_res")+'</span></a>'; });
+  h+='<a href="estadisticas.html"><b>📊</b><span>'+t("hist_ver")+'</span></a>';
+  el.innerHTML=h;
+}
+fetch("data/premium.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ if(d&&d.enlace_pago){ PREM=d; pintarOferta(); } }).catch(function(){});
+fetch("data/panel.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ PANEL=d; pintarHist(); }).catch(function(){});
 </script>
 <script>
 /* Franja "en directo" de Inicio: marcadores reales de ESPN y nuestro pronostico publicado antes del partido */
@@ -463,12 +536,12 @@ setInterval(tickClocks,30000);
   <div style="width:100%;max-width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px;align-items:center;">
     <div style="color:var(--txt);font-weight:600;font-size:12px;">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</div>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;">
-      <a href="mailto:community16jalda@gmail.com" style="color:var(--blue);text-decoration:none;font-weight:500;">community16jalda@gmail.com</a>
+      <a href="mailto:contacto@sportevlab.com" style="color:var(--blue);text-decoration:none;font-weight:500;">contacto@sportevlab.com</a>
       <span style="color:var(--line);">·</span>
       <a href="tel:+15054375675" style="color:var(--blue);text-decoration:none;font-weight:500;">+1 505 437 5675</a>
     </div>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:4px;">
-      <a href="aviso-legal.html" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Aviso Legal</a>
+      <a href="legal.html#aviso" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Aviso Legal</a>
       <a href="privacidad.html" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Privacidad</a>
     </div>
   </div>
