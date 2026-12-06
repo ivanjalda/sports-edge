@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-06 03:30 UTC",
+ "actualizado": "2026-12-06 16:14 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-05T21:00:00Z",
+ "datos_hasta": "2026-12-06T01:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -9,7 +9,8 @@
  },
  "con_cuotas": false,
  "proximo": null,
- "predicciones": [
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401869534",
    "fecha": "2026-12-06T01:00:00Z",
@@ -30,8 +31,8 @@
     2
    ],
    "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "31-21"
   },
   {
    "id": "401869532",
@@ -53,11 +54,9 @@
     4
    ],
    "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "39-38"
+  },
   {
    "id": "401869545",
    "fecha": "2026-12-05T21:00:00Z",
@@ -471,64 +470,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "V",
    "marcador": "12-26"
-  },
-  {
-   "id": "401858538",
-   "fecha": "2026-11-29T00:00:00Z",
-   "local": "Indiana Hoosiers",
-   "visitante": "Purdue Boilermakers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.979,
-   "pv": 0.021,
-   "elo_l": 1837,
-   "elo_v": 1343,
-   "bal_l": [
-    8,
-    2
-   ],
-   "bal_v": [
-    2,
-    8
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "41-14"
-  },
-  {
-   "id": "401860929",
-   "fecha": "2026-11-28T23:30:00Z",
-   "local": "Washington State Cougars",
-   "visitante": "San Diego State Aztecs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4686,
-   "pv": 0.5314,
-   "elo_l": 1397,
-   "elo_v": 1507,
-   "bal_l": [
-    2,
-    9
-   ],
-   "bal_v": [
-    6,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "20-14"
   }
  ],
  "directo": {
   "total": 205,
-  "resueltas": 203,
-  "aciertos": 148,
-  "acierto": 0.7291,
+  "resueltas": 205,
+  "aciertos": 150,
+  "acierto": 0.7317,
   "ic": [
-   0.6641,
-   0.7855
+   0.6672,
+   0.7877
   ],
-  "brier": 0.1875,
+  "brier": 0.1864,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -547,16 +500,16 @@
    "p": 0
   },
   {
+   "equipo": "Indiana Hoosiers",
+   "elo": 1854,
+   "g": 10,
+   "p": 2
+  },
+  {
    "equipo": "Notre Dame Fighting Irish",
    "elo": 1848,
    "g": 11,
    "p": 1
-  },
-  {
-   "equipo": "Indiana Hoosiers",
-   "elo": 1840,
-   "g": 9,
-   "p": 2
   },
   {
    "equipo": "Miami Hurricanes",
@@ -673,16 +626,16 @@
    "p": 4
   },
   {
+   "equipo": "UTSA Roadrunners",
+   "elo": 1669,
+   "g": 10,
+   "p": 2
+  },
+  {
    "equipo": "Louisville Cardinals",
    "elo": 1667,
    "g": 7,
    "p": 4
-  },
-  {
-   "equipo": "UTSA Roadrunners",
-   "elo": 1663,
-   "g": 9,
-   "p": 2
   },
   {
    "equipo": "LSU Tigers",
@@ -700,12 +653,6 @@
    "equipo": "Liberty Flames",
    "elo": 1648,
    "g": 11,
-   "p": 2
-  },
-  {
-   "equipo": "UCLA Bruins",
-   "elo": 1636,
-   "g": 10,
    "p": 2
   },
   {
@@ -733,6 +680,12 @@
    "p": 4
   },
   {
+   "equipo": "UCLA Bruins",
+   "elo": 1622,
+   "g": 10,
+   "p": 3
+  },
+  {
    "equipo": "Wisconsin Badgers",
    "elo": 1620,
    "g": 8,
@@ -754,12 +707,6 @@
    "equipo": "UNLV Rebels",
    "elo": 1612,
    "g": 8,
-   "p": 4
-  },
-  {
-   "equipo": "North Texas Mean Green",
-   "elo": 1596,
-   "g": 7,
    "p": 4
   },
   {
@@ -785,6 +732,12 @@
    "elo": 1593,
    "g": 7,
    "p": 4
+  },
+  {
+   "equipo": "North Texas Mean Green",
+   "elo": 1590,
+   "g": 7,
+   "p": 5
   },
   {
    "equipo": "Northwestern Wildcats",

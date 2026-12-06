@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-06 03:30 UTC",
+ "actualizado": "2026-12-06 16:14 UTC",
  "liga": "NCAA",
  "desde": "20250823",
- "datos_hasta": "2026-12-05T21:00:00Z",
+ "datos_hasta": "2026-12-06T01:00:00Z",
  "total": {
-  "n": 1648,
-  "aciertos": 1178,
-  "acierto": 0.7148,
+  "n": 1650,
+  "aciertos": 1180,
+  "acierto": 0.7152,
   "ic": [
-   0.6925,
-   0.7361
+   0.6929,
+   0.7364
   ],
-  "brier": 0.1875
+  "brier": 0.1873
  },
  "base_local": {
-  "n": 1648,
-  "acierto": 0.6074
+  "n": 1650,
+  "acierto": 0.6079
  },
  "base_balance": {
-  "n": 799,
-  "acierto": 0.6758,
-  "nuestro": 0.7034
+  "n": 801,
+  "acierto": 0.6754,
+  "nuestro": 0.7041
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1267,
+   "n": 1269,
    "conf": 0.7761,
-   "acierto": 0.7648,
+   "acierto": 0.7652,
    "ic": [
-    0.7407,
-    0.7873
+    0.7411,
+    0.7877
    ]
   },
   {
    "min": 0.7,
-   "n": 896,
+   "n": 897,
    "conf": 0.8285,
-   "acierto": 0.8181,
+   "acierto": 0.8183,
    "ic": [
-    0.7915,
-    0.842
+    0.7917,
+    0.8421
    ]
   },
   {
    "min": 0.8,
-   "n": 527,
-   "conf": 0.8839,
-   "acierto": 0.8634,
+   "n": 528,
+   "conf": 0.8838,
+   "acierto": 0.8636,
    "ic": [
-    0.8314,
-    0.8901
+    0.8317,
+    0.8903
    ]
   }
  ],
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 371,
+   "n": 372,
    "prometido": 0.6497,
-   "real": 0.6361
+   "real": 0.6371
   },
   {
    "desde": 70,
@@ -79,9 +79,9 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 324,
-   "prometido": 0.8506,
-   "real": 0.8395
+   "n": 325,
+   "prometido": 0.8505,
+   "real": 0.84
   },
   {
    "desde": 90,
@@ -103,26 +103,26 @@
    "brier": 0.1823
   },
   "2026": {
-   "n": 799,
-   "aciertos": 568,
-   "acierto": 0.7109,
+   "n": 801,
+   "aciertos": 570,
+   "acierto": 0.7116,
    "ic": [
-    0.6785,
-    0.7413
+    0.6793,
+    0.7419
    ],
-   "brier": 0.193
+   "brier": 0.1927
   }
  },
  "fases": {
   "regular": {
-   "n": 1602,
-   "aciertos": 1152,
-   "acierto": 0.7191,
+   "n": 1604,
+   "aciertos": 1154,
+   "acierto": 0.7195,
    "ic": [
-    0.6966,
-    0.7406
+    0.697,
+    0.7409
    ],
-   "brier": 0.1865
+   "brier": 0.1864
   },
   "playoff": {
    "n": 46,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 1063,
-   "aciertos": 797,
-   "acierto": 0.7498,
+   "n": 1065,
+   "aciertos": 799,
+   "acierto": 0.7502,
    "ic": [
-    0.7229,
-    0.7749
+    0.7234,
+    0.7753
    ],
-   "brier": 0.1735
+   "brier": 0.1734
   },
   "visitante": {
    "n": 585,
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "UTSA Roadrunners",
+   "visitante": "North Texas Mean Green",
+   "marcador": "39-38",
+   "fav": "UTSA Roadrunners",
+   "pp": 0.6757,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "Indiana Hoosiers",
+   "visitante": "UCLA Bruins",
+   "marcador": "31-21",
+   "fav": "Indiana Hoosiers",
+   "pp": 0.8011,
+   "ok": true
+  },
   {
    "fecha": "2026-12-05T21:00:00Z",
    "local": "Georgia Bulldogs",
@@ -335,7 +353,7 @@
    "visitante": "San Diego State Aztecs",
    "marcador": "20-14",
    "fav": "San Diego State Aztecs",
-   "pp": 0.5314,
+   "pp": 0.5313,
    "ok": false
   },
   {
@@ -344,7 +362,7 @@
    "visitante": "Kansas Jayhawks",
    "marcador": "49-47",
    "fav": "Oklahoma State Cowboys",
-   "pp": 0.7457,
+   "pp": 0.7458,
    "ok": true
   },
   {
@@ -353,7 +371,7 @@
    "visitante": "Boise State Broncos",
    "marcador": "28-49",
    "fav": "Boise State Broncos",
-   "pp": 0.9556,
+   "pp": 0.9557,
    "ok": true
   },
   {
@@ -363,24 +381,6 @@
    "marcador": "21-25",
    "fav": "Michigan State Spartans",
    "pp": 0.5321,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-28T21:15:00Z",
-   "local": "Missouri Tigers",
-   "visitante": "Oklahoma Sooners",
-   "marcador": "31-34",
-   "fav": "Missouri Tigers",
-   "pp": 0.5306,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-28T21:00:00Z",
-   "local": "North Texas Mean Green",
-   "visitante": "UAB Blazers",
-   "marcador": "23-8",
-   "fav": "North Texas Mean Green",
-   "pp": 0.7459,
    "ok": true
   }
  ],
@@ -394,18 +394,18 @@
    "c_micro": 30.0,
    "c_sede": 0.0
   },
-  "sd": 20.619,
+  "sd": 20.613,
   "motor": {
-   "n": 1648,
-   "acierto": 0.7148,
-   "brier": 0.1875,
-   "logloss": 0.5558
+   "n": 1650,
+   "acierto": 0.7152,
+   "brier": 0.1873,
+   "logloss": 0.5555
   },
   "elo_basico": {
-   "n": 1648,
-   "acierto": 0.7081,
-   "brier": 0.1928,
-   "logloss": 0.5694
+   "n": 1650,
+   "acierto": 0.7085,
+   "brier": 0.1927,
+   "logloss": 0.5692
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 1648,
-   "acierto": 0.6074
+   "n": 1650,
+   "acierto": 0.6079
   },
   "temporadas_prueba": [
    2025,

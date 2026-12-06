@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-06 03:30 UTC",
+ "actualizado": "2026-12-06 16:14 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-06T00:07:00Z",
+ "datos_hasta": "2026-12-06T03:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,52 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-06T21:00:00Z",
  "predicciones": [
-  {
-   "id": "401904873",
-   "fecha": "2026-12-06T01:00:00Z",
-   "local": "Denver Pioneers",
-   "visitante": "North Dakota Fighting Hawks",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.578,
-   "pv": 0.422,
-   "elo_l": 1626,
-   "elo_v": 1607,
-   "bal_l": [
-    10,
-    4
-   ],
-   "bal_v": [
-    10,
-    4
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401905073",
-   "fecha": "2026-12-06T03:00:00Z",
-   "local": "Alaska Anchorage Seawolves",
-   "visitante": "Alaska Bulldogs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.34,
-   "pv": 0.66,
-   "elo_l": 1363,
-   "elo_v": 1476,
-   "bal_l": [
-    1,
-    15
-   ],
-   "bal_v": [
-    5,
-    9
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904965",
    "fecha": "2026-12-06T21:00:00Z",
@@ -81,6 +35,52 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401905073",
+   "fecha": "2026-12-06T03:00:00Z",
+   "local": "Alaska Anchorage Seawolves",
+   "visitante": "Alaska Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.34,
+   "pv": 0.66,
+   "elo_l": 1363,
+   "elo_v": 1476,
+   "bal_l": [
+    1,
+    15
+   ],
+   "bal_v": [
+    5,
+    9
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": "V",
+   "marcador": "0-5"
+  },
+  {
+   "id": "401904873",
+   "fecha": "2026-12-06T01:00:00Z",
+   "local": "Denver Pioneers",
+   "visitante": "North Dakota Fighting Hawks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.578,
+   "pv": 0.422,
+   "elo_l": 1626,
+   "elo_v": 1607,
+   "bal_l": [
+    10,
+    4
+   ],
+   "bal_v": [
+    10,
+    4
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": "L",
+   "marcador": "2-1"
+  },
   {
    "id": "401904530",
    "fecha": "2026-12-06T00:07:00Z",
@@ -494,64 +494,18 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "V",
    "marcador": "1-3"
-  },
-  {
-   "id": "401904509",
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Sacred Heart Pioneers",
-   "visitante": "Long Island University Long Island University",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6782,
-   "pv": 0.3218,
-   "elo_l": 1509,
-   "elo_v": 1449,
-   "bal_l": [
-    7,
-    8
-   ],
-   "bal_v": [
-    4,
-    11
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "5-1"
-  },
-  {
-   "id": "401904719",
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Colgate Raiders",
-   "visitante": "Boston University Terriers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3652,
-   "pv": 0.6348,
-   "elo_l": 1451,
-   "elo_v": 1560,
-   "bal_l": [
-    4,
-    12
-   ],
-   "bal_v": [
-    9,
-    6
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "5-4"
   }
  ],
  "directo": {
   "total": 214,
-  "resueltas": 211,
-  "aciertos": 120,
-  "acierto": 0.5687,
+  "resueltas": 213,
+  "aciertos": 122,
+  "acierto": 0.5728,
   "ic": [
-   0.5013,
-   0.6337
+   0.5056,
+   0.6373
   ],
-  "brier": 0.2206,
+  "brier": 0.2199,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -559,8 +513,8 @@
  "ranking": [
   {
    "equipo": "Denver Pioneers",
-   "elo": 1622,
-   "g": 10,
+   "elo": 1625,
+   "g": 11,
    "p": 5
   },
   {
@@ -582,16 +536,16 @@
    "p": 4
   },
   {
-   "equipo": "North Dakota Fighting Hawks",
-   "elo": 1611,
-   "g": 11,
-   "p": 4
-  },
-  {
    "equipo": "Western Michigan Broncos",
    "elo": 1611,
    "g": 10,
    "p": 4
+  },
+  {
+   "equipo": "North Dakota Fighting Hawks",
+   "elo": 1608,
+   "g": 11,
+   "p": 5
   },
   {
    "equipo": "Quinnipiac Bobcats",
@@ -828,6 +782,12 @@
    "p": 10
   },
   {
+   "equipo": "Alaska Bulldogs",
+   "elo": 1475,
+   "g": 6,
+   "p": 10
+  },
+  {
    "equipo": "Notre Dame Fighting Irish",
    "elo": 1475,
    "g": 9,
@@ -844,12 +804,6 @@
    "elo": 1474,
    "g": 10,
    "p": 7
-  },
-  {
-   "equipo": "Alaska Bulldogs",
-   "elo": 1469,
-   "g": 5,
-   "p": 10
   },
   {
    "equipo": "Air Force Falcons",
@@ -955,9 +909,9 @@
   },
   {
    "equipo": "Alaska Anchorage Seawolves",
-   "elo": 1370,
+   "elo": 1364,
    "g": 2,
-   "p": 15
+   "p": 16
   }
  ]
 }

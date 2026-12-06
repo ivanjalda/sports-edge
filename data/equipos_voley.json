@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 03:30 UTC",
+ "actualizado": "2026-12-06 16:14 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-06T01:00:00Z",
  "dias_desde_datos": 0,
@@ -8,8 +8,9 @@
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-10T05:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-10T18:00:00Z",
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401933343",
    "fecha": "2026-12-06T01:00:00Z",
@@ -30,11 +31,9 @@
     11
    ],
    "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "3-2"
+  },
   {
    "id": "401933346",
    "fecha": "2026-12-06T01:00:00Z",
@@ -471,41 +470,18 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "L",
    "marcador": "3-0"
-  },
-  {
-   "id": "401933336",
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Louisville Cardinals",
-   "visitante": "Marquette Golden Eagles",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7878,
-   "pv": 0.2122,
-   "elo_l": 1948,
-   "elo_v": 1786,
-   "bal_l": [
-    29,
-    4
-   ],
-   "bal_v": [
-    21,
-    8
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
   }
  ],
  "directo": {
   "total": 598,
-  "resueltas": 594,
-  "aciertos": 467,
-  "acierto": 0.7862,
+  "resueltas": 595,
+  "aciertos": 468,
+  "acierto": 0.7866,
   "ic": [
-   0.7514,
-   0.8173
+   0.7518,
+   0.8176
   ],
-  "brier": 0.148,
+  "brier": 0.1478,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -542,16 +518,16 @@
    "p": 4
   },
   {
+   "equipo": "SMU Mustangs",
+   "elo": 1921,
+   "g": 27,
+   "p": 5
+  },
+  {
    "equipo": "BYU Cougars",
    "elo": 1917,
    "g": 27,
    "p": 2
-  },
-  {
-   "equipo": "SMU Mustangs",
-   "elo": 1917,
-   "g": 26,
-   "p": 5
   },
   {
    "equipo": "Wisconsin Badgers",
@@ -722,12 +698,6 @@
    "p": 8
   },
   {
-   "equipo": "Illinois Fighting Illini",
-   "elo": 1734,
-   "g": 20,
-   "p": 11
-  },
-  {
    "equipo": "Yale Bulldogs",
    "elo": 1734,
    "g": 20,
@@ -744,6 +714,12 @@
    "elo": 1732,
    "g": 22,
    "p": 6
+  },
+  {
+   "equipo": "Illinois Fighting Illini",
+   "elo": 1730,
+   "g": 20,
+   "p": 12
   },
   {
    "equipo": "Colorado Buffaloes",
