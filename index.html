@@ -433,7 +433,7 @@ function pintarOferta(){
   var b=document.getElementById("of-b");
   b.textContent=t("of_b").replace("%s",lang==="es"?PREM.precio:PREM.precio_en);
   /* con cuenta se paga desde Mi cuenta: asi el pago queda unido a la cuenta y al Telegram personal */
-  b.href=dentro?"cuenta.html#avisos":(PREM.enlace_pago+"?locale="+(lang==="es"?"es":"en"));
+  b.href=dentro?"cuenta.html#avisos":(PREM.pago_directo?PREM.enlace_pago+"?locale="+(lang==="es"?"es":"en"):"cuenta.html?premium=1#avisos");
   var f=document.getElementById("of-f"); f.textContent=dentro?t("of_f2"):t("of_f"); f.href=dentro?"cuenta.html#avisos":"cuenta.html";
   document.getElementById("of-n").textContent=t("of_n");
 }
