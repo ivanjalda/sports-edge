@@ -1,0 +1,122 @@
+{
+ "negocio": "SportEVLab",
+ "repo": "sports-edge",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:24+00:00",
+ "dominio": "sportevlab.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": false,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://sportevlab.com/"
+ },
+ "canales": {
+  "stripe": true,
+  "meta": false,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": true,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "correo.yml": [],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "engine.yml": [
+   "0 7 * * *",
+   "30 22 * * *"
+  ],
+  "mantenimiento.yml": [
+   "23 */2 * * *"
+  ],
+  "mejora.yml": [
+   "13 8 * * *"
+  ],
+  "premium.yml": [
+   "41 * * * *"
+  ],
+  "resultados.yml": [
+   "17 * * * *"
+  ],
+  "revision.yml": [
+   "41 10 * * *"
+  ],
+  "telegram.yml": []
+ },
+ "ejecuciones": {
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T19:24:48Z",
+   "fallos_recientes": 3
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T18:15:41Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:03:58Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:17:24Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:45:53Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-06T18:45:54Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [
+  {
+   "gravedad": "medio",
+   "codigo": "inestable_revision.yml",
+   "texto": "revision.yml falló 3 de sus 10 últimas ejecuciones"
+  }
+ ],
+ "pendientes": [
+  {
+   "codigo": "meta",
+   "texto": "Falta publicación automática en Instagram y Facebook"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
