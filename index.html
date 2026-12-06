@@ -362,7 +362,7 @@ function render(){
   ["sub","h-top","n-top","h-val","n-val","h-sp","n-sp","h-soon","n-soon","h-how"].forEach(function(id){
     document.getElementById(id).textContent=t(id.replace("-","_")); });
   document.getElementById("foot").textContent=t("foot");
-  pintarOferta(); pintarHist();
+  try{ pintarOferta(); pintarHist(); }catch(e){ console.log(e); }
   var deps=["futbol","tenis","baloncesto","hockey","americano","mma","beisbol","voleibol","rugby","motor","golf"], R={}, totN=0, totUp=0, comp=0;
   deps.forEach(function(d){ R[d]=resumenDep(d); totN+=R[d].n||0; totUp+=R[d].up||0; comp+=DEP[d].n; });
   var upd=(D.f_stats&&D.f_stats.actualizado)||(D.t&&D.t.actualizado)||"";
@@ -423,9 +423,10 @@ Promise.all(cargas).then(render);
 setInterval(tickClocks,30000);
 
 /* Oferta Premium y historial real (datos de data/premium.json y data/panel.json) */
-var PREM={precio:"5 €",precio_en:"€5",enlace_pago:"https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J"}, PANEL=null;
+var PREM=PREM||null, PANEL=PANEL||null;
 function dentroCuenta(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
 function pintarOferta(){
+  if(!PREM) PREM={precio:"5 €",precio_en:"€5",enlace_pago:"https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J"};
   var dentro=dentroCuenta();
   document.getElementById("of-h").textContent=t("of_h");
   document.getElementById("of-l").innerHTML=t("of_l").map(function(x){ return "<li>"+x+"</li>"; }).join("");
