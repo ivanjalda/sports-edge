@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "NHL",
  "desde": "20251007",
- "datos_hasta": "2026-12-05T03:00:00Z",
+ "datos_hasta": "2026-12-06T00:00:00Z",
  "total": {
-  "n": 1849,
-  "aciertos": 1008,
-  "acierto": 0.5452,
+  "n": 1858,
+  "aciertos": 1015,
+  "acierto": 0.5463,
   "ic": [
-   0.5224,
-   0.5677
+   0.5236,
+   0.5688
   ],
-  "brier": 0.2474
+  "brier": 0.2471
  },
  "base_local": {
-  "n": 1849,
-  "acierto": 0.5181
+  "n": 1858,
+  "acierto": 0.5183
  },
  "base_balance": {
-  "n": 1615,
-  "acierto": 0.5554,
-  "nuestro": 0.5424
+  "n": 1624,
+  "acierto": 0.556,
+  "nuestro": 0.5437
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 718,
-   "conf": 0.6504,
-   "acierto": 0.6031,
+   "n": 720,
+   "conf": 0.6506,
+   "acierto": 0.6042,
    "ic": [
-    0.5668,
-    0.6382
+    0.568,
+    0.6392
    ]
   },
   {
    "min": 0.7,
-   "n": 83,
-   "conf": 0.7306,
-   "acierto": 0.6867,
+   "n": 84,
+   "conf": 0.7309,
+   "acierto": 0.6905,
    "ic": [
-    0.5806,
-    0.7764
+    0.5851,
+    0.7792
    ]
   },
   {
@@ -58,23 +58,23 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1131,
+   "n": 1138,
    "prometido": 0.5493,
-   "real": 0.5084
+   "real": 0.5097
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 635,
-   "prometido": 0.6399,
-   "real": 0.5921
+   "n": 636,
+   "prometido": 0.64,
+   "real": 0.5928
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 82,
-   "prometido": 0.7297,
-   "real": 0.6951
+   "n": 83,
+   "prometido": 0.7301,
+   "real": 0.6988
   },
   {
    "desde": 80,
@@ -103,26 +103,26 @@
    "brier": 0.2492
   },
   "2027": {
-   "n": 455,
-   "aciertos": 260,
-   "acierto": 0.5714,
+   "n": 464,
+   "aciertos": 267,
+   "acierto": 0.5754,
    "ic": [
-    0.5255,
-    0.6161
+    0.53,
+    0.6196
    ],
-   "brier": 0.2417
+   "brier": 0.2409
   }
  },
  "fases": {
   "regular": {
-   "n": 1767,
-   "aciertos": 965,
-   "acierto": 0.5461,
+   "n": 1776,
+   "aciertos": 972,
+   "acierto": 0.5473,
    "ic": [
-    0.5228,
-    0.5692
+    0.5241,
+    0.5703
    ],
-   "brier": 0.2474
+   "brier": 0.2471
   },
   "playoff": {
    "n": 82,
@@ -137,27 +137,108 @@
  },
  "elige": {
   "local": {
-   "n": 1539,
-   "aciertos": 828,
-   "acierto": 0.538,
+   "n": 1546,
+   "aciertos": 833,
+   "acierto": 0.5388,
    "ic": [
-    0.513,
-    0.5628
+    0.5139,
+    0.5635
    ],
-   "brier": 0.2485
+   "brier": 0.2483
   },
   "visitante": {
-   "n": 310,
-   "aciertos": 180,
-   "acierto": 0.5806,
+   "n": 312,
+   "aciertos": 182,
+   "acierto": 0.5833,
    "ic": [
-    0.5251,
-    0.6343
+    0.5279,
+    0.6367
    ],
-   "brier": 0.2415
+   "brier": 0.2414
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Vegas Golden Knights",
+   "visitante": "Winnipeg Jets",
+   "marcador": "3-2",
+   "fav": "Vegas Golden Knights",
+   "pp": 0.596,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Carolina Hurricanes",
+   "visitante": "Toronto Maple Leafs",
+   "marcador": "4-3",
+   "fav": "Carolina Hurricanes",
+   "pp": 0.7631,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "New York Rangers",
+   "visitante": "Colorado Avalanche",
+   "marcador": "3-4",
+   "fav": "Colorado Avalanche",
+   "pp": 0.5509,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Ottawa Senators",
+   "visitante": "Tampa Bay Lightning",
+   "marcador": "4-0",
+   "fav": "Ottawa Senators",
+   "pp": 0.5124,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T20:30:00Z",
+   "local": "Calgary Flames",
+   "visitante": "Washington Capitals",
+   "marcador": "3-10",
+   "fav": "Washington Capitals",
+   "pp": 0.5074,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T20:00:00Z",
+   "local": "Pittsburgh Penguins",
+   "visitante": "New Jersey Devils",
+   "marcador": "4-7",
+   "fav": "Pittsburgh Penguins",
+   "pp": 0.5108,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-05T19:00:00Z",
+   "local": "Nashville Predators",
+   "visitante": "Columbus Blue Jackets",
+   "marcador": "1-2",
+   "fav": "Nashville Predators",
+   "pp": 0.5956,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Montreal Canadiens",
+   "visitante": "Florida Panthers",
+   "marcador": "4-2",
+   "fav": "Montreal Canadiens",
+   "pp": 0.593,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Boston Bruins",
+   "visitante": "Detroit Red Wings",
+   "marcador": "6-3",
+   "fav": "Boston Bruins",
+   "pp": 0.6793,
+   "ok": true
+  },
   {
    "fecha": "2026-12-05T03:00:00Z",
    "local": "Anaheim Ducks",
@@ -301,87 +382,6 @@
    "fav": "Toronto Maple Leafs",
    "pp": 0.5187,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-03T02:30:00Z",
-   "local": "Utah Mammoth",
-   "visitante": "Winnipeg Jets",
-   "marcador": "6-5",
-   "fav": "Utah Mammoth",
-   "pp": 0.5841,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-03T01:00:00Z",
-   "local": "St. Louis Blues",
-   "visitante": "Pittsburgh Penguins",
-   "marcador": "2-3",
-   "fav": "St. Louis Blues",
-   "pp": 0.6523,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-03T00:30:00Z",
-   "local": "Montreal Canadiens",
-   "visitante": "Tampa Bay Lightning",
-   "marcador": "1-2",
-   "fav": "Montreal Canadiens",
-   "pp": 0.5013,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-02T03:00:00Z",
-   "local": "Los Angeles Kings",
-   "visitante": "Vegas Golden Knights",
-   "marcador": "4-3",
-   "fav": "Vegas Golden Knights",
-   "pp": 0.504,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-02T03:00:00Z",
-   "local": "Anaheim Ducks",
-   "visitante": "Minnesota Wild",
-   "marcador": "4-5",
-   "fav": "Minnesota Wild",
-   "pp": 0.5558,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-02T02:40:00Z",
-   "local": "Seattle Kraken",
-   "visitante": "Dallas Stars",
-   "marcador": "2-4",
-   "fav": "Dallas Stars",
-   "pp": 0.5264,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-02T01:00:00Z",
-   "local": "Edmonton Oilers",
-   "visitante": "Buffalo Sabres",
-   "marcador": "3-2",
-   "fav": "Edmonton Oilers",
-   "pp": 0.5941,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-02T01:00:00Z",
-   "local": "Boston Bruins",
-   "visitante": "Colorado Avalanche",
-   "marcador": "3-6",
-   "fav": "Colorado Avalanche",
-   "pp": 0.513,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-02T00:30:00Z",
-   "local": "New Jersey Devils",
-   "visitante": "San Jose Sharks",
-   "marcador": "5-2",
-   "fav": "New Jersey Devils",
-   "pp": 0.6894,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 2.607,
+  "sd": 2.609,
   "motor": {
-   "n": 1849,
-   "acierto": 0.5452,
-   "brier": 0.2474,
-   "logloss": 0.688
+   "n": 1858,
+   "acierto": 0.5463,
+   "brier": 0.2471,
+   "logloss": 0.6875
   },
   "elo_basico": {
-   "n": 1849,
-   "acierto": 0.5473,
-   "brier": 0.2476,
-   "logloss": 0.6884
+   "n": 1858,
+   "acierto": 0.549,
+   "brier": 0.2473,
+   "logloss": 0.6879
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1849,
-   "acierto": 0.5181
+   "n": 1858,
+   "acierto": 0.5183
   },
   "temporadas_prueba": [
    2026,

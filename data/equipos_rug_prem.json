@@ -1,84 +1,15 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "Premiership",
- "datos_hasta": "2026-12-04T19:45:00Z",
+ "datos_hasta": "2026-12-05T17:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-05T17:30:00Z",
+ "proximo": "2026-12-06T15:00:00Z",
  "predicciones": [
-  {
-   "id": "604640",
-   "fecha": "2026-12-05T15:00:00Z",
-   "local": "Gloucester Rugby",
-   "visitante": "Newcastle Falcons",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.877,
-   "pv": 0.123,
-   "elo_l": 1492,
-   "elo_v": 1304,
-   "bal_l": [
-    3,
-    2
-   ],
-   "bal_v": [
-    1,
-    4
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604641",
-   "fecha": "2026-12-05T15:05:00Z",
-   "local": "Harlequins",
-   "visitante": "Leicester Tigers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3515,
-   "pv": 0.6485,
-   "elo_l": 1455,
-   "elo_v": 1602,
-   "bal_l": [
-    2,
-    3
-   ],
-   "bal_v": [
-    4,
-    1
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604642",
-   "fecha": "2026-12-05T17:30:00Z",
-   "local": "Saracens",
-   "visitante": "Northampton Saints",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5328,
-   "pv": 0.4672,
-   "elo_l": 1543,
-   "elo_v": 1597,
-   "bal_l": [
-    3,
-    2
-   ],
-   "bal_v": [
-    3,
-    2
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604643",
    "fecha": "2026-12-06T15:00:00Z",
@@ -105,6 +36,75 @@
  ],
  "recientes": [
   {
+   "id": "604642",
+   "fecha": "2026-12-05T17:30:00Z",
+   "local": "Saracens",
+   "visitante": "Northampton Saints",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5328,
+   "pv": 0.4672,
+   "elo_l": 1543,
+   "elo_v": 1597,
+   "bal_l": [
+    3,
+    2
+   ],
+   "bal_v": [
+    3,
+    2
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "31-28"
+  },
+  {
+   "id": "604641",
+   "fecha": "2026-12-05T15:05:00Z",
+   "local": "Harlequins",
+   "visitante": "Leicester Tigers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3515,
+   "pv": 0.6485,
+   "elo_l": 1455,
+   "elo_v": 1602,
+   "bal_l": [
+    2,
+    3
+   ],
+   "bal_v": [
+    4,
+    1
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "28-32"
+  },
+  {
+   "id": "604640",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Gloucester Rugby",
+   "visitante": "Newcastle Falcons",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.877,
+   "pv": 0.123,
+   "elo_l": 1492,
+   "elo_v": 1304,
+   "bal_l": [
+    3,
+    2
+   ],
+   "bal_v": [
+    1,
+    4
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "53-21"
+  },
+  {
    "id": "604639",
    "fecha": "2026-12-04T19:45:00Z",
    "local": "Bath Rugby",
@@ -130,14 +130,14 @@
  ],
  "directo": {
   "total": 5,
-  "resueltas": 1,
-  "aciertos": 0,
-  "acierto": 0.0,
+  "resueltas": 4,
+  "aciertos": 3,
+  "acierto": 0.75,
   "ic": [
-   0.0,
-   0.7935
+   0.3006,
+   0.9544
   ],
-  "brier": 0.4579,
+  "brier": 0.2037,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -145,15 +145,15 @@
  "ranking": [
   {
    "equipo": "Leicester Tigers",
-   "elo": 1602,
-   "g": 4,
+   "elo": 1612,
+   "g": 5,
    "p": 1
   },
   {
    "equipo": "Northampton Saints",
-   "elo": 1597,
+   "elo": 1588,
    "g": 3,
-   "p": 2
+   "p": 3
   },
   {
    "equipo": "Bristol Rugby",
@@ -169,8 +169,8 @@
   },
   {
    "equipo": "Saracens",
-   "elo": 1543,
-   "g": 3,
+   "elo": 1552,
+   "g": 4,
    "p": 2
   },
   {
@@ -181,8 +181,8 @@
   },
   {
    "equipo": "Gloucester Rugby",
-   "elo": 1492,
-   "g": 3,
+   "elo": 1498,
+   "g": 4,
    "p": 2
   },
   {
@@ -192,22 +192,22 @@
    "p": 4
   },
   {
-   "equipo": "Harlequins",
-   "elo": 1455,
-   "g": 2,
-   "p": 3
-  },
-  {
    "equipo": "Sale Sharks",
    "elo": 1447,
    "g": 2,
    "p": 3
   },
   {
-   "equipo": "Newcastle Falcons",
-   "elo": 1304,
-   "g": 1,
+   "equipo": "Harlequins",
+   "elo": 1445,
+   "g": 2,
    "p": 4
+  },
+  {
+   "equipo": "Newcastle Falcons",
+   "elo": 1298,
+   "g": 1,
+   "p": 5
   }
  ]
 }

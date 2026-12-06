@@ -1,15 +1,143 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "UFC",
- "datos_hasta": "2026-12-05T14:50:00Z",
+ "datos_hasta": "2026-12-05T18:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-05T18:00:00Z",
- "predicciones": [
+ "proximo": null,
+ "predicciones": [],
+ "recientes": [
+  {
+   "id": "401936244",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Luke Riley",
+   "visitante": "Gabriel Santos",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5982,
+   "pv": 0.4018,
+   "elo_l": 1566,
+   "elo_v": 1512,
+   "bal_l": [
+    2,
+    0
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "1-0",
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 2.18,
+      "casa": "Nordic Bet"
+     },
+     "L": {
+      "c": 1.87,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.5344,
+     "V": 0.4656
+    },
+    "casas": 15,
+    "ev": {
+     "L": 0.1186,
+     "V": -0.1241
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-02 04:04 UTC",
+    "valor": [],
+    "L": 1.84,
+    "V": 2.16
+   }
+  },
+  {
+   "id": "401938020",
+   "fecha": "2026-12-05T18:00:00Z",
+   "local": "Israel Adesanya",
+   "visitante": "Roman Kopylov",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.3168,
+   "pv": 0.6832,
+   "elo_l": 1476,
+   "elo_v": 1580,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    2,
+    0
+   ],
+   "creada": "2026-12-03 21:48 UTC",
+   "resultado": "V",
+   "marcador": "0-1",
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.65,
+      "casa": "Matchbook"
+     },
+     "V": {
+      "c": 2.5,
+      "casa": "Matchbook"
+     }
+    },
+    "mercado": {
+     "L": 0.6014,
+     "V": 0.3986
+    },
+    "casas": 15,
+    "ev": {
+     "L": -0.4773,
+     "V": 0.708
+    },
+    "valor": [],
+    "actualizado": "2026-12-05 16:12 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-04 15:46 UTC",
+    "valor": [],
+    "L": 1.6,
+    "V": 2.5
+   }
+  },
+  {
+   "id": "401933603",
+   "fecha": "2026-12-05T15:00:00Z",
+   "local": "Marco Tulio",
+   "visitante": "JunYong Park",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4144,
+   "pv": 0.5856,
+   "elo_l": 1518,
+   "elo_v": 1563,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    0,
+    0
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "0-1"
+  },
   {
    "id": "401933601",
    "fecha": "2026-12-05T15:00:00Z",
@@ -30,8 +158,8 @@
     1
    ],
    "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "V",
+   "marcador": "0-1",
    "cuota": {
     "mejor": {
      "L": {
@@ -75,187 +203,6 @@
    "elo_v": 1477,
    "bal_l": [
     1,
-    1
-   ],
-   "bal_v": [
-    0,
-    0
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401936244",
-   "fecha": "2026-12-05T18:00:00Z",
-   "local": "Luke Riley",
-   "visitante": "Gabriel Santos",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.5982,
-   "pv": 0.4018,
-   "elo_l": 1566,
-   "elo_v": 1512,
-   "bal_l": [
-    2,
-    0
-   ],
-   "bal_v": [
-    0,
-    0
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 2.18,
-      "casa": "Nordic Bet"
-     },
-     "L": {
-      "c": 1.87,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.5344,
-     "V": 0.4656
-    },
-    "casas": 15,
-    "ev": {
-     "L": 0.1186,
-     "V": -0.1241
-    },
-    "valor": [],
-    "actualizado": "2026-12-05 16:12 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-02 04:04 UTC",
-    "valor": [],
-    "L": 1.84,
-    "V": 2.16
-   }
-  },
-  {
-   "id": "401933595",
-   "fecha": "2026-12-05T18:00:00Z",
-   "local": "Israel Adesanya",
-   "visitante": "Shara Magomedov",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.2995,
-   "pv": 0.7005,
-   "elo_l": 1476,
-   "elo_v": 1594,
-   "bal_l": [
-    0,
-    1
-   ],
-   "bal_v": [
-    1,
-    0
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.72,
-      "casa": "Pinnacle"
-     },
-     "V": {
-      "c": 2.36,
-      "casa": "Coolbet"
-     }
-    },
-    "mercado": {
-     "L": 0.5777,
-     "V": 0.4223
-    },
-    "casas": 6,
-    "ev": {
-     "L": -0.4849,
-     "V": 0.6532
-    },
-    "valor": [],
-    "actualizado": "2026-12-03 08:48 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-02 04:04 UTC",
-    "valor": [],
-    "L": 1.65,
-    "V": 2.52
-   }
-  },
-  {
-   "id": "401938020",
-   "fecha": "2026-12-05T18:00:00Z",
-   "local": "Israel Adesanya",
-   "visitante": "Roman Kopylov",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.3168,
-   "pv": 0.6832,
-   "elo_l": 1476,
-   "elo_v": 1580,
-   "bal_l": [
-    0,
-    1
-   ],
-   "bal_v": [
-    2,
-    0
-   ],
-   "creada": "2026-12-03 21:48 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.65,
-      "casa": "Matchbook"
-     },
-     "V": {
-      "c": 2.5,
-      "casa": "Matchbook"
-     }
-    },
-    "mercado": {
-     "L": 0.6014,
-     "V": 0.3986
-    },
-    "casas": 15,
-    "ev": {
-     "L": -0.4773,
-     "V": 0.708
-    },
-    "valor": [],
-    "actualizado": "2026-12-05 16:12 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-04 15:46 UTC",
-    "valor": [],
-    "L": 1.6,
-    "V": 2.5
-   }
-  }
- ],
- "recientes": [
-  {
-   "id": "401933603",
-   "fecha": "2026-12-05T15:00:00Z",
-   "local": "Marco Tulio",
-   "visitante": "JunYong Park",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.4144,
-   "pv": 0.5856,
-   "elo_l": 1518,
-   "elo_v": 1563,
-   "bal_l": [
-    0,
     1
    ],
    "bal_v": [
@@ -1020,14 +967,14 @@
  ],
  "directo": {
   "total": 22,
-  "resueltas": 16,
-  "aciertos": 9,
-  "acierto": 0.5625,
+  "resueltas": 20,
+  "aciertos": 12,
+  "acierto": 0.6,
   "ic": [
-   0.3318,
-   0.769
+   0.3866,
+   0.7812
   ],
-  "brier": 0.2395,
+  "brier": 0.2262,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1086,6 +1033,12 @@
    "elo": 1636,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Ian Machado Garry",
+   "elo": 1636,
+   "g": 1,
+   "p": 1
   },
   {
    "equipo": "Mario Bautista",
@@ -1164,12 +1117,6 @@
    "elo": 1619,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Ian Machado Garry",
-   "elo": 1618,
-   "g": 0,
-   "p": 1
   },
   {
    "equipo": "Alexander Volkov",
@@ -1269,7 +1216,7 @@
   },
   {
    "equipo": "Christian Leroy Duncan",
-   "elo": 1600,
+   "elo": 1601,
    "g": 2,
    "p": 1
   },
@@ -1307,6 +1254,12 @@
    "equipo": "Magomed Ankalaev",
    "elo": 1596,
    "g": 1,
+   "p": 0
+  },
+  {
+   "equipo": "Roman Kopylov",
+   "elo": 1596,
+   "g": 3,
    "p": 0
   },
   {
@@ -1418,6 +1371,12 @@
    "p": 0
   },
   {
+   "equipo": "Martin Buday",
+   "elo": 1589,
+   "g": 0,
+   "p": 0
+  },
+  {
    "equipo": "Merab Dvalishvili",
    "elo": 1589,
    "g": 0,
@@ -1472,6 +1431,12 @@
    "p": 1
   },
   {
+   "equipo": "Luke Riley",
+   "elo": 1585,
+   "g": 3,
+   "p": 0
+  },
+  {
    "equipo": "Justin Gaethje",
    "elo": 1585,
    "g": 2,
@@ -1508,6 +1473,12 @@
    "p": 0
   },
   {
+   "equipo": "JunYong Park",
+   "elo": 1583,
+   "g": 1,
+   "p": 0
+  },
+  {
    "equipo": "Melquizael Costa",
    "elo": 1583,
    "g": 2,
@@ -1522,12 +1493,6 @@
   {
    "equipo": "Bo Nickal",
    "elo": 1583,
-   "g": 1,
-   "p": 0
-  },
-  {
-   "equipo": "JunYong Park",
-   "elo": 1582,
    "g": 1,
    "p": 0
   },
@@ -1575,12 +1540,6 @@
   },
   {
    "equipo": "Sean O'Malley",
-   "elo": 1580,
-   "g": 2,
-   "p": 0
-  },
-  {
-   "equipo": "Roman Kopylov",
    "elo": 1580,
    "g": 2,
    "p": 0
@@ -1664,12 +1623,6 @@
    "p": 1
   },
   {
-   "equipo": "Martin Buday",
-   "elo": 1571,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Gillian Robertson",
    "elo": 1571,
    "g": 1,
@@ -1736,12 +1689,6 @@
    "p": 0
   },
   {
-   "equipo": "Luke Riley",
-   "elo": 1566,
-   "g": 2,
-   "p": 0
-  },
-  {
    "equipo": "Ludovit Klein",
    "elo": 1566,
    "g": 0,
@@ -1785,12 +1732,6 @@
   },
   {
    "equipo": "Charles Oliveira",
-   "elo": 1564,
-   "g": 1,
-   "p": 0
-  },
-  {
-   "equipo": "Neil Magny",
    "elo": 1564,
    "g": 1,
    "p": 0
@@ -2090,12 +2031,6 @@
    "p": 1
   },
   {
-   "equipo": "Ty Miller",
-   "elo": 1547,
-   "g": 2,
-   "p": 0
-  },
-  {
    "equipo": "Daniil Donchenko",
    "elo": 1547,
    "g": 2,
@@ -2132,12 +2067,6 @@
    "p": 0
   },
   {
-   "equipo": "Diyar Nurgozhay",
-   "elo": 1546,
-   "g": 3,
-   "p": 0
-  },
-  {
    "equipo": "Farés Ziam",
    "elo": 1545,
    "g": 0,
@@ -2157,6 +2086,12 @@
   },
   {
    "equipo": "Shanelle Dyer",
+   "elo": 1545,
+   "g": 2,
+   "p": 0
+  },
+  {
+   "equipo": "Ty Miller",
    "elo": 1545,
    "g": 2,
    "p": 0
@@ -2193,12 +2128,6 @@
   },
   {
    "equipo": "Manuel Torres",
-   "elo": 1544,
-   "g": 0,
-   "p": 1
-  },
-  {
-   "equipo": "Joel Álvarez",
    "elo": 1544,
    "g": 0,
    "p": 1
@@ -2276,6 +2205,12 @@
    "p": 0
   },
   {
+   "equipo": "Neil Magny",
+   "elo": 1540,
+   "g": 1,
+   "p": 0
+  },
+  {
    "equipo": "Yadier del Valle",
    "elo": 1540,
    "g": 1,
@@ -2304,6 +2239,12 @@
    "elo": 1538,
    "g": 1,
    "p": 0
+  },
+  {
+   "equipo": "Yaroslav Amosov",
+   "elo": 1538,
+   "g": 1,
+   "p": 1
   },
   {
    "equipo": "Yousri Belgaroui",
@@ -2522,6 +2463,12 @@
    "p": 0
   },
   {
+   "equipo": "Diyar Nurgozhay",
+   "elo": 1528,
+   "g": 3,
+   "p": 0
+  },
+  {
    "equipo": "Nora Cornolle",
    "elo": 1528,
    "g": 1,
@@ -2535,6 +2482,12 @@
   },
   {
    "equipo": "Marcos Rogerio de Lima",
+   "elo": 1528,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Islam Dulatov",
    "elo": 1528,
    "g": 0,
    "p": 0
@@ -2616,6 +2569,12 @@
    "elo": 1526,
    "g": 1,
    "p": 1
+  },
+  {
+   "equipo": "Hecher Sosa",
+   "elo": 1526,
+   "g": 1,
+   "p": 0
   },
   {
    "equipo": "Joanne Wood",
@@ -2744,12 +2703,6 @@
    "p": 1
   },
   {
-   "equipo": "Chidi Njokuani",
-   "elo": 1522,
-   "g": 1,
-   "p": 1
-  },
-  {
    "equipo": "Yair Rodriguez",
    "elo": 1522,
    "g": 0,
@@ -2792,7 +2745,25 @@
    "p": 0
   },
   {
+   "equipo": "Jafel Filho",
+   "elo": 1520,
+   "g": 1,
+   "p": 1
+  },
+  {
+   "equipo": "Joel Álvarez",
+   "elo": 1520,
+   "g": 0,
+   "p": 2
+  },
+  {
    "equipo": "Andre Petroski",
+   "elo": 1520,
+   "g": 1,
+   "p": 1
+  },
+  {
+   "equipo": "Chidi Njokuani",
    "elo": 1520,
    "g": 1,
    "p": 1
@@ -2816,6 +2787,12 @@
    "p": 0
   },
   {
+   "equipo": "Tresean Gore",
+   "elo": 1519,
+   "g": 2,
+   "p": 0
+  },
+  {
    "equipo": "Gunnar Nelson",
    "elo": 1518,
    "g": 0,
@@ -2832,12 +2809,6 @@
    "elo": 1518,
    "g": 0,
    "p": 1
-  },
-  {
-   "equipo": "Tresean Gore",
-   "elo": 1518,
-   "g": 2,
-   "p": 0
   },
   {
    "equipo": "Steve Erceg",
@@ -2882,16 +2853,16 @@
    "p": 1
   },
   {
-   "equipo": "Jesus Aguilar",
-   "elo": 1515,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Roman Dolidze",
    "elo": 1515,
    "g": 0,
    "p": 2
+  },
+  {
+   "equipo": "Jesus Aguilar",
+   "elo": 1515,
+   "g": 0,
+   "p": 1
   },
   {
    "equipo": "Daniel Rodriguez",
@@ -2918,16 +2889,16 @@
    "p": 1
   },
   {
+   "equipo": "Marco Tulio",
+   "elo": 1513,
+   "g": 0,
+   "p": 2
+  },
+  {
    "equipo": "Zach Reese",
    "elo": 1512,
    "g": 1,
    "p": 2
-  },
-  {
-   "equipo": "Gabriel Santos",
-   "elo": 1512,
-   "g": 0,
-   "p": 0
   },
   {
    "equipo": "Jiří Procházka",
@@ -3002,12 +2973,6 @@
    "p": 1
   },
   {
-   "equipo": "Mateusz Rębecki",
-   "elo": 1510,
-   "g": 1,
-   "p": 1
-  },
-  {
    "equipo": "Punahele Soriano",
    "elo": 1510,
    "g": 1,
@@ -3032,6 +2997,12 @@
    "p": 0
   },
   {
+   "equipo": "Uran Satybaldiev",
+   "elo": 1509,
+   "g": 0,
+   "p": 0
+  },
+  {
    "equipo": "Kevin Holland",
    "elo": 1509,
    "g": 1,
@@ -3050,13 +3021,13 @@
    "p": 1
   },
   {
-   "equipo": "Mason Jones",
+   "equipo": "Rodolfo Vieira",
    "elo": 1509,
    "g": 1,
    "p": 1
   },
   {
-   "equipo": "Rodolfo Vieira",
+   "equipo": "Mason Jones",
    "elo": 1509,
    "g": 1,
    "p": 1
@@ -3083,6 +3054,12 @@
    "equipo": "Nate Maness",
    "elo": 1508,
    "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Matthieu Letho Duclos",
+   "elo": 1508,
+   "g": 1,
    "p": 0
   },
   {
@@ -3218,12 +3195,6 @@
    "p": 0
   },
   {
-   "equipo": "Luis Felipe Dias",
-   "elo": 1505,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Yanal Ashmouz",
    "elo": 1505,
    "g": 0,
@@ -3240,12 +3211,6 @@
    "elo": 1505,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Jafel Filho",
-   "elo": 1505,
-   "g": 0,
-   "p": 1
   },
   {
    "equipo": "Montse Rendon",
@@ -3341,6 +3306,12 @@
    "equipo": "Matt Frevola",
    "elo": 1503,
    "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Elves Brener",
+   "elo": 1502,
+   "g": 1,
    "p": 0
   },
   {
@@ -3440,12 +3411,6 @@
    "p": 0
   },
   {
-   "equipo": "Marco Tulio",
-   "elo": 1499,
-   "g": 0,
-   "p": 2
-  },
-  {
    "equipo": "Alberto Montes",
    "elo": 1499,
    "g": 1,
@@ -3512,16 +3477,16 @@
    "p": 0
   },
   {
-   "equipo": "Oumar Sy",
-   "elo": 1497,
-   "g": 0,
-   "p": 2
-  },
-  {
    "equipo": "Azamat Bekoev",
    "elo": 1497,
    "g": 0,
    "p": 1
+  },
+  {
+   "equipo": "Oumar Sy",
+   "elo": 1497,
+   "g": 0,
+   "p": 2
   },
   {
    "equipo": "Danny Barlow",
@@ -3603,6 +3568,12 @@
   },
   {
    "equipo": "Thiago Moisés",
+   "elo": 1494,
+   "g": 0,
+   "p": 1
+  },
+  {
+   "equipo": "Gabriel Santos",
    "elo": 1494,
    "g": 0,
    "p": 1
@@ -3716,12 +3687,6 @@
    "p": 0
   },
   {
-   "equipo": "Adam Fugitt",
-   "elo": 1488,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Marlon Vera",
    "elo": 1487,
    "g": 1,
@@ -3798,6 +3763,12 @@
    "elo": 1485,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Mateusz Rębecki",
+   "elo": 1485,
+   "g": 1,
+   "p": 2
   },
   {
    "equipo": "Lauren Murphy",
@@ -3998,6 +3969,12 @@
    "p": 0
   },
   {
+   "equipo": "Luis Felipe Dias",
+   "elo": 1481,
+   "g": 0,
+   "p": 1
+  },
+  {
    "equipo": "Rob Font",
    "elo": 1481,
    "g": 0,
@@ -4010,16 +3987,16 @@
    "p": 1
   },
   {
-   "equipo": "Ding Meng",
-   "elo": 1481,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Nick Maximov",
    "elo": 1481,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Ding Meng",
+   "elo": 1481,
+   "g": 0,
+   "p": 1
   },
   {
    "equipo": "Blagoy Ivanov",
@@ -4044,12 +4021,6 @@
    "elo": 1480,
    "g": 1,
    "p": 2
-  },
-  {
-   "equipo": "Luan Lacerda",
-   "elo": 1480,
-   "g": 0,
-   "p": 0
   },
   {
    "equipo": "Kyler Phillips",
@@ -4172,12 +4143,6 @@
    "p": 1
   },
   {
-   "equipo": "Elves Brener",
-   "elo": 1477,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Cody Durden",
    "elo": 1477,
    "g": 2,
@@ -4218,12 +4183,6 @@
    "elo": 1477,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Israel Adesanya",
-   "elo": 1476,
-   "g": 0,
-   "p": 1
   },
   {
    "equipo": "Kai Kara-France",
@@ -4346,28 +4305,22 @@
    "p": 0
   },
   {
-   "equipo": "AJ Fletcher",
-   "elo": 1469,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Jared Cannonier",
    "elo": 1469,
    "g": 0,
    "p": 2
   },
   {
-   "equipo": "Abdul Razak Alhassan",
+   "equipo": "AJ Fletcher",
    "elo": 1469,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Ramiz Brahimaj",
-   "elo": 1468,
+   "equipo": "Abdul Razak Alhassan",
+   "elo": 1469,
    "g": 0,
-   "p": 2
+   "p": 0
   },
   {
    "equipo": "Bekzat Almakhan",
@@ -4436,13 +4389,19 @@
    "p": 0
   },
   {
+   "equipo": "Ramiz Brahimaj",
+   "elo": 1467,
+   "g": 0,
+   "p": 2
+  },
+  {
    "equipo": "Felipe Bunes",
    "elo": 1466,
    "g": 0,
    "p": 1
   },
   {
-   "equipo": "Melissa Gatto",
+   "equipo": "Adam Fugitt",
    "elo": 1466,
    "g": 0,
    "p": 1
@@ -4451,6 +4410,12 @@
    "equipo": "Vicente Luque",
    "elo": 1466,
    "g": 1,
+   "p": 1
+  },
+  {
+   "equipo": "Melissa Gatto",
+   "elo": 1466,
+   "g": 0,
    "p": 1
   },
   {
@@ -4544,13 +4509,13 @@
    "p": 1
   },
   {
-   "equipo": "Maria Oliveira",
+   "equipo": "Victoria Leonardo",
    "elo": 1465,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Victoria Leonardo",
+   "equipo": "Maria Oliveira",
    "elo": 1465,
    "g": 0,
    "p": 0
@@ -4602,12 +4567,6 @@
    "elo": 1463,
    "g": 1,
    "p": 0
-  },
-  {
-   "equipo": "Alik Lorenz",
-   "elo": 1463,
-   "g": 0,
-   "p": 1
   },
   {
    "equipo": "Ji Yeon Kim",
@@ -4718,6 +4677,12 @@
    "p": 2
   },
   {
+   "equipo": "Alik Lorenz",
+   "elo": 1462,
+   "g": 0,
+   "p": 1
+  },
+  {
    "equipo": "Bolaji Oki",
    "elo": 1462,
    "g": 0,
@@ -4764,6 +4729,12 @@
    "elo": 1461,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Israel Adesanya",
+   "elo": 1461,
+   "g": 0,
+   "p": 2
   },
   {
    "equipo": "Yizha",
@@ -4874,6 +4845,12 @@
    "p": 0
   },
   {
+   "equipo": "Luan Lacerda",
+   "elo": 1459,
+   "g": 0,
+   "p": 1
+  },
+  {
    "equipo": "Maryna Moroz",
    "elo": 1459,
    "g": 0,
@@ -4916,12 +4893,6 @@
    "p": 0
   },
   {
-   "equipo": "Rafael Tobias",
-   "elo": 1458,
-   "g": 0,
-   "p": 2
-  },
-  {
    "equipo": "Yuneisy Duben",
    "elo": 1458,
    "g": 0,
@@ -4950,6 +4921,12 @@
    "elo": 1457,
    "g": 0,
    "p": 1
+  },
+  {
+   "equipo": "Rafael Tobias",
+   "elo": 1457,
+   "g": 0,
+   "p": 2
   },
   {
    "equipo": "Lucas Almeida",
@@ -5024,12 +5001,6 @@
    "p": 0
   },
   {
-   "equipo": "Bruno Lopes",
-   "elo": 1451,
-   "g": 0,
-   "p": 2
-  },
-  {
    "equipo": "Trevin Giles",
    "elo": 1450,
    "g": 0,
@@ -5058,6 +5029,12 @@
    "elo": 1450,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Bruno Lopes",
+   "elo": 1449,
+   "g": 0,
+   "p": 2
   },
   {
    "equipo": "Melsik Baghdasaryan",
@@ -5270,19 +5247,7 @@
    "p": 0
   },
   {
-   "equipo": "Denys Bondar",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Ramona Pascual",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Dan Argueta",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5294,7 +5259,19 @@
    "p": 0
   },
   {
+   "equipo": "Dan Argueta",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
    "equipo": "Jessica-Rose Clark",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Denys Bondar",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5432,13 +5409,13 @@
    "p": 1
   },
   {
-   "equipo": "Dalcha Lungiambula",
+   "equipo": "Trevin Jones",
    "elo": 1441,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Trevin Jones",
+   "equipo": "Dalcha Lungiambula",
    "elo": 1441,
    "g": 0,
    "p": 0
@@ -5684,6 +5661,12 @@
    "p": 0
   },
   {
+   "equipo": "Ihor Potieria",
+   "elo": 1425,
+   "g": 0,
+   "p": 0
+  },
+  {
    "equipo": "Stewart Nicoll",
    "elo": 1425,
    "g": 0,
@@ -5703,12 +5686,6 @@
   },
   {
    "equipo": "Tony Ferguson",
-   "elo": 1424,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Ihor Potieria",
    "elo": 1424,
    "g": 0,
    "p": 0
@@ -5804,12 +5781,6 @@
    "p": 0
   },
   {
-   "equipo": "Bruno Silva",
-   "elo": 1405,
-   "g": 0,
-   "p": 2
-  },
-  {
    "equipo": "Jose Daniel Medina",
    "elo": 1403,
    "g": 0,
@@ -5838,6 +5809,12 @@
    "elo": 1393,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Bruno Silva",
+   "elo": 1390,
+   "g": 0,
+   "p": 3
   },
   {
    "equipo": "Tai Tuivasa",

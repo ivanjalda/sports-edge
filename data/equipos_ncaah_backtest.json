@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-12-05T04:00:00Z",
+ "datos_hasta": "2026-12-06T00:07:00Z",
  "total": {
-  "n": 1482,
-  "aciertos": 973,
-  "acierto": 0.6565,
+  "n": 1507,
+  "aciertos": 988,
+  "acierto": 0.6556,
   "ic": [
-   0.632,
-   0.6803
+   0.6312,
+   0.6792
   ],
-  "brier": 0.2197
+  "brier": 0.2198
  },
  "base_local": {
-  "n": 1482,
-  "acierto": 0.5587
+  "n": 1507,
+  "acierto": 0.5594
  },
  "base_balance": {
-  "n": 1084,
-  "acierto": 0.6218,
-  "nuestro": 0.6725
+  "n": 1109,
+  "acierto": 0.6213,
+  "nuestro": 0.6709
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 964,
-   "conf": 0.7129,
-   "acierto": 0.7023,
+   "n": 977,
+   "conf": 0.7134,
+   "acierto": 0.7032,
    "ic": [
-    0.6727,
-    0.7303
+    0.6738,
+    0.731
    ]
   },
   {
    "min": 0.7,
-   "n": 480,
-   "conf": 0.7786,
-   "acierto": 0.7375,
+   "n": 490,
+   "conf": 0.7785,
+   "acierto": 0.7388,
    "ic": [
-    0.6964,
-    0.7749
+    0.6981,
+    0.7757
    ]
   },
   {
    "min": 0.8,
-   "n": 158,
-   "conf": 0.8485,
-   "acierto": 0.8291,
+   "n": 161,
+   "conf": 0.8482,
+   "acierto": 0.8261,
    "ic": [
-    0.7628,
-    0.8798
+    0.7601,
+    0.8768
    ]
   }
  ],
@@ -58,30 +58,30 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 518,
+   "n": 530,
    "prometido": 0.5478,
-   "real": 0.5714
+   "real": 0.5679
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 484,
+   "n": 487,
    "prometido": 0.6478,
    "real": 0.6674
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 322,
-   "prometido": 0.7443,
-   "real": 0.6925
+   "n": 329,
+   "prometido": 0.7444,
+   "real": 0.696
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 140,
-   "prometido": 0.8391,
-   "real": 0.8143
+   "n": 143,
+   "prometido": 0.839,
+   "real": 0.8112
   },
   {
    "desde": 90,
@@ -103,26 +103,26 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 435,
-   "aciertos": 282,
-   "acierto": 0.6483,
+   "n": 460,
+   "aciertos": 297,
+   "acierto": 0.6457,
    "ic": [
-    0.6023,
-    0.6917
+    0.6009,
+    0.688
    ],
-   "brier": 0.2258
+   "brier": 0.2259
   }
  },
  "fases": {
   "regular": {
-   "n": 1467,
-   "aciertos": 962,
-   "acierto": 0.6558,
+   "n": 1492,
+   "aciertos": 977,
+   "acierto": 0.6548,
    "ic": [
-    0.6311,
-    0.6796
+    0.6303,
+    0.6785
    ],
-   "brier": 0.2196
+   "brier": 0.2198
   },
   "playoff": {
    "n": 15,
@@ -137,250 +137,250 @@
  },
  "elige": {
   "local": {
-   "n": 921,
-   "aciertos": 620,
-   "acierto": 0.6732,
+   "n": 934,
+   "aciertos": 629,
+   "acierto": 0.6734,
    "ic": [
-    0.6422,
-    0.7027
+    0.6427,
+    0.7028
    ],
-   "brier": 0.2126
+   "brier": 0.2122
   },
   "visitante": {
-   "n": 561,
-   "aciertos": 353,
-   "acierto": 0.6292,
+   "n": 573,
+   "aciertos": 359,
+   "acierto": 0.6265,
    "ic": [
-    0.5885,
-    0.6682
+    0.5862,
+    0.6652
    ],
-   "brier": 0.2314
+   "brier": 0.2323
   }
  },
  "ejemplos": [
   {
-   "fecha": "2026-12-05T04:00:00Z",
-   "local": "Alaska Anchorage Seawolves",
-   "visitante": "Alaska Bulldogs",
-   "marcador": "4-2",
-   "fav": "Alaska Bulldogs",
-   "pp": 0.6601,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Arizona State Sun Devils",
-   "visitante": "Colorado College Tigers",
-   "marcador": "3-5",
-   "fav": "Colorado College Tigers",
-   "pp": 0.5021,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Denver Pioneers",
-   "visitante": "North Dakota Fighting Hawks",
-   "marcador": "2-3",
-   "fav": "Denver Pioneers",
-   "pp": 0.578,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Air Force Falcons",
-   "visitante": "Niagara Purple Eagles",
-   "marcador": "0-3",
-   "fav": "Air Force Falcons",
-   "pp": 0.5028,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T01:30:00Z",
-   "local": "Michigan Wolverines",
-   "visitante": "Wisconsin Badgers",
-   "marcador": "1-3",
-   "fav": "Wisconsin Badgers",
-   "pp": 0.5104,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T01:07:00Z",
-   "local": "Minnesota State Mavericks",
-   "visitante": "Bowling Green Falcons",
-   "marcador": "4-3",
-   "fav": "Minnesota State Mavericks",
-   "pp": 0.503,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T01:07:00Z",
-   "local": "Augustana (SD) Vikings",
-   "visitante": "Bemidji State Beavers",
-   "marcador": "3-4",
-   "fav": "Augustana (SD) Vikings",
-   "pp": 0.8367,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "St. Thomas Tommies",
-   "visitante": "Omaha Mavericks",
-   "marcador": "3-4",
-   "fav": "St. Thomas Tommies",
-   "pp": 0.5284,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T00:30:00Z",
-   "local": "Long Island University Long Island University",
-   "visitante": "Sacred Heart Pioneers",
-   "marcador": "2-3",
-   "fav": "Sacred Heart Pioneers",
-   "pp": 0.5937,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:07:00Z",
-   "local": "Northern Michigan Wildcats",
-   "visitante": "Michigan Tech Huskies",
-   "marcador": "1-2",
-   "fav": "Michigan Tech Huskies",
-   "pp": 0.7415,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:07:00Z",
+   "fecha": "2026-12-06T00:07:00Z",
    "local": "Ferris State Bulldogs",
    "visitante": "Lake Superior State Lakers",
-   "marcador": "4-2",
+   "marcador": "2-3",
    "fav": "Lake Superior State Lakers",
-   "pp": 0.6042,
-   "ok": false
+   "pp": 0.5377,
+   "ok": true
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Notre Dame Fighting Irish",
-   "visitante": "Minnesota Golden Gophers",
-   "marcador": "4-2",
-   "fav": "Minnesota Golden Gophers",
-   "pp": 0.6179,
-   "ok": false
+   "fecha": "2026-12-06T00:07:00Z",
+   "local": "Minnesota State Mavericks",
+   "visitante": "Bowling Green Falcons",
+   "marcador": "6-3",
+   "fav": "Minnesota State Mavericks",
+   "pp": 0.5435,
+   "ok": true
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Princeton Tigers",
-   "visitante": "Clarkson Golden Knights",
+   "fecha": "2026-12-06T00:07:00Z",
+   "local": "Augustana (SD) Vikings",
+   "visitante": "Bemidji State Beavers",
+   "marcador": "3-1",
+   "fav": "Augustana (SD) Vikings",
+   "pp": 0.8044,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:05:00Z",
+   "local": "Air Force Falcons",
+   "visitante": "Niagara Purple Eagles",
    "marcador": "3-2",
-   "fav": "Princeton Tigers",
-   "pp": 0.5478,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Union Dutchmen",
-   "visitante": "Dartmouth Big Green",
-   "marcador": "2-8",
-   "fav": "Dartmouth Big Green",
-   "pp": 0.6936,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Rensselaer Engineers",
-   "visitante": "Harvard Crimson",
-   "marcador": "5-6",
-   "fav": "Harvard Crimson",
-   "pp": 0.5981,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Quinnipiac Bobcats",
-   "visitante": "St. Lawrence Saints",
-   "marcador": "9-2",
-   "fav": "Quinnipiac Bobcats",
-   "pp": 0.8627,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Western Michigan Broncos",
-   "visitante": "Miami (OH) RedHawks",
-   "marcador": "5-4",
-   "fav": "Western Michigan Broncos",
-   "pp": 0.7056,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Boston College Eagles",
-   "visitante": "UMass Lowell  River Hawks",
-   "marcador": "5-1",
-   "fav": "Boston College Eagles",
-   "pp": 0.7583,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Massachusetts Minutemen",
-   "visitante": "Northeastern Huskies",
-   "marcador": "4-3",
-   "fav": "Northeastern Huskies",
-   "pp": 0.6131,
+   "fav": "Niagara Purple Eagles",
+   "pp": 0.5397,
    "ok": false
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Michigan Wolverines",
+   "visitante": "Wisconsin Badgers",
+   "marcador": "4-5",
+   "fav": "Wisconsin Badgers",
+   "pp": 0.5404,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Princeton Tigers",
+   "visitante": "St. Lawrence Saints",
+   "marcador": "0-2",
+   "fav": "Princeton Tigers",
+   "pp": 0.795,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Quinnipiac Bobcats",
+   "visitante": "Clarkson Golden Knights",
+   "marcador": "8-2",
+   "fav": "Quinnipiac Bobcats",
+   "pp": 0.761,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Stonehill Stonehill",
+   "visitante": "Yale Bulldogs",
+   "marcador": "5-4",
+   "fav": "Yale Bulldogs",
+   "pp": 0.5527,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Arizona State Sun Devils",
+   "visitante": "Colorado College Tigers",
+   "marcador": "2-5",
+   "fav": "Colorado College Tigers",
+   "pp": 0.5421,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
    "local": "New Hampshire Wildcats",
    "visitante": "Maine Black Bears",
-   "marcador": "4-2",
+   "marcador": "1-2",
    "fav": "New Hampshire Wildcats",
-   "pp": 0.5078,
+   "pp": 0.5493,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "St. Thomas Tommies",
+   "visitante": "Omaha Mavericks",
+   "marcador": "2-3",
+   "fav": "St. Thomas Tommies",
+   "pp": 0.5099,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-06T00:00:00Z",
+   "local": "Cornell Big Red",
+   "visitante": "RIT Tigers",
+   "marcador": "4-1",
+   "fav": "Cornell Big Red",
+   "pp": 0.7045,
    "ok": true
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Cornell Big Red",
-   "visitante": "Boston University Terriers",
-   "marcador": "3-2",
-   "fav": "Boston University Terriers",
-   "pp": 0.5082,
+   "fecha": "2026-12-05T23:07:00Z",
+   "local": "Michigan Tech Huskies",
+   "visitante": "Northern Michigan Wildcats",
+   "marcador": "3-1",
+   "fav": "Michigan Tech Huskies",
+   "pp": 0.8257,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T23:00:00Z",
+   "local": "Merrimack Warriors",
+   "visitante": "Brown Bears",
+   "marcador": "8-2",
+   "fav": "Merrimack Warriors",
+   "pp": 0.7982,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T23:00:00Z",
+   "local": "Western Michigan Broncos",
+   "visitante": "Miami (OH) RedHawks",
+   "marcador": "3-1",
+   "fav": "Western Michigan Broncos",
+   "pp": 0.7067,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T23:00:00Z",
+   "local": "UMass Lowell  River Hawks",
+   "visitante": "Boston College Eagles",
+   "marcador": "2-8",
+   "fav": "Boston College Eagles",
+   "pp": 0.7506,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T23:00:00Z",
+   "local": "Massachusetts Minutemen",
+   "visitante": "Northeastern Huskies",
+   "marcador": "3-0",
+   "fav": "Northeastern Huskies",
+   "pp": 0.5623,
    "ok": false
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
+   "fecha": "2026-12-05T22:00:00Z",
+   "local": "Notre Dame Fighting Irish",
+   "visitante": "Minnesota Golden Gophers",
+   "marcador": "7-5",
+   "fav": "Minnesota Golden Gophers",
+   "pp": 0.573,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-05T22:00:00Z",
+   "local": "Union Dutchmen",
+   "visitante": "Harvard Crimson",
+   "marcador": "3-4",
+   "fav": "Union Dutchmen",
+   "pp": 0.5656,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-05T22:00:00Z",
+   "local": "Vermont Catamounts",
+   "visitante": "Providence Friars",
+   "marcador": "1-5",
+   "fav": "Providence Friars",
+   "pp": 0.7316,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T22:00:00Z",
    "local": "Colgate Raiders",
-   "visitante": "RIT Tigers",
-   "marcador": "2-4",
-   "fav": "Colgate Raiders",
-   "pp": 0.6097,
+   "visitante": "Boston University Terriers",
+   "marcador": "5-4",
+   "fav": "Boston University Terriers",
+   "pp": 0.6315,
    "ok": false
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
+   "fecha": "2026-12-05T22:00:00Z",
+   "local": "Sacred Heart Pioneers",
+   "visitante": "Long Island University Long Island University",
+   "marcador": "5-1",
+   "fav": "Sacred Heart Pioneers",
+   "pp": 0.6986,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T22:00:00Z",
    "local": "Canisius Golden Griffins",
    "visitante": "Robert Morris Colonials",
-   "marcador": "5-4",
+   "marcador": "1-3",
    "fav": "Robert Morris Colonials",
-   "pp": 0.616,
+   "pp": 0.6066,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T21:00:00Z",
+   "local": "Rensselaer Engineers",
+   "visitante": "Dartmouth Big Green",
+   "marcador": "4-1",
+   "fav": "Dartmouth Big Green",
+   "pp": 0.8717,
    "ok": false
   },
   {
-   "fecha": "2026-12-05T00:00:00Z",
+   "fecha": "2026-12-05T21:00:00Z",
    "local": "Army Black Knights",
    "visitante": "Bentley Falcons",
-   "marcador": "3-5",
+   "marcador": "3-2",
    "fav": "Army Black Knights",
-   "pp": 0.5763,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-04T23:00:00Z",
-   "local": "Ohio State Buckeyes",
-   "visitante": "Michigan State Spartans",
-   "marcador": "4-5",
-   "fav": "Michigan State Spartans",
-   "pp": 0.6289,
+   "pp": 0.531,
    "ok": true
   }
  ],
@@ -396,16 +396,16 @@
   },
   "sd": 2.881,
   "motor": {
-   "n": 1482,
-   "acierto": 0.6565,
-   "brier": 0.2197,
-   "logloss": 0.6297
+   "n": 1507,
+   "acierto": 0.6556,
+   "brier": 0.2198,
+   "logloss": 0.6301
   },
   "elo_basico": {
-   "n": 1482,
-   "acierto": 0.6397,
+   "n": 1507,
+   "acierto": 0.639,
    "brier": 0.2252,
-   "logloss": 0.6416
+   "logloss": 0.6417
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1482,
-   "acierto": 0.5587
+   "n": 1507,
+   "acierto": 0.5594
   },
   "temporadas_prueba": [
    2026,

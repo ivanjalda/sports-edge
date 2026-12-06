@@ -1,130 +1,15 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "Top 14",
- "datos_hasta": "2026-12-05T13:30:00Z",
+ "datos_hasta": "2026-12-05T20:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-05T20:00:00Z",
+ "proximo": "2026-12-06T20:05:00Z",
  "predicciones": [
-  {
-   "id": "604431",
-   "fecha": "2026-12-05T15:35:00Z",
-   "local": "Perpignan",
-   "visitante": "Clermont Auvergne",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5704,
-   "pv": 0.4296,
-   "elo_l": 1412,
-   "elo_v": 1530,
-   "bal_l": [
-    3,
-    7
-   ],
-   "bal_v": [
-    4,
-    6
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604432",
-   "fecha": "2026-12-05T15:35:00Z",
-   "local": "Vannes",
-   "visitante": "Bayonne",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5727,
-   "pv": 0.4273,
-   "elo_l": 1412,
-   "elo_v": 1485,
-   "bal_l": [
-    2,
-    7
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604433",
-   "fecha": "2026-12-05T15:35:00Z",
-   "local": "Castres Olympique",
-   "visitante": "Lyon",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5297,
-   "pv": 0.4703,
-   "elo_l": 1437,
-   "elo_v": 1536,
-   "bal_l": [
-    3,
-    7
-   ],
-   "bal_v": [
-    6,
-    4
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604434",
-   "fecha": "2026-12-05T15:35:00Z",
-   "local": "Montpellier Herault",
-   "visitante": "La Rochelle",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8011,
-   "pv": 0.1989,
-   "elo_l": 1594,
-   "elo_v": 1553,
-   "bal_l": [
-    6,
-    4
-   ],
-   "bal_v": [
-    6,
-    4
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604435",
-   "fecha": "2026-12-05T20:00:00Z",
-   "local": "Pau",
-   "visitante": "Stade Francais Paris",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8426,
-   "pv": 0.1574,
-   "elo_l": 1598,
-   "elo_v": 1542,
-   "bal_l": [
-    7,
-    3
-   ],
-   "bal_v": [
-    4,
-    5
-   ],
-   "creada": "2026-12-02 04:04 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604436",
    "fecha": "2026-12-06T20:05:00Z",
@@ -150,6 +35,121 @@
   }
  ],
  "recientes": [
+  {
+   "id": "604435",
+   "fecha": "2026-12-05T20:00:00Z",
+   "local": "Pau",
+   "visitante": "Stade Francais Paris",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8426,
+   "pv": 0.1574,
+   "elo_l": 1598,
+   "elo_v": 1542,
+   "bal_l": [
+    7,
+    3
+   ],
+   "bal_v": [
+    4,
+    5
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "45-9"
+  },
+  {
+   "id": "604431",
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Perpignan",
+   "visitante": "Clermont Auvergne",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5704,
+   "pv": 0.4296,
+   "elo_l": 1412,
+   "elo_v": 1530,
+   "bal_l": [
+    3,
+    7
+   ],
+   "bal_v": [
+    4,
+    6
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "16-17"
+  },
+  {
+   "id": "604432",
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Vannes",
+   "visitante": "Bayonne",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5727,
+   "pv": 0.4273,
+   "elo_l": 1412,
+   "elo_v": 1485,
+   "bal_l": [
+    2,
+    7
+   ],
+   "bal_v": [
+    5,
+    5
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "38-22"
+  },
+  {
+   "id": "604433",
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Castres Olympique",
+   "visitante": "Lyon",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5297,
+   "pv": 0.4703,
+   "elo_l": 1437,
+   "elo_v": 1536,
+   "bal_l": [
+    3,
+    7
+   ],
+   "bal_v": [
+    6,
+    4
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "V",
+   "marcador": "18-20"
+  },
+  {
+   "id": "604434",
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Montpellier Herault",
+   "visitante": "La Rochelle",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8011,
+   "pv": 0.1989,
+   "elo_l": 1594,
+   "elo_v": 1553,
+   "bal_l": [
+    6,
+    4
+   ],
+   "bal_v": [
+    6,
+    4
+   ],
+   "creada": "2026-12-02 04:04 UTC",
+   "resultado": "L",
+   "marcador": "45-25"
+  },
   {
    "id": "604437",
    "fecha": "2026-12-05T13:30:00Z",
@@ -337,14 +337,14 @@
  ],
  "directo": {
   "total": 14,
-  "resueltas": 8,
-  "aciertos": 6,
-  "acierto": 0.75,
+  "resueltas": 13,
+  "aciertos": 9,
+  "acierto": 0.6923,
   "ic": [
-   0.4093,
-   0.9285
+   0.4237,
+   0.8732
   ],
-  "brier": 0.1065,
+  "brier": 0.1312,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -358,14 +358,14 @@
   },
   {
    "equipo": "Pau",
-   "elo": 1598,
-   "g": 7,
+   "elo": 1611,
+   "g": 8,
    "p": 3
   },
   {
    "equipo": "Montpellier Herault",
-   "elo": 1594,
-   "g": 6,
+   "elo": 1606,
+   "g": 7,
    "p": 4
   },
   {
@@ -375,26 +375,26 @@
    "p": 3
   },
   {
-   "equipo": "La Rochelle",
-   "elo": 1553,
-   "g": 6,
+   "equipo": "Lyon",
+   "elo": 1545,
+   "g": 7,
    "p": 4
   },
   {
-   "equipo": "Stade Francais Paris",
-   "elo": 1542,
-   "g": 4,
+   "equipo": "La Rochelle",
+   "elo": 1541,
+   "g": 6,
    "p": 5
   },
   {
-   "equipo": "Lyon",
-   "elo": 1536,
-   "g": 6,
-   "p": 4
+   "equipo": "Clermont Auvergne",
+   "elo": 1535,
+   "g": 5,
+   "p": 6
   },
   {
-   "equipo": "Clermont Auvergne",
-   "elo": 1530,
+   "equipo": "Stade Francais Paris",
+   "elo": 1529,
    "g": 4,
    "p": 6
   },
@@ -412,9 +412,9 @@
   },
   {
    "equipo": "Bayonne",
-   "elo": 1485,
+   "elo": 1467,
    "g": 5,
-   "p": 5
+   "p": 6
   },
   {
    "equipo": "Brive",
@@ -429,22 +429,22 @@
    "p": 0
   },
   {
-   "equipo": "Castres Olympique",
-   "elo": 1437,
+   "equipo": "Vannes",
+   "elo": 1429,
    "g": 3,
    "p": 7
+  },
+  {
+   "equipo": "Castres Olympique",
+   "elo": 1428,
+   "g": 3,
+   "p": 8
   },
   {
    "equipo": "Perpignan",
-   "elo": 1412,
+   "elo": 1407,
    "g": 3,
-   "p": 7
-  },
-  {
-   "equipo": "Vannes",
-   "elo": 1412,
-   "g": 2,
-   "p": 7
+   "p": 8
   },
   {
    "equipo": "US Montauban",

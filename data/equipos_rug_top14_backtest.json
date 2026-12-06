@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "Top 14",
  "desde": "20250906",
- "datos_hasta": "2026-12-05T13:30:00Z",
+ "datos_hasta": "2026-12-05T20:00:00Z",
  "total": {
-  "n": 254,
-  "aciertos": 199,
-  "acierto": 0.7835,
+  "n": 259,
+  "aciertos": 202,
+  "acierto": 0.7799,
   "ic": [
-   0.7288,
-   0.8297
+   0.7256,
+   0.8261
   ],
-  "brier": 0.1642
+  "brier": 0.1644
  },
  "base_local": {
-  "n": 254,
-  "acierto": 0.7402
+  "n": 259,
+  "acierto": 0.7375
  },
  "base_balance": {
-  "n": 160,
-  "acierto": 0.5875,
-  "nuestro": 0.7875
+  "n": 164,
+  "acierto": 0.5915,
+  "nuestro": 0.7805
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 208,
-   "conf": 0.7657,
-   "acierto": 0.8173,
+   "n": 210,
+   "conf": 0.7663,
+   "acierto": 0.819,
    "ic": [
-    0.7592,
-    0.8639
+    0.7614,
+    0.8652
    ]
   },
   {
    "min": 0.7,
-   "n": 153,
-   "conf": 0.8054,
-   "acierto": 0.8431,
+   "n": 155,
+   "conf": 0.8057,
+   "acierto": 0.8452,
    "ic": [
-    0.7772,
-    0.8923
+    0.7799,
+    0.8937
    ]
   },
   {
    "min": 0.8,
-   "n": 73,
-   "conf": 0.8699,
-   "acierto": 0.9178,
+   "n": 75,
+   "conf": 0.8687,
+   "acierto": 0.92,
    "ic": [
-    0.8321,
-    0.9618
+    0.8363,
+    0.9628
    ]
   }
  ],
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 46,
-   "prometido": 0.5465,
-   "real": 0.6304
+   "n": 49,
+   "prometido": 0.5472,
+   "real": 0.6122
   },
   {
    "desde": 60,
@@ -73,15 +73,15 @@
    "desde": 70,
    "hasta": 80,
    "n": 80,
-   "prometido": 0.7465,
+   "prometido": 0.7466,
    "real": 0.775
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 53,
-   "prometido": 0.8484,
-   "real": 0.8868
+   "n": 55,
+   "prometido": 0.8475,
+   "real": 0.8909
   },
   {
    "desde": 90,
@@ -103,38 +103,38 @@
    "brier": 0.1609
   },
   "2027": {
-   "n": 70,
-   "aciertos": 57,
-   "acierto": 0.8143,
+   "n": 75,
+   "aciertos": 60,
+   "acierto": 0.8,
    "ic": [
-    0.7077,
-    0.8881
+    0.6959,
+    0.8749
    ],
-   "brier": 0.1729
+   "brier": 0.1727
   }
  },
  "fases": {
   "regular": {
-   "n": 254,
-   "aciertos": 199,
-   "acierto": 0.7835,
+   "n": 259,
+   "aciertos": 202,
+   "acierto": 0.7799,
    "ic": [
-    0.7288,
-    0.8297
+    0.7256,
+    0.8261
    ],
-   "brier": 0.1642
+   "brier": 0.1644
   }
  },
  "elige": {
   "local": {
-   "n": 219,
-   "aciertos": 176,
-   "acierto": 0.8037,
+   "n": 224,
+   "aciertos": 179,
+   "acierto": 0.7991,
    "ic": [
-    0.746,
-    0.8508
+    0.7418,
+    0.8463
    ],
-   "brier": 0.1542
+   "brier": 0.1546
   },
   "visitante": {
    "n": 35,
@@ -149,12 +149,57 @@
  },
  "ejemplos": [
   {
+   "fecha": "2026-12-05T20:00:00Z",
+   "local": "Pau",
+   "visitante": "Stade Francais Paris",
+   "marcador": "45-9",
+   "fav": "Pau",
+   "pp": 0.8427,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Montpellier Herault",
+   "visitante": "La Rochelle",
+   "marcador": "45-25",
+   "fav": "Montpellier Herault",
+   "pp": 0.8012,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Castres Olympique",
+   "visitante": "Lyon",
+   "marcador": "18-20",
+   "fav": "Castres Olympique",
+   "pp": 0.5297,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Vannes",
+   "visitante": "Bayonne",
+   "marcador": "38-22",
+   "fav": "Vannes",
+   "pp": 0.5728,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-05T15:35:00Z",
+   "local": "Perpignan",
+   "visitante": "Clermont Auvergne",
+   "marcador": "16-17",
+   "fav": "Perpignan",
+   "pp": 0.5706,
+   "ok": false
+  },
+  {
    "fecha": "2026-12-05T13:30:00Z",
    "local": "Stade Toulousain",
    "visitante": "Racing 92",
    "marcador": "29-12",
    "fav": "Stade Toulousain",
-   "pp": 0.8589,
+   "pp": 0.859,
    "ok": true
   },
   {
@@ -172,7 +217,7 @@
    "visitante": "Stade Toulousain",
    "marcador": "35-22",
    "fav": "Stade Toulousain",
-   "pp": 0.5015,
+   "pp": 0.5014,
    "ok": false
   },
   {
@@ -181,7 +226,7 @@
    "visitante": "Pau",
    "marcador": "29-27",
    "fav": "Racing 92",
-   "pp": 0.555,
+   "pp": 0.5551,
    "ok": true
   },
   {
@@ -199,7 +244,7 @@
    "visitante": "Castres Olympique",
    "marcador": "41-12",
    "fav": "Bayonne",
-   "pp": 0.7775,
+   "pp": 0.7776,
    "ok": true
   },
   {
@@ -208,7 +253,7 @@
    "visitante": "Montpellier Herault",
    "marcador": "40-10",
    "fav": "Bordeaux Begles",
-   "pp": 0.7192,
+   "pp": 0.7193,
    "ok": true
   },
   {
@@ -235,7 +280,7 @@
    "visitante": "Stade Francais Paris",
    "marcador": "43-23",
    "fav": "Toulon",
-   "pp": 0.6838,
+   "pp": 0.6839,
    "ok": true
   },
   {
@@ -253,7 +298,7 @@
    "visitante": "Lyon",
    "marcador": "21-19",
    "fav": "Montpellier Herault",
-   "pp": 0.852,
+   "pp": 0.8521,
    "ok": true
   },
   {
@@ -262,7 +307,7 @@
    "visitante": "Racing 92",
    "marcador": "28-30",
    "fav": "Castres Olympique",
-   "pp": 0.6731,
+   "pp": 0.6732,
    "ok": false
   },
   {
@@ -280,7 +325,7 @@
    "visitante": "Stade Toulousain",
    "marcador": "34-14",
    "fav": "Pau",
-   "pp": 0.6157,
+   "pp": 0.6158,
    "ok": true
   },
   {
@@ -289,7 +334,7 @@
    "visitante": "Castres Olympique",
    "marcador": "69-10",
    "fav": "Montpellier Herault",
-   "pp": 0.8705,
+   "pp": 0.8706,
    "ok": true
   },
   {
@@ -298,7 +343,7 @@
    "visitante": "Toulon",
    "marcador": "24-25",
    "fav": "Perpignan",
-   "pp": 0.6396,
+   "pp": 0.6397,
    "ok": false
   },
   {
@@ -307,7 +352,7 @@
    "visitante": "La Rochelle",
    "marcador": "43-24",
    "fav": "Stade Francais Paris",
-   "pp": 0.6778,
+   "pp": 0.6779,
    "ok": true
   },
   {
@@ -316,7 +361,7 @@
    "visitante": "Vannes",
    "marcador": "48-25",
    "fav": "Lyon",
-   "pp": 0.8243,
+   "pp": 0.8244,
    "ok": true
   },
   {
@@ -325,53 +370,8 @@
    "visitante": "Bayonne",
    "marcador": "19-14",
    "fav": "Bordeaux Begles",
-   "pp": 0.9019,
+   "pp": 0.902,
    "ok": true
-  },
-  {
-   "fecha": "2026-10-31T13:30:00Z",
-   "local": "Clermont Auvergne",
-   "visitante": "Racing 92",
-   "marcador": "37-30",
-   "fav": "Clermont Auvergne",
-   "pp": 0.7456,
-   "ok": true
-  },
-  {
-   "fecha": "2026-10-25T20:05:00Z",
-   "local": "La Rochelle",
-   "visitante": "Bordeaux Begles",
-   "marcador": "19-25",
-   "fav": "La Rochelle",
-   "pp": 0.7362,
-   "ok": false
-  },
-  {
-   "fecha": "2026-10-24T19:00:00Z",
-   "local": "Toulon",
-   "visitante": "Pau",
-   "marcador": "41-20",
-   "fav": "Toulon",
-   "pp": 0.5375,
-   "ok": true
-  },
-  {
-   "fecha": "2026-10-24T14:35:00Z",
-   "local": "Stade Toulousain",
-   "visitante": "Perpignan",
-   "marcador": "38-33",
-   "fav": "Stade Toulousain",
-   "pp": 0.9439,
-   "ok": true
-  },
-  {
-   "fecha": "2026-10-24T14:35:00Z",
-   "local": "Racing 92",
-   "visitante": "Montpellier Herault",
-   "marcador": "17-20",
-   "fav": "Racing 92",
-   "pp": 0.5918,
-   "ok": false
   }
  ],
  "motor": {
@@ -384,18 +384,18 @@
    "c_micro": 0.0,
    "c_sede": 60.0
   },
-  "sd": 16.673,
+  "sd": 16.661,
   "motor": {
-   "n": 254,
-   "acierto": 0.7835,
-   "brier": 0.1642,
-   "logloss": 0.5021
+   "n": 259,
+   "acierto": 0.7799,
+   "brier": 0.1644,
+   "logloss": 0.5022
   },
   "elo_basico": {
-   "n": 254,
-   "acierto": 0.7244,
-   "brier": 0.1887,
-   "logloss": 0.5604
+   "n": 259,
+   "acierto": 0.7259,
+   "brier": 0.1882,
+   "logloss": 0.5597
   },
   "escalas": {
    "temporada": true,
@@ -405,8 +405,8 @@
    "descanso": false
   },
   "local": {
-   "n": 254,
-   "acierto": 0.7402
+   "n": 259,
+   "acierto": 0.7375
   },
   "temporadas_prueba": [
    2026,

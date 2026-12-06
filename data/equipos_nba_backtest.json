@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-05 16:12 UTC",
+ "actualizado": "2026-12-06 03:30 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-12-05T02:30:00Z",
+ "datos_hasta": "2026-12-06T00:30:00Z",
  "total": {
-  "n": 1649,
+  "n": 1650,
   "aciertos": 1123,
-  "acierto": 0.681,
+  "acierto": 0.6806,
   "ic": [
-   0.6581,
-   0.7031
+   0.6577,
+   0.7027
   ],
-  "brier": 0.21
+  "brier": 0.2101
  },
  "base_local": {
-  "n": 1649,
-  "acierto": 0.5476
+  "n": 1650,
+  "acierto": 0.5473
  },
  "base_balance": {
-  "n": 1466,
-  "acierto": 0.6685,
-  "nuestro": 0.6876
+  "n": 1467,
+  "acierto": 0.668,
+  "nuestro": 0.6871
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 472,
-   "prometido": 0.5472,
-   "real": 0.5911
+   "n": 473,
+   "prometido": 0.5473,
+   "real": 0.5899
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 327,
+   "n": 328,
    "aciertos": 216,
-   "acierto": 0.6606,
+   "acierto": 0.6585,
    "ic": [
-    0.6076,
-    0.7097
+    0.6056,
+    0.7078
    ],
-   "brier": 0.223
+   "brier": 0.2234
   }
  },
  "fases": {
   "regular": {
-   "n": 1564,
+   "n": 1565,
    "aciertos": 1069,
-   "acierto": 0.6835,
+   "acierto": 0.6831,
    "ic": [
-    0.66,
-    0.7061
+    0.6596,
+    0.7056
    ],
    "brier": 0.2094
   },
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 1043,
+   "n": 1044,
    "aciertos": 710,
-   "acierto": 0.6807,
+   "acierto": 0.6801,
    "ic": [
-    0.6518,
-    0.7083
+    0.6512,
+    0.7077
    ],
-   "brier": 0.2108
+   "brier": 0.2109
   },
   "visitante": {
    "n": 606,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-06T00:30:00Z",
+   "local": "Detroit Pistons",
+   "visitante": "Boston Celtics",
+   "marcador": "103-117",
+   "fav": "Detroit Pistons",
+   "pp": 0.5802,
+   "ok": false
+  },
   {
    "fecha": "2026-12-05T02:30:00Z",
    "local": "Dallas Mavericks",
@@ -373,15 +382,6 @@
    "fav": "Cleveland Cavaliers",
    "pp": 0.7904,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-01T03:00:00Z",
-   "local": "Sacramento Kings",
-   "visitante": "New Orleans Pelicans",
-   "marcador": "105-113",
-   "fav": "New Orleans Pelicans",
-   "pp": 0.5469,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,16 +396,16 @@
   },
   "sd": 16.001,
   "motor": {
-   "n": 1649,
-   "acierto": 0.681,
-   "brier": 0.21,
-   "logloss": 0.6085
+   "n": 1650,
+   "acierto": 0.6806,
+   "brier": 0.2101,
+   "logloss": 0.6086
   },
   "elo_basico": {
-   "n": 1649,
-   "acierto": 0.6665,
-   "brier": 0.2147,
-   "logloss": 0.6205
+   "n": 1650,
+   "acierto": 0.6661,
+   "brier": 0.2148,
+   "logloss": 0.6208
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1649,
-   "acierto": 0.5476
+   "n": 1650,
+   "acierto": 0.5473
   },
   "temporadas_prueba": [
    2026,
