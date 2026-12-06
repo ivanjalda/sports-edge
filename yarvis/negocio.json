@@ -17,18 +17,29 @@
   },
   "tipo": "contenido",
   "descripcion": "Pronósticos deportivos diarios calculados con datos reales y modelos propios de probabilidad, dirigidos a aficionados a las apuestas y los deportes.",
-  "productos": [],
-  "enlaces_pago": [],
+  "productos": [
+    {
+      "nombre": "SportEVLab Premium",
+      "precio": "5 € al mes",
+      "stripe_producto": "prod_VhZGVtgxug6sPH",
+      "incluye": "todos los pronósticos del día, canal privado y Telegram personal, resultados en directo y correo diario"
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J"
+  ],
   "idiomas": [
     "es",
     "en"
   ],
   "paises": [],
   "publico": "Aficionados a los deportes y a las apuestas deportivas",
-  "llamada_a_la_accion": "",
+  "llamada_a_la_accion": "Hazte Premium · 5 €/mes (Telegram privado y correo con todos los pronósticos) · o crea tu cuenta gratis",
   "objetivo_mensual_eur": null,
   "stripe": {
-    "productos": [],
+    "productos": [
+      "prod_VhZGVtgxug6sPH"
+    ],
     "palabras": [
       "sports-edge"
     ]
@@ -50,5 +61,13 @@
     "telegram.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "redes": {
+    "facebook": "https://www.facebook.com/profile.php?id=61597202183637",
+    "instagram": "https://www.instagram.com/sportevlab/",
+    "telegram_es": "https://t.me/sportevlab",
+    "telegram_en": "https://t.me/sportevlab_en",
+    "bot_premium": "@SportEVLabPremiumBot",
+    "correo_redes": "contacto@sportevlab.com"
+  }
 }
