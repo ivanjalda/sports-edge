@@ -125,9 +125,23 @@ def imagen(top, ac, ruta):
     im.save(ruta, "PNG", optimize=True)
 
 
-def textos(top, ac, n):
-    l_en = ["🎯 Today's clearest picks from our data model:"]
-    l_es = ["🎯 Los pronósticos más claros de hoy según nuestro modelo:"]
+def gancho(dia):
+    """Gancho que el motor de viralidad (c16_viralidad) recomienda hoy; queda apuntado para medir que funciona."""
+    try:
+        import c16_viralidad as V
+        d = {"es": "-", "en": "-", "fecha": dia}
+        V.aplicar(d, "picks", AHORA.toordinal(), False)
+        if not d.get("gancho"):
+            return "", "", None
+        return d["en"].split("\n\n")[0], d["es"].split("\n\n")[0], d["gancho"]
+    except Exception as ex:
+        print("Redes: sin gancho de viralidad (%s)" % ex)
+        return "", "", None
+
+
+def textos(top, ac, n, g_en="", g_es=""):
+    l_en = ([g_en] if g_en else []) + ["🎯 Today's clearest picks from our data model:"]
+    l_es = ([g_es] if g_es else []) + ["🎯 Los pronósticos más claros de hoy según nuestro modelo:"]
     for x in top:
         c = (x.get("c") or {}).get("mejor", {}) if isinstance(x.get("c"), dict) else {}
         l_en.append("%s %s vs %s → %s (%d%%)" % (x["ic"], x["a"], x["b"], x["pick"], round(x["prob"] * 100)))
@@ -179,8 +193,9 @@ def preparar():
     os.makedirs(SOCIAL, exist_ok=True)
     ruta = os.path.join(SOCIAL, hoy + ".png")
     imagen(top, ac, ruta)
-    texto = textos(top, ac, len(px))
-    pub = {"id": hoy, "imagen": WEB + "social/" + hoy + ".png", "texto": texto, "estado": "pendiente",
+    g_en, g_es, gid = gancho(hoy)
+    texto = textos(top, ac, len(px), g_en, g_es)
+    pub = {"id": hoy, "gancho": gid, "imagen": WEB + "social/" + hoy + ".png", "texto": texto, "estado": "pendiente",
            "creada": AHORA.strftime("%Y-%m-%dT%H:%M:%SZ"),
            "publicar_desde": (AHORA + timedelta(hours=ESPERA_H)).strftime("%Y-%m-%dT%H:%M:%SZ")}
     cola["publicaciones"].append(pub)
