@@ -4,7 +4,11 @@
 Flujo (regla del dueño: sale sola salvo que pulse «No publicar»):
   preparar : toma publicaciones/ultima.json, la mete en data/cola_publicaciones.json y avisa por Telegram con el boton «🚫 No publicar».
   revisar  : (cada 30 min) lee si se pulso el boton; si pasaron 2 h sin veto y hay cuentas de Meta conectadas, publica en Facebook e Instagram.
-Seguridad: si no puede leer Telegram NO publica (por si el veto no se pudo ver). Sin token de Meta no publica nada (queda «sin_cuentas»).
+Seguridad (a prueba de fallos):
+  - Los vetos se guardan en data/vetos.json (scripts/c16_vetos.py). Cualquier otro motor del mismo bot que lea Telegram
+    debe guardarlos alli antes de confirmar mensajes; asi el veto no se pierde aunque otro proceso consuma el mensaje.
+  - Si no puede leer Telegram, o data/vetos.json esta estropeado, o hay dudas (100 mensajes pendientes), NO publica.
+  - Sin token de Meta no publica nada (queda «sin_cuentas»).
 Secretos usados si existen: TELEGRAM_TOKEN o TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (chat privado del dueño), META_PAGE_TOKEN,
 META_PAGE_ID, META_IG_USER_ID. Nunca se escriben claves en el codigo.
 Uso: python scripts/c16_publicar.py preparar|revisar [--seco]
@@ -15,6 +19,9 @@ import sys
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from c16_vetos import guardar_vetos, leer_vetos  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLA = os.path.join(RAIZ, "data", "cola_publicaciones.json")
@@ -62,17 +69,13 @@ def nueva_entrada(ult, ahora, cfg):
             "imagen": ult.get("imagen_url") or "", "enlace": ult.get("enlace_en") or ult.get("enlace_es") or ""}
 
 
-def aplicar_vetos(cola, updates):
-    """Marca como vetadas las entradas cuyo boton se pulso. Devuelve los ids vetados ahora."""
+def aplicar_vetos(cola, ids_vetados):
+    """Marca como vetadas las entradas cuyo id esta en ids_vetados. Devuelve los ids vetados ahora."""
     nuevos = []
-    for u in updates or []:
-        cb = u.get("callback_query") or {}
-        d = cb.get("data", "")
-        if d.startswith("c16veto:"):
-            for e in cola:
-                if e["id"] == d[8:] and e["estado"] in ("pendiente", "sin_cuentas"):
-                    e["estado"] = "vetada"
-                    nuevos.append(e["id"])
+    for e in cola:
+        if e["id"] in ids_vetados and e["estado"] in ("pendiente", "sin_cuentas"):
+            e["estado"] = "vetada"
+            nuevos.append(e["id"])
     return nuevos
 
 
@@ -145,16 +148,27 @@ def revisar(seco):
     if os.environ.get("C16_FAKE_UPDATES"):
         ups = json.loads(os.environ["C16_FAKE_UPDATES"])
     elif _chat() and not seco:
-        # sin 'offset': leer no consume nada y no molesta a otros motores del mismo bot
-        ups = _tg("getUpdates", {"allowed_updates": ["callback_query"], "timeout": 0})
+        # sin 'offset': leer no consume nada. Ademas todo veto visto se guarda en data/vetos.json.
+        ups = _tg("getUpdates", {"allowed_updates": ["callback_query"], "timeout": 0, "limit": 100})
     leido = ups is not None
-    for i in aplicar_vetos(cola, ups):
+    if leido and len(ups) >= 100:
+        print("Hay 100 mensajes pendientes en Telegram: puede haber vetos sin ver; no se publica por seguridad.")
+        leido = False
+    vistos = guardar_vetos(ups, escribir=not seco) if ups is not None else []
+    guardados, vetos_ok = leer_vetos()
+    todos = set(guardados) | set(vistos)
+    for i in aplicar_vetos(cola, todos):
         print("Vetada por el dueño:", i)
-        if not seco:
+        if not seco and _chat():
             _tg("sendMessage", {"chat_id": _chat(), "text": "Hecho: la publicación %s no saldrá." % i})
     for e in vencidas(cola, ahora):
         if not leido:
             print("No se pudo leer Telegram: no se publica %s por seguridad (veto)." % e["id"])
+            continue
+        if not vetos_ok:
+            print("data/vetos.json esta estropeado: no se publica %s por seguridad (veto)." % e["id"])
+            continue
+        if e["id"] in todos:
             continue
         if seco:
             print("[seco] saldria:", e["id"])
@@ -163,7 +177,8 @@ def revisar(seco):
         print("Publicacion %s -> %s" % (e["id"], e["estado"]))
         if e["estado"] == "publicada" and _chat():
             _tg("sendMessage", {"chat_id": _chat(), "text": "✅ Publicado en redes: %s" % e["id"]})
-    _guardar(COLA, cola)
+    if not seco:
+        _guardar(COLA, cola)
 
 
 if __name__ == "__main__":
