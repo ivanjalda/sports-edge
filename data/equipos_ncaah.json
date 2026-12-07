@@ -1,15 +1,40 @@
 {
- "actualizado": "2026-12-06 16:14 UTC",
+ "actualizado": "2026-12-07 03:50 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-06T03:00:00Z",
+ "datos_hasta": "2026-12-06T21:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-06T21:00:00Z",
+ "proximo": "2026-12-09T00:00:00Z",
  "predicciones": [
+  {
+   "id": "401904444",
+   "fecha": "2026-12-09T00:00:00Z",
+   "local": "Cornell Big Red",
+   "visitante": "Holy Cross Crusaders",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7231,
+   "pv": 0.2769,
+   "elo_l": 1551,
+   "elo_v": 1478,
+   "bal_l": [
+    6,
+    5
+   ],
+   "bal_v": [
+    6,
+    11
+   ],
+   "creada": "2026-12-07 03:50 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
+ "recientes": [
   {
    "id": "401904965",
    "fecha": "2026-12-06T21:00:00Z",
@@ -30,11 +55,9 @@
     8
    ],
    "creada": "2026-12-05 03:49 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "3-1"
+  },
   {
    "id": "401905073",
    "fecha": "2026-12-06T03:00:00Z",
@@ -471,39 +494,16 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "L",
    "marcador": "8-2"
-  },
-  {
-   "id": "401904420",
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Canisius Golden Griffins",
-   "visitante": "Robert Morris Colonials",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3841,
-   "pv": 0.6159,
-   "elo_l": 1452,
-   "elo_v": 1480,
-   "bal_l": [
-    4,
-    10
-   ],
-   "bal_v": [
-    7,
-    8
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "V",
-   "marcador": "1-3"
   }
  ],
  "directo": {
-  "total": 214,
-  "resueltas": 213,
-  "aciertos": 122,
-  "acierto": 0.5728,
+  "total": 215,
+  "resueltas": 214,
+  "aciertos": 123,
+  "acierto": 0.5748,
   "ic": [
-   0.5056,
-   0.6373
+   0.5078,
+   0.6391
   ],
   "brier": 0.2199,
   "apuestas": 0,
@@ -872,21 +872,21 @@
    "p": 11
   },
   {
-   "equipo": "Stonehill Stonehill",
-   "elo": 1422,
-   "g": 6,
-   "p": 8
-  },
-  {
    "equipo": "St. Lawrence Saints",
    "elo": 1418,
    "g": 4,
    "p": 6
   },
   {
+   "equipo": "Stonehill Stonehill",
+   "elo": 1417,
+   "g": 6,
+   "p": 9
+  },
+  {
    "equipo": "Brown Bears",
-   "elo": 1409,
-   "g": 2,
+   "elo": 1414,
+   "g": 3,
    "p": 9
   },
   {
