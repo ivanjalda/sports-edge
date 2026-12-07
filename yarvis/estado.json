@@ -3,15 +3,15 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:24+00:00",
+ "actualizado": "2026-12-07T02:32:24+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
   "codigo": 200,
-  "boton_cobro_en_portada": false,
+  "boton_cobro_en_portada": true,
   "redes_enlazadas": {
-   "instagram": false,
-   "facebook": false,
+   "instagram": true,
+   "facebook": true,
    "tiktok": false,
    "youtube": false,
    "pinterest": false,
@@ -59,15 +59,30 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T00:39:53Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T21:58:55Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-07T00:11:33Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:31Z",
+   "fallos_recientes": 0
+  },
   "revision.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T19:24:48Z",
    "fallos_recientes": 3
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T18:15:41Z",
-   "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
@@ -77,16 +92,6 @@
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T16:17:24Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T13:45:53Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-06T18:45:54Z",
    "fallos_recientes": 0
   }
  },
