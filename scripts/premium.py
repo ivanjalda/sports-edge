@@ -268,6 +268,7 @@ def main():
             except Exception:
                 return None
 
+        avisos_dueno = []
         pagos = {}
         if STRIPE:
             try:
@@ -304,6 +305,8 @@ def main():
                                  "tg_link_premium": firestore.DELETE_FIELD, "tg_canal_premium": firestore.DELETE_FIELD,
                                  "premium_cambio": ahora}, merge=True)
                 print("Premium: baja de un usuario")
+                avisos_dueno.append("👋 <b>SportEVLab</b>: un socio Premium ha cancelado (%s). Socios ahora: %d." % (
+                    (pagos.get(d.id) or {}).get("estado", "cancelada"), len(premium) - (1 if admin else 0)))
             # quien es Premium ahora
             for uid in premium:
                 d = ref.document(uid).get()
@@ -316,6 +319,9 @@ def main():
                 if uid not in vistos:
                     datos["premium_cambio"] = ahora
                     print("Premium: alta de un usuario")
+                    if uid != admin:
+                        avisos_dueno.append("💎 <b>SportEVLab: ¡nueva suscripción Premium!</b> %s · %s/mes. Socios ahora: %d." % (
+                            (u.get("email") or "un usuario").split("@")[0][:3] + "…", cfg.get("precio", "5 €"), len(premium) - (1 if admin else 0)))
                 lang = u.get("telegram") if u.get("telegram") in ("es", "en") else ("en" if u.get("idioma") == "en" else "es")
                 canal = cfg.get("canal_" + lang)
                 if TGP and canal and (not u.get("tg_link_premium") or u.get("tg_canal_premium") != canal):
@@ -338,6 +344,16 @@ def main():
                 soc.document(uid).set({"activo": True, "estado": p.get("estado", "admin"), "cambio": ahora,
                                        "hasta": datetime.fromtimestamp(p["hasta"], timezone.utc) if p.get("hasta") else None},
                                       merge=True)
+        # Aviso al Telegram personal del dueno: solo altas y bajas de socios (nada mas, sin repetir)
+        if avisos_dueno and TGP:
+            try:
+                ch = (db.collection("telegram_privado").document(admin or "-").get().to_dict() or {}).get("chat")
+                for m in avisos_dueno[:10]:
+                    if ch:
+                        responder(ch, m)
+                print("Premium: %d avisos de socios al dueno%s" % (len(avisos_dueno), "" if ch else " (sin su Telegram personal)"))
+            except Exception as ex:
+                print("Premium: no se pudo avisar al dueno (%s)" % ex)
         if chats and TGP:
             try:
                 socios = {d.id for d in db.collection("socios").where("activo", "==", True).stream()}
