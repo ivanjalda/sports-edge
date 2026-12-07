@@ -145,7 +145,7 @@ function render(){
   var dentro=false; try{ dentro=localStorage.getItem("se_user")!==null; }catch(e){}
   var abierto=CFG.activo&&CFG.enlace_pago;
   $("h1").innerHTML=t.h1; $("lead").textContent=t.lead;
-  $("b1").textContent=abierto?(dentro?t.b1:t.b1n):t.b1n; $("b1").href=abierto&&dentro?"cuenta.html#avisos":"cuenta.html";
+  $("b1").textContent=abierto?t.b1:t.b1n; $("b1").href=abierto?(dentro?"cuenta.html#avisos":"cuenta.html?premium=1#avisos"):"cuenta.html";
   $("b2").textContent=t.b2; $("mini").textContent=abierto?t.mini:"";
   $("pronto").textContent=t.pronto; $("pronto").className="pronto"+(abierto?" hide":"");
   $("precio").innerHTML=(lang==="es"?CFG.precio:CFG.precio_en)+'<small>'+t.mes+'</small>';

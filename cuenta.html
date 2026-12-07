@@ -137,6 +137,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
 
   <!-- Sin sesion: registro y entrada -->
   <div id="v-fuera" class="hide">
+    <div class="box prem hide" id="prem-paso" style="margin-bottom:14px"></div>
     <h1 id="h1"></h1>
     <div class="lead" id="lead"></div>
     <div class="cols">
@@ -268,7 +269,17 @@ var TP={es:{h:"💎 SportEVLab Premium",mes:"/mes",oferta:"Recibe todos los pron
   si:"💎 You are Premium",renueva:"Renews on %s",termina:"Ends on %s (will not renew)",tg:"📲 Join my private Telegram channel",
   tgesp:"Your personal link to the private channel will appear here in a few minutes.",tgnota:"Personal single-use link: do not share it.",gest:"Manage or cancel my subscription",
   ok:"✅ Payment received! Your Premium activates in a few minutes (reload this page).",solo:"The daily email is for Premium members."}};
+/* Viene de un boton «Hazte Premium» sin cuenta: se explica que son 2 pasos */
+function pintarPaso(){
+  var el=document.getElementById("prem-paso"); if(!el) return;
+  if(location.search.indexOf("premium=1")<0||U){ el.className="box prem hide"; return; }
+  el.className="box prem";
+  el.innerHTML=lang==="en"
+    ?'<h2 style="margin:0 0 6px">💎 Go Premium in 2 steps</h2><div><b>Step 1:</b> create your free account below (10 seconds with Google). <b>Step 2:</b> secure payment with Stripe, '+(PREM.precio_en||"€5")+'/month. Your Premium and your Telegram are linked to your account, and you can cancel any time.</div>'
+    :'<h2 style="margin:0 0 6px">💎 Hazte Premium en 2 pasos</h2><div><b>Paso 1:</b> crea tu cuenta gratis aquí abajo (10 segundos con Google). <b>Paso 2:</b> pago seguro con Stripe, '+(PREM.precio||"5 €")+'/mes. Tu Premium y tu Telegram quedan unidos a tu cuenta y cancelas cuando quieras.</div>';
+}
 function pintarPremium(){
+  pintarPaso();
   var bx=document.getElementById("premium-box"); if(!bx) return;
   if(!PREM.activo||!U){ bx.className="box prem hide"; return; }
   var tp=TP[lang]||TP.es; bx.className="box prem"; var h;
@@ -404,6 +415,7 @@ function pintarMis(){
 document.addEventListener("se-picks",pintarMis);
 
 function render(){
+  try{ pintarPaso(); }catch(e){}
   document.documentElement.lang=lang;
   if(window.navRender) navRender(lang,"cuenta");
   $("foot").textContent=t("foot");
