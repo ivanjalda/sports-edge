@@ -257,7 +257,7 @@
       n+='<a href="'+it[1]+'"'+(it[0]===activo?' class="on"':'')+'>'+it[2]+' '+t[it[0]]+'</a>'; }
     el.innerHTML='<div class="se-row"><a class="se-logo" href="index.html"><img src="img/icono.svg" alt="" width="34" height="34"><i style="font-style:normal">Sport<span>EV</span><b>Lab</b></i></a>'
       +'<div class="se-r"><a class="se-btn se-prem'+(activo==="premium"?' on':'')+'" href="premium.html">💎 Premium</a>'
-      +'<a class="se-btn'+(activo==="diario"?' on':'')+'" href="diario/">📰 '+t.diario+'</a>'
+      +'<a class="se-btn'+(activo==="diario"?' on':'')+'" href="'+(lang==="en"?"diario/en/":"diario/")+'">📰 '+t.diario+'</a>'
       +'<a class="se-btn'+(activo==="aprender"?' on':'')+'" href="aprender.html">🎓 '+t.aprender+'</a>'
       +'<a class="se-btn'+(activo==="records"?' on':'')+'" href="records.html">🏆 '+t.records+'</a>'
       +(function(){ var u=null; try{u=localStorage.getItem("se_user");}catch(e){}
