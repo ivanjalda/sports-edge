@@ -1,7 +1,7 @@
 {
  "serie": "golf_pga",
  "nombre": "PGA Tour",
- "actualizado": "2026-12-06 16:15 UTC",
+ "actualizado": "2026-12-07 03:51 UTC",
  "proximo": {
   "id": "golf_pga-401909147",
   "nombre": "PGA Tour Q-School presented by Korn Ferry",
@@ -23,14 +23,14 @@
   "t_grid": 30.0,
   "c_grid": 0.0,
   "prueba_previa": {
-   "carreras": 93,
-   "favorito_gana": 0.129,
-   "logloss": 4.1482,
-   "podio": 0.1434,
+   "carreras": 94,
+   "favorito_gana": 0.1383,
+   "logloss": 4.1141,
+   "podio": 0.1454,
    "pole_gana": null
   },
   "prueba_parrilla": null,
-  "azar_logloss": 4.7772,
+  "azar_logloss": 4.7683,
   "temporadas_prueba": [
    2025,
    2026
@@ -38,886 +38,124 @@
  },
  "fuerzas": [
   {
+   "n": "Scottie Scheffler",
+   "eq": "-",
+   "piloto": 171.3,
+   "total": 171.3
+  },
+  {
+   "n": "Jacob Bridgeman",
+   "eq": "-",
+   "piloto": 117.6,
+   "total": 117.6
+  },
+  {
+   "n": "Xander Schauffele",
+   "eq": "-",
+   "piloto": 114.5,
+   "total": 114.5
+  },
+  {
+   "n": "Sam Burns",
+   "eq": "-",
+   "piloto": 112.3,
+   "total": 112.3
+  },
+  {
+   "n": "Ryan Gerard",
+   "eq": "-",
+   "piloto": 108.4,
+   "total": 108.4
+  },
+  {
+   "n": "Si Woo Kim",
+   "eq": "-",
+   "piloto": 107.5,
+   "total": 107.5
+  },
+  {
    "n": "Michael Brennan",
    "eq": "-",
-   "piloto": 102.3,
-   "total": 102.3
+   "piloto": 101.9,
+   "total": 101.9
   },
   {
-   "n": "Doug Ghim",
+   "n": "Cameron Young",
    "eq": "-",
-   "piloto": 98.4,
-   "total": 98.4
+   "piloto": 100.8,
+   "total": 100.8
   },
   {
-   "n": "Ben Kohles",
+   "n": "Matt Fitzpatrick",
    "eq": "-",
-   "piloto": 97.0,
-   "total": 97.0
+   "piloto": 91.0,
+   "total": 91.0
   },
   {
-   "n": "Jordan Smith",
+   "n": "Chris Gotterup",
    "eq": "-",
-   "piloto": 92.6,
-   "total": 92.6
+   "piloto": 90.4,
+   "total": 90.4
   },
   {
-   "n": "Keith Mitchell",
+   "n": "Tom Kim",
    "eq": "-",
-   "piloto": 86.2,
-   "total": 86.2
+   "piloto": 87.0,
+   "total": 87.0
   },
   {
-   "n": "Ben James",
+   "n": "Hideki Matsuyama",
    "eq": "-",
-   "piloto": 81.2,
-   "total": 81.2
+   "piloto": 81.7,
+   "total": 81.7
   },
   {
-   "n": "J.T. Poston",
-   "eq": "-",
-   "piloto": 75.5,
-   "total": 75.5
-  },
-  {
-   "n": "Harry Hall",
-   "eq": "-",
-   "piloto": 73.6,
-   "total": 73.6
-  },
-  {
-   "n": "Blades Brown",
+   "n": "J.J. Spaun",
    "eq": "-",
    "piloto": 73.0,
    "total": 73.0
   },
   {
-   "n": "Jackson Koivun",
-   "eq": "-",
-   "piloto": 70.7,
-   "total": 70.7
-  },
-  {
-   "n": "Denny McCarthy",
-   "eq": "-",
-   "piloto": 69.8,
-   "total": 69.8
-  },
-  {
    "n": "Keegan Bradley",
    "eq": "-",
-   "piloto": 69.8,
-   "total": 69.8
+   "piloto": 69.2,
+   "total": 69.2
   },
   {
-   "n": "Maverick McNealy",
+   "n": "Justin Thomas",
    "eq": "-",
-   "piloto": 68.9,
-   "total": 68.9
+   "piloto": 63.1,
+   "total": 63.1
   },
   {
-   "n": "Michael Thorbjornsen",
+   "n": "Robert MacIntyre",
    "eq": "-",
-   "piloto": 66.2,
-   "total": 66.2
+   "piloto": 53.8,
+   "total": 53.8
   },
   {
-   "n": "Neal Shipley",
-   "eq": "-",
-   "piloto": 64.4,
-   "total": 64.4
-  },
-  {
-   "n": "Kristoffer Ventura",
-   "eq": "-",
-   "piloto": 63.0,
-   "total": 63.0
-  },
-  {
-   "n": "Ricky Castillo",
-   "eq": "-",
-   "piloto": 62.6,
-   "total": 62.6
-  },
-  {
-   "n": "Emiliano Grillo",
-   "eq": "-",
-   "piloto": 61.8,
-   "total": 61.8
-  },
-  {
-   "n": "Austin Smotherman",
-   "eq": "-",
-   "piloto": 61.4,
-   "total": 61.4
-  },
-  {
-   "n": "Chad Ramey",
-   "eq": "-",
-   "piloto": 61.0,
-   "total": 61.0
-  },
-  {
-   "n": "Christiaan Bezuidenhout",
-   "eq": "-",
-   "piloto": 60.1,
-   "total": 60.1
-  },
-  {
-   "n": "Brian Harman",
-   "eq": "-",
-   "piloto": 59.3,
-   "total": 59.3
-  },
-  {
-   "n": "Harris English",
-   "eq": "-",
-   "piloto": 59.0,
-   "total": 59.0
-  },
-  {
-   "n": "Zac Blair",
-   "eq": "-",
-   "piloto": 57.3,
-   "total": 57.3
-  },
-  {
-   "n": "Max Greyserman",
-   "eq": "-",
-   "piloto": 56.9,
-   "total": 56.9
-  },
-  {
-   "n": "Trace Crowe",
-   "eq": "-",
-   "piloto": 55.7,
-   "total": 55.7
-  },
-  {
-   "n": "Pierceson Coody",
-   "eq": "-",
-   "piloto": 55.1,
-   "total": 55.1
-  },
-  {
-   "n": "Bud Cauley",
-   "eq": "-",
-   "piloto": 54.6,
-   "total": 54.6
-  },
-  {
-   "n": "Rasmus Neergaard-Petersen",
-   "eq": "-",
-   "piloto": 53.6,
-   "total": 53.6
-  },
-  {
-   "n": "Chris Kirk",
-   "eq": "-",
-   "piloto": 53.1,
-   "total": 53.1
-  },
-  {
-   "n": "Brooks Koepka",
-   "eq": "-",
-   "piloto": 53.0,
-   "total": 53.0
-  },
-  {
-   "n": "Max McGreevy",
-   "eq": "-",
-   "piloto": 50.5,
-   "total": 50.5
-  },
-  {
-   "n": "Greyson Sigg",
-   "eq": "-",
-   "piloto": 49.2,
-   "total": 49.2
-  },
-  {
-   "n": "Steven Fisk",
+   "n": "Akshay Bhatia",
    "eq": "-",
    "piloto": 48.2,
    "total": 48.2
   },
   {
-   "n": "Joel Dahmen",
-   "eq": "-",
-   "piloto": 48.0,
-   "total": 48.0
-  },
-  {
-   "n": "Hayden Springer",
-   "eq": "-",
-   "piloto": 47.2,
-   "total": 47.2
-  },
-  {
-   "n": "Zach Bauchou",
-   "eq": "-",
-   "piloto": 46.8,
-   "total": 46.8
-  },
-  {
-   "n": "Ben Silverman",
-   "eq": "-",
-   "piloto": 45.8,
-   "total": 45.8
-  },
-  {
-   "n": "Marco Penge",
-   "eq": "-",
-   "piloto": 45.5,
-   "total": 45.5
-  },
-  {
-   "n": "Matt Wallace",
-   "eq": "-",
-   "piloto": 44.4,
-   "total": 44.4
-  },
-  {
-   "n": "David Ford",
+   "n": "Rickie Fowler",
    "eq": "-",
    "piloto": 43.1,
    "total": 43.1
   },
   {
-   "n": "Sami Välimäki",
-   "eq": "-",
-   "piloto": 42.7,
-   "total": 42.7
-  },
-  {
-   "n": "Haotong Li",
-   "eq": "-",
-   "piloto": 42.3,
-   "total": 42.3
-  },
-  {
-   "n": "Alex Smalley",
-   "eq": "-",
-   "piloto": 41.3,
-   "total": 41.3
-  },
-  {
-   "n": "Ryo Hisatsune",
-   "eq": "-",
-   "piloto": 41.2,
-   "total": 41.2
-  },
-  {
-   "n": "Andrew Novak",
-   "eq": "-",
-   "piloto": 40.9,
-   "total": 40.9
-  },
-  {
-   "n": "Jesper Svensson",
-   "eq": "-",
-   "piloto": 40.8,
-   "total": 40.8
-  },
-  {
-   "n": "Austin Eckroat",
-   "eq": "-",
-   "piloto": 40.2,
-   "total": 40.2
-  },
-  {
-   "n": "Adrien Dumont de Chassart",
-   "eq": "-",
-   "piloto": 37.7,
-   "total": 37.7
-  },
-  {
-   "n": "Mac Meissner",
-   "eq": "-",
-   "piloto": 36.1,
-   "total": 36.1
-  },
-  {
-   "n": "Zecheng Dou",
-   "eq": "-",
-   "piloto": 35.6,
-   "total": 35.6
-  },
-  {
-   "n": "Davis Thompson",
-   "eq": "-",
-   "piloto": 35.4,
-   "total": 35.4
-  },
-  {
-   "n": "Lee Hodges",
-   "eq": "-",
-   "piloto": 35.2,
-   "total": 35.2
-  },
-  {
-   "n": "Rico Hoey",
-   "eq": "-",
-   "piloto": 34.0,
-   "total": 34.0
-  },
-  {
-   "n": "John VanDerLaan",
-   "eq": "-",
-   "piloto": 33.9,
-   "total": 33.9
-  },
-  {
-   "n": "Rasmus Højgaard",
-   "eq": "-",
-   "piloto": 33.8,
-   "total": 33.8
-  },
-  {
-   "n": "Brice Garnett",
-   "eq": "-",
-   "piloto": 31.2,
-   "total": 31.2
-  },
-  {
-   "n": "Johnny Keefer",
-   "eq": "-",
-   "piloto": 28.9,
-   "total": 28.9
-  },
-  {
-   "n": "Nick Dunlap",
-   "eq": "-",
-   "piloto": 28.7,
-   "total": 28.7
-  },
-  {
-   "n": "Carson Young",
-   "eq": "-",
-   "piloto": 27.9,
-   "total": 27.9
-  },
-  {
-   "n": "John Parry",
-   "eq": "-",
-   "piloto": 27.7,
-   "total": 27.7
-  },
-  {
-   "n": "Chandler Phillips",
-   "eq": "-",
-   "piloto": 25.1,
-   "total": 25.1
-  },
-  {
-   "n": "Luke Clanton",
-   "eq": "-",
-   "piloto": 25.1,
-   "total": 25.1
-  },
-  {
-   "n": "Paul Peterson",
-   "eq": "-",
-   "piloto": 24.8,
-   "total": 24.8
-  },
-  {
-   "n": "Mark Hubbard",
-   "eq": "-",
-   "piloto": 24.4,
-   "total": 24.4
-  },
-  {
-   "n": "Mackenzie Hughes",
-   "eq": "-",
-   "piloto": 24.4,
-   "total": 24.4
-  },
-  {
-   "n": "Andrew Putnam",
-   "eq": "-",
-   "piloto": 24.3,
-   "total": 24.3
-  },
-  {
-   "n": "Vince Whaley",
-   "eq": "-",
-   "piloto": 24.0,
-   "total": 24.0
-  },
-  {
-   "n": "Chandler Blanchet",
-   "eq": "-",
-   "piloto": 23.9,
-   "total": 23.9
-  },
-  {
-   "n": "Taylor Moore",
-   "eq": "-",
-   "piloto": 23.7,
-   "total": 23.7
-  },
-  {
-   "n": "Kensei Hirata",
-   "eq": "-",
-   "piloto": 23.4,
-   "total": 23.4
-  },
-  {
-   "n": "A.J. Ewart",
-   "eq": "-",
-   "piloto": 23.1,
-   "total": 23.1
-  },
-  {
-   "n": "Kevin Roy",
-   "eq": "-",
-   "piloto": 21.2,
-   "total": 21.2
-  },
-  {
-   "n": "Jackson Suber",
-   "eq": "-",
-   "piloto": 21.1,
-   "total": 21.1
-  },
-  {
    "n": "Sepp Straka",
    "eq": "-",
-   "piloto": 20.9,
-   "total": 20.9
+   "piloto": 30.5,
+   "total": 30.5
   },
   {
-   "n": "Billy Horschel",
+   "n": "Tiger Woods",
    "eq": "-",
-   "piloto": 20.3,
-   "total": 20.3
-  },
-  {
-   "n": "Patton Kizzire",
-   "eq": "-",
-   "piloto": 20.2,
-   "total": 20.2
-  },
-  {
-   "n": "S.Y. Noh",
-   "eq": "-",
-   "piloto": 19.1,
-   "total": 19.1
-  },
-  {
-   "n": "Matthieu Pavon",
-   "eq": "-",
-   "piloto": 18.9,
-   "total": 18.9
-  },
-  {
-   "n": "Eric Cole",
-   "eq": "-",
-   "piloto": 17.4,
-   "total": 17.4
-  },
-  {
-   "n": "Dylan Wu",
-   "eq": "-",
-   "piloto": 17.2,
-   "total": 17.2
-  },
-  {
-   "n": "Sam Stevens",
-   "eq": "-",
-   "piloto": 15.7,
-   "total": 15.7
-  },
-  {
-   "n": "Karl Vilips",
-   "eq": "-",
-   "piloto": 15.0,
-   "total": 15.0
-  },
-  {
-   "n": "Justin Lower",
-   "eq": "-",
-   "piloto": 15.0,
-   "total": 15.0
-  },
-  {
-   "n": "Tyler Duncan",
-   "eq": "-",
-   "piloto": 14.5,
-   "total": 14.5
-  },
-  {
-   "n": "Kevin Streelman",
-   "eq": "-",
-   "piloto": 14.1,
-   "total": 14.1
-  },
-  {
-   "n": "Tony Finau",
-   "eq": "-",
-   "piloto": 13.7,
-   "total": 13.7
-  },
-  {
-   "n": "Gordon Sargent",
-   "eq": "-",
-   "piloto": 12.5,
-   "total": 12.5
-  },
-  {
-   "n": "Hank Lebioda",
-   "eq": "-",
-   "piloto": 11.7,
-   "total": 11.7
-  },
-  {
-   "n": "David Lipsky",
-   "eq": "-",
-   "piloto": 11.6,
-   "total": 11.6
-  },
-  {
-   "n": "Ben Martin",
-   "eq": "-",
-   "piloto": 10.4,
-   "total": 10.4
-  },
-  {
-   "n": "Patrick Fishburn",
-   "eq": "-",
-   "piloto": 10.3,
-   "total": 10.3
-  },
-  {
-   "n": "Will Gordon",
-   "eq": "-",
-   "piloto": 9.9,
-   "total": 9.9
-  },
-  {
-   "n": "Lucas Glover",
-   "eq": "-",
-   "piloto": 9.8,
-   "total": 9.8
-  },
-  {
-   "n": "Taylor Pendrith",
-   "eq": "-",
-   "piloto": 9.5,
-   "total": 9.5
-  },
-  {
-   "n": "Davis Riley",
-   "eq": "-",
-   "piloto": 9.1,
-   "total": 9.1
-  },
-  {
-   "n": "Webb Simpson",
-   "eq": "-",
-   "piloto": 9.1,
-   "total": 9.1
-  },
-  {
-   "n": "Garrick Higgo",
-   "eq": "-",
-   "piloto": 8.7,
-   "total": 8.7
-  },
-  {
-   "n": "Patrick Rodgers",
-   "eq": "-",
-   "piloto": 7.2,
-   "total": 7.2
-  },
-  {
-   "n": "Davis Chatfield",
-   "eq": "-",
-   "piloto": 6.7,
-   "total": 6.7
-  },
-  {
-   "n": "Jonathan Byrd",
-   "eq": "-",
-   "piloto": 6.4,
-   "total": 6.4
-  },
-  {
-   "n": "Adrien Saddier",
-   "eq": "-",
-   "piloto": 6.3,
-   "total": 6.3
-  },
-  {
-   "n": "Danny Walker",
-   "eq": "-",
-   "piloto": 6.0,
-   "total": 6.0
-  },
-  {
-   "n": "Adam Svensson",
-   "eq": "-",
-   "piloto": 5.9,
-   "total": 5.9
-  },
-  {
-   "n": "Adam Hadwin",
-   "eq": "-",
-   "piloto": 5.9,
-   "total": 5.9
-  },
-  {
-   "n": "Jeremy Paul",
-   "eq": "-",
-   "piloto": 4.7,
-   "total": 4.7
-  },
-  {
-   "n": "Rafael Campos",
-   "eq": "-",
-   "piloto": 4.1,
-   "total": 4.1
-  },
-  {
-   "n": "Nick Hardy",
-   "eq": "-",
-   "piloto": 3.9,
-   "total": 3.9
-  },
-  {
-   "n": "Peter Malnati",
-   "eq": "-",
-   "piloto": 2.9,
-   "total": 2.9
-  },
-  {
-   "n": "David Skinns",
-   "eq": "-",
-   "piloto": 2.0,
-   "total": 2.0
-  },
-  {
-   "n": "Matt Atkins",
-   "eq": "-",
-   "piloto": -3.7,
-   "total": -3.7
-  },
-  {
-   "n": "Jeffrey Kang",
-   "eq": "-",
-   "piloto": -4.4,
-   "total": -4.4
-  },
-  {
-   "n": "Cam Davis",
-   "eq": "-",
-   "piloto": -4.7,
-   "total": -4.7
-  },
-  {
-   "n": "Alejandro Tosti",
-   "eq": "-",
-   "piloto": -4.7,
-   "total": -4.7
-  },
-  {
-   "n": "Martin Laird",
-   "eq": "-",
-   "piloto": -7.3,
-   "total": -7.3
-  },
-  {
-   "n": "Troy Merritt",
-   "eq": "-",
-   "piloto": -9.2,
-   "total": -9.2
-  },
-  {
-   "n": "Luke List",
-   "eq": "-",
-   "piloto": -9.6,
-   "total": -9.6
-  },
-  {
-   "n": "Shad Tuten",
-   "eq": "-",
-   "piloto": -10.1,
-   "total": -10.1
-  },
-  {
-   "n": "Rikuya Hoshino",
-   "eq": "-",
-   "piloto": -10.8,
-   "total": -10.8
-  },
-  {
-   "n": "Stefano Mazzoli",
-   "eq": "-",
-   "piloto": -11.8,
-   "total": -11.8
-  },
-  {
-   "n": "Matt Kuchar",
-   "eq": "-",
-   "piloto": -12.5,
-   "total": -12.5
-  },
-  {
-   "n": "Joe Highsmith",
-   "eq": "-",
-   "piloto": -12.6,
-   "total": -12.6
-  },
-  {
-   "n": "Muzzy Donohue",
-   "eq": "-",
-   "piloto": -12.8,
-   "total": -12.8
-  },
-  {
-   "n": "Takumi Kanaya",
-   "eq": "-",
-   "piloto": -13.1,
-   "total": -13.1
-  },
-  {
-   "n": "Kevin Kisner",
-   "eq": "-",
-   "piloto": -13.3,
-   "total": -13.3
-  },
-  {
-   "n": "Michael Johnson",
-   "eq": "-",
-   "piloto": -13.9,
-   "total": -13.9
-  },
-  {
-   "n": "Austin Cook",
-   "eq": "-",
-   "piloto": -14.4,
-   "total": -14.4
-  },
-  {
-   "n": "Marcelo Rozo",
-   "eq": "-",
-   "piloto": -14.9,
-   "total": -14.9
-  },
-  {
-   "n": "Calen Sanderson",
-   "eq": "-",
-   "piloto": -15.2,
-   "total": -15.2
-  },
-  {
-   "n": "Henrik Norlander",
-   "eq": "-",
-   "piloto": -18.6,
-   "total": -18.6
-  },
-  {
-   "n": "Brendon Todd",
-   "eq": "-",
-   "piloto": -19.3,
-   "total": -19.3
-  },
-  {
-   "n": "Pontus Nyholm",
-   "eq": "-",
-   "piloto": -22.9,
-   "total": -22.9
-  },
-  {
-   "n": "Tyler Collet",
-   "eq": "-",
-   "piloto": -23.5,
-   "total": -23.5
-  },
-  {
-   "n": "Cameron Champ",
-   "eq": "-",
-   "piloto": -26.1,
-   "total": -26.1
-  },
-  {
-   "n": "Aaron Wise",
-   "eq": "-",
-   "piloto": -26.6,
-   "total": -26.6
-  },
-  {
-   "n": "Harry Higgs",
-   "eq": "-",
-   "piloto": -27.5,
-   "total": -27.5
-  },
-  {
-   "n": "Adam Schenk",
-   "eq": "-",
-   "piloto": -30.5,
-   "total": -30.5
-  },
-  {
-   "n": "Bill Haas",
-   "eq": "-",
-   "piloto": -31.9,
-   "total": -31.9
-  },
-  {
-   "n": "Robert Streb",
-   "eq": "-",
-   "piloto": -34.2,
-   "total": -34.2
-  },
-  {
-   "n": "Francisco Bidé",
-   "eq": "-",
-   "piloto": -34.5,
-   "total": -34.5
-  },
-  {
-   "n": "Nicholas Lindheim",
-   "eq": "-",
-   "piloto": -37.4,
-   "total": -37.4
-  },
-  {
-   "n": "Camilo Villegas",
-   "eq": "-",
-   "piloto": -38.5,
-   "total": -38.5
-  },
-  {
-   "n": "David Lingmerth",
-   "eq": "-",
-   "piloto": -41.9,
-   "total": -41.9
-  },
-  {
-   "n": "Christo Lamprecht",
-   "eq": "-",
-   "piloto": -45.5,
-   "total": -45.5
-  },
-  {
-   "n": "Jimmy Stanger",
-   "eq": "-",
-   "piloto": -45.5,
-   "total": -45.5
-  },
-  {
-   "n": "Ryan Brehm",
-   "eq": "-",
-   "piloto": -54.2,
-   "total": -54.2
-  },
-  {
-   "n": "Jeff Overton",
-   "eq": "-",
-   "piloto": -60.9,
-   "total": -60.9
+   "piloto": -20.7,
+   "total": -20.7
   }
  ],
  "equipos": [
@@ -927,12 +165,34 @@
   }
  ],
  "directo": {
-  "carreras": 1,
-  "favorito_gana": 0,
-  "acierto": 0.0,
-  "podio": 0.0
+  "carreras": 2,
+  "favorito_gana": 1,
+  "acierto": 0.5,
+  "podio": 0.1667
  },
  "recientes": [
+  {
+   "nombre": "Hero World Challenge",
+   "fecha": "2026-12-03T08:00:00Z",
+   "tipo": "previa",
+   "fav": {
+    "id": "9478",
+    "n": "Scottie Scheffler",
+    "pw": 0.3888
+   },
+   "resultado": {
+    "ganador": "9478",
+    "ganador_n": "Scottie Scheffler",
+    "podio_n": [
+     "Scottie Scheffler",
+     "Cameron Young",
+     "Si Woo Kim"
+    ],
+    "acierto": true,
+    "p_ganador": 0.3888,
+    "podio_acertados": 1
+   }
+  },
   {
    "nombre": "The RSM Classic",
    "fecha": "2026-11-19T08:00:00Z",
@@ -957,6 +217,12 @@
   }
  ],
  "ultimas": [
+  {
+   "nombre": "Hero World Challenge",
+   "fecha": "2026-12-03T08:00:00Z",
+   "ganador": "Scottie Scheffler",
+   "equipo": "-"
+  },
   {
    "nombre": "The RSM Classic",
    "fecha": "2026-11-19T08:00:00Z",
@@ -997,12 +263,6 @@
    "nombre": "Bank of Utah Championship",
    "fecha": "2026-10-01T07:00:00Z",
    "ganador": "Austin Smotherman",
-   "equipo": "-"
-  },
-  {
-   "nombre": "Biltmore Championship Asheville",
-   "fecha": "2026-09-17T07:00:00Z",
-   "ganador": "Jacob Bridgeman",
    "equipo": "-"
   }
  ],

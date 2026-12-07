@@ -6,6 +6,9 @@ Cada dia hace crecer la web sin que nadie toque nada:
      los resultados de ayer y el acierto en directo. Es contenido nuevo cada dia para Google y Bing,
      con el logo y con la invitacion a Premium.
   2. Rehace el indice del diario (diario/index.html) con todas las paginas.
+  2b. Lo mismo en ingles para el cliente de EE. UU. (diario/en/AAAA-MM-DD.html y diario/en/index.html):
+     horas de la costa este (ET), cuotas americanas, aviso 21+ y 1-800-GAMBLER, enlaces a las paginas
+     de busqueda en ingles (picks/) y hreflang entre las dos versiones.
   3. Rehace el mapa del sitio (sitemap.xml) con todas las paginas y su fecha.
   4. Avisa a Bing, Yandex y Seznam (IndexNow, gratis) de las paginas nuevas o cambiadas para que
      las indexen en minutos y no en semanas.
@@ -91,7 +94,7 @@ td.h{color:var(--mut);white-space:nowrap}.lock td{color:var(--mut);filter:blur(3
 .lista a:hover{border-color:var(--acc)}.lista small{color:var(--mut)}
 .aviso{color:var(--mut);font-size:13px;margin-top:22px}
 footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top:1px solid var(--line);margin-top:30px}
-@media(max-width:700px){main{padding:14px}.hero{flex-direction:column;align-items:flex-start;padding:22px}h1{font-size:27px}th,td{padding:10px;font-size:13.5px}}"""
+@media(max-width:700px){main{padding:14px}.hero{flex-direction:column;align-items:flex-start;padding:22px}h1{font-size:27px}th,td{padding:8px;font-size:13px}td.h,td.n{white-space:normal}td,th{overflow-wrap:anywhere}th{font-size:10.5px;letter-spacing:0}table{table-layout:fixed}th:first-child{width:22%}th:last-child{width:22%}}"""
 
 
 def cabeza(titulo, desc, url, extra=""):
@@ -128,7 +131,7 @@ PIE = """</main>
 <script src="/nav.js"></script>
 <script>
 var lang="es";try{lang=localStorage.getItem("lang")||"es";}catch(e){}
-function setLang(l){try{localStorage.setItem("lang",l)}catch(e){} lang=l; if(window.navRender) navRender(l,"diario");}
+function setLang(l){try{localStorage.setItem("lang",l)}catch(e){} lang=l; if(l==="en"){var a=document.querySelector('link[hreflang="en"]'); if(a){location.href=a.href;return;}} if(window.navRender) navRender(l,"diario");}
 if(window.navRender) navRender(lang,"diario");
 </script>
 </body>
@@ -161,7 +164,7 @@ def pagina_hoy():
           "inLanguage": "es", "mainEntityOfPage": url, "image": WEB + "img/og-image.jpg",
           "author": {"@type": "Organization", "name": "SportEVLab", "url": WEB},
           "publisher": {"@type": "Organization", "name": "SportEVLab", "logo": {"@type": "ImageObject", "url": WEB + "img/favicon-512.png"}}}
-    h = [cabeza(titulo, desc, url, '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False))]
+    h = [cabeza(titulo, desc, url, hreflang(nombre) + '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Diario · %s</span><h1>Pronósticos deportivos de hoy</h1>'
              '<p class="lead">%s. Hemos analizado <b>%d partidos</b> de las próximas 24 horas con nuestros %s. '
@@ -204,7 +207,8 @@ def pagina_hoy():
         h.append('<a href="%s">%s %s<small>%d partidos hoy →</small></a>' % (
             PAG_DEP.get(d, "equipos.html?dep=" + d), IC.get(d, ""), NOM.get(d, d), cuenta[d]))
     h.append('<a href="directo.html">🔴 En directo<small>Marcadores y pronósticos →</small></a>'
-             '<a href="diario/">📰 Días anteriores<small>Todo el diario →</small></a></div>')
+             '<a href="diario/">📰 Días anteriores<small>Todo el diario →</small></a>'
+             '<a href="diario/en/%s.html">🇺🇸 Read in English<small>US Eastern times and American odds →</small></a></div>' % nombre)
     h.append('<p class="aviso">Probabilidades calculadas por SportEVLab con datos reales. No son garantías ni consejos de apuesta. '
              'Si apuestas, hazlo con responsabilidad y solo si eres mayor de 18 años.</p>')
     h.append(PIE)
@@ -219,7 +223,7 @@ def indice():
     pags = sorted((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(DIR, "20??-??-??.html"))), reverse=True)
     titulo = "Diario de pronósticos deportivos · SportEVLab"
     desc = "Cada día, una página nueva con los pronósticos deportivos del día, los resultados de ayer y el acierto real publicado."
-    h = [cabeza(titulo, desc, WEB + DIR + "/")]
+    h = [cabeza(titulo, desc, WEB + DIR + "/", hreflang(""))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p></div></section>' % desc)
     h.append('<div class="prem"><div><b>💎 Todos los pronósticos, cada día</b><p>Telegram privado y correo cada mañana por 5 € al mes.</p></div><a class="btn g" href="premium.html">Ver Premium</a></div>')
@@ -230,6 +234,191 @@ def indice():
     h.append("</ul>")
     h.append(PIE)
     with open(os.path.join(DIR, "index.html"), "w", encoding="utf-8") as f:
+        f.write("".join(h))
+    return pags
+
+
+# ---------------------------------------------------------------------------------------------------
+# Diario en ingles (cliente de EE. UU.)
+# ---------------------------------------------------------------------------------------------------
+DIR_EN = DIR + "/en"
+URLS_EN = []   # direcciones inglesas nuevas que tambien se avisan a Bing (las rellena pagina_hoy_en)
+try:
+    TZ_US = ZoneInfo("America/New_York")
+except Exception:
+    TZ_US = timezone(timedelta(hours=-5))
+NOM_EN = {"futbol": "Soccer", "tenis": "Tennis", "baloncesto": "Basketball", "hockey": "Hockey",
+          "americano": "Football", "mma": "MMA", "beisbol": "Baseball", "voleibol": "Volleyball",
+          "rugby": "Rugby", "esports": "Esports"}
+PICKS_EN = [("nfl-picks-today", "🏈 NFL picks today"), ("nba-picks-today", "🏀 NBA picks today"),
+            ("college-football-picks-today", "🏈 College football picks"), ("college-basketball-picks-today", "🏀 College basketball picks"),
+            ("nhl-picks-today", "🏒 NHL picks today"), ("mlb-picks-today", "⚾ MLB picks today"),
+            ("soccer-picks-today", "⚽ Soccer picks today"), ("ufc-picks", "🥋 UFC picks")]
+RG_EN = ("21+ (18+ where permitted). Statistical probabilities, not guarantees or betting advice. "
+         "Gambling problem? Call or text 1-800-GAMBLER.")
+
+
+def hreflang(nombre):
+    """Enlaces entre la version espanola y la inglesa (nombre vacio = indices)."""
+    es = WEB + DIR + "/" + (nombre + ".html" if nombre else "")
+    en = WEB + DIR_EN + "/" + (nombre + ".html" if nombre else "")
+    return ('<link rel="alternate" hreflang="es" href="%s">\n<link rel="alternate" hreflang="en" href="%s">\n'
+            '<link rel="alternate" hreflang="x-default" href="%s">\n' % (es, en, en))
+
+
+def fecha_en(d):
+    return d.strftime("%A, %B ") + str(d.day) + d.strftime(", %Y")
+
+
+def hora_en(s):
+    f = T.fecha(s)
+    return (f.astimezone(TZ_US).strftime("%I:%M %p").lstrip("0") + " ET") if f else ""
+
+
+def pc_en(x):
+    return ("%.0f%%" % (x * 100)) if x is not None else "—"
+
+
+def americana(dec):
+    """Cuota decimal -> cuota americana (+150 / -200)."""
+    if not dec or dec <= 1:
+        return ""
+    return ("+%d" % round((dec - 1) * 100)) if dec >= 2 else ("-%d" % round(100 / (dec - 1)))
+
+
+def cuota_en(x):
+    """' · odds 1.85 (casa)' -> '-118 (1.85) · casa'."""
+    import re
+    c = (x.get("cuota_en") or "").strip(" ·")
+    m = re.search(r"odds ([0-9.]+)(?: \((.*)\))?", c)
+    if not m:
+        return escape(c)
+    dec = float(m.group(1))
+    casa = m.group(2) or ""
+    return "%s (%.2f)%s" % (americana(dec), dec, (" · " + casa) if casa else "")  # casa ya viene escapada
+
+
+def cabeza_en(titulo, desc, url, extra=""):
+    return cabeza(titulo, desc, url, extra).replace('<html lang="es">', '<html lang="en">', 1)
+
+
+PIE_EN = """</main>
+<footer id="foot">🔞 """ + RG_EN + """</footer>
+<script src="/nav.js"></script>
+<script>
+try{localStorage.setItem("lang","en")}catch(e){}
+function setLang(l){try{localStorage.setItem("lang",l)}catch(e){} if(l!=="en"){var a=document.querySelector('link[hreflang="es"]'); if(a){location.href=a.href;return;}} if(window.navRender) navRender(l,"diario");}
+if(window.navRender) navRender("en","diario");
+</script>
+</body>
+</html>
+"""
+
+
+def pagina_hoy_en():
+    px = T.partidos(AHORA)
+    res = T.resultados(AHORA)
+    rec = T.record()
+    cuenta = {}
+    for x in px:
+        cuenta[x["dep"]] = cuenta.get(x["dep"], 0) + 1
+    top, porDep = [], {}
+    for x in sorted(px, key=lambda y: -y["prob"]):
+        porDep[x["dep"]] = porDep.get(x["dep"], 0) + 1
+        if porDep[x["dep"]] <= 3:
+            top.append(x)
+    resto = len(px) - min(len(top), FREE)
+    nombre = HOY.strftime("%Y-%m-%d")
+    dia_us = AHORA.astimezone(TZ_US)
+    url = WEB + DIR_EN + "/" + nombre + ".html"
+    titulo = "Sports Picks & Predictions Today %s · SportEVLab" % HOY.strftime("%m/%d/%Y")
+    deps_txt = ", ".join(NOM_EN.get(d, d).lower() for d in cuenta) or "several sports"
+    desc = ("Free sports predictions for %s: %d games analyzed across %s. Top picks with their win probability, "
+            "American odds, yesterday's results and our real, published accuracy." % (fecha_en(HOY), len(px), deps_txt))[:300]
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc,
+          "datePublished": AHORA.strftime("%Y-%m-%dT%H:%M:%SZ"), "dateModified": AHORA.strftime("%Y-%m-%dT%H:%M:%SZ"),
+          "inLanguage": "en", "mainEntityOfPage": url, "image": WEB + "img/og-image.jpg",
+          "author": {"@type": "Organization", "name": "SportEVLab", "url": WEB},
+          "publisher": {"@type": "Organization", "name": "SportEVLab", "logo": {"@type": "ImageObject", "url": WEB + "img/favicon-512.png"}}}
+    h = [cabeza_en(titulo, desc, url, hreflang(nombre) + '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False))]
+    h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
+             '<span class="tag">📰 Daily · %s</span><h1>Sports picks and predictions today</h1>'
+             '<p class="lead">%s. We analyzed <b>%d games</b> in the next 24 hours with our 26 in-house models. '
+             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p></div></section>'
+             % (HOY.strftime("%m/%d/%Y"), fecha_en(dia_us), len(px)))
+    k = ['<div class="kpi"><div class="v">%d</div><div class="k">games analyzed today</div></div>' % len(px)]
+    for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
+        k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM_EN.get(d, d)))
+    h.append('<div class="kpis">%s</div>' % "".join(k))
+
+    h.append('<h2>⭐ Today\'s clearest picks</h2>')
+    if top:
+        filas = ['<tr><th>Time (ET)</th><th>Game</th><th>Pick · odds</th><th style="text-align:right">Win %</th></tr>']
+        for i, x in enumerate(top[:FREE + 4]):
+            cls = ' class="lock"' if i >= FREE else ""
+            filas.append('<tr%s><td class="h">%s %s</td><td>%s – %s<br><small style="color:var(--mut)">%s</small></td><td><b>%s</b> <small style="color:var(--mut)">%s</small></td><td class="n">%s</td></tr>'
+                         % (cls, x["ic"], hora_en(x["fecha"]), escape(x["a"]), escape(x["b"]), escape(T.comp(x["comp"], "en")),
+                            escape(T.pick(x["pick"], "en")), cuota_en(x), pc_en(x["prob"])))
+        h.append("<table>%s</table>" % "".join(filas))
+    else:
+        h.append('<p class="lead">No games in the next few hours. We publish the next ones tomorrow.</p>')
+
+    h.append('<div class="prem"><div><b>💎 %s</b><p>Premium: every prediction of the day on Telegram, live results and a morning email. '
+             '€5 a month, billed in euros (your bank converts it to dollars). Cancel anytime.</p></div>'
+             '<a class="btn g" href="premium.html">See Premium</a></div>'
+             % ("Unlock the other %d predictions today" % resto if resto > 0 else "Get every pick the moment it's out"))
+
+    if res:
+        h.append('<h2>✅ Yesterday\'s results</h2><table><tr><th>Sport</th><th style="text-align:right">Hits</th></tr>')
+        for d, (a, n) in sorted(res.items(), key=lambda z: -z[1][1]):
+            h.append('<tr><td>%s %s</td><td class="n">%d of %d (%s)</td></tr>' % (IC.get(d, ""), NOM_EN.get(d, d), a, n, pc_en(a / float(n))))
+        h.append("</table>")
+    if rec:
+        h.append('<h2>📊 Live accuracy to date</h2><table><tr><th>Sport</th><th style="text-align:right">Accuracy</th><th style="text-align:right">Picks</th></tr>')
+        for d, (ac, n) in sorted(rec.items(), key=lambda z: -z[1][1]):
+            h.append('<tr><td>%s %s</td><td class="n">%s</td><td class="n" style="color:var(--mut)">%d</td></tr>' % (IC.get(d, ""), NOM_EN.get(d, d), pc_en(ac), n))
+        h.append("</table>")
+
+    h.append('<h2>🇺🇸 Picks by league</h2><div class="deps">')
+    for slug, txt in PICKS_EN:
+        if os.path.exists(os.path.join("picks", slug + ".html")):
+            h.append('<a href="picks/%s.html">%s<small>Updated every day →</small></a>' % (slug, txt))
+    h.append('</div><h2>🔎 All predictions by sport</h2><div class="deps">')
+    for d in cuenta:
+        h.append('<a href="%s">%s %s<small>%d %s today →</small></a>' % (
+            PAG_DEP.get(d, "equipos.html?dep=" + d), IC.get(d, ""), NOM_EN.get(d, d), cuenta[d], "game" if cuenta[d] == 1 else "games"))
+    h.append('<a href="directo.html">🔴 Live<small>Scores and predictions →</small></a>'
+             '<a href="%s/">📰 Previous days<small>The whole daily →</small></a>'
+             '<a href="%s/%s.html">🇪🇸 Leer en español<small>Versión en español →</small></a></div>' % (DIR_EN, DIR, nombre))
+    h.append('<p class="aviso">Probabilities calculated by SportEVLab from real data. They are not guarantees or betting advice. '
+             'If you bet, do it legally and responsibly, and only if you are of legal age in your state (21+ in most of the US).</p>')
+    h.append(PIE_EN)
+    os.makedirs(DIR_EN, exist_ok=True)
+    ruta = os.path.join(DIR_EN, nombre + ".html")
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write("".join(h))
+    for u in (url, WEB + DIR_EN + "/"):
+        if u not in URLS_EN:
+            URLS_EN.append(u)
+    return ruta
+
+
+def indice_en():
+    pags = sorted((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(DIR_EN, "20??-??-??.html"))), reverse=True)
+    titulo = "Daily Sports Picks & Predictions · SportEVLab"
+    desc = "A new page every day with today's sports predictions, yesterday's results and our real, published accuracy."
+    h = [cabeza_en(titulo, desc, WEB + DIR_EN + "/", hreflang(""))]
+    h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
+             '<span class="tag">📰 Daily</span><h1>Daily sports picks and predictions</h1><p class="lead">%s</p></div></section>' % desc)
+    h.append('<div class="prem"><div><b>💎 Every prediction, every day</b><p>Private Telegram and a morning email for €5 a month '
+             '(billed in euros; your bank converts it to dollars).</p></div><a class="btn g" href="premium.html">See Premium</a></div>')
+    h.append('<h2>Every day</h2><ul class="lista">')
+    for p in pags:
+        d = datetime.strptime(p, "%Y-%m-%d")
+        h.append('<li><a href="%s/%s.html"><b>Picks for %s</b><br><small>%s</small></a></li>' % (DIR_EN, p, d.strftime("%m/%d/%Y"), fecha_en(d)))
+    h.append('</ul><p class="aviso"><a href="%s/" style="color:var(--blue)">🇪🇸 Diario en español</a></p>' % DIR)
+    h.append(PIE_EN)
+    with open(os.path.join(DIR_EN, "index.html"), "w", encoding="utf-8") as f:
         f.write("".join(h))
     return pags
 
@@ -250,6 +439,12 @@ def sitemap(pags):
     for p in pags[:400]:
         out.append('  <url><loc>%sdiario/%s.html</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>'
                    % (WEB, p, p, "daily" if p == hoy else "monthly", "0.8" if p == hoy else "0.5"))
+    pags_en = sorted((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(DIR_EN, "20??-??-??.html"))), reverse=True)
+    if pags_en:
+        out.append('  <url><loc>%s%s/</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>' % (WEB, DIR_EN, hoy))
+    for p in pags_en[:400]:
+        out.append('  <url><loc>%s%s/%s.html</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>'
+                   % (WEB, DIR_EN, p, p, "daily" if p == hoy else "monthly", "0.8" if p == hoy else "0.5"))
     out.append("</urlset>")
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
@@ -258,6 +453,7 @@ def sitemap(pags):
 
 def indexnow(urls):
     """Avisa a Bing (y a los buscadores de IndexNow) de las paginas nuevas. Gratis y sin cuenta."""
+    urls = list(urls) + [u for u in URLS_EN if u not in urls]
     with open(CLAVE_INDEXNOW + ".txt", "w") as f:
         f.write(CLAVE_INDEXNOW)
     cuerpo = json.dumps({"host": "sportevlab.com", "key": CLAVE_INDEXNOW,
@@ -281,6 +477,12 @@ def main():
         inf = {"historial": []}
     ruta, n, top = pagina_hoy()
     pags = indice()
+    try:
+        ruta_en = pagina_hoy_en()
+        indice_en()
+        print("Página del día en inglés: %s" % ruta_en)
+    except Exception as ex:  # la version inglesa nunca debe romper la espanola
+        print("Diario en inglés no generado hoy: %s" % ex)
     total = sitemap(pags)
     hoy = HOY.strftime("%Y-%m-%d")
     urls = [WEB + "diario/" + hoy + ".html", WEB + "diario/", WEB, WEB + "premium.html", WEB + "directo.html",

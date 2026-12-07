@@ -1,0 +1,45 @@
+name: C16 revisar veto y publicar
+
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Prueba en seco (no guarda, no envia, no publica)"
+        default: "true"
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c16-pub-sports-edge
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar veto y publicar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: python3 scripts/c16_publicar.py revisar $SECO
+      - name: Guardar lo nuevo
+        if: ${{ github.event.inputs.seco != 'true' }}
+        run: |
+          git config user.name "community16-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data publicaciones 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "C16 revisar veto y publicar"
+            git pull --rebase -q || true
+            git push -q
+          fi

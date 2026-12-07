@@ -1,0 +1,48 @@
+name: C16 viralidad diaria
+
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Prueba en seco (no guarda, no envia, no publica)"
+        default: "true"
+  schedule:
+    - cron: "40 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c16-sports-edge
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Viralidad
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/c16_viralidad.py
+      - name: Preparar la publicacion del dia
+        run: python3 scripts/c16_contenido.py
+      - name: Aviso a Telegram con boton No publicar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/c16_publicar.py preparar $SECO
+      - name: Guardar lo nuevo
+        if: ${{ github.event.inputs.seco != 'true' }}
+        run: |
+          git config user.name "community16-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data publicaciones 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "C16 viralidad diaria"
+            git pull --rebase -q || true
+            git push -q
+          fi
