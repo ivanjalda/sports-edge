@@ -56,7 +56,7 @@ def leer_telegram(cfg, uniones, chats=None):
     privados que abren su Telegram personal (/start <codigo>) o lo dejan (/stop)."""
     try:
         ups = tg("getUpdates", offset=int(cfg.get("tg_offset", 0)) + 1, timeout=0,
-                 allowed_updates=["my_chat_member", "chat_member", "message"])
+                 allowed_updates=["my_chat_member", "chat_member", "message", "callback_query"])
     except Exception as ex:
         print("Premium: Telegram no responde (%s)" % ex)
         return
@@ -71,6 +71,9 @@ def leer_telegram(cfg, uniones, chats=None):
                 cfg["canal_" + lang] = ch["id"]
                 cfg["canal_" + lang + "_titulo"] = ch.get("title")
                 print("Premium: canal %s encontrado (%s)" % (lang.upper(), ch.get("title")))
+        cb = u.get("callback_query")
+        if cb and chats is not None and (cb.get("data") or "").startswith("np:"):
+            chats.append(("veto", (cb.get("from") or {}).get("id"), cb["data"][3:], cb.get("id")))
         msg = u.get("message")
         if msg and chats is not None and (msg.get("chat") or {}).get("type") == "private":
             txt = (msg.get("text") or "").strip()
@@ -175,11 +178,36 @@ def responder(chat, texto):
         print("Premium: no se pudo contestar en Telegram (%s)" % ex)
 
 
+def auth_admin_uid():
+    from firebase_admin import auth
+    try:
+        return auth.get_user_by_email(ADMIN).uid
+    except Exception:
+        return None
+
+
 def unir_chats(db, firestore, cfg, chats, socios):
     """/start <codigo>: une el chat privado a la cuenta que tiene ese codigo. /stop: lo desune.
     El chat se guarda en la coleccion privada telegram_privado (el navegador no puede leerla ni escribirla)."""
     usuarios, privados = db.collection("usuarios"), db.collection("telegram_privado")
     for tipo, chat, codigo, lc in chats:
+        if tipo == "veto":
+            # Boton «🚫 No publicar» de la publicacion del dia: solo vale si lo pulsa el dueno
+            try:
+                admin = auth_admin_uid()
+                dueno = (privados.document(admin).get().to_dict() or {}).get("chat") if admin else None
+            except Exception:
+                dueno = None
+            ok = dueno is not None and str(dueno) == str(chat)
+            if ok:
+                db.collection("social_vetos").document(codigo).set({"cuando": firestore.SERVER_TIMESTAMP})
+                print("Redes: publicacion %s cancelada por el dueno" % codigo)
+            try:
+                tg("answerCallbackQuery", callback_query_id=lc,
+                   text="🚫 Cancelada: no se publicará." if ok else "Solo el dueño puede cancelar.")
+            except Exception:
+                pass
+            continue
         lang = "en" if lc == "en" else "es"
         for d in privados.where("chat", "==", chat).stream():
             d.reference.delete()   # un chat solo puede estar unido a una cuenta
