@@ -1,12 +1,14 @@
 {
- "fecha": "2026-12-07 15:51 UTC",
- "estado": "arreglado",
+ "fecha": "2026-12-08 05:14 UTC",
+ "estado": "pendiente",
  "arreglos": [
   "«Premium» llevaba más de 4 h sin funcionar: arrancada de nuevo."
  ],
- "pendientes": [],
+ "pendientes": [
+  "Revisión diaria: carreras_motogp.json lleva 84 horas sin actualizarse: el motor no esta funcionando."
+ ],
  "comprobado": [
-  "114 archivos de datos leídos (0 arreglados)",
+  "115 archivos de datos leídos (0 arreglados)",
   "«Director (informa a YARVIS)»: último turno correcto",
   "«Mantenimiento»: en marcha",
   "«Mejora diaria»: último turno correcto",
@@ -16,9 +18,9 @@
   "«Revision diaria»: último turno correcto",
   "«pages build and deployment»: último turno correcto",
   "18 páginas de la web comprobadas (0 sin responder)",
-  "Revisión diaria leída (0 errores, 9 avisos)"
+  "Revisión diaria leída (1 errores, 8 avisos)"
  ],
- "arreglos_7d": 8,
+ "arreglos_7d": 9,
  "historial": [
   {
    "fecha": "2026-11-29 02:09",
@@ -109,6 +111,11 @@
    "fecha": "2026-12-07 15:51",
    "arreglos": 1,
    "pendientes": 0
+  },
+  {
+   "fecha": "2026-12-08 05:14",
+   "arreglos": 1,
+   "pendientes": 1
   }
  ]
 }
