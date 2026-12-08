@@ -1,23 +1,24 @@
 {
- "fecha": "2026-12-08 07:57 UTC",
- "estado": "error",
- "errores": [
-  "carreras_motogp.json lleva 92 horas sin actualizarse: el motor no esta funcionando."
- ],
+ "fecha": "2026-12-08 20:47 UTC",
+ "estado": "aviso",
+ "errores": [],
  "avisos": [
+  "carreras_motogp.json lleva 105 horas sin cambios (fuera de temporada).",
   "equipos_ncaab_historial.json: Creighton Bluejays - Oral Roberts Golden Eagles se jugo hace 6 dias y aun no tiene resultado.",
+  "equipos_ufc_historial.json: Israel Adesanya - Shara Magomedov se jugo hace 3 dias y aun no tiene resultado.",
   "historial.json: Inter Miami CF - Columbus Crew se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: Chicago Fire FC - Charlotte FC se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: FC Dallas - Portland Timbers se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: Nashville SC - FC Cincinnati se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: Vancouver Whitecaps - Real Salt Lake se jugo hace 5 dias y aun no tiene resultado.",
+  "Telegram: hoy no se han enviado los pronosticos de la manana (ultimo: 2026-12-04).",
   "Telegram: el ultimo balance del dia enviado es del 2026-12-03.",
   "Telegram: no se ha avisado de ningun resultado ni hoy ni ayer."
  ],
  "bien": [
-  "113 archivos de datos leidos sin problemas",
-  "211 probabilidades publicadas revisadas",
-  "3182 predicciones resueltas del historial publico comprobadas (ninguna borrada ni cambiada)",
+  "117 archivos de datos leidos sin problemas",
+  "213 probabilidades publicadas revisadas",
+  "3185 predicciones resueltas del historial publico comprobadas (ninguna borrada ni cambiada)",
   "vigilante de Telegram revisado",
   "web publicada respondiendo",
   "14 paginas, el menu y los archivos que usan revisados",
