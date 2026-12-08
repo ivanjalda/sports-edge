@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:17:49+00:00",
+ "actualizado": "2026-12-08T04:22:20+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -21,7 +21,7 @@
  },
  "canales": {
   "stripe": true,
-  "meta": false,
+  "meta": true,
   "threads": false,
   "tiktok": false,
   "youtube": false,
@@ -33,6 +33,18 @@
   "telegram": true
  },
  "automatizaciones": {
+  "c16-competencia.yml": [
+   "10 7 * * 3"
+  ],
+  "c16-prediccion.yml": [
+   "20 8 * * 1"
+  ],
+  "c16-publicar.yml": [
+   "*/30 * * * *"
+  ],
+  "c16-viralidad.yml": [
+   "40 6 * * *"
+  ],
   "correo.yml": [],
   "director-yarvis.yml": [
    "11 */3 * * *"
@@ -59,54 +71,50 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "revision.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-08T00:04:36Z",
+   "fallos_recientes": 5
+  },
   "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T08:59:45Z",
+   "fecha": "2026-12-07T23:18:28Z",
    "fallos_recientes": 0
   },
   "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-07T10:59:34Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T03:53:47Z",
-   "fallos_recientes": 3
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T03:53:28Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T03:40:03Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T02:32:32Z",
+   "fecha": "2026-12-08T03:18:31Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T17:03:58Z",
+   "fecha": "2026-12-07T21:49:33Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T20:39:23Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T15:52:12Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T13:17:57Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [
   {
-   "gravedad": "medio",
-   "codigo": "inestable_revision.yml",
-   "texto": "revision.yml falló 3 de sus 10 últimas ejecuciones"
+   "gravedad": "alto",
+   "codigo": "fallo_revision.yml",
+   "texto": "La última ejecución de revision.yml falló"
   }
  ],
  "pendientes": [
-  {
-   "codigo": "meta",
-   "texto": "Falta publicación automática en Instagram y Facebook"
-  },
   {
    "codigo": "tiktok",
    "texto": "Falta publicación automática en TikTok"
