@@ -1,67 +1,15 @@
 {
- "actualizado": "2026-12-07 20:36 UTC",
+ "actualizado": "2026-12-08 07:55 UTC",
  "liga": "NFL",
- "datos_hasta": "2026-12-07T01:20:00Z",
+ "datos_hasta": "2026-12-08T01:15:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-08T01:15:00Z",
+ "proximo": "2026-12-11T01:15:00Z",
  "predicciones": [
-  {
-   "id": "401873108",
-   "fecha": "2026-12-08T01:15:00Z",
-   "local": "Seattle Seahawks",
-   "visitante": "Dallas Cowboys",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7956,
-   "pv": 0.2044,
-   "elo_l": 1652,
-   "elo_v": 1445,
-   "bal_l": [
-    6,
-    5
-   ],
-   "bal_v": [
-    5,
-    7
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 3.35,
-      "casa": "Coolbet"
-     },
-     "L": {
-      "c": 1.41,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.7012,
-     "V": 0.2988
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.1218,
-     "V": -0.3153
-    },
-    "valor": [],
-    "actualizado": "2026-12-07 20:36 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-04 15:46 UTC",
-    "valor": [],
-    "L": 1.37,
-    "V": 3.75
-   }
-  },
   {
    "id": "401873109",
    "fecha": "2026-12-11T01:15:00Z",
@@ -116,6 +64,58 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401873108",
+   "fecha": "2026-12-08T01:15:00Z",
+   "local": "Seattle Seahawks",
+   "visitante": "Dallas Cowboys",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7956,
+   "pv": 0.2044,
+   "elo_l": 1652,
+   "elo_v": 1445,
+   "bal_l": [
+    6,
+    5
+   ],
+   "bal_v": [
+    5,
+    7
+   ],
+   "creada": "2026-12-04 11:17 UTC",
+   "resultado": "L",
+   "marcador": "36-10",
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 3.35,
+      "casa": "Coolbet"
+     },
+     "L": {
+      "c": 1.41,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.7012,
+     "V": 0.2988
+    },
+    "casas": 20,
+    "ev": {
+     "L": 0.1218,
+     "V": -0.3153
+    },
+    "valor": [],
+    "actualizado": "2026-12-07 20:36 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-04 15:46 UTC",
+    "valor": [],
+    "L": 1.37,
+    "V": 3.75
+   }
+  },
   {
    "id": "401873107",
    "fecha": "2026-12-07T01:20:00Z",
@@ -1103,70 +1103,18 @@
     "L": 1.2,
     "V": 5.7
    }
-  },
-  {
-   "id": "401873088",
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Indianapolis Colts",
-   "visitante": "New York Giants",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3152,
-   "pv": 0.6848,
-   "elo_l": 1347,
-   "elo_v": 1511,
-   "bal_l": [
-    3,
-    8
-   ],
-   "bal_v": [
-    6,
-    3
-   ],
-   "creada": "2026-11-26 04:23 UTC",
-   "resultado": "V",
-   "marcador": "30-34",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 3.1,
-      "casa": "Coolbet"
-     },
-     "V": {
-      "c": 1.46,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.3222,
-     "V": 0.6778
-    },
-    "casas": 20,
-    "ev": {
-     "L": -0.0229,
-     "V": -0.0002
-    },
-    "valor": [],
-    "actualizado": "2026-11-29 16:06 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-26 17:37 UTC",
-    "valor": [],
-    "L": 3.55,
-    "V": 1.38
-   }
   }
  ],
  "directo": {
   "total": 57,
-  "resueltas": 55,
-  "aciertos": 36,
-  "acierto": 0.6545,
+  "resueltas": 56,
+  "aciertos": 37,
+  "acierto": 0.6607,
   "ic": [
-   0.5225,
-   0.7664
+   0.53,
+   0.7708
   ],
-  "brier": 0.2043,
+  "brier": 0.2014,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1192,8 +1140,8 @@
   },
   {
    "equipo": "Seattle Seahawks",
-   "elo": 1652,
-   "g": 6,
+   "elo": 1669,
+   "g": 7,
    "p": 5
   },
   {
@@ -1287,16 +1235,16 @@
    "p": 8
   },
   {
-   "equipo": "Dallas Cowboys",
-   "elo": 1445,
-   "g": 5,
-   "p": 7
-  },
-  {
    "equipo": "Washington Commanders",
    "elo": 1436,
    "g": 5,
    "p": 6
+  },
+  {
+   "equipo": "Dallas Cowboys",
+   "elo": 1428,
+   "g": 5,
+   "p": 8
   },
   {
    "equipo": "Las Vegas Raiders",

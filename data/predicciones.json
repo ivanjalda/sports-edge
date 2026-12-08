@@ -1,213 +1,6 @@
 {
- "actualizado": "2026-12-07 20:31 UTC",
+ "actualizado": "2026-12-08 07:50 UTC",
  "predicciones": [
-  {
-   "id": 558503,
-   "liga": "Serie A",
-   "fecha": "2026-12-07T19:45:00Z",
-   "local": "ACF Fiorentina",
-   "visitante": "Cagliari Calcio",
-   "creada": "2026-11-30T19:58:06Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4672,
-   "p_empate": 0.2796,
-   "p_visitante": 0.2532,
-   "xg_local": 1.53,
-   "xg_visitante": 1.07,
-   "n_partidos": 126,
-   "mercados": {
-    "over15": 0.7459,
-    "over25": 0.4831,
-    "over35": 0.2653,
-    "btts": 0.528,
-    "marcador": "1-1",
-    "p_marcador": 0.1336,
-    "ht_local": 0.3498,
-    "ht_empate": 0.43,
-    "ht_visitante": 0.2202,
-    "ht_gol": 0.6783
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Mateo Pellegrino",
-      "g": 4,
-      "p": 0.3023
-     },
-     {
-      "n": "Franco Mastantuono",
-      "g": 4,
-      "p": 0.3023
-     },
-     {
-      "n": "Alieu Njie",
-      "g": 3,
-      "p": 0.2366
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Daniel Maldini",
-      "g": 5,
-      "p": 0.4143
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-30 20:02 UTC",
-    "valor": [],
-    "1": 1.69,
-    "X": 4.25,
-    "2": 5.5
-   },
-   "razon_es": "Goles esperados: 1.53 - 1.07. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.53 - 1.07. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564769,
-   "liga": "LaLiga",
-   "fecha": "2026-12-07T20:00:00Z",
-   "local": "Sevilla FC",
-   "visitante": "Málaga CF",
-   "creada": "2026-12-01T11:08:23Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.5917,
-   "p_empate": 0.2371,
-   "p_visitante": 0.1712,
-   "xg_local": 1.94,
-   "xg_visitante": 0.96,
-   "n_partidos": 14,
-   "mercados": {
-    "over15": 0.7954,
-    "over25": 0.5536,
-    "over35": 0.3299,
-    "btts": 0.5386,
-    "marcador": "1-1",
-    "p_marcador": 0.1128,
-    "ht_local": 0.4362,
-    "ht_empate": 0.3911,
-    "ht_visitante": 0.1726,
-    "ht_gol": 0.7183
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Isaac",
-      "g": 4,
-      "p": 0.2972
-     },
-     {
-      "n": "Félix Correia",
-      "g": 3,
-      "p": 0.2324
-     },
-     {
-      "n": "Miguel Ángel Sierra",
-      "g": 2,
-      "p": 0.1617
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Adrián",
-      "g": 7,
-      "p": 0.4288
-     },
-     {
-      "n": "Carlos Dotor",
-      "g": 2,
-      "p": 0.1479
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-02 04:03 UTC",
-    "valor": [],
-    "1": 1.51,
-    "X": 4.71,
-    "2": 8.2
-   },
-   "razon_es": "Goles esperados: 1.94 - 0.96. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.94 - 0.96. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 567367,
-   "liga": "Primeira Liga",
-   "fecha": "2026-12-07T20:15:00Z",
-   "local": "FC Alverca",
-   "visitante": "Moreirense FC",
-   "creada": "2026-12-01T11:08:23Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4365,
-   "p_empate": 0.2937,
-   "p_visitante": 0.2698,
-   "xg_local": 1.4,
-   "xg_visitante": 1.05,
-   "n_partidos": 46,
-   "mercados": {
-    "over15": 0.7145,
-    "over25": 0.4426,
-    "over35": 0.2313,
-    "btts": 0.502,
-    "marcador": "1-1",
-    "p_marcador": 0.1396,
-    "ht_local": 0.3263,
-    "ht_empate": 0.4474,
-    "ht_visitante": 0.2263,
-    "ht_gol": 0.6552
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Dawda Camara",
-      "g": 4,
-      "p": 0.2953
-     },
-     {
-      "n": "Ian Luccas",
-      "g": 3,
-      "p": 0.2309
-     },
-     {
-      "n": "Vivaldo Semedo",
-      "g": 3,
-      "p": 0.2309
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Nile John",
-      "g": 3,
-      "p": 0.2152
-     },
-     {
-      "n": "Manuel Mendonça",
-      "g": 2,
-      "p": 0.1492
-     },
-     {
-      "n": "Tiago Andrade",
-      "g": 2,
-      "p": 0.1492
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-03 08:47 UTC",
-    "valor": [],
-    "1": 1.98,
-    "X": 3.54,
-    "2": 4.0
-   },
-   "razon_es": "Goles esperados: 1.40 - 1.05. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.40 - 1.05. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
   {
    "id": 561990,
    "liga": "Championship",
@@ -4858,6 +4651,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 3.77,
+    "X": 3.7,
+    "2": 2.08
+   },
    "razon_es": "Goles esperados: 1.07 - 1.71. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.07 - 1.71. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -5441,6 +5241,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 5.2,
+    "X": 4.2,
+    "2": 1.76
+   },
    "razon_es": "Goles esperados: 1.12 - 1.31. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.12 - 1.31. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -5503,6 +5310,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.65,
+    "X": 4.37,
+    "2": 6.2
+   },
    "razon_es": "Goles esperados: 1.44 - 0.87. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.44 - 0.87. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -5564,6 +5378,13 @@
       "p": 0.1756
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 2.02,
+    "X": 3.56,
+    "2": 3.85
    },
    "razon_es": "Goles esperados: 1.42 - 1.03. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.42 - 1.03. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
@@ -5833,6 +5654,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 2.45,
+    "X": 3.55,
+    "2": 3.35
+   },
    "razon_es": "Goles esperados: 1.38 - 1.12. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.38 - 1.12. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -5957,6 +5785,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.19,
+    "X": 10.0,
+    "2": 20.0
+   },
    "razon_es": "Goles esperados: 2.48 - 0.70. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 2.48 - 0.70. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -6024,6 +5859,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.19,
+    "X": 7.8,
+    "2": 14.75
+   },
    "razon_es": "Goles esperados: 2.56 - 0.50. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 2.56 - 0.50. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -6086,6 +5928,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.87,
+    "X": 3.95,
+    "2": 4.38
+   },
    "razon_es": "Goles esperados: 1.75 - 0.97. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.75 - 0.97. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -6147,6 +5996,13 @@
       "p": 0.1034
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.48,
+    "X": 5.0,
+    "2": 8.5
    },
    "razon_es": "Goles esperados: 2.22 - 0.80. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 2.22 - 0.80. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
@@ -6252,6 +6108,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 2.74,
+    "X": 3.38,
+    "2": 2.85
+   },
    "razon_es": "Goles esperados: 1.21 - 1.12. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.21 - 1.12. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -6318,6 +6181,13 @@
       "p": 0.1047
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:35 UTC",
+    "valor": [],
+    "1": 1.5,
+    "X": 4.65,
+    "2": 6.6
    },
    "razon_es": "Goles esperados: 2.01 - 0.94. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 2.01 - 0.94. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
