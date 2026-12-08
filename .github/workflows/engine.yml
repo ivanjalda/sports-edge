@@ -85,6 +85,11 @@ jobs:
           pip install -q firebase-admin || true
           python3 -u scripts/panel_admin.py
 
+      - name: Calibracion (se cumplen nuestras probabilidades?)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 -u scripts/calibracion.py
+
       - name: Guardar datos
         run: |
           git config user.name "github-actions[bot]"
