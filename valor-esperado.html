@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SportEVLab · Cómo funciona el valor esperado / How expected value works</title>
+<meta name="description" content="Cómo funciona el valor esperado en 3 pasos sencillos, sin promesas de ganancias. How expected value works in 3 simple steps, no promises of profit.">
+<link rel="canonical" href="https://sportevlab.com/valor-esperado.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<style>
+:root{--bg:#0b0f17;--card:#121826;--line:#1f2937;--txt:#e5e7eb;--mut:#8b95a7;--acc:#22c55e;--blue:#38bdf8;--red:#ef4444;--amb:#f59e0b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65}
+main{padding:22px clamp(14px,2.2vw,40px);width:100%}
+h1{font-size:28px;margin:6px 0}
+.lead{color:var(--mut);font-size:16px;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
+.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.st i{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#04130a;font-style:normal;font-weight:800;align-items:center;justify-content:center;margin-right:10px}
+.st h2{font-size:19px;margin:0 0 10px;display:flex;align-items:center}
+.st p{margin:0;color:var(--txt)}
+.ej{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:16px 22px;margin:18px 0}
+.rg{background:#2a1a05;border:1px solid var(--amb);border-radius:14px;padding:14px 22px;margin:22px 0;color:#fde7b0;font-weight:600}
+.lk{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.lk a{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 18px;color:var(--txt);text-decoration:none;font-weight:600}
+.lk a:hover{border-color:var(--acc)}
+</style>
+</head>
+<body>
+<header id="top"></header>
+<main>
+  <h1 id="h1"></h1>
+  <p class="lead" id="lead"></p>
+  <div class="steps" id="steps"></div>
+  <div class="ej" id="ej"></div>
+  <div class="rg" id="rg"></div>
+  <div class="lk" id="lk"></div>
+</main>
+<footer id="foot"></footer>
+<script src="nav.js"></script>
+<script>
+var T={
+ es:{h1:"Cómo funciona el valor esperado",lead:"Tres pasos sencillos. Son probabilidades, no promesas de ganancias.",
+  st:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],
+  ej:"<b>Ejemplo ilustrativo, no es una predicción real.</b> Si el resultado de multiplicar la probabilidad por la cuota es mayor que 1,00, la cuota está por encima de lo justo; si es menor que 1,00, no hay valor.",
+  rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.",
+  lk:[["index.html","← Volver a la portada"],["index.html#h-hist","Ver el historial real de aciertos y fallos"],["aprender.html","Aprender"]],foot:"© SportEVLab · Community16 LLC"},
+ en:{h1:"How expected value works",lead:"Three simple steps. These are probabilities, not promises of profit.",
+  st:[["We estimate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a bookmaker pays that team at 2.00 (+100), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],
+  ej:"<b>Illustrative example, not a real prediction.</b> If probability multiplied by the odds is above 1.00, the price is better than fair; if it is below 1.00, there is no value.",
+  rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER.",
+  lk:[["index.html","← Back to the home page"],["index.html#h-hist","See our real record of hits and misses"],["aprender.html","Learn"]],foot:"© SportEVLab · Community16 LLC"}
+};
+var lang="es";
+try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}
+function setLang(l){ lang=l; try{localStorage.setItem("lang",l)}catch(e){} render(); }
+function render(){
+  var t=T[lang]; document.documentElement.lang=lang;
+  if(window.navRender) navRender(lang,"valor-esperado");
+  document.title="SportEVLab · "+t.h1;
+  document.getElementById("h1").textContent=t.h1;
+  document.getElementById("lead").textContent=t.lead;
+  document.getElementById("steps").innerHTML=t.st.map(function(x,i){ return '<div class="st"><h2><i>'+(i+1)+'</i>'+x[0]+'</h2><p>'+x[1]+'</p></div>'; }).join("");
+  document.getElementById("ej").innerHTML=t.ej;
+  document.getElementById("rg").textContent=t.rg;
+  document.getElementById("lk").innerHTML=t.lk.map(function(x){ return '<a href="'+x[0]+'">'+x[1]+'</a>'; }).join("");
+  document.getElementById("foot").textContent=t.foot;
+}
+render();
+</script>
+</body>
+</html>

@@ -452,7 +452,7 @@ function pintarOferta(){
 }
 function pintarEV(){
   document.getElementById("h-ev").textContent=t("h_ev");
-  document.getElementById("ev").innerHTML=t("ev").map(function(x,i){ return '<div><b><i>'+(i+1)+'</i>'+x[0]+'</b><p>'+x[1]+'</p></div>'; }).join("")+'<div class="rg">'+t("ev_rg")+'</div>';
+  document.getElementById("ev").innerHTML=t("ev").map(function(x,i){ return '<div><b><i>'+(i+1)+'</i>'+x[0]+'</b><p>'+x[1]+'</p></div>'; }).join("")+'<div class="rg">'+t("ev_rg")+'</div><p><a href="valor-esperado.html">'+(lang==="es"?"Ver la explicación completa →":"Read the full explanation →")+'</a></p>';
 }
 function pintarHist(){
   document.getElementById("h-hist").textContent=t("h_hist");
