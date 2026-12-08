@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-08 07:57 UTC",
+ "fecha": "2026-12-08 15:51 UTC",
  "estado": "error",
  "errores": [
-  "carreras_motogp.json lleva 92 horas sin actualizarse: el motor no esta funcionando."
+  "La web publicada no responde bien: inicio (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>), directo.html (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>), futbol.html (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>), equipos.html (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>), carreras.html (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>), data/predicciones.json (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)."
  ],
  "avisos": [
   "equipos_ncaab_historial.json: Creighton Bluejays - Oral Roberts Golden Eagles se jugo hace 6 dias y aun no tiene resultado.",
@@ -11,6 +11,7 @@
   "historial.json: FC Dallas - Portland Timbers se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: Nashville SC - FC Cincinnati se jugo hace 5 dias y aun no tiene resultado.",
   "historial.json: Vancouver Whitecaps - Real Salt Lake se jugo hace 5 dias y aun no tiene resultado.",
+  "Telegram: hoy no se han enviado los pronosticos de la manana (ultimo: 2026-12-04).",
   "Telegram: el ultimo balance del dia enviado es del 2026-12-03.",
   "Telegram: no se ha avisado de ningun resultado ni hoy ni ayer."
  ],
@@ -19,7 +20,6 @@
   "211 probabilidades publicadas revisadas",
   "3182 predicciones resueltas del historial publico comprobadas (ninguna borrada ni cambiada)",
   "vigilante de Telegram revisado",
-  "web publicada respondiendo",
   "14 paginas, el menu y los archivos que usan revisados",
   "pruebas de los motores revisadas"
  ]

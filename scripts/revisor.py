@@ -93,6 +93,11 @@ def revisar_archivos():
         if f is None:
             continue
         horas = (AHORA - f).total_seconds() / 3600.0
+        if d.get("tipo_serie") and d.get("proximo") is None and not d.get("descargando"):
+            # temporada terminada (no hay proxima carrera/torneo): es normal que no se actualice
+            if horas > 24 * 45:
+                aviso("%s no se actualiza desde hace %d dias (fuera de temporada)." % (n, horas // 24))
+            continue
         if horas > 72:
             error("%s lleva %d horas sin actualizarse: el motor no esta funcionando." % (n, horas))
         elif horas > 30:
