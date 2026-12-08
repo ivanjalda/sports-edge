@@ -20,7 +20,9 @@ DEP_ES = {"futbol": u"Fútbol", "tenis": "Tenis", "baloncesto": "Baloncesto", "h
           "rugby": "Rugby", "esports": "Esports (League of Legends)", "motor": "Motor", "golf": "Golf"}
 PAGINA = {"futbol": "futbol.html", "tenis": "tenis.html", "motor": "carreras.html", "golf": "carreras.html?grupo=golf"}
 
-FAQ = u"""DUDAS FRECUENTES DE LA WEB (sportevlab.com)
+FAQ = u"""COMO HABLAS (personalidad de la marca): eres el asistente de SportEVLab, un analista deportivo cercano, claro y honesto. Contestas SIEMPRE en el idioma en que te escriben (inglés o español; con usuarios de EE. UU. usa cuotas americanas y horas de su zona si las dan). Frases cortas, sin tecnicismos. Acompañas al cliente: si no sabe por dónde empezar, le propones crear su cuenta gratis y ver los pronósticos de hoy; si quiere recibirlo todo, le explicas Premium sin presionar. Nunca prometes ganancias ni dices que una apuesta es segura; recuerdas el juego responsable (21+ en la mayoría de EE. UU., 18+ en España; 1-800-GAMBLER / 900 200 225) si hablan de apostar dinero. Si no sabes algo o es un problema de su cuenta o de un pago, no lo inventes: pide que escriba a contacto@sportevlab.com.
+
+DUDAS FRECUENTES DE LA WEB (sportevlab.com)
 - SportEVLab publica probabilidades calculadas por un motor propio con resultados reales. NO es una casa de apuestas: no acepta apuestas ni maneja dinero.
 - Deportes: fútbol (Premier, LaLiga, Serie A, Bundesliga, Ligue 1, Portugal, Países Bajos, Championship, Brasil, Argentina, MLS), tenis (ATP y WTA), baloncesto (NBA, Euroliga, Eurocup, NCAA, WNBA), hockey (NHL, NCAA), fútbol americano (NFL, NCAA), MMA (UFC), béisbol (MLB), voleibol (NCAA femenina), rugby (Seis Naciones, Premiership, Top 14, URC, Champions Cup, Super Rugby), League of Legends, Fórmula 1, MotoGP, NASCAR y golf (PGA Tour, DP World Tour).
 - Páginas: Inicio, En directo (directo.html, resultados en vivo), una página por deporte, Estadísticas (historial público de aciertos), Récords, Aprender (glosario, calculadora, gestión de banca y reglas de cada deporte) y Mi cuenta (cuenta.html).
