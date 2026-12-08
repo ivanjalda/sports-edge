@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 07:55 UTC",
+ "actualizado": "2026-12-08 19:25 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-06T01:00:00Z",
  "dias_desde_datos": 2,
@@ -9,7 +9,31 @@
  },
  "con_cuotas": false,
  "proximo": "2026-12-10T18:00:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "401933348",
+   "fecha": "2026-12-10T18:00:00Z",
+   "local": "SMU Mustangs",
+   "visitante": "Arizona State Sun Devils",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.4423,
+   "pv": 0.5577,
+   "elo_l": 1921,
+   "elo_v": 1939,
+   "bal_l": [
+    27,
+    5
+   ],
+   "bal_v": [
+    27,
+    4
+   ],
+   "creada": "2026-12-08 19:25 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "401933343",
@@ -473,7 +497,7 @@
   }
  ],
  "directo": {
-  "total": 598,
+  "total": 599,
   "resueltas": 595,
   "aciertos": 468,
   "acierto": 0.7866,
