@@ -265,9 +265,28 @@ def privado(ahora):
                     c["nuevos_hoy"] += 1
         except Exception:
             pass
+    # Motor de embudo: cuentas -> verificadas -> Telegram personal -> socios Premium (sin el dueno)
+    try:
+        tg_personal = sum(1 for x in db.collection("telegram_privado").stream() if x.id != admin_uid)
+    except Exception:
+        tg_personal = 0
+    try:
+        socios = sum(1 for x in db.collection("socios").where("activo", "==", True).stream() if x.id != admin_uid)
+    except Exception:
+        socios = 0
+    base = max(c["total"] - 1, 0)   # sin contar la cuenta del dueno
+    emb = {"cuentas": base, "verificadas": max(c["verificados"] - (1 if verif.get(admin_uid) else 0), 0),
+           "telegram_personal": tg_personal, "socios": socios,
+           "conversion": round(100.0 * socios / base, 2) if base else 0.0}
+    previo = (db.collection("usuarios").document(admin_uid).get().to_dict() or {}).get("panel_privado") or {}
+    hist = [h for h in (previo.get("embudo_historial") or []) if h.get("dia") != hoy.isoformat()]
+    hist.append(dict(emb, dia=hoy.isoformat()))
     datos = {"actualizado": ahora.strftime("%Y-%m-%d %H:%M UTC"), "usuarios": c,
-             "telegram": tg_miembros(), "brevo_quedan_hoy": brevo_quedan()}
+             "telegram": tg_miembros(), "brevo_quedan_hoy": brevo_quedan(),
+             "embudo": emb, "embudo_historial": hist[-90:]}
     db.collection("usuarios").document(admin_uid).set({"panel_privado": datos}, merge=True)
+    print("Embudo: %d cuentas, %d verificadas, %d con Telegram personal, %d socios (%.2f %%)" % (
+        emb["cuentas"], emb["verificadas"], emb["telegram_personal"], emb["socios"], emb["conversion"]))
     print("Panel privado actualizado: %d usuarios, Telegram %s" % (c["total"], datos["telegram"]))
 
 
