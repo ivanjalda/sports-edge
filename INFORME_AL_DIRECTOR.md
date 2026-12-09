@@ -3,9 +3,9 @@
 Equipo **Estadio** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Firmado: — Equipo Estadio · SportEVLab, Jefatura de Estadio.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 63 de 88 (ok 43 · avisos 20 · errores 0) en 15 s.
+- Motores nuevos ejecutados hoy: 63 de 88 (ok 43 · avisos 20 · errores 0) en 18 s.
 - Total del equipo: 134 motores reales (46 existentes + 88 nuevos).
-- Cambios aplicados hoy en la web: 1 · propuestas listas: 6.
+- Cambios aplicados hoy en la web: 0 · propuestas listas: 6.
 
 ## Aprendizaje (últimas 30 ejecuciones)
 - 100 unidades vigiladas (86 motores + 14 workflows) · 8 puntuadas · 92 nuevas sin datos suficientes · puntuación media 78 · 10 % peor: revision.yml
@@ -49,7 +49,7 @@ Equipo **Estadio** → ALTAIR (Dirección de Producto, Contenido y Portafolio). 
 - canonical_og: Añadir og:image a cookies.html
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
-- `MOTORES.md`
+- Nada nuevo hoy.
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_socios.md`
@@ -63,8 +63,8 @@ Equipo **Estadio** → ALTAIR (Dirección de Producto, Contenido y Portafolio). 
 - titulos_meta (aviso): 47 páginas revisadas · 39 avisos de longitud/vacíos · 0 títulos duplicados
 - contenido_delgado (aviso): 12 páginas con menos de 100 palabras (la más corta: aprender.html)
 - disclaimers (aviso): 10 páginas de contenido sin el aviso requerido
-- claims_cumplimiento (aviso): 47 archivos revisados · 1 con frases que parecen promesa de ganancias o garantía
 - email_marca (aviso): Correos visibles: {'contacto@sportevlab.com': 22, 'community16jalda@gmail.com': 1} · personales en páginas: 1
+- claims_cumplimiento (aviso): 47 archivos revisados · 1 con frases que parecen promesa de ganancias o garantía
 - cobertura_legal (aviso): Páginas legales presentes · 21 páginas sin enlace legal
 - hreflang_pares (aviso): 38 páginas con hreflang de 47 · 3 destinos inexistentes · 0 sin recíproco
 - paginas_huerfanas (aviso): 34 páginas sin ningún enlace interno entrante de 47
@@ -73,22 +73,22 @@ Equipo **Estadio** → ALTAIR (Dirección de Producto, Contenido y Portafolio). 
 - calibracion_probabilidades (aviso): 374 pronósticos resueltos · mayor desvío entre lo esperado y lo acertado (tramos con n≥20): 12 puntos
 - valor_roi_honesto (aviso): Apuestas de valor simuladas: 32 · ganadas 4 · ROI -59 % · muestra pequeña (no concluyente)
 - juego_responsable_avisos (aviso): 7 páginas con avisos de juego responsable incompletos
-- enlaces_rotos (aviso): 382 enlaces internos revisados · 78 destinos rotos
 - resultados_pendientes (aviso): 18 partidos sin resultado tras 2 días en 6 archivos
 - tenis_cobertura (aviso): Tenis: 0 torneos · 0 predicciones · datos de hace 17 días · balance 78.3 % sobre 23 resueltas (muestra pequeña)
 - horarios_usa (aviso): 8 páginas de picks · 8 sin hora ET/PT · 0 sin cuota americana
 - diario_seo (aviso): 9 páginas ES · 2 EN · 7 sin par EN · 1 huecos en las fechas
-- json_publicos_salud (aviso): 119 JSON revisados · 0 inválidos · 3 con fecha de hace más de 3 días: data/laboratorio.json, data/carreras_motogp.json, data/telegram_directo.json
+- enlaces_rotos (aviso): 382 enlaces internos revisados · 78 destinos rotos
+- json_publicos_salud (aviso): 119 JSON revisados · 0 inválidos · 3 con fecha de hace más de 3 días: data/carreras_motogp.json, data/laboratorio.json, data/telegram_directo.json
 - secretos_pii (aviso): 4 archivos con posibles secretos o correos personales (valores NO mostrados)
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de redes, correos y precio en `propuestas/`; nada de eso se publica ni se envía solo.
 - Decidir si SportEVLab se abre a afiliación con casas de apuestas: está en `propuestas/afiliacion_casas_riesgo.md`. Recomendación del equipo: NO, hasta tener licencia/estado por estado y asesoría legal (en España la publicidad de juego está muy restringida por el RD 958/2020).
 - Revisar con un abogado las normas de publicidad de apuestas en los estados de EE. UU. donde se quiera captar público (varían por estado).
-- Revisar y retirar frases con promesas en: cuenta.html
 - Aparece un gmail personal en cuenta.html: debe ser contacto@sportevlab.com
+- Revisar y retirar frases con promesas en: cuenta.html
 - Decidir si se oculta el apartado «valor» hasta que el ROI simulado sea positivo con muestra de 100+
 - Añadir los avisos de juego responsable que faltan en 7 páginas
-- Hay un correo personal o una clave visible en el repo: cuenta.html
+- Hay un correo personal o una clave visible en el repo: INFORME_AL_DIRECTOR.md
 
 — Equipo Estadio · SportEVLab, Jefatura de Estadio
