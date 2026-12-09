@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 19:25 UTC",
+ "actualizado": "2026-12-09 07:06 UTC",
  "liga": "UFC",
  "datos_hasta": "2026-12-05T18:00:00Z",
  "dias_desde_datos": 3,
@@ -9,7 +9,192 @@
  },
  "con_cuotas": true,
  "proximo": "2026-12-12T22:00:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "401938971",
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Angela Hill",
+   "visitante": "Shanelle Dyer",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4254,
+   "pv": 0.5746,
+   "elo_l": 1508,
+   "elo_v": 1545,
+   "bal_l": [
+    0,
+    0
+   ],
+   "bal_v": [
+    2,
+    0
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401938970",
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Malcolm Wellmaker",
+   "visitante": "John Yannis",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5447,
+   "pv": 0.4553,
+   "elo_l": 1494,
+   "elo_v": 1463,
+   "bal_l": [
+    0,
+    2
+   ],
+   "bal_v": [
+    0,
+    1
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401937588",
+   "fecha": "2026-12-13T00:00:00Z",
+   "local": "Chris Gutierrez",
+   "visitante": "Cody Haddon",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4532,
+   "pv": 0.5468,
+   "elo_l": 1529,
+   "elo_v": 1547,
+   "bal_l": [
+    0,
+    0
+   ],
+   "bal_v": [
+    1,
+    0
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401937587",
+   "fecha": "2026-12-13T00:00:00Z",
+   "local": "Chase Hooper",
+   "visitante": "Chris Padilla",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4281,
+   "pv": 0.5719,
+   "elo_l": 1552,
+   "elo_v": 1603,
+   "bal_l": [
+    1,
+    0
+   ],
+   "bal_v": [
+    1,
+    0
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401938585",
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "King Green",
+   "visitante": "Jared Gordon",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.6276,
+   "pv": 0.3724,
+   "elo_l": 1512,
+   "elo_v": 1441,
+   "bal_l": [
+    2,
+    1
+   ],
+   "bal_v": [
+    0,
+    2
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401913651",
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Brandon Moreno",
+   "visitante": "Charles Johnson",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5065,
+   "pv": 0.4935,
+   "elo_l": 1521,
+   "elo_v": 1522,
+   "bal_l": [
+    1,
+    1
+   ],
+   "bal_v": [
+    1,
+    2
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401928327",
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Alex Pereira",
+   "visitante": "Sergei Pavlovich",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4762,
+   "pv": 0.5238,
+   "elo_l": 1605,
+   "elo_v": 1591,
+   "bal_l": [
+    0,
+    1
+   ],
+   "bal_v": [
+    1,
+    0
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401913649",
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Charles Oliveira",
+   "visitante": "Diego Lopes",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5065,
+   "pv": 0.4935,
+   "elo_l": 1564,
+   "elo_v": 1574,
+   "bal_l": [
+    1,
+    0
+   ],
+   "bal_v": [
+    1,
+    1
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "401936244",
@@ -966,7 +1151,7 @@
   }
  ],
  "directo": {
-  "total": 22,
+  "total": 30,
   "resueltas": 20,
   "aciertos": 12,
   "acierto": 0.6,
@@ -3987,16 +4172,16 @@
    "p": 1
   },
   {
-   "equipo": "Ding Meng",
-   "elo": 1481,
-   "g": 0,
-   "p": 1
-  },
-  {
    "equipo": "Nick Maximov",
    "elo": 1481,
    "g": 0,
    "p": 0
+  },
+  {
+   "equipo": "Ding Meng",
+   "elo": 1481,
+   "g": 0,
+   "p": 1
   },
   {
    "equipo": "Blagoy Ivanov",
@@ -4509,13 +4694,13 @@
    "p": 1
   },
   {
-   "equipo": "Victoria Leonardo",
+   "equipo": "Maria Oliveira",
    "elo": 1465,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Maria Oliveira",
+   "equipo": "Victoria Leonardo",
    "elo": 1465,
    "g": 0,
    "p": 0
@@ -5241,25 +5426,19 @@
    "p": 0
   },
   {
-   "equipo": "Ramona Pascual",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Jay Perrin",
-   "elo": 1442,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "David Dvorak",
    "elo": 1442,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Dan Argueta",
+   "equipo": "Ramona Pascual",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Denys Bondar",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5271,7 +5450,13 @@
    "p": 0
   },
   {
-   "equipo": "Denys Bondar",
+   "equipo": "Jay Perrin",
+   "elo": 1442,
+   "g": 0,
+   "p": 0
+  },
+  {
+   "equipo": "Dan Argueta",
    "elo": 1442,
    "g": 0,
    "p": 0
@@ -5409,13 +5594,13 @@
    "p": 1
   },
   {
-   "equipo": "Dalcha Lungiambula",
+   "equipo": "Trevin Jones",
    "elo": 1441,
    "g": 0,
    "p": 0
   },
   {
-   "equipo": "Trevin Jones",
+   "equipo": "Dalcha Lungiambula",
    "elo": 1441,
    "g": 0,
    "p": 0

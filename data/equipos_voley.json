@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08 19:25 UTC",
+ "actualizado": "2026-12-09 07:06 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-06T01:00:00Z",
- "dias_desde_datos": 2,
+ "dias_desde_datos": 3,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -30,6 +30,75 @@
     4
    ],
    "creada": "2026-12-08 19:25 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933349",
+   "fecha": "2026-12-10T20:30:00Z",
+   "local": "Louisville Cardinals",
+   "visitante": "Tennessee Volunteers",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.7227,
+   "pv": 0.2773,
+   "elo_l": 1957,
+   "elo_v": 1854,
+   "bal_l": [
+    30,
+    4
+   ],
+   "bal_v": [
+    24,
+    6
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933350",
+   "fecha": "2026-12-11T00:00:00Z",
+   "local": "Pittsburgh Panthers",
+   "visitante": "Kansas Jayhawks",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.8313,
+   "pv": 0.1687,
+   "elo_l": 2015,
+   "elo_v": 1866,
+   "bal_l": [
+    31,
+    1
+   ],
+   "bal_v": [
+    23,
+    7
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933351",
+   "fecha": "2026-12-11T02:30:00Z",
+   "local": "Florida Gators",
+   "visitante": "BYU Cougars",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.4112,
+   "pv": 0.5888,
+   "elo_l": 1862,
+   "elo_v": 1917,
+   "bal_l": [
+    25,
+    3
+   ],
+   "bal_v": [
+    27,
+    2
+   ],
+   "creada": "2026-12-09 07:06 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -497,7 +566,7 @@
   }
  ],
  "directo": {
-  "total": 599,
+  "total": 602,
   "resueltas": 595,
   "aciertos": 468,
   "acierto": 0.7866,

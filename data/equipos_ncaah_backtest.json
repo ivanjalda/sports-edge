@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-08 19:25 UTC",
+ "actualizado": "2026-12-09 07:06 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-12-06T21:00:00Z",
+ "datos_hasta": "2026-12-09T00:00:00Z",
  "total": {
-  "n": 1510,
-  "aciertos": 991,
-  "acierto": 0.6563,
+  "n": 1511,
+  "aciertos": 992,
+  "acierto": 0.6565,
   "ic": [
-   0.632,
-   0.6798
+   0.6322,
+   0.68
   ],
-  "brier": 0.2198
+  "brier": 0.2197
  },
  "base_local": {
-  "n": 1510,
-  "acierto": 0.5596
+  "n": 1511,
+  "acierto": 0.5599
  },
  "base_balance": {
-  "n": 1112,
-  "acierto": 0.6205,
-  "nuestro": 0.6718
+  "n": 1113,
+  "acierto": 0.6208,
+  "nuestro": 0.6721
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 978,
+   "n": 979,
    "conf": 0.7132,
-   "acierto": 0.7035,
+   "acierto": 0.7038,
    "ic": [
-    0.6741,
-    0.7313
+    0.6744,
+    0.7315
    ]
   },
   {
    "min": 0.7,
-   "n": 490,
-   "conf": 0.7785,
-   "acierto": 0.7388,
+   "n": 491,
+   "conf": 0.7784,
+   "acierto": 0.7393,
    "ic": [
-    0.6981,
-    0.7757
+    0.6987,
+    0.7762
    ]
   },
   {
@@ -72,9 +72,9 @@
   {
    "desde": 70,
    "hasta": 80,
-   "n": 329,
-   "prometido": 0.7444,
-   "real": 0.696
+   "n": 330,
+   "prometido": 0.7443,
+   "real": 0.697
   },
   {
    "desde": 80,
@@ -103,26 +103,26 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 463,
-   "aciertos": 300,
-   "acierto": 0.6479,
+   "n": 464,
+   "aciertos": 301,
+   "acierto": 0.6487,
    "ic": [
-    0.6034,
-    0.6901
+    0.6042,
+    0.6908
    ],
-   "brier": 0.2256
+   "brier": 0.2253
   }
  },
  "fases": {
   "regular": {
-   "n": 1495,
-   "aciertos": 980,
-   "acierto": 0.6555,
+   "n": 1496,
+   "aciertos": 981,
+   "acierto": 0.6557,
    "ic": [
-    0.6311,
-    0.6792
+    0.6313,
+    0.6794
    ],
-   "brier": 0.2197
+   "brier": 0.2196
   },
   "playoff": {
    "n": 15,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 936,
-   "aciertos": 631,
-   "acierto": 0.6741,
+   "n": 937,
+   "aciertos": 632,
+   "acierto": 0.6745,
    "ic": [
-    0.6435,
-    0.7034
+    0.6438,
+    0.7037
    ],
-   "brier": 0.2121
+   "brier": 0.212
   },
   "visitante": {
    "n": 574,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-09T00:00:00Z",
+   "local": "Cornell Big Red",
+   "visitante": "Holy Cross Crusaders",
+   "marcador": "6-1",
+   "fav": "Cornell Big Red",
+   "pp": 0.7231,
+   "ok": true
+  },
   {
    "fecha": "2026-12-06T21:00:00Z",
    "local": "Brown Bears",
@@ -227,7 +236,7 @@
    "visitante": "Wisconsin Badgers",
    "marcador": "4-5",
    "fav": "Wisconsin Badgers",
-   "pp": 0.5404,
+   "pp": 0.5403,
    "ok": true
   },
   {
@@ -236,7 +245,7 @@
    "visitante": "St. Lawrence Saints",
    "marcador": "0-2",
    "fav": "Princeton Tigers",
-   "pp": 0.795,
+   "pp": 0.7949,
    "ok": false
   },
   {
@@ -245,7 +254,7 @@
    "visitante": "Clarkson Golden Knights",
    "marcador": "8-2",
    "fav": "Quinnipiac Bobcats",
-   "pp": 0.761,
+   "pp": 0.7609,
    "ok": true
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Boston University Terriers",
    "pp": 0.6315,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Sacred Heart Pioneers",
-   "visitante": "Long Island University Long Island University",
-   "marcador": "5-1",
-   "fav": "Sacred Heart Pioneers",
-   "pp": 0.6986,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 2.881,
+  "sd": 2.882,
   "motor": {
-   "n": 1510,
-   "acierto": 0.6563,
-   "brier": 0.2198,
-   "logloss": 0.63
+   "n": 1511,
+   "acierto": 0.6565,
+   "brier": 0.2197,
+   "logloss": 0.6298
   },
   "elo_basico": {
-   "n": 1510,
-   "acierto": 0.6397,
-   "brier": 0.2252,
-   "logloss": 0.6415
+   "n": 1511,
+   "acierto": 0.64,
+   "brier": 0.2251,
+   "logloss": 0.6414
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1510,
-   "acierto": 0.5596
+   "n": 1511,
+   "acierto": 0.5599
   },
   "temporadas_prueba": [
    2026,
