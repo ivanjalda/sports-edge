@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 07:06 UTC",
+ "actualizado": "2026-12-09 22:09 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-06T01:00:00Z",
  "dias_desde_datos": 3,
@@ -99,6 +99,52 @@
     2
    ],
    "creada": "2026-12-09 07:06 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933352",
+   "fecha": "2026-12-11T17:00:00Z",
+   "local": "Wisconsin Badgers",
+   "visitante": "Indiana Hoosiers",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.723,
+   "pv": 0.277,
+   "elo_l": 1915,
+   "elo_v": 1773,
+   "bal_l": [
+    24,
+    8
+   ],
+   "bal_v": [
+    19,
+    11
+   ],
+   "creada": "2026-12-09 22:09 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401933353",
+   "fecha": "2026-12-11T19:30:00Z",
+   "local": "Kentucky Wildcats",
+   "visitante": "Purdue Boilermakers",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.7809,
+   "pv": 0.2191,
+   "elo_l": 1942,
+   "elo_v": 1851,
+   "bal_l": [
+    25,
+    5
+   ],
+   "bal_v": [
+    22,
+    9
+   ],
+   "creada": "2026-12-09 22:09 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -566,7 +612,7 @@
   }
  ],
  "directo": {
-  "total": 602,
+  "total": 604,
   "resueltas": 595,
   "aciertos": 468,
   "acierto": 0.7866,

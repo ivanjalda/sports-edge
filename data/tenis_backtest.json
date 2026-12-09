@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-09 07:05 UTC",
+ "actualizado": "2026-12-09 22:09 UTC",
  "desde": 20250101,
- "datos_hasta": 20261122,
- "dias_desde_datos": 17,
+ "datos_hasta": 20261129,
+ "dias_desde_datos": 10,
  "fuentes": {
   "ATP": {
    "nombre": "TennisMyLife",
@@ -16,48 +16,48 @@
   }
  },
  "total": {
-  "n": 9290,
-  "aciertos": 5945,
-  "acierto": 0.6399,
+  "n": 9302,
+  "aciertos": 5954,
+  "acierto": 0.6401,
   "ic": [
-   0.6301,
-   0.6496
+   0.6303,
+   0.6498
   ],
-  "brier": 0.2196,
+  "brier": 0.2195,
   "brier_azar": 0.25,
-  "n_ranking": 9276,
-  "acierto_mismo_grupo": 0.64,
+  "n_ranking": 9288,
+  "acierto_mismo_grupo": 0.6402,
   "mejor_ranking": 0.633
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 6472,
-   "conf": 0.7384,
-   "acierto": 0.6927,
+   "n": 6480,
+   "conf": 0.7385,
+   "acierto": 0.6929,
    "ic": [
-    0.6813,
-    0.7038
+    0.6816,
+    0.704
    ]
   },
   {
    "min": 0.7,
-   "n": 3821,
-   "conf": 0.8008,
-   "acierto": 0.7519,
+   "n": 3827,
+   "conf": 0.8009,
+   "acierto": 0.7523,
    "ic": [
-    0.738,
-    0.7653
+    0.7384,
+    0.7657
    ]
   },
   {
    "min": 0.8,
-   "n": 1693,
-   "conf": 0.8668,
-   "acierto": 0.8157,
+   "n": 1697,
+   "conf": 0.867,
+   "acierto": 0.8161,
    "ic": [
-    0.7965,
-    0.8335
+    0.797,
+    0.8339
    ]
   }
  ],
@@ -65,53 +65,53 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 2818,
+   "n": 2822,
    "prometido": 0.5494,
    "real": 0.5188
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 2651,
+   "n": 2653,
    "prometido": 0.6486,
-   "real": 0.6073
+   "real": 0.6072
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 2128,
+   "n": 2130,
    "prometido": 0.7482,
-   "real": 0.7011
+   "real": 0.7014
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 1259,
+   "n": 1260,
    "prometido": 0.8443,
-   "real": 0.7903
+   "real": 0.7905
   },
   {
    "desde": 90,
    "hasta": 100,
-   "n": 434,
+   "n": 437,
    "prometido": 0.9322,
-   "real": 0.8894
+   "real": 0.8902
   }
  ],
  "superficies": {
   "Hard": {
-   "n": 5795,
-   "aciertos": 3737,
-   "acierto": 0.6449,
+   "n": 5807,
+   "aciertos": 3746,
+   "acierto": 0.6451,
    "ic": [
-    0.6325,
-    0.6571
+    0.6327,
+    0.6573
    ],
-   "brier": 0.2189,
+   "brier": 0.2187,
    "brier_azar": 0.25,
-   "n_ranking": 5785,
-   "acierto_mismo_grupo": 0.6449,
-   "mejor_ranking": 0.6277
+   "n_ranking": 5797,
+   "acierto_mismo_grupo": 0.6452,
+   "mejor_ranking": 0.6276
   },
   "Clay": {
    "n": 2403,
@@ -144,18 +144,18 @@
  },
  "circuitos": {
   "ATP": {
-   "n": 4865,
-   "aciertos": 3094,
-   "acierto": 0.636,
+   "n": 4877,
+   "aciertos": 3103,
+   "acierto": 0.6363,
    "ic": [
-    0.6223,
-    0.6494
+    0.6226,
+    0.6496
    ],
-   "brier": 0.2213,
+   "brier": 0.2211,
    "brier_azar": 0.25,
-   "n_ranking": 4863,
-   "acierto_mismo_grupo": 0.6358,
-   "mejor_ranking": 0.6354
+   "n_ranking": 4875,
+   "acierto_mismo_grupo": 0.6361,
+   "mejor_ranking": 0.6353
   },
   "WTA": {
    "n": 4425,
@@ -173,6 +173,150 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": 20261129,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals F: ITA vs ESP",
+   "sup": "Hard",
+   "ganador": "Carlos Alcaraz",
+   "perdedor": "Flavio Cobolli",
+   "marcador": "6-2 7-6(4)",
+   "fav": "Carlos Alcaraz",
+   "pp": 0.9462,
+   "ok": true
+  },
+  {
+   "fecha": 20261129,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals F: ITA vs ESP",
+   "sup": "Hard",
+   "ganador": "Lorenzo Musetti",
+   "perdedor": "Rafael Jodar",
+   "marcador": "6-7(4) 6-2 6-1",
+   "fav": "Lorenzo Musetti",
+   "pp": 0.5334,
+   "ok": true
+  },
+  {
+   "fecha": 20261128,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals SF: GBR vs ESP",
+   "sup": "Hard",
+   "ganador": "Carlos Alcaraz",
+   "perdedor": "Arthur Fery",
+   "marcador": "6-2 6-1",
+   "fav": "Carlos Alcaraz",
+   "pp": 0.9535,
+   "ok": true
+  },
+  {
+   "fecha": 20261128,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals SF: GBR vs ESP",
+   "sup": "Hard",
+   "ganador": "Rafael Jodar",
+   "perdedor": "Cameron Norrie",
+   "marcador": "6-2 7-5",
+   "fav": "Rafael Jodar",
+   "pp": 0.6457,
+   "ok": true
+  },
+  {
+   "fecha": 20261127,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals SF: ITA vs CZE",
+   "sup": "Hard",
+   "ganador": "Jiri Lehecka",
+   "perdedor": "Flavio Cobolli",
+   "marcador": "6-2 1-6 6-3",
+   "fav": "Jiri Lehecka",
+   "pp": 0.7057,
+   "ok": true
+  },
+  {
+   "fecha": 20261127,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals SF: ITA vs CZE",
+   "sup": "Hard",
+   "ganador": "Lorenzo Musetti",
+   "perdedor": "Jakub Mensik",
+   "marcador": "6-3 6-4",
+   "fav": "Lorenzo Musetti",
+   "pp": 0.5967,
+   "ok": true
+  },
+  {
+   "fecha": 20261126,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: AUT vs ESP",
+   "sup": "Hard",
+   "ganador": "Rafael Jodar",
+   "perdedor": "Jurij Rodionov",
+   "marcador": "2-6 6-0 6-1",
+   "fav": "Rafael Jodar",
+   "pp": 0.7775,
+   "ok": true
+  },
+  {
+   "fecha": 20261126,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: GBR vs GER",
+   "sup": "Hard",
+   "ganador": "Alexander Zverev",
+   "perdedor": "Arthur Fery",
+   "marcador": "6-3 6-2",
+   "fav": "Alexander Zverev",
+   "pp": 0.8686,
+   "ok": true
+  },
+  {
+   "fecha": 20261126,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: GBR vs GER",
+   "sup": "Hard",
+   "ganador": "Cameron Norrie",
+   "perdedor": "Jan-Lennard Struff",
+   "marcador": "6-3 3-6 6-2",
+   "fav": "Jan-Lennard Struff",
+   "pp": 0.5487,
+   "ok": false
+  },
+  {
+   "fecha": 20261125,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: ITA vs KOR",
+   "sup": "Hard",
+   "ganador": "Soonwoo Kwon",
+   "perdedor": "Flavio Cobolli",
+   "marcador": "3-6 7-6(3) 7-6(5)",
+   "fav": "Flavio Cobolli",
+   "pp": 0.6569,
+   "ok": false
+  },
+  {
+   "fecha": 20261125,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: ITA vs KOR",
+   "sup": "Hard",
+   "ganador": "Lorenzo Musetti",
+   "perdedor": "Seongchan Hong",
+   "marcador": "6-0 7-6(5)",
+   "fav": "Lorenzo Musetti",
+   "pp": 0.9162,
+   "ok": true
+  },
+  {
+   "fecha": 20261124,
+   "tour": "ATP",
+   "torneo": "Davis Cup Finals QF: CZE vs CAN",
+   "sup": "Hard",
+   "ganador": "Jiri Lehecka",
+   "perdedor": "Felix Auger-Aliassime",
+   "marcador": "7-6(4) 6-2",
+   "fav": "Felix Auger-Aliassime",
+   "pp": 0.5066,
+   "ok": false
+  },
   {
    "fecha": 20261122,
    "tour": "ATP",
@@ -328,150 +472,6 @@
    "fav": "Alexander Zverev",
    "pp": 0.6591,
    "ok": true
-  },
-  {
-   "fecha": 20261119,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Ben Shelton",
-   "perdedor": "Rafael Jodar",
-   "marcador": "7-6(8) 7-5",
-   "fav": "Ben Shelton",
-   "pp": 0.5967,
-   "ok": true
-  },
-  {
-   "fecha": 20261118,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Frances Tiafoe",
-   "perdedor": "Flavio Cobolli",
-   "marcador": "7-6(6) 6-0",
-   "fav": "Frances Tiafoe",
-   "pp": 0.6095,
-   "ok": true
-  },
-  {
-   "fecha": 20261118,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Carlos Alcaraz",
-   "perdedor": "Daniil Medvedev",
-   "marcador": "6-2 6-4",
-   "fav": "Carlos Alcaraz",
-   "pp": 0.8265,
-   "ok": true
-  },
-  {
-   "fecha": 20261117,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Alexander Zverev",
-   "perdedor": "Ben Shelton",
-   "marcador": "6-2 7-6(4)",
-   "fav": "Alexander Zverev",
-   "pp": 0.6131,
-   "ok": true
-  },
-  {
-   "fecha": 20261117,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Arthur Fils",
-   "perdedor": "Rafael Jodar",
-   "marcador": "4-6 6-2 6-2",
-   "fav": "Arthur Fils",
-   "pp": 0.5208,
-   "ok": true
-  },
-  {
-   "fecha": 20261116,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Daniil Medvedev",
-   "perdedor": "Flavio Cobolli",
-   "marcador": "7-6(4) 6-3",
-   "fav": "Daniil Medvedev",
-   "pp": 0.7023,
-   "ok": true
-  },
-  {
-   "fecha": 20261116,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Carlos Alcaraz",
-   "perdedor": "Frances Tiafoe",
-   "marcador": "6-2 6-2",
-   "fav": "Carlos Alcaraz",
-   "pp": 0.884,
-   "ok": true
-  },
-  {
-   "fecha": 20261115,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Ben Shelton",
-   "perdedor": "Arthur Fils",
-   "marcador": "6-2 3-6 6-3",
-   "fav": "Ben Shelton",
-   "pp": 0.5188,
-   "ok": true
-  },
-  {
-   "fecha": 20261115,
-   "tour": "ATP",
-   "torneo": "ATP Finals",
-   "sup": "Hard",
-   "ganador": "Alexander Zverev",
-   "perdedor": "Rafael Jodar",
-   "marcador": "6-4 6-4",
-   "fav": "Alexander Zverev",
-   "pp": 0.6572,
-   "ok": true
-  },
-  {
-   "fecha": 20261114,
-   "tour": "ATP",
-   "torneo": "Stockholm",
-   "sup": "Hard",
-   "ganador": "Taylor Fritz",
-   "perdedor": "Thiago Agustin Tirante",
-   "marcador": "6-2 4-6 7-6(3)",
-   "fav": "Taylor Fritz",
-   "pp": 0.7132,
-   "ok": true
-  },
-  {
-   "fecha": 20261113,
-   "tour": "ATP",
-   "torneo": "Stockholm",
-   "sup": "Hard",
-   "ganador": "Taylor Fritz",
-   "perdedor": "Lorenzo Musetti",
-   "marcador": "6-4 6-2",
-   "fav": "Taylor Fritz",
-   "pp": 0.5416,
-   "ok": true
-  },
-  {
-   "fecha": 20261113,
-   "tour": "ATP",
-   "torneo": "Stockholm",
-   "sup": "Hard",
-   "ganador": "Thiago Agustin Tirante",
-   "perdedor": "Alejandro Tabilo",
-   "marcador": "7-5 7-6(1)",
-   "fav": "Thiago Agustin Tirante",
-   "pp": 0.5431,
-   "ok": true
   }
  ],
  "motor": {
@@ -482,16 +482,16 @@
    "c_forma": 0.0
   },
   "motor": {
-   "n": 9290,
-   "acierto": 0.6399,
-   "brier": 0.2196,
-   "logloss": 0.6294
+   "n": 9302,
+   "acierto": 0.6401,
+   "brier": 0.2195,
+   "logloss": 0.6291
   },
   "elo_basico": {
-   "n": 9290,
-   "acierto": 0.6418,
-   "brier": 0.2198,
-   "logloss": 0.6296
+   "n": 9302,
+   "acierto": 0.6419,
+   "brier": 0.2196,
+   "logloss": 0.6294
   }
  }
 }

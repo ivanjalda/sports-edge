@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-09 07:06 UTC",
+ "actualizado": "2026-12-09 22:09 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-12-09T03:00:00Z",
+ "datos_hasta": "2026-12-09T19:00:00Z",
  "total": {
-  "n": 7595,
-  "aciertos": 5510,
-  "acierto": 0.7255,
+  "n": 7597,
+  "aciertos": 5511,
+  "acierto": 0.7254,
   "ic": [
    0.7153,
-   0.7354
+   0.7353
   ],
-  "brier": 0.1792
+  "brier": 0.1793
  },
  "base_local": {
-  "n": 7595,
-  "acierto": 0.6585
+  "n": 7597,
+  "acierto": 0.6584
  },
  "base_balance": {
-  "n": 5254,
-  "acierto": 0.665,
-  "nuestro": 0.7031
+  "n": 5255,
+  "acierto": 0.6651,
+  "nuestro": 0.7029
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1596,
+   "n": 1598,
    "prometido": 0.5493,
-   "real": 0.5445
+   "real": 0.5444
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.1826
   },
   "2027": {
-   "n": 1743,
-   "aciertos": 1289,
-   "acierto": 0.7395,
+   "n": 1745,
+   "aciertos": 1290,
+   "acierto": 0.7393,
    "ic": [
-    0.7184,
-    0.7596
+    0.7181,
+    0.7593
    ],
-   "brier": 0.1678
+   "brier": 0.1679
   }
  },
  "fases": {
   "regular": {
-   "n": 7490,
-   "aciertos": 5443,
-   "acierto": 0.7267,
+   "n": 7492,
+   "aciertos": 5444,
+   "acierto": 0.7266,
    "ic": [
-    0.7165,
-    0.7367
+    0.7164,
+    0.7366
    ],
    "brier": 0.1789
   },
@@ -137,12 +137,12 @@
  },
  "elige": {
   "local": {
-   "n": 5812,
-   "aciertos": 4364,
-   "acierto": 0.7509,
+   "n": 5814,
+   "aciertos": 4365,
+   "acierto": 0.7508,
    "ic": [
-    0.7396,
-    0.7618
+    0.7395,
+    0.7617
    ],
    "brier": 0.1673
   },
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-09T19:00:00Z",
+   "local": "Weber State Wildcats",
+   "visitante": "Washington State Cougars",
+   "marcador": "76-75",
+   "fav": "Weber State Wildcats",
+   "pp": 0.5376,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-09T16:00:00Z",
+   "local": "Sacred Heart Pioneers",
+   "visitante": "UMass Lowell River Hawks",
+   "marcador": "62-63",
+   "fav": "Sacred Heart Pioneers",
+   "pp": 0.5925,
+   "ok": false
+  },
   {
    "fecha": "2026-12-09T03:00:00Z",
    "local": "San José State Spartans",
@@ -364,24 +382,6 @@
    "fav": "Texas Tech Red Raiders",
    "pp": 0.9339,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-09T00:00:00Z",
-   "local": "Providence Friars",
-   "visitante": "Fairfield Stags",
-   "marcador": "93-56",
-   "fav": "Providence Friars",
-   "pp": 0.7361,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-09T00:00:00Z",
-   "local": "Syracuse Orange",
-   "visitante": "Colgate Raiders",
-   "marcador": "81-57",
-   "fav": "Syracuse Orange",
-   "pp": 0.7591,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,16 +396,16 @@
   },
   "sd": 16.143,
   "motor": {
-   "n": 7595,
-   "acierto": 0.7255,
-   "brier": 0.1792,
+   "n": 7597,
+   "acierto": 0.7254,
+   "brier": 0.1793,
    "logloss": 0.5304
   },
   "elo_basico": {
-   "n": 7595,
+   "n": 7597,
    "acierto": 0.714,
-   "brier": 0.1867,
-   "logloss": 0.553
+   "brier": 0.1868,
+   "logloss": 0.5531
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 7595,
-   "acierto": 0.6585
+   "n": 7597,
+   "acierto": 0.6584
   },
   "temporadas_prueba": [
    2026,
