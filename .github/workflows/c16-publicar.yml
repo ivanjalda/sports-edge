@@ -23,7 +23,7 @@ jobs:
     env:
       SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Revisar veto y publicar
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

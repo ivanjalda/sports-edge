@@ -23,7 +23,7 @@ jobs:
     env:
       SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Mirar portadas publicas de la competencia
         run: python3 scripts/c16_competencia.py
       - name: Guardar lo nuevo
