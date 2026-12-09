@@ -398,7 +398,7 @@
    récords se ven siempre completos (nuestro historial es publico). */
 (function(){
   function dentro(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
-  function idioma(){ try{ return localStorage.getItem("lang")==="en"?"en":"es"; }catch(e){ return "es"; } }
+  function idioma(){ try{ var g=localStorage.getItem("lang"); if(g==="en"||g==="es") return g; return (navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"; }catch(e){ return "es"; } }
   var TXT={es:{t:"🔒 Crea tu cuenta gratis para ver todos los pronósticos",s:"Sin cuenta ves solo los primeros. Con tu cuenta gratis ves todos, eliges tus favoritos y recibes los avisos que quieras.",b:"Crear cuenta gratis",e:"Ya tengo cuenta",
                 v:"🔒 El valor detectado es solo para usuarios registrados"},
            en:{t:"🔒 Create your free account to see every prediction",s:"Without an account you only see the first ones. With your free account you see them all, pick your favourites and get the alerts you want.",b:"Create free account",e:"I already have an account",
@@ -466,7 +466,7 @@
    (asistente.sportevlab.com) con Gemini, usando solo los datos reales de la web. */
 (function(){
   var URL_ASIST="https://sportevlab-asistente.community16jalda.workers.dev/chat";
-  function L(){ try{ return localStorage.getItem("lang")==="en"?"en":"es"; }catch(e){ return "es"; } }
+  function L(){ try{ var g=localStorage.getItem("lang"); if(g==="en"||g==="es") return g; return (navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"; }catch(e){ return "es"; } }
   var TX={es:{tit:"Asistente SportEVLab",sub:"Pregúntame por nuestros pronósticos",ph:"Escribe tu pregunta…",env:"Enviar",
               hola:"👋 ¡Hola! Pregúntame por los pronósticos de hoy, cómo nos fue ayer o cualquier duda de la web.",
               sug:["¿Qué partidos de fútbol hay hoy?","¿Cuál es el pronóstico más claro de hoy?","¿Cómo nos fue ayer?","¿Qué es el valor esperado?"],
