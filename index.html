@@ -401,7 +401,9 @@ function render(){
   px.slice().sort(function(a,b){ return b.prob-a.prob; }).forEach(function(x){ cnt[x.dep]=(cnt[x.dep]||0)+1; if(cnt[x.dep]<=3) top.push(x); });
   top=top.slice(0,12);
   /* Pronostico gratis de hoy: el mas claro, con su razon en 2 lineas (patron «Best Bets» de la competencia, sin prometer nada) */
-  var ph=top[0], el=document.getElementById("pick-hoy");
+  /* se prefiere uno con cuota publicada y probabilidad creible (hasta 90 %): un 99 % sin cuota no ayuda a decidir */
+  var conC=px.filter(function(x){ return x.cuota&&x.prob<=0.9; }).sort(function(a,b){ return b.prob-a.prob; });
+  var ph=conC[0]||top[0], el=document.getElementById("pick-hoy");
   if(ph&&el){
     var usq=function(d){ return d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1)); };
     var cq=ph.cuota?t("ph_c").replace("%q",lang==="en"?usq(ph.cuota):dec(ph.cuota,2)).replace("%h",esc(ph.casa||"")).replace("%i",pc(1/ph.cuota)):"";
