@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:18:57+00:00",
+ "actualizado": "2026-12-09T05:41:28+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -71,52 +71,57 @@
   "telegram.yml": []
  },
  "ejecuciones": {
-  "resultados.yml": {
+  "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T14:12:46Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T08:35:55Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-08T07:57:46Z",
-   "fallos_recientes": 5
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T07:57:31Z",
+   "fecha": "2026-12-09T04:55:35Z",
    "fallos_recientes": 0
   },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T06:10:03Z",
+   "fecha": "2026-12-09T03:57:08Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
+  "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T05:15:12Z",
+   "fecha": "2026-12-09T03:49:19Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T22:03:50Z",
+   "fallos_recientes": 4
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T20:21:49Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T01:06:49Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:28:27Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T18:59:04Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T04:22:28Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T21:49:33Z",
+   "fecha": "2026-12-08T18:19:04Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [
   {
-   "gravedad": "alto",
-   "codigo": "fallo_revision.yml",
-   "texto": "La última ejecución de revision.yml falló"
+   "gravedad": "medio",
+   "codigo": "inestable_revision.yml",
+   "texto": "revision.yml falló 4 de sus 10 últimas ejecuciones"
   }
  ],
  "pendientes": [
