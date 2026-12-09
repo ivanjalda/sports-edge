@@ -1,4 +1,4 @@
-name: Equipo Podium (una pasada diaria de motores)
+name: Equipo Estadio (una pasada diaria de motores)
 
 # Todos los motores nuevos del negocio en UNA sola ejecución diaria (hilos en paralelo, menos de 4 minutos).
 # Los semanales y mensuales rotan solos por día. Repositorio público: sin secretos en pantalla ni en archivos.
@@ -19,7 +19,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: equipo-Podium
+  group: equipo-estadio
   cancel-in-progress: false
 
 env:
@@ -52,5 +52,5 @@ jobs:
           git config user.name "equipo-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "Equipo Podium: motores diarios (estado, propuestas y mejoras seguras de la web)"
+          git diff --cached --quiet || git commit -m "Equipo Estadio: motores diarios (estado, propuestas y mejoras seguras de la web)"
           for i in 1 2 3 4; do git pull --rebase -X ours && git push && break || sleep 6; done

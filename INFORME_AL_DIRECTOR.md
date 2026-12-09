@@ -1,6 +1,6 @@
 # INFORME AL DIRECTOR — SportEVLab · 2026-12-09
 
-Equipo **Podium** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Firmado: — Equipo Podium · SportEVLab, Jefatura de Podium.
+Equipo **Estadio** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Firmado: — Equipo Estadio · SportEVLab, Jefatura de Estadio.
 
 ## Resumen
 - Motores nuevos ejecutados hoy: 63 de 88 (ok 43 · avisos 20 · errores 0) en 15 s.
@@ -91,4 +91,4 @@ Equipo **Podium** → ALTAIR (Dirección de Producto, Contenido y Portafolio). F
 - Añadir los avisos de juego responsable que faltan en 7 páginas
 - Hay un correo personal o una clave visible en el repo: cuenta.html
 
-— Equipo Podium · SportEVLab, Jefatura de Podium
+— Equipo Estadio · SportEVLab, Jefatura de Estadio

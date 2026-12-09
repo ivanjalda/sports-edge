@@ -1,6 +1,6 @@
 # Brevo: secuencia de bienvenida (5 correos)
 
-> borrador de ventas · Equipo Podium · SportEVLab · generado el 2026-12-09
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-09
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Secuencia de 5 correos (día 0, 1, 3, 5, 8). Remitente: SportEVLab <contacto@sportevlab.com>. Pie: baja con un clic, dirección postal de la empresa.

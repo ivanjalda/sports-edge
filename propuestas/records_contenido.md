@@ -1,6 +1,6 @@
 # Récords y rachas para contenido
 
-> borrador de ventas · Equipo Podium · SportEVLab · generado el 2026-12-09
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-09
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Curiosidades de récords (fuente: histórico propio)

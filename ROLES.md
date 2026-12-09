@@ -1,6 +1,6 @@
-# ROLES — Equipo Podium (SportEVLab)
+# ROLES — Equipo Estadio (SportEVLab)
 
-Roles del equipo Podium. Reportan a ALTAIR mediante INFORME_AL_DIRECTOR.md. SportEVLab publica probabilidades y balance público; no promete ganancias, no capta para casas de apuestas y solo vende Premium (Telegram privado y correo).
+Roles del equipo Estadio. Reportan a ALTAIR mediante INFORME_AL_DIRECTOR.md. SportEVLab publica probabilidades y balance público; no promete ganancias, no capta para casas de apuestas y solo vende Premium (Telegram privado y correo).
 
 ## Analista de Modelos y Resultados
 Mide cada modelo contra el azar y contra las cuotas del mercado; cuenta los fallos con el mismo detalle que los aciertos.

@@ -1,6 +1,6 @@
 # Evolución del equipo de motores · 2026-12-09
 
-> PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Podium · SportEVLab
+> PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Estadio · SportEVLab
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
@@ -13,4 +13,4 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 ## Propuestas anteriores que siguen pendientes de aprobar
 - Ninguna.
 
-— Equipo Podium · SportEVLab
+— Equipo Estadio · SportEVLab

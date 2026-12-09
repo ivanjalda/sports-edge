@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Perfil del negocio: SportEVLab (sportevlab.com). Equipo Podium. Solo este negocio.
+"""Perfil del negocio: SportEVLab (sportevlab.com). Equipo Estadio. Solo este negocio.
 Apuestas/pronósticos: sin promesas de ganar, con notas de juego responsable y respetando las normas de publicidad de juego de España (RD 958/2020) y de EE. UU. (por estado)."""
 MARCA = "SportEVLab"
-EQUIPO = "Podium"
-EQUIPO_FIRMA = "Equipo Podium · SportEVLab"
-JEFE_EQUIPO = "Jefatura de Podium"
+EQUIPO = "Estadio"
+EQUIPO_FIRMA = "Equipo Estadio · SportEVLab"
+JEFE_EQUIPO = "Jefatura de Estadio"
 DIRECCION_TXT = "ALTAIR (Dirección de Producto, Contenido y Portafolio)"
 SITE = "https://sportevlab.com"
 EMAIL = "contacto@sportevlab.com"
@@ -34,7 +34,7 @@ ROLES = {
     R["ventas"]: {"persona": "Responsable del plan Premium (Telegram privado y correo); nunca toca precios ni Stripe por su cuenta.", "obsesion": "Valor claro antes de cobrar y retención sin trucos.", "kpis": "altas gratis→Premium, bajas a 30 días"},
     R["ing"]: {"persona": "Mantiene la web rápida, accesible y sin enlaces rotos, a coste cero.", "obsesion": "Todo carga rápido y nada devuelve error.", "kpis": "enlaces rotos = 0, peso de página, ejecuciones en verde"},
 }
-ROLES_INTRO = ("Roles del equipo Podium. Reportan a ALTAIR mediante INFORME_AL_DIRECTOR.md. SportEVLab publica probabilidades y balance público; "
+ROLES_INTRO = ("Roles del equipo Estadio. Reportan a ALTAIR mediante INFORME_AL_DIRECTOR.md. SportEVLab publica probabilidades y balance público; "
                "no promete ganancias, no capta para casas de apuestas y solo vende Premium (Telegram privado y correo).")
 ROL_DE = {}
 

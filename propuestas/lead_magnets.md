@@ -1,6 +1,6 @@
 # Lead magnets propuestos
 
-> borrador de ventas · Equipo Podium · SportEVLab · generado el 2026-12-09
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-09
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Ideas de imán (PDF/hoja gratis con el logo de SportEVLab, sin promesas)

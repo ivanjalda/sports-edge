@@ -1,6 +1,6 @@
 # MOTORES — SportEVLab
 
-Equipo **Podium** (ALTAIR (Dirección de Producto, Contenido y Portafolio)). Total: **134 motores reales** (46 existentes que ya funcionaban + 88 nuevos). Motores nuevos de ventas/captación: 52 de 88 (al menos la mitad: sí). Todos trabajan solo dentro de este negocio.
+Equipo **Estadio** (ALTAIR (Dirección de Producto, Contenido y Portafolio)). Total: **134 motores reales** (46 existentes que ya funcionaban + 88 nuevos). Motores nuevos de ventas/captación: 52 de 88 (al menos la mitad: sí). Todos trabajan solo dentro de este negocio.
 
 Los motores nuevos corren juntos en UNA pasada diaria (`motores/ejecutar.py`, workflow `motores.yml`, menos de 4 minutos); los semanales y mensuales rotan solos por día. Los existentes mantienen sus propios workflows.
 

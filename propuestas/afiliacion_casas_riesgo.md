@@ -1,6 +1,6 @@
 # Afiliación con casas de apuestas: riesgos y alternativas
 
-> análisis de riesgo · Equipo Podium · SportEVLab · generado el 2026-12-09
+> análisis de riesgo · Equipo Estadio · SportEVLab · generado el 2026-12-09
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Evaluación de afiliación con casas de apuestas (propuesta; nada se activa)
