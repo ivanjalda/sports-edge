@@ -1,0 +1,50 @@
+{
+ "estado": "ok",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "sustituciones": [
+  {
+   "unidad": "revision.yml",
+   "tipo": "workflow",
+   "score": 63,
+   "area": "Datos y producto",
+   "punto_flojo": "fiab",
+   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  }
+ ],
+ "huecos": [],
+ "cobertura_por_area": {
+  "SEO y páginas nuevas": 28,
+  "Ventas y conversión": 15,
+  "Captación por email": 16,
+  "Redes sociales": 24,
+  "Marketplaces y afiliados": 12,
+  "Comunidad y soporte": 16,
+  "Datos y producto": 8,
+  "Calidad y cumplimiento": 14,
+  "Fiabilidad y coste": 103,
+  "Analítica y competencia": 6,
+  "Retención y recuperación": 6,
+  "Mercados e idiomas": 6
+ },
+ "solo_propone": true,
+ "acciones": [
+  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Modelos y Resultados",
+ "motor": "evolucion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Podium · SportEVLab, Analista de Modelos y Resultados"
+}

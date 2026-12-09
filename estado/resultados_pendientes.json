@@ -1,0 +1,39 @@
+{
+ "estado": "aviso",
+ "resumen": "18 partidos sin resultado tras 2 días en 6 archivos",
+ "detalle": [
+  [
+   "historial.json",
+   6
+  ],
+  [
+   "equipos_ncaab_historial.json",
+   5
+  ],
+  [
+   "equipos_voley_historial.json",
+   3
+  ],
+  [
+   "equipos_ufc_historial.json",
+   2
+  ],
+  [
+   "tenis_historial.json",
+   1
+  ],
+  [
+   "carreras_f1_historial.json",
+   1
+  ]
+ ],
+ "acciones": [
+  "Revisar por qué historial.json acumula 6 sin resultado"
+ ],
+ "segundos": 0.3,
+ "ventas": false,
+ "rol": "Analista de Modelos y Resultados",
+ "motor": "resultados_pendientes",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Podium · SportEVLab, Analista de Modelos y Resultados"
+}

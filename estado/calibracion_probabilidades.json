@@ -1,0 +1,45 @@
+{
+ "estado": "aviso",
+ "resumen": "374 pronósticos resueltos · mayor desvío entre lo esperado y lo acertado (tramos con n≥20): 12 puntos",
+ "detalle": [
+  {
+   "tramo": "0-40 %",
+   "n": 55,
+   "acierto": 0.4,
+   "esperado": 0.376
+  },
+  {
+   "tramo": "40-50 %",
+   "n": 137,
+   "acierto": 0.46,
+   "esperado": 0.448
+  },
+  {
+   "tramo": "50-60 %",
+   "n": 119,
+   "acierto": 0.513,
+   "esperado": 0.541
+  },
+  {
+   "tramo": "60-70 %",
+   "n": 40,
+   "acierto": 0.675,
+   "esperado": 0.644
+  },
+  {
+   "tramo": "70-100 %",
+   "n": 23,
+   "acierto": 0.652,
+   "esperado": 0.769
+  }
+ ],
+ "acciones": [
+  "Recalibrar el modelo: el tramo se desvía 12 puntos"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Modelos y Resultados",
+ "motor": "calibracion_probabilidades",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Podium · SportEVLab, Analista de Modelos y Resultados"
+}

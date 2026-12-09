@@ -1,0 +1,56 @@
+name: Equipo Podium (una pasada diaria de motores)
+
+# Todos los motores nuevos del negocio en UNA sola ejecución diaria (hilos en paralelo, menos de 4 minutos).
+# Los semanales y mensuales rotan solos por día. Repositorio público: sin secretos en pantalla ni en archivos.
+on:
+  schedule:
+    - cron: "27 12 * * *"
+  workflow_dispatch:
+    inputs:
+      todos:
+        description: "Ejecutar TODOS los motores ahora (si no, solo los que tocan hoy)"
+        required: false
+        default: "no"
+        type: choice
+        options: ["no", "si"]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: equipo-Podium
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      MOTORES_TODOS: ${{ inputs.todos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Motores (todos en paralelo) y capa de aprendizaje
+        run: python motores/ejecutar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "equipo-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Equipo Podium: motores diarios (estado, propuestas y mejoras seguras de la web)"
+          for i in 1 2 3 4; do git pull --rebase -X ours && git push && break || sleep 6; done

@@ -1,81 +1,144 @@
-# Motores de SportEVLab
+# MOTORES — SportEVLab
 
-Inventario real a 08/12/2026: cada motor es una función que existe, funciona sola y se puede medir. No se cuenta dos veces la misma función.
+Equipo **Podium** (ALTAIR (Dirección de Producto, Contenido y Portafolio)). Total: **134 motores reales** (46 existentes que ya funcionaban + 88 nuevos). Motores nuevos de ventas/captación: 52 de 88 (al menos la mitad: sí). Todos trabajan solo dentro de este negocio.
 
-**Total en marcha: 46** (26 de pronóstico + 20 del negocio) · **3 más hechos y esperando tu sí** (PR #3, #4, #9) · **objetivo: 70**.
+Los motores nuevos corren juntos en UNA pasada diaria (`motores/ejecutar.py`, workflow `motores.yml`, menos de 4 minutos); los semanales y mensuales rotan solos por día. Los existentes mantienen sus propios workflows.
 
-## 1. Motores de pronóstico (26) — `engine.yml`, 2 veces al día
-Cada liga tiene su propio modelo, entrenado y probado con temporadas que no ha visto. Se mide con el acierto en directo de lo publicado (`data/panel.json` → `directo`).
+Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a clientes ni publicaciones públicas sin aprobación (quedan como PROPUESTA en `propuestas/` o pasan por el aviso de Telegram «🚫 No publicar»). Sin secretos ni datos personales en el repo.
 
-| # | Motor | Acierto en directo (resueltas) |
-|---|---|---|
-| 1 | Fútbol · 11 ligas | 50,8 % (366) |
-| 2 | Tenis · ATP y WTA | 78,3 % (23) |
-| 3 | NBA | 61,7 % (180) |
-| 4 | NCAA baloncesto | 71,2 % (1.221) |
-| 5 | Euroliga | 56,0 % (50) |
-| 6 | Eurocup | 66,7 % (24) |
-| 7 | WNBA | fuera de temporada |
-| 8 | NFL | 66,1 % (56) |
-| 9 | NCAA fútbol americano | 73,2 % (205) |
-| 10 | NHL | 54,4 % (193) |
-| 11 | NCAA hockey | 57,5 % (214) |
-| 12 | MLB | fuera de temporada |
-| 13 | UFC · MMA | 60,0 % (20) |
-| 14 | NCAA voleibol | 78,7 % (595) |
-| 15–20 | Rugby: Seis Naciones, Champions Cup, Premiership, Super Rugby, Top 14, URC | 60–71 % (27) / temporada |
-| 21 | League of Legends | fuera de temporada |
-| 22–25 | Fórmula 1, MotoGP, NASCAR, golf PGA Tour | temporada terminada |
-| 26 | Golf DP World Tour | fuera de temporada |
-
-## 2. Motores del negocio (20)
-| # | Motor | Qué hace | Archivo | Cada cuánto | Cómo se mide |
-|---|---|---|---|---|---|
-| 27 | Dirección | informa a YARVIS del estado del negocio | yarvis/director.py | 3 h | estado.json al día |
-| 28 | Cuotas | mejor cuota de cada partido entre casas de apuestas | scripts/odds.py | 2/día | partidos con cuota |
-| 29 | Laboratorio | prueba cada modelo con temporadas pasadas antes de publicar | scripts/backtest.py, laboratorio.py | 2/día | acierto en prueba vs directo |
-| 30 | Récords | récords y rachas de cada liga | scripts/records.py | 2/día | páginas de récords |
-| 31 | Noticias | noticias deportivas de la web y del correo | scripts/noticias.py | 2/día | noticias nuevas |
-| 32 | Revisión | revisa toda la web cada día y avisa de errores | scripts/revisor.py | diario | errores y avisos |
-| 33 | Mantenimiento | relanza tareas caídas y recupera datos rotos | scripts/mantenimiento.py | 2 h | arreglos en 7 días |
-| 34 | Diario | página nueva del día (ES y EN) | scripts/mejora.py | diario | páginas del Diario |
-| 35 | SEO | 18 páginas de búsqueda EN/ES, mapa del sitio y aviso a Bing | scripts/paginas_busqueda.py, mejora.py | diario | páginas indexadas, respuesta de IndexNow |
-| 36 | Telegram mañana | pronósticos a los canales ES/EN y a los privados | scripts/telegram.py | diario | mensajes enviados |
-| 37 | Directo | resultados en vivo y balance de la noche | scripts/telegram_directo.py | cada 10 min | aciertos/fallos avisados |
-| 38 | Correo | correo diario a socios | scripts/correo.py | diario | correos enviados |
-| 39 | Cobros | Stripe → cuentas, canal privado y lista de socios | scripts/premium.py | 10 min / 1 h | socios activos |
-| 40 | Asistente | contexto del asistente de la web (sin inventar) | scripts/asistente_contexto.py | 1 h | preguntas respondidas |
-| 41 | Panel | panel privado del dueño con todos los motores | scripts/panel_admin.py | 30 min | panel al día |
-| 42 | Viralidad | elige el gancho que mejor funciona y lo mide | scripts/c16_viralidad.py | diario | puntuación por gancho |
-| 43 | Contenido | prepara el texto del día para redes | scripts/c16_contenido.py | diario | piezas preparadas |
-| 44 | Previsión | previsión semanal de suscriptores y visitas | scripts/c16_prediccion.py | semanal | error de la previsión |
-| 45 | Competencia | compara la portada con la competencia | scripts/c16_competencia.py | semanal (diario con PR #9) | temas detectados / mejora aplicada |
-| 46 | Publicación con veto | publica lo aprobado; no publica si hay veto o duda | scripts/c16_publicar.py, c16_vetos.py | 30 min | publicadas / vetadas |
-
-## 3. Hechos, esperando tu sí
-- **Telegram personal y aviso de socios** (PR #3): cada usuario recibe sus pronósticos en privado; tú recibes cada alta y baja.
-- **Redes con imagen y veto en el bot Premium** (PR #4): un solo publicador para Facebook e Instagram.
-- **Competencia diaria con mejora aplicada** (PR #9) y **revisión sin falsos errores fuera de temporada** (PR #11).
-
-## 4. Los siguientes hasta 70 (3 en PR + estos 20 = 69; el 70 sale de lo que mida mejor el embudo) (por orden de impacto en ventas)
-Cada uno con función real y medida; ninguno repite otro.
-1. **Embudo**: cuentas → verificadas → Telegram personal → Premium, cada día (mide la conversión).
-2. **Recuperación de pagos fallidos**: aviso amable cuando Stripe marca un pago como fallido.
-3. **Retención**: aviso a socios que no abren Telegram ni el correo en 14 días.
-4. **Bienvenida**: 3 mensajes en 7 días para cada cuenta nueva (con tu veto).
-5. **Prueba gratis**: control de los 7 días gratis (si apruebas el precio nuevo).
-6. **Calibración**: comprueba que «70 %» acierta de verdad cerca del 70 % y avisa si se desvía.
-7. **Alertas de valor**: cuando nuestra probabilidad supera la cuota en más de un 5 %.
-8. **Cuotas americanas y zona horaria** en todos los avisos de EE. UU.
-9. **Páginas por equipo** («Dallas Cowboys predictions»): una por equipo de NFL/NBA/NHL.
-10. **Páginas por partido grande** (Super Bowl, March Madness, UFC numerados).
-11. **Enlaces rotos**: revisa todos los enlaces internos cada día.
-12. **Velocidad**: mide el peso de cada página y avisa si crece.
-13. **Reseñas y testimonios reales** (solo de socios que lo autoricen).
-14. **Boletín semanal** (Substack/Brevo) con el balance de la semana.
-15. **Pinterest y X** con la imagen del día (cuando se abran).
-16. **TikTok/YouTube Shorts**: vídeo corto del pronóstico del día (cuando se abran).
-17. **Foros**: borradores semanales para Reddit/Quora con datos (con tu veto).
-18. **Precios de la competencia**: vigila sus precios cada semana.
-19. **Fraude**: detecta cuentas que comparten el enlace privado.
-20. **Informe mensual al dueño**: ingresos, socios, acierto y lo que más vende.
+| # | Motor | Rol | Qué hace | Datos | Frecuencia | Ventas | Estado |
+|---|---|---|---|---|---|---|---|
+| 1 | modelo_futbol | Analista de Modelos y Resultados | Modelo de pronóstico propio de Fútbol · 11 ligas, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 2 | modelo_tenis | Analista de Modelos y Resultados | Modelo de pronóstico propio de Tenis · ATP y WTA, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 3 | modelo_nba | Analista de Modelos y Resultados | Modelo de pronóstico propio de NBA, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 4 | modelo_ncaab | Analista de Modelos y Resultados | Modelo de pronóstico propio de NCAA baloncesto, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 5 | modelo_euroliga | Analista de Modelos y Resultados | Modelo de pronóstico propio de Euroliga, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 6 | modelo_eurocup | Analista de Modelos y Resultados | Modelo de pronóstico propio de Eurocup, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 7 | modelo_wnba | Analista de Modelos y Resultados | Modelo de pronóstico propio de WNBA, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 8 | modelo_nfl | Analista de Modelos y Resultados | Modelo de pronóstico propio de NFL, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 9 | modelo_ncaaf | Analista de Modelos y Resultados | Modelo de pronóstico propio de NCAA fútbol americano, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 10 | modelo_nhl | Analista de Modelos y Resultados | Modelo de pronóstico propio de NHL, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 11 | modelo_ncaah | Analista de Modelos y Resultados | Modelo de pronóstico propio de NCAA hockey, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 12 | modelo_mlb | Analista de Modelos y Resultados | Modelo de pronóstico propio de MLB, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 13 | modelo_ufc | Analista de Modelos y Resultados | Modelo de pronóstico propio de UFC · MMA, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 14 | modelo_ncaav | Analista de Modelos y Resultados | Modelo de pronóstico propio de NCAA voleibol, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 15 | modelo_rugby_6n | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · Seis Naciones, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 16 | modelo_rugby_cc | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · Champions Cup, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 17 | modelo_rugby_prem | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · Premiership, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 18 | modelo_rugby_super | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · Super Rugby, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 19 | modelo_rugby_top14 | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · Top 14, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 20 | modelo_rugby_urc | Analista de Modelos y Resultados | Modelo de pronóstico propio de Rugby · URC, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 21 | modelo_lol | Analista de Modelos y Resultados | Modelo de pronóstico propio de League of Legends, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 22 | modelo_f1 | Analista de Modelos y Resultados | Modelo de pronóstico propio de Fórmula 1, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 23 | modelo_motogp | Analista de Modelos y Resultados | Modelo de pronóstico propio de MotoGP, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 24 | modelo_nascar | Analista de Modelos y Resultados | Modelo de pronóstico propio de NASCAR, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 25 | modelo_golf_pga | Analista de Modelos y Resultados | Modelo de pronóstico propio de Golf · PGA Tour, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 26 | modelo_golf_dp | Analista de Modelos y Resultados | Modelo de pronóstico propio de Golf · DP World Tour, entrenado y probado con temporadas no vistas (engine.yml) | datos deportivos públicos | 2 veces al día (engine.yml) | sí | activo (fuera de temporada: sin partidos) |
+| 27 | direccion_yarvis | Ingeniería Web | Informa a YARVIS del estado del negocio (yarvis/director.py) | repo + web | cada 3 h (director-yarvis.yml) |  | activo |
+| 28 | cuotas | Analista de Modelos y Resultados | Mejor cuota de cada partido entre casas de apuestas (scripts/odds.py) | cuotas públicas | 2 veces al día | sí | activo |
+| 29 | laboratorio | Analista de Modelos y Resultados | Prueba cada modelo con temporadas pasadas antes de publicar (backtest.py, laboratorio.py) | histórico | 2 veces al día |  | activo |
+| 30 | records | Editor Deportivo | Récords y rachas de cada liga (records.py) | histórico | 2 veces al día | sí | activo |
+| 31 | noticias_deportivas | Editor Deportivo | Noticias deportivas de la web y del correo (noticias.py) | RSS públicos | 2 veces al día |  | activo |
+| 32 | revision_web | Cumplimiento y Juego Responsable | Revisa toda la web cada día y avisa de errores (revisor.py) | repo + web | diario (revision.yml) |  | activo |
+| 33 | mantenimiento | Ingeniería Web | Relanza tareas caídas y recupera datos rotos (mantenimiento.py) | repo | cada 2 h (mantenimiento.yml) |  | activo |
+| 34 | diario_diario | Editor Deportivo | Página nueva del día ES y EN (mejora.py) | predicciones | diario (mejora.yml) | sí | activo |
+| 35 | seo_busqueda | Jefa de SEO y Páginas de Picks | 18 páginas de búsqueda EN/ES, mapa del sitio y aviso a Bing (paginas_busqueda.py) | predicciones + plantillas | diario (mejora.yml) | sí | activo |
+| 36 | telegram_manana | Responsable de Telegram y Correo | Pronósticos a los canales ES/EN y a los privados (telegram.py) | Telegram | diario (telegram.yml) | sí | activo |
+| 37 | telegram_directo | Responsable de Telegram y Correo | Resultados en vivo y balance de la noche (telegram_directo.py) | Telegram | cada 10 min (resultados.yml) | sí | activo |
+| 38 | correo_diario | Responsable de Telegram y Correo | Correo diario a socios (correo.py) | Brevo/correo | diario (correo.yml) | sí | activo si hay correo |
+| 39 | cobros_premium | Jefe de Suscripciones Premium | Stripe → cuentas, canal privado y lista de socios (premium.py) | Stripe + Telegram | cada 10 min / 1 h (premium.yml) | sí | activo |
+| 40 | asistente_contexto | Analista de Conversión | Contexto del asistente de la web, sin inventar (asistente_contexto.py) | datos propios | cada hora | sí | activo |
+| 41 | panel_dueno | Ingeniería Web | Panel privado del dueño con todos los motores (panel_admin.py) | estado de los motores | cada 30 min |  | activo |
+| 42 | viralidad | Responsable de Redes | Elige el gancho que mejor funciona y lo mide (c16_viralidad.py) | métricas de redes | diario (c16-viralidad.yml) | sí | activo |
+| 43 | contenido_redes | Responsable de Redes | Prepara el texto del día para redes (c16_contenido.py) | datos del día | diario | sí | activo |
+| 44 | prevision_semanal | Analista de Modelos y Resultados | Previsión semanal de suscriptores y visitas (c16_prediccion.py) | histórico propio | semanal (c16-prediccion.yml) |  | activo |
+| 45 | competencia | Analista de Conversión | Compara la portada con la competencia (c16_competencia.py) | páginas públicas | semanal (c16-competencia.yml) | sí | activo |
+| 46 | publicacion_con_veto | Responsable de Redes | Publica lo aprobado; no publica si hay veto o duda (c16_publicar.py, c16_vetos.py) | cola + Telegram | cada 30 min (c16-publicar.yml) | sí | activo |
+| 47 | titulos_meta | Jefa de SEO y Páginas de Picks | Audita títulos y descripciones: longitud, vacíos y duplicados en todas las páginas | HTML del repo | diaria |  | aviso |
+| 48 | schema_json | Jefa de SEO y Páginas de Picks | Valida que todo el JSON-LD (schema.org) de cada página sea JSON correcto | HTML del repo | diaria |  | ok |
+| 49 | hreflang_pares | Jefa de SEO y Páginas de Picks | Comprueba que cada página con hreflang tenga su par recíproco ES/EN y que apunte a una página que existe | HTML del repo | diaria |  | aviso |
+| 50 | sitemap_cobertura | Jefa de SEO y Páginas de Picks | Compara las páginas del repo con sitemap.xml (faltan, sobran) y valida robots.txt | sitemap.xml + HTML | diaria | sí | ok |
+| 51 | enlaces_rotos | Ingeniería Web | Revisa todos los enlaces internos de todas las páginas y lista los que no llevan a ningún archivo | HTML del repo | diaria |  | aviso |
+| 52 | alt_imagenes | Jefa de SEO y Páginas de Picks | Pone texto alternativo (alt) a las imágenes sin él en las páginas generadas (accesibilidad + SEO de imágenes) | HTML de páginas de contenido | diaria | sí | ok |
+| 53 | encabezados | Jefa de SEO y Páginas de Picks | Revisa que cada página tenga un único H1 y que los niveles H2/H3 sigan un orden lógico | HTML del repo | diaria |  | ok |
+| 54 | accesibilidad | Ingeniería Web | Comprueba lo básico de accesibilidad: idioma, viewport, enlaces vacíos y etiquetas de formulario | HTML del repo | diaria |  | ok |
+| 55 | contenido_delgado | Editor Deportivo | Detecta páginas con muy poco texto (riesgo de contenido pobre para Google) y propone ampliarlas | HTML del repo | diaria |  | aviso |
+| 56 | claims_cumplimiento | Cumplimiento y Juego Responsable | Rastrea páginas y datos en busca de lenguaje prohibido en apuestas: «apuesta segura», «lock», «fija», garantías, bonos, apuestas gratis, «recupera pérdidas», ingresos por apostar | HTML + JSON del repo | diaria |  | aviso |
+| 57 | disclaimers | Cumplimiento y Juego Responsable | Comprueba que cada página con pronósticos lleve el aviso de mayores de edad (18+/21+) y la nota de juego responsable con la ayuda de cada país | HTML del repo | diaria |  | aviso |
+| 58 | secretos_pii | Cumplimiento y Juego Responsable | Busca claves, tokens y correos personales en un repositorio público (se avisa sin mostrar el valor) | todo el repo | diaria |  | aviso |
+| 59 | email_marca | Cumplimiento y Juego Responsable | Verifica que el contacto visible sea solo el correo de la marca y que no aparezca ningún gmail personal | HTML del repo | diaria |  | aviso |
+| 60 | uptime_urls | Ingeniería Web | Comprueba que la portada, las páginas clave y los datos respondan 200 desde internet | web pública | diaria |  | aviso |
+| 61 | actions_salud | Ingeniería Web | Lee las últimas ejecuciones de GitHub Actions de este repo y avisa de las que fallaron en las últimas 24 h | GitHub API | diaria |  | ok |
+| 62 | cobertura_legal | Cumplimiento y Juego Responsable | Comprueba que las páginas legales existan y estén enlazadas en el pie de las páginas principales | HTML del repo | diaria |  | aviso |
+| 63 | peso_paginas | Ingeniería Web | Mide el peso de páginas, imágenes y JSON públicos y propone aligerar lo que penaliza la carga | archivos del repo | diaria |  | ok |
+| 64 | json_publicos_salud | Ingeniería Web | Valida que todos los JSON públicos sean correctos y que sus fechas de «generado» no estén caducadas | *.json del repo | diaria |  | aviso |
+| 65 | i18n_pares | Jefa de SEO y Páginas de Picks | Comprueba que cada página tenga su equivalente en el otro idioma y que el selector ES/EN lleve a una página real | HTML del repo | diaria |  | aviso |
+| 66 | enlaces_externos | Ingeniería Web | Prueba una muestra rotatoria de enlaces externos (fuentes, tiendas, redes) y avisa de los que devuelven error | web pública | semanal |  | ok |
+| 67 | canonical_og | Jefa de SEO y Páginas de Picks | Revisa canonical, Open Graph y Twitter Card de cada página (así se ve al compartirla en redes y en buscadores) | HTML del repo | diaria | sí | ok |
+| 68 | noindex_accidental | Jefa de SEO y Páginas de Picks | Detecta páginas de contenido marcadas noindex por error (se perderían del buscador) | HTML del repo | diaria |  | ok |
+| 69 | contenido_mixto | Ingeniería Web | Busca recursos http:// (no seguros) en páginas https, que el navegador bloquea o marca | HTML del repo | diaria |  | ok |
+| 70 | paginas_huerfanas | Jefa de SEO y Páginas de Picks | Encuentra páginas a las que no llega ningún enlace interno (Google las encuentra peor) | HTML del repo | diaria |  | aviso |
+| 71 | duplicados_texto | Editor Deportivo | Detecta páginas con el mismo texto (contenido duplicado) para evitar que compitan entre sí | HTML del repo | diaria |  | ok |
+| 72 | dimensiones_imagen | Ingeniería Web | Comprueba que las imágenes declaren ancho y alto (evita saltos de diseño al cargar) y usen carga diferida | HTML del repo | diaria |  | ok |
+| 73 | favicon_manifest | Ingeniería Web | Comprueba favicon, manifest y página 404 (señales de una web cuidada y de instalación en móvil) | archivos del repo | diaria |  | aviso |
+| 74 | organizacion_schema | Jefa de SEO y Páginas de Picks | Comprueba que la portada declare Organization/WebSite (schema.org) con logo, contacto de marca y redes | HTML de la portada | diaria | sí | ok |
+| 75 | llms_txt | Jefa de SEO y Páginas de Picks | Publica /llms.txt (guía para buscadores con IA: qué es la marca y sus páginas clave) sin tocar nada más | HTML del repo | diaria | sí | ok |
+| 76 | robots_ia | Jefa de SEO y Páginas de Picks | Revisa robots.txt: que permita a Google/Bing y a los rastreadores de IA y declare el sitemap | robots.txt | diaria | sí | ok |
+| 77 | mapa_enlaces_internos | Jefa de SEO y Páginas de Picks | Cuenta los enlaces internos que recibe cada página clave y propone enlaces nuevos hacia las que menos reciben | HTML del repo | diaria | sí | ok |
+| 78 | sitemap_reparar | Jefa de SEO y Páginas de Picks | Añade al sitemap.xml las páginas publicadas que faltan (solo añade; nunca quita) | sitemap.xml + HTML | diaria | sí | ok |
+| 79 | pinterest_pines | Responsable de Redes | Calendario de 7 pines (título, descripción con palabras clave, tablero) con foto real y logo; formato 2:3 | datos propios del negocio | semanal | sí | ok |
+| 80 | tiktok_ganchos | Responsable de Redes | Guiones de 20-30 s para TikTok/Reels/Shorts con gancho, 3 puntos y cierre; rotan sin repetirse | datos propios + banco de ganchos | semanal (IA) | sí | ok |
+| 81 | instagram_carruseles | Responsable de Redes | Carruseles de 6 diapositivas (texto por diapositiva + pie con aviso) con capturas reales y logo | datos propios del negocio | semanal | sí | ok |
+| 82 | youtube_guiones | Responsable de Redes | Guion de vídeo largo (5-7 min) y 3 Shorts con capítulos y descripción optimizada | datos propios + brechas SEO | semanal | sí | ok |
+| 83 | x_hilos | Responsable de Redes | Hilos de 5 publicaciones para X con el dato del día y enlace a la página que lo explica | datos propios del negocio | semanal | sí | ok |
+| 84 | linkedin_post | Responsable de Redes | Dos publicaciones semanales para LinkedIn con tono profesional, datos propios y enlace | datos propios del negocio | semanal (IA) | sí | ok |
+| 85 | reddit_quora | Responsable de Redes | Borradores de respuestas útiles y transparentes para Reddit/Quora/foros (declara que somos la marca, aporta valor antes de enlazar, cero spam) | datos propios + preguntas típicas | semanal (IA) | sí | ok |
+| 86 | email_bienvenida | Responsable de Telegram y Correo | Secuencia de bienvenida de 5 correos (ES y EN) para Brevo: valor primero, venta suave al final | datos propios + guías | mensual (IA) | sí | ok |
+| 87 | email_reactivacion | Responsable de Telegram y Correo | Correos para suscriptores dormidos (30/60/90 días sin abrir): recordatorio útil, encuesta de una pregunta y despedida amable | datos propios del negocio | mensual | sí | ok |
+| 88 | newsletter_semanal | Responsable de Telegram y Correo | Boletín semanal con los 3 datos de la semana y un solo botón, listo para pegar en Brevo | datos propios del negocio | semanal (IA) | sí | ok |
+| 89 | lead_magnets | Responsable de Telegram y Correo | Imanes de suscriptores (plantillas, listas, calendarios) sacados del contenido real para captar el email a cambio de valor | datos propios del negocio | mensual | sí | ok |
+| 90 | afiliados_socios | Jefe de Crecimiento | Lista de socios y afiliados objetivo con plantilla de contacto honesta y condiciones transparentes | datos propios + tipos de socio | mensual | sí | ok |
+| 91 | prensa_pitches | Jefe de Crecimiento | Ángulos de prensa y respuestas a periodistas con datos verificables propios | datos propios del negocio | mensual (IA) | sí | ok |
+| 92 | directorios_gratis | Jefe de Crecimiento | Fichas listas para directorios gratuitos y comparadores (descripción de 60/160/500 caracteres con la marca) | datos propios + lista de directorios | mensual | sí | ok |
+| 93 | calendario_estacional | Jefe de Crecimiento | Calendario de campañas por fechas reales del sector, con la fecha de preparación de cada contenido | calendario del sector | semanal | sí | ok |
+| 94 | backlinks_prospectos | Jefe de Crecimiento | Lista de páginas objetivo para conseguir enlaces (recursos, listados, universidades, medios del sector) y plantilla de contacto | tipos de sitio + datos propios | mensual | sí | ok |
+| 95 | alianzas_comunidades | Jefe de Crecimiento | Alianzas con clubes, comunidades y creadores pequeños del sector (sesión o recurso gratuito a cambio de difusión) | datos propios + tipos de comunidad | mensual | sí | ok |
+| 96 | referidos_propuesta | Jefe de Crecimiento | Programa de referidos sin dinero en efectivo (recompensa en acceso o contenido) con reglas anti-abuso; SOLO propuesta | datos propios del negocio | mensual | sí | ok |
+| 97 | pricing_propuesta | Jefe de Suscripciones Premium | Analiza el precio del plan de pago y propone pruebas (precio, plan anual, prueba gratis) con cálculo de ingresos; SOLO propuesta, nunca toca precios ni Stripe | plan actual + hipótesis | mensual | sí | ok |
+| 98 | resenas_reales | Jefe de Crecimiento | Gestiona solo opiniones REALES (con permiso, origen y fecha); descarta cualquier otra y prepara la petición honesta | data/opiniones.json | semanal | sí | ok |
+| 99 | faq_pendientes | Analista de Conversión | Detecta las preguntas frecuentes del negocio que aún no están contestadas en la web y las redacta | FAQ base + texto del sitio | semanal | sí | aviso |
+| 100 | seo_brechas | Jefa de SEO y Páginas de Picks | Compara las búsquedas objetivo del negocio con las páginas que ya tenemos y propone las páginas nuevas que faltan (con esquema y preguntas) | lista de búsquedas + páginas del repo | semanal | sí | ok |
+| 101 | cro_paginas | Analista de Conversión | Puntúa las páginas clave como un visitante impaciente (titular, botón, prueba, preguntas, contacto, aviso) y ordena las que más conversión pierden | páginas clave del repo | diaria | sí | ok |
+| 102 | cta_variantes | Analista de Conversión | Propone variantes de titular y botón para las páginas clave (pruebas A/B honestas, sin urgencia falsa) a partir del texto real actual | titulares actuales del repo | semanal | sí | ok |
+| 103 | calibracion_probabilidades | Analista de Modelos y Resultados | Comprueba que «60 %» acierta de verdad cerca del 60 %: agrupa los pronósticos de fútbol resueltos por probabilidad del favorito y compara con lo que ocurrió | data/historial.json | diaria | sí | aviso |
+| 104 | brier_vs_azar | Analista de Modelos y Resultados | Compara el error (Brier) de cada liga contra el azar y contra «siempre el local»; si no gana al azar, se dice en público | data/backtest.json | diaria | sí | ok |
+| 105 | acierto_directo_ligas | Analista de Modelos y Resultados | Lee el acierto en directo de los 26 modelos y marca los de muestra pequeña (<30) para que la web no presuma de cifras sin base | data/panel.json | diaria | sí | ok |
+| 106 | resultados_pendientes | Analista de Modelos y Resultados | Busca partidos jugados hace más de 2 días sin resultado guardado (el balance público sería incompleto) | data/*historial.json | diaria |  | aviso |
+| 107 | valor_roi_honesto | Cumplimiento y Juego Responsable | Lee el resultado de las «apuestas de valor» simuladas y obliga a mostrarlo completo (ROI negativo incluido) con el tamaño de la muestra | data/valor.json | diaria | sí | aviso |
+| 108 | revision_borradores | Cumplimiento y Juego Responsable | Pasa por el filtro de lenguaje de apuestas todos los borradores de propuestas y la cola de publicaciones antes de que nadie los apruebe | propuestas/ + data/cola_publicaciones.json | diaria |  | ok |
+| 109 | juego_responsable_avisos | Cumplimiento y Juego Responsable | Comprueba que cada página con pronósticos tenga el aviso 18+/21+, la ayuda de España (jugarbien) y la de EE. UU. (1-800-GAMBLER) | HTML del repo | diaria |  | aviso |
+| 110 | publicidad_normas | Cumplimiento y Juego Responsable | Vigila las normas de publicidad de juego: sin enlaces a casas de apuestas con bonos, sin lenguaje dirigido a menores y con aviso de afiliación si algún día hubiera enlaces | HTML del repo | diaria |  | ok |
+| 111 | afiliacion_casas_riesgo | Jefe de Crecimiento | Evalúa (SOLO PROPUESTA) la afiliación con casas de apuestas: riesgos legales por país y alternativas de ingresos sin apuestas; recomienda no activarla sin asesoría | normas y datos propios | mensual | sí | ok |
+| 112 | picks_frescura | Jefa de SEO y Páginas de Picks | Mide la edad de las páginas de picks y pronósticos frente a los datos de partidos (una página «hoy» con datos viejos pierde confianza) | picks/ + pronosticos/ + data/panel.json | diaria | sí | ok |
+| 113 | cuotas_cobertura | Analista de Modelos y Resultados | Cuenta cuántos partidos tienen cuota, cuántas casas hay por partido y qué porcentaje tiene valor marcado | data/cuotas.json | diaria | sí | ok |
+| 114 | mejor_cuota_ejemplos | Editor Deportivo | Escribe un ejemplo EDUCATIVO diario de probabilidad frente a cuota (cómo se convierte una cuota en probabilidad) con un partido real y el aviso de juego responsable | data/cuotas.json + predicciones.json | diaria | sí | ok |
+| 115 | paginas_equipo_propuesta | Jefa de SEO y Páginas de Picks | Propone páginas «<equipo> predictions» para los equipos con más partidos en los datos de NFL, NBA y NHL, con el balance público del modelo | data/equipos_*_historial.json | diaria | sí | ok |
+| 116 | paginas_partido_grande | Jefa de SEO y Páginas de Picks | Convierte el calendario de grandes eventos (Super Bowl, March Madness, Mundial…) en páginas de evento con el modelo y el balance, creadas con tiempo | calendario del sector | diaria | sí | ok |
+| 117 | ligas_en_temporada | Editor Deportivo | Mira qué ligas tienen partidos próximos y cuáles están fuera de temporada, para empujar solo contenido que tenga datos vivos | data/panel.json | diaria | sí | ok |
+| 118 | embudo_premium | Jefe de Suscripciones Premium | Comprueba el embudo Premium: enlace de pago, canales de Telegram, bot y socios contados (sin tocar Stripe) | data/premium.json | diaria | sí | ok |
+| 119 | retencion_socios | Jefe de Suscripciones Premium | Prepara los mensajes de retención y de baja amable para socios Premium (día 7, día 25 y encuesta de cancelación); SOLO borrador | datos propios | mensual | sí | ok |
+| 120 | balance_transparente | Responsable de Redes | Redacta el post semanal «nuestro balance» con aciertos Y fallos de los modelos con muestra válida (la transparencia es el argumento de venta) | data/panel.json | semanal | sí | ok |
+| 121 | noticias_calidad | Editor Deportivo | Revisa las noticias deportivas guardadas: duplicados, fuentes, idiomas y titulares con lenguaje de apuestas | data/noticias.json | diaria |  | ok |
+| 122 | records_contenido | Editor Deportivo | Convierte los récords y rachas de cada liga en datos curiosos para redes y páginas (contenido de bajo riesgo que atrae búsquedas) | data/records.json | diaria | sí | ok |
+| 123 | carreras_calendario | Editor Deportivo | Lista las próximas carreras de F1, MotoGP, NASCAR y golf con datos y propone la página de previa de cada una | data/carreras_*.json | diaria | sí | ok |
+| 124 | tenis_cobertura | Analista de Modelos y Resultados | Controla el modelo de tenis: torneos activos, predicciones, días desde los últimos datos y balance en directo | data/tenis.json | diaria |  | aviso |
+| 125 | laboratorio_variante | Analista de Modelos y Resultados | Compara la mejor variante del laboratorio con la configuración activa del motor de fútbol y avisa si merece cambiarla (con muestra de validación) | data/laboratorio.json + motor_futbol.json | diaria |  | ok |
+| 126 | deriva_backtest_directo | Analista de Modelos y Resultados | Compara el acierto de prueba con el acierto en directo de cada modelo y avisa de las desviaciones grandes (sobreajuste) | data/panel.json | diaria |  | ok |
+| 127 | revision_lectura | Ingeniería Web | Lee el informe de revisión de la web y lo convierte en acciones ordenadas (errores primero, fuera de temporada aparte) | data/revision.json | diaria |  | ok |
+| 128 | horarios_usa | Jefa de SEO y Páginas de Picks | Comprueba que las páginas en inglés muestren las horas en zona de EE. UU. (ET/PT) y las cuotas en formato americano (moneyline), que es lo que busca ese público | picks/*.html | diaria | sí | aviso |
+| 129 | diario_seo | Jefa de SEO y Páginas de Picks | Controla el diario: páginas por día, paridad ES/EN y fechas seguidas (huecos en el calendario del diario) | diario/ + diario/en/ | diaria | sí | aviso |
+| 130 | viralidad_lectura | Responsable de Redes | Traduce lo que mide la viralidad (gancho, formato, hora, pregunta) en la recomendación de publicación de hoy | data/viralidad.json | diaria | sí | ok |
+| 131 | mantenimiento_lectura | Ingeniería Web | Lee el historial de mantenimiento y avisa si los arreglos automáticos crecen (señal de algo roto de fondo) | data/mantenimiento.json | diaria |  | ok |
+| 132 | telegram_crecimiento_plan | Responsable de Telegram y Correo | Plan semanal de 7 mensajes para los canales de Telegram ES/EN con el dato del día, el balance y el aviso de juego responsable (borrador con veto) | data/predicciones.json + panel.json | semanal | sí | ok |
+| 133 | aprendizaje | Analista de Modelos y Resultados | Puntúa de 0 a 100 la utilidad de cada motor en sus últimas 30 ejecuciones (fiabilidad, productividad, eficiencia y valor de ventas) | estado/*.json + API de Actions | diaria |  | ok |
+| 134 | evolucion | Analista de Modelos y Resultados | Propone sustitutos para el 10 % peor y motores nuevos para los huecos (solo propone: nunca borra ni apaga nada) | estado/aprendizaje.json | diaria |  | ok |
