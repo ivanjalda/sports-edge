@@ -234,7 +234,7 @@ es:{h1:'Predicciones deportivas con <span>datos reales</span>',
  n_all:"Todas",n_futbol:"Fútbol",n_tenis:"Tenis",n_baloncesto:"Baloncesto",n_hockey:"Hockey",n_general:"Otros deportes",more:"Ver más noticias",ago_h:"hace %d h",ago_m:"hace %d min",
  of_h:"Todos los pronósticos del día en tu Telegram privado y en tu correo",of_l:["Todos los partidos de 12 deportes, no solo los 3 gratis","Tu Telegram personal con los pronósticos de tus deportes","Resultados en directo y balance de cada noche","Historial público: cada acierto y cada fallo, sin promesas de ganancias"],
  of_b:"Hazte Premium · %s/mes",of_f:"Crear cuenta gratis",of_f2:"Mi cuenta y mis avisos",of_n:"Pago seguro con Stripe · cancelas cuando quieras · solo +18",
- f_all:"Todos",ph_r:"Nuestro modelo le da un %p de probabilidad%c. Es el más claro de los próximos partidos.",ph_c:"; la mejor cuota (%q en %h) supone un %i",ph_v:"Ver el análisis →",
+ f_all:"Todos",ph_t:"🎁 Pronóstico gratis de hoy",meta_t:"SportEVLab · Pronósticos deportivos con datos reales",ph_r:"Nuestro modelo le da un %p de probabilidad%c. Es el más claro de los próximos partidos.",ph_c:"; la mejor cuota (%q en %h) supone un %i",ph_v:"Ver el análisis →",
  h_ev:"Cómo funciona el valor esperado",ev:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],ev_rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.",
  h_hist:"Nuestro historial real: aciertos y fallos",n_hist:"Predicciones publicadas antes de cada partido y ya resueltas. No se borra ni se cambia ninguna. Acertar el favorito no significa ganar dinero apostando: no prometemos ganancias.",
  hist_tot:"en total",hist_res:"resueltas",hist_ver:"Ver cada acierto y cada fallo →",
@@ -259,7 +259,7 @@ en:{h1:'Sports predictions built on <span>real data</span>',
  n_all:"All",n_futbol:"Football",n_tenis:"Tennis",n_baloncesto:"Basketball",n_hockey:"Hockey",n_general:"Other sports",more:"More news",ago_h:"%dh ago",ago_m:"%d min ago",
  of_h:"Every prediction of the day in your private Telegram and your inbox",of_l:["Every game across 12 sports, not just the 3 free picks","Your personal Telegram with the picks for your sports","Live results and a nightly balance","Public record: every hit and every miss, no profit promises"],
  of_b:"Go Premium · %s/month",of_f:"Create a free account",of_f2:"My account and alerts",of_n:"Secure payment with Stripe · cancel any time · 18+ only",
- f_all:"All",ph_r:"Our model gives it a win probability of %p%c. It is the clearest of the upcoming games.",ph_c:"; the best price (%q at %h) implies %i",ph_v:"See the analysis →",
+ f_all:"All",ph_t:"🎁 Today's free pick",meta_t:"SportEVLab · Sports predictions built on real data",meta_d:"Daily sports predictions calculated from real results: NFL, NBA, NHL, MLB, college sports, soccer, tennis, MMA and more. With odds, live scores and a public record of every hit and miss.",ph_r:"Our model gives it a win probability of %p%c. It is the clearest of the upcoming games.",ph_c:"; the best price (%q at %h) implies %i",ph_v:"See the analysis →",
  h_ev:"How expected value works",ev:[["We calculate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a sportsbook pays that team at +100 (2.00), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],ev_rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER.",
  h_hist:"Our real track record: hits and misses",n_hist:"Predictions published before each game and already settled. None is ever deleted or edited. Picking the favourite does not mean making money betting: we promise no profits.",
  hist_tot:"overall",hist_res:"settled",hist_ver:"See every hit and every miss →",
@@ -385,6 +385,10 @@ function tickClocks(){
 
 function render(){
   document.documentElement.lang=lang;
+  /* titulo y descripcion en el idioma de la pagina (el HTML trae los de espanol) */
+  if(!T.es.meta_d){ var md0=document.querySelector('meta[name="description"]'); T.es.meta_d=md0?md0.getAttribute("content"):""; }
+  document.title=t("meta_t");
+  var md=document.querySelector('meta[name="description"]'); if(md&&t("meta_d")) md.setAttribute("content",t("meta_d"));
   if(window.pintarFranja) pintarFranja();
   if(window.navRender) navRender(lang,"home");
   document.getElementById("h1").innerHTML=t("h1");
