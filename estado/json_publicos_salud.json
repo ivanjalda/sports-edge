@@ -1,27 +1,27 @@
 {
  "estado": "aviso",
- "resumen": "119 JSON revisados · 0 inválidos · 3 con fecha de hace más de 3 días: data/telegram_directo.json, data/carreras_motogp.json, data/laboratorio.json",
+ "resumen": "119 JSON revisados · 0 inválidos · 3 con fecha de hace más de 3 días: data/laboratorio.json, data/carreras_motogp.json, data/telegram_directo.json",
  "detalle": {
   "invalidos": [],
   "viejos": [
    [
-    "data/telegram_directo.json",
-    26
+    "data/laboratorio.json",
+    15
    ],
    [
     "data/carreras_motogp.json",
     5
    ],
    [
-    "data/laboratorio.json",
-    15
+    "data/telegram_directo.json",
+    26
    ]
   ]
  },
  "acciones": [
-  "Revisar por qué no se actualiza data/telegram_directo.json"
+  "Revisar por qué no se actualiza data/laboratorio.json"
  ],
- "segundos": 1.1,
+ "segundos": 2.7,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "json_publicos_salud",
