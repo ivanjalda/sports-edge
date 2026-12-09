@@ -1,13 +1,17 @@
 {
- "fecha": "2026-12-09 04:55 UTC",
- "estado": "ok",
- "arreglos": [],
+ "fecha": "2026-12-09 21:26 UTC",
+ "estado": "arreglado",
+ "arreglos": [
+  "«Premium» llevaba más de 4 h sin funcionar: arrancada de nuevo."
+ ],
  "pendientes": [],
  "comprobado": [
   "119 archivos de datos leídos (0 arreglados)",
   "«C16 revisar veto y publicar»: último turno correcto",
   "«C16 viralidad diaria»: último turno correcto",
   "«Director (informa a YARVIS)»: último turno correcto",
+  "«Equipo Estadio (una pasada diaria de motores)»: último turno correcto",
+  "«Equipo Podium (una pasada diaria de motores)»: último turno correcto",
   "«Mantenimiento»: en marcha",
   "«Mejora diaria»: último turno correcto",
   "«Motor»: último turno correcto",
@@ -16,9 +20,9 @@
   "«Revision diaria»: último turno correcto",
   "«pages build and deployment»: último turno correcto",
   "18 páginas de la web comprobadas (0 sin responder)",
-  "Revisión diaria leída (0 errores, 11 avisos)"
+  "Revisión diaria leída (0 errores, 9 avisos)"
  ],
- "arreglos_7d": 10,
+ "arreglos_7d": 11,
  "historial": [
   {
    "fecha": "2026-11-29 02:09",
@@ -123,6 +127,11 @@
   {
    "fecha": "2026-12-09 04:55",
    "arreglos": 0,
+   "pendientes": 0
+  },
+  {
+   "fecha": "2026-12-09 21:26",
+   "arreglos": 1,
    "pendientes": 0
   }
  ]
