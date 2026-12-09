@@ -129,6 +129,12 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
 .ev b{display:block;font-size:15px;margin-bottom:6px} .ev b i{font-style:normal;display:inline-block;width:26px;height:26px;border-radius:50%;background:rgba(34,197,94,.15);color:var(--acc);text-align:center;line-height:26px;margin-right:8px}
 .ev p{margin:0;color:var(--mut);font-size:14px} .ev .rg{grid-column:1/-1;background:transparent;border:0;padding:2px 2px;color:var(--mut);font-size:12.5px}
 @media(max-width:860px){ .ev{grid-template-columns:1fr} }
+.ph{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin:4px 0 14px;padding:18px 22px;border-radius:16px;border:1px solid rgba(34,197,94,.5);background:radial-gradient(700px 240px at 0% 0%,rgba(34,197,94,.14),transparent 60%),var(--card);text-decoration:none;color:var(--txt)}
+.ph .tg{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--acc)}
+.ph .ic{font-size:34px}.ph h3{margin:2px 0 4px;font-size:19px}.ph p{margin:0;color:var(--mut);font-size:14px}
+.ph .pr{text-align:right}.ph .pr b{font-size:34px;color:var(--acc);display:block;line-height:1}.ph .pr small{color:var(--mut)}
+@media(max-width:720px){ .ph{grid-template-columns:1fr}.ph .pr{text-align:left} }
+
 @media(max-width:860px){ .oferta{grid-template-columns:1fr} }
 @media(max-width:720px){ main{padding:12px 8px} .hero h1{font-size:22px} }
 /* Franja en directo */
@@ -182,6 +188,7 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
   <div class="clocks" id="clocks"></div>
 
   <h2 id="h-top"></h2><div class="note" id="n-top"></div>
+  <div id="pick-hoy"></div>
   <div id="top-list"></div>
 
   <h2 id="h-val"></h2><div class="note" id="n-val"></div>
@@ -222,6 +229,7 @@ es:{h1:'Predicciones deportivas con <span>datos reales</span>',
  n_all:"Todas",n_futbol:"Fútbol",n_tenis:"Tenis",n_baloncesto:"Baloncesto",n_hockey:"Hockey",n_general:"Otros deportes",more:"Ver más noticias",ago_h:"hace %d h",ago_m:"hace %d min",
  of_h:"Todos los pronósticos del día en tu Telegram privado y en tu correo",of_l:["Todos los partidos de 12 deportes, no solo los 3 gratis","Tu Telegram personal con los pronósticos de tus deportes","Resultados en directo y balance de cada noche","Historial público: cada acierto y cada fallo, sin promesas de ganancias"],
  of_b:"Hazte Premium · %s/mes",of_f:"Crear cuenta gratis",of_f2:"Mi cuenta y mis avisos",of_n:"Pago seguro con Stripe · cancelas cuando quieras · solo +18",
+ ph_t:"🎁 Pronóstico gratis de hoy",ph_r:"Nuestro modelo le da un %p de probabilidad%c. Es el más claro de los próximos partidos.",ph_c:"; la mejor cuota (%q en %h) supone un %i",ph_v:"Ver el análisis →",
  h_ev:"Cómo funciona el valor esperado",ev:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],ev_rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.",
  h_hist:"Nuestro historial real: aciertos y fallos",n_hist:"Predicciones publicadas antes de cada partido y ya resueltas. No se borra ni se cambia ninguna. Acertar el favorito no significa ganar dinero apostando: no prometemos ganancias.",
  hist_tot:"en total",hist_res:"resueltas",hist_ver:"Ver cada acierto y cada fallo →",
@@ -246,6 +254,7 @@ en:{h1:'Sports predictions built on <span>real data</span>',
  n_all:"All",n_futbol:"Football",n_tenis:"Tennis",n_baloncesto:"Basketball",n_hockey:"Hockey",n_general:"Other sports",more:"More news",ago_h:"%dh ago",ago_m:"%d min ago",
  of_h:"Every prediction of the day in your private Telegram and your inbox",of_l:["Every game across 12 sports, not just the 3 free picks","Your personal Telegram with the picks for your sports","Live results and a nightly balance","Public record: every hit and every miss, no profit promises"],
  of_b:"Go Premium · %s/month",of_f:"Create a free account",of_f2:"My account and alerts",of_n:"Secure payment with Stripe · cancel any time · 18+ only",
+ ph_t:"🎁 Today's free pick",ph_r:"Our model gives it a %p win probability%c. It is the clearest of the upcoming games.",ph_c:"; the best price (%q at %h) implies %i",ph_v:"See the analysis →",
  h_ev:"How expected value works",ev:[["We calculate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a sportsbook pays that team at +100 (2.00), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],ev_rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER.",
  h_hist:"Our real track record: hits and misses",n_hist:"Predictions published before each game and already settled. None is ever deleted or edited. Picking the favourite does not mean making money betting: we promise no profits.",
  hist_tot:"overall",hist_res:"settled",hist_ver:"See every hit and every miss →",
@@ -391,6 +400,16 @@ function render(){
   var cnt={}, top=[];
   px.slice().sort(function(a,b){ return b.prob-a.prob; }).forEach(function(x){ cnt[x.dep]=(cnt[x.dep]||0)+1; if(cnt[x.dep]<=3) top.push(x); });
   top=top.slice(0,12);
+  /* Pronostico gratis de hoy: el mas claro, con su razon en 2 lineas (patron «Best Bets» de la competencia, sin prometer nada) */
+  var ph=top[0], el=document.getElementById("pick-hoy");
+  if(ph&&el){
+    var usq=function(d){ return d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1)); };
+    var cq=ph.cuota?t("ph_c").replace("%q",lang==="en"?usq(ph.cuota):dec(ph.cuota,2)).replace("%h",esc(ph.casa||"")).replace("%i",pc(1/ph.cuota)):"";
+    el.innerHTML='<a class="ph" href="'+esc(ph.url)+'"><span class="ic">'+DEP[ph.dep].ic+'</span><div><span class="tg">'+t("ph_t")+'</span>'
+      +'<h3>'+esc(ph.pick)+' <small style="color:var(--mut);font-weight:500">· '+esc(ph.a)+(ph.b?' – '+esc(ph.b):'')+'</small></h3>'
+      +'<p>'+t("ph_r").replace("%p",pc(ph.prob)).replace("%c",cq)+' '+esc(fwhen(ph.fecha))+' · '+esc(ph.comp||"")+'</p></div>'
+      +'<div class="pr"><b>'+pc(ph.prob)+'</b><small>'+t("ph_v")+'</small></div></a>';
+  } else if(el){ el.innerHTML=""; }
   document.getElementById("top-list").innerHTML= top.length ? '<div class="list">'+top.map(function(x){return fila(x,false);}).join("")+'</div>' : '<div class="empty">'+t("notop")+'</div>';
   var val=px.filter(function(x){ return x.valor; }).sort(function(a,b){ return a.fecha<b.fecha?-1:1; }).slice(0,10);
   document.getElementById("val-list").innerHTML= val.length ? '<div class="list">'+val.map(function(x){return fila(x,true);}).join("")+'</div>' : '<div class="empty">'+t("noval")+'</div>';
