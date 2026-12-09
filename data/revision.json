@@ -1,22 +1,27 @@
 {
- "fecha": "2026-12-09 07:09 UTC",
- "estado": "aviso",
- "errores": [],
+ "fecha": "2026-12-09 22:12 UTC",
+ "estado": "error",
+ "errores": [
+  "contenido_historial.json: la prediccion None aparece repetida en el historial."
+ ],
  "avisos": [
-  "carreras_motogp.json lleva 115 horas sin cambios (fuera de temporada).",
-  "equipos_ufc_historial.json: Israel Adesanya - Shara Magomedov se jugo hace 3 dias y aun no tiene resultado.",
+  "carreras_motogp.json lleva 130 horas sin cambios (fuera de temporada).",
+  "carreras_f1_historial.json: Abu Dhabi Grand Prix -  se jugo hace 3 dias y aun no tiene resultado.",
+  "equipos_ufc_historial.json: Israel Adesanya - Shara Magomedov se jugo hace 4 dias y aun no tiene resultado.",
   "historial.json: Inter Miami CF - Columbus Crew se jugo hace 6 dias y aun no tiene resultado.",
   "historial.json: Chicago Fire FC - Charlotte FC se jugo hace 6 dias y aun no tiene resultado.",
   "historial.json: FC Dallas - Portland Timbers se jugo hace 6 dias y aun no tiene resultado.",
   "historial.json: Nashville SC - FC Cincinnati se jugo hace 6 dias y aun no tiene resultado.",
   "historial.json: Vancouver Whitecaps - Real Salt Lake se jugo hace 6 dias y aun no tiene resultado.",
+  "historial.json: ADO Den Haag - SBV Excelsior se jugo hace 3 dias y aun no tiene resultado.",
+  "Telegram: hoy no se han enviado los pronosticos de la manana (ultimo: 2026-12-04).",
   "Telegram: el ultimo balance del dia enviado es del 2026-12-03.",
   "Telegram: no se ha avisado de ningun resultado ni hoy ni ayer."
  ],
  "bien": [
   "117 archivos de datos leidos sin problemas",
-  "201 probabilidades publicadas revisadas",
-  "3254 predicciones resueltas del historial publico comprobadas (ninguna borrada ni cambiada)",
+  "204 probabilidades publicadas revisadas",
+  "historial revisado",
   "vigilante de Telegram revisado",
   "web publicada respondiendo",
   "16 paginas, el menu y los archivos que usan revisados",
