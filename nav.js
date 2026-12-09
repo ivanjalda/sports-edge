@@ -332,7 +332,7 @@
         +'<span class="tx"><b>'+w[3]+'</b><span>'+t[w[4]]+'</span><i>'+t.ow_go+'</i></span></a>'; }).join("")+'</div></div>'
       +'<div class="dots" id="se-ow-d">'+ORDEN_WEBS.map(function(w,i){ return '<button aria-label="'+(i+1)+'" onclick="seOwIr('+i+')"></button>'; }).join("")+'</div>'
       +'<div class="se-resp">🔞 '+t.resp+'</div>'
-      +'<div class="se-leg">'+t.leg.map(function(x,i){ return '<a href="legal.html#'+["privacidad","cookies","aviso","juego"][i]+'">'+x+'</a>'; }).join(" · ")
+      +'<div class="se-leg">'+t.leg.map(function(x,i){ return '<a href="'+["legal.html#privacidad","cookies.html","legal.html#aviso","legal.html#juego"][i]+'">'+x+'</a>'; }).join(" · ")
       +'<span>© '+new Date().getFullYear()+' SportEVLab · Community16 LLC</span></div>';
     if(ex){ ex.innerHTML=html; }
     else {
