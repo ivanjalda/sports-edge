@@ -427,6 +427,16 @@ def main():
 
     stamp = t_ahora.strftime("%Y-%m-%d %H:%M UTC")
 
+    # Partidos que nunca tuvieron resultado oficial (p. ej. el tercer partido de una eliminatoria al mejor de tres
+    # que no se juega porque ya la gano el rival, aplazados o suspendidos): pasados 5 dias se marcan "anulado" y no cuentan
+    # ni como acierto ni como fallo. Es la misma regla que ya usan equipos.py y tenis.py, con 2 dias de margen
+    # respecto al error de la revision diaria (7 dias). Si despues llega el resultado oficial, vuelve a contar normal.
+    for p in lista:
+        if p.get("resultado") is None and not p.get("anulado") and parse_fecha(p["fecha"]) < t_ahora - timedelta(days=5):
+            p["anulado"] = True
+        elif p.get("resultado") is not None and p.get("anulado"):
+            p.pop("anulado", None)
+
     hist["predicciones"] = lista
     hist["actualizado"] = stamp
     guardar_json("historial.json", hist)

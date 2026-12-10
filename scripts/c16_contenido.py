@@ -7,7 +7,7 @@ Como elige la pagina (en este orden, nunca la de ayer ni las de los ultimos dias
   1) paginas con fecha reciente (<lastmod> del mapa del sitio o, si no hay, fecha del ultimo cambio en git): la mas nueva primero;
   2) paginas prioritarias de venta (config «paginas_prioritarias» o la lista PRIORITARIAS de abajo), por orden;
   3) el resto, rotando (la que lleva mas tiempo sin salir; nunca por orden alfabetico fijo).
-Lo ya publicado se apunta en data/contenido_historial.json."""
+Lo ya publicado se apunta en data/contenido_publicado.json."""
 import hashlib
 import json
 import os
@@ -21,7 +21,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import c16_viralidad as V  # noqa: E402
 
-HISTORIAL = os.path.join(RAIZ, "data", "contenido_historial.json")
+HISTORIAL = os.path.join(RAIZ, "data", "contenido_publicado.json")
 ULTIMA = os.path.join(RAIZ, "publicaciones", "ultima.json")
 DIAS_FRESCA = 2          # una pagina con fecha de hace <= 2 dias cuenta como «nueva»
 PRIORITARIAS = ["premium.html", "guia.html", "estadisticas.html", "directo.html", "futbol.html", "tenis.html",
