@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-10 10:46 UTC",
+ "actualizado": "2026-12-10 23:51 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-12-10T03:00:00Z",
+ "datos_hasta": "2026-12-10T21:00:00Z",
  "total": {
-  "n": 7635,
+  "n": 7636,
   "aciertos": 5542,
-  "acierto": 0.7259,
+  "acierto": 0.7258,
   "ic": [
    0.7157,
-   0.7358
+   0.7357
   ],
   "brier": 0.179
  },
  "base_local": {
-  "n": 7635,
-  "acierto": 0.6585
+  "n": 7636,
+  "acierto": 0.6586
  },
  "base_balance": {
-  "n": 5291,
-  "acierto": 0.6655,
-  "nuestro": 0.7038
+  "n": 5292,
+  "acierto": 0.6653,
+  "nuestro": 0.7037
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 6030,
-   "conf": 0.7875,
-   "acierto": 0.7741,
+   "n": 6031,
+   "conf": 0.7874,
+   "acierto": 0.774,
    "ic": [
-    0.7634,
-    0.7845
+    0.7633,
+    0.7844
    ]
   },
   {
@@ -59,15 +59,15 @@
    "desde": 50,
    "hasta": 60,
    "n": 1605,
-   "prometido": 0.5494,
+   "prometido": 0.5493,
    "real": 0.5445
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 1643,
+   "n": 1644,
    "prometido": 0.6505,
-   "real": 0.6391
+   "real": 0.6387
   },
   {
    "desde": 70,
@@ -103,24 +103,24 @@
    "brier": 0.1826
   },
   "2027": {
-   "n": 1783,
+   "n": 1784,
    "aciertos": 1321,
-   "acierto": 0.7409,
+   "acierto": 0.7405,
    "ic": [
-    0.72,
-    0.7607
+    0.7196,
+    0.7603
    ],
    "brier": 0.167
   }
  },
  "fases": {
   "regular": {
-   "n": 7530,
+   "n": 7531,
    "aciertos": 5475,
-   "acierto": 0.7271,
+   "acierto": 0.727,
    "ic": [
-    0.7169,
-    0.737
+    0.7168,
+    0.7369
    ],
    "brier": 0.1786
   },
@@ -147,17 +147,26 @@
    "brier": 0.167
   },
   "visitante": {
-   "n": 1790,
+   "n": 1791,
    "aciertos": 1152,
-   "acierto": 0.6436,
+   "acierto": 0.6432,
    "ic": [
-    0.6211,
-    0.6654
+    0.6207,
+    0.6651
    ],
-   "brier": 0.218
+   "brier": 0.2181
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-10T21:00:00Z",
+   "local": "Portland Pilots",
+   "visitante": "Lamar Cardinals",
+   "marcador": "88-79",
+   "fav": "Lamar Cardinals",
+   "pp": 0.5038,
+   "ok": false
+  },
   {
    "fecha": "2026-12-10T03:00:00Z",
    "local": "Nevada Wolf Pack",
@@ -373,15 +382,6 @@
    "fav": "Siena Saints",
    "pp": 0.5867,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-10T00:00:00Z",
-   "local": "East Carolina Pirates",
-   "visitante": "Coastal Carolina Chanticleers",
-   "marcador": "53-59",
-   "fav": "East Carolina Pirates",
-   "pp": 0.678,
-   "ok": false
   }
  ],
  "motor": {
@@ -396,13 +396,13 @@
   },
   "sd": 16.16,
   "motor": {
-   "n": 7635,
-   "acierto": 0.7259,
+   "n": 7636,
+   "acierto": 0.7258,
    "brier": 0.179,
    "logloss": 0.5297
   },
   "elo_basico": {
-   "n": 7635,
+   "n": 7636,
    "acierto": 0.7146,
    "brier": 0.1866,
    "logloss": 0.5526
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 7635,
-   "acierto": 0.6585
+   "n": 7636,
+   "acierto": 0.6586
   },
   "temporadas_prueba": [
    2026,
