@@ -334,6 +334,8 @@
       +'<div class="se-resp">🔞 '+t.resp+'</div>'
       +'<div class="se-leg">'+t.leg.map(function(x,i){ return '<a href="'+["legal.html#privacidad","cookies.html","legal.html#aviso","legal.html#juego"][i]+'">'+x+'</a>'; }).join(" · ")
       +'<span>© '+new Date().getFullYear()+' SportEVLab · Community16 LLC</span></div>';
+    // La fila fija «Privacidad / Privacy · Aviso legal / Terms…» (para buscadores) ya sale traducida aqui: se oculta para no repetirla en dos idiomas.
+    try{ Array.prototype.forEach.call(document.querySelectorAll("body > p.note"),function(p){ if(p.querySelector('a[href="legal.html#privacidad"]')) p.style.display="none"; }); }catch(e){}
     if(ex){ ex.innerHTML=html; }
     else {
       var d=document.createElement("section"); d.className="se-ow"; d.id="se-ow"; d.innerHTML=html;
