@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T20:52:53+00:00",
+ "actualizado": "2026-12-10T09:33:23+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -74,6 +74,56 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T07:11:48Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T03:03:33Z",
+   "fallos_recientes": 5
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T03:03:04Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T23:25:31Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T04:14:57Z",
+   "fallos_recientes": 0
+  },
+  "c16-competencia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T22:20:47Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:44:27Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:37:18Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:27:03Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T20:52:59Z",
+   "fallos_recientes": 0
+  },
   "equipo-estadio.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T20:47:18Z",
@@ -83,58 +133,13 @@
    "resultado": "success",
    "fecha": "2026-12-09T19:57:50Z",
    "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:31:39Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-09T17:22:48Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T07:09:36Z",
-   "fallos_recientes": 4
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T07:09:15Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T06:09:27Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T05:41:34Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T04:55:35Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T20:21:49Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T18:59:04Z",
-   "fallos_recientes": 0
   }
  },
  "problemas": [
   {
    "gravedad": "medio",
    "codigo": "inestable_revision.yml",
-   "texto": "revision.yml falló 4 de sus 10 últimas ejecuciones"
+   "texto": "revision.yml falló 5 de sus 10 últimas ejecuciones"
   }
  ],
  "pendientes": [
