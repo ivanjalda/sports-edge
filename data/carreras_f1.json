@@ -1,10 +1,10 @@
 {
  "serie": "f1",
  "nombre": "Fórmula 1",
- "actualizado": "2026-12-09 22:10 UTC",
+ "actualizado": "2026-12-10 03:01 UTC",
  "proximo": null,
- "descargando": true,
- "abandono": 0.1246,
+ "descargando": false,
+ "abandono": 0.1268,
  "motor": {
   "k": 4.0,
   "w": 1.0,
@@ -12,20 +12,20 @@
   "t_grid": 50.0,
   "c_grid": 70.0,
   "prueba_previa": {
-   "carreras": 46,
-   "favorito_gana": 0.2174,
-   "logloss": 1.863,
-   "podio": 0.5217,
-   "pole_gana": 0.6522
+   "carreras": 47,
+   "favorito_gana": 0.234,
+   "logloss": 1.8448,
+   "podio": 0.5248,
+   "pole_gana": 0.6383
   },
   "prueba_parrilla": {
-   "carreras": 46,
-   "favorito_gana": 0.6739,
-   "logloss": 1.0601,
+   "carreras": 47,
+   "favorito_gana": 0.6596,
+   "logloss": 1.0736,
    "podio": 0.6667,
-   "pole_gana": 0.6522
+   "pole_gana": 0.6383
   },
-  "azar_logloss": 3.0289,
+  "azar_logloss": 3.0302,
   "temporadas_prueba": [
    2025,
    2026
@@ -35,189 +35,211 @@
   {
    "n": "Max Verstappen",
    "eq": "Red Bull",
-   "piloto": 126.5,
-   "total": 160.4
+   "piloto": 131.2,
+   "total": 167.1
   },
   {
    "n": "Andrea Kimi Antonelli",
    "eq": "Mercedes",
-   "piloto": 95.9,
-   "total": 150.2
+   "piloto": 97.0,
+   "total": 153.6
   },
   {
    "n": "Lando Norris",
    "eq": "McLaren",
-   "piloto": 113.1,
-   "total": 135.9
+   "piloto": 111.0,
+   "total": 137.8
   },
   {
    "n": "George Russell",
    "eq": "Mercedes",
-   "piloto": 50.2,
-   "total": 104.5
-  },
-  {
-   "n": "Lewis Hamilton",
-   "eq": "Ferrari",
-   "piloto": 65.9,
-   "total": 99.6
-  },
-  {
-   "n": "Charles Leclerc",
-   "eq": "Ferrari",
-   "piloto": 63.4,
-   "total": 97.1
+   "piloto": 53.7,
+   "total": 110.3
   },
   {
    "n": "Oscar Piastri",
    "eq": "McLaren",
-   "piloto": 65.1,
-   "total": 88.0
+   "piloto": 75.0,
+   "total": 101.7
+  },
+  {
+   "n": "Lewis Hamilton",
+   "eq": "Ferrari",
+   "piloto": 65.5,
+   "total": 97.8
+  },
+  {
+   "n": "Charles Leclerc",
+   "eq": "Ferrari",
+   "piloto": 61.1,
+   "total": 93.4
   },
   {
    "n": "Isack Hadjar",
    "eq": "Red Bull",
-   "piloto": 30.3,
-   "total": 64.2
+   "piloto": 29.6,
+   "total": 65.6
   },
   {
    "n": "Liam Lawson",
    "eq": "RB F1 Team",
-   "piloto": 25.7,
-   "total": 32.1
+   "piloto": 17.9,
+   "total": 16.6
+  },
+  {
+   "n": "Pierre Gasly",
+   "eq": "Alpine F1 Team",
+   "piloto": 5.9,
+   "total": 7.4
   },
   {
    "n": "Nico Hülkenberg",
    "eq": "Audi",
-   "piloto": 0.7,
-   "total": 6.8
+   "piloto": -1.5,
+   "total": 2.3
+  },
+  {
+   "n": "Franco Colapinto",
+   "eq": "Alpine F1 Team",
+   "piloto": 0.4,
+   "total": 1.9
   },
   {
    "n": "Arvid Lindblad",
    "eq": "RB F1 Team",
    "piloto": -5.2,
-   "total": 1.2
-  },
-  {
-   "n": "Pierre Gasly",
-   "eq": "Alpine F1 Team",
-   "piloto": 0.4,
-   "total": -1.4
-  },
-  {
-   "n": "Franco Colapinto",
-   "eq": "Alpine F1 Team",
-   "piloto": -0.8,
-   "total": -2.5
+   "total": -6.5
   },
   {
    "n": "Gabriel Bortoleto",
    "eq": "Audi",
    "piloto": -17.8,
-   "total": -11.7
+   "total": -14.0
   },
   {
    "n": "Oliver Bearman",
    "eq": "Haas F1 Team",
-   "piloto": -11.7,
-   "total": -32.0
+   "piloto": -4.6,
+   "total": -22.0
   },
   {
    "n": "Carlos Sainz",
    "eq": "Williams",
-   "piloto": -1.3,
-   "total": -45.3
+   "piloto": -1.4,
+   "total": -47.6
   },
   {
    "n": "Rafael Camara",
    "eq": "Haas F1 Team",
-   "piloto": -32.6,
-   "total": -52.8
+   "piloto": -34.0,
+   "total": -51.4
   },
   {
    "n": "Fernando Alonso",
    "eq": "Aston Martin",
-   "piloto": -18.7,
-   "total": -59.5
+   "piloto": -21.6,
+   "total": -66.5
   },
   {
    "n": "Alexander Albon",
    "eq": "Williams",
-   "piloto": -24.5,
-   "total": -68.4
+   "piloto": -28.6,
+   "total": -74.7
   },
   {
    "n": "Lance Stroll",
    "eq": "Aston Martin",
-   "piloto": -37.5,
-   "total": -78.3
+   "piloto": -42.8,
+   "total": -87.7
   },
   {
    "n": "Sergio Pérez",
    "eq": "Cadillac F1 Team",
-   "piloto": -57.8,
-   "total": -126.1
+   "piloto": -61.3,
+   "total": -133.0
   },
   {
    "n": "Valtteri Bottas",
    "eq": "Cadillac F1 Team",
    "piloto": -80.1,
-   "total": -148.4
+   "total": -151.9
   }
  ],
  "equipos": [
   {
    "eq": "Mercedes",
-   "f": 54.3
+   "f": 56.6
   },
   {
    "eq": "Red Bull",
-   "f": 33.9
+   "f": 36.0
   },
   {
    "eq": "Ferrari",
-   "f": 33.7
+   "f": 32.3
   },
   {
    "eq": "McLaren",
-   "f": 22.8
-  },
-  {
-   "eq": "RB F1 Team",
-   "f": 6.4
+   "f": 26.7
   },
   {
    "eq": "Audi",
-   "f": 6.1
+   "f": 3.8
   },
   {
    "eq": "Alpine F1 Team",
-   "f": -1.8
+   "f": 1.6
+  },
+  {
+   "eq": "RB F1 Team",
+   "f": -1.3
   },
   {
    "eq": "Haas F1 Team",
-   "f": -20.2
+   "f": -17.4
   },
   {
    "eq": "Aston Martin",
-   "f": -40.8
+   "f": -44.9
   },
   {
    "eq": "Williams",
-   "f": -44.0
+   "f": -46.1
   },
   {
    "eq": "Cadillac F1 Team",
-   "f": -68.3
+   "f": -71.8
   }
  ],
  "directo": {
-  "carreras": 2,
-  "favorito_gana": 1,
-  "acierto": 0.5,
+  "carreras": 3,
+  "favorito_gana": 2,
+  "acierto": 0.6667,
   "podio": 0.6667
  },
  "recientes": [
+  {
+   "nombre": "Abu Dhabi Grand Prix",
+   "fecha": "2026-12-06T13:00:00Z",
+   "tipo": "previa",
+   "fav": {
+    "id": "max_verstappen",
+    "n": "Max Verstappen",
+    "pw": 0.3555
+   },
+   "resultado": {
+    "ganador": "max_verstappen",
+    "ganador_n": "Max Verstappen",
+    "podio_n": [
+     "Max Verstappen",
+     "Oscar Piastri",
+     "Andrea Kimi Antonelli"
+    ],
+    "acierto": true,
+    "p_ganador": 0.3555,
+    "podio_acertados": 2
+   }
+  },
   {
    "nombre": "Qatar Grand Prix",
    "fecha": "2026-11-29T16:00:00Z",
@@ -265,6 +287,12 @@
  ],
  "ultimas": [
   {
+   "nombre": "Abu Dhabi Grand Prix",
+   "fecha": "2026-12-06T13:00:00Z",
+   "ganador": "Max Verstappen",
+   "equipo": "Red Bull"
+  },
+  {
    "nombre": "Qatar Grand Prix",
    "fecha": "2026-11-29T16:00:00Z",
    "ganador": "Andrea Kimi Antonelli",
@@ -305,12 +333,6 @@
    "fecha": "2026-10-04T07:00:00Z",
    "ganador": "Max Verstappen",
    "equipo": "Red Bull"
-  },
-  {
-   "nombre": "Azerbaijan Grand Prix",
-   "fecha": "2026-09-26T11:00:00Z",
-   "ganador": "George Russell",
-   "equipo": "Mercedes"
   }
  ],
  "fuentes": "Jolpica (Ergast) · resultados oficiales F1",
