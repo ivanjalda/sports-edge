@@ -2,10 +2,10 @@
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "100 unidades vigiladas (86 motores + 14 workflows) · 8 puntuadas · 92 nuevas sin datos suficientes · puntuación media 78 · 10 % peor: revision.yml",
+ "resumen": "100 unidades vigiladas (86 motores + 14 workflows) · 9 puntuadas · 91 nuevas sin datos suficientes · puntuación media 82 · 10 % peor: correo.yml",
  "estado": "ok",
  "unidades": 100,
- "evaluadas": 8,
+ "evaluadas": 9,
  "nuevas": [
   "accesibilidad",
   "acierto_directo_ligas",
@@ -95,32 +95,44 @@
   "youtube_guiones",
   "c16-competencia.yml",
   "c16-prediccion.yml",
-  "c16-publicar.yml",
   "c16-viralidad.yml",
   "equipo-estadio.yml",
   "telegram.yml"
  ],
- "media": 78,
+ "media": 82,
  "bottom10": [
   {
-   "id": "revision.yml",
+   "id": "correo.yml",
    "tipo": "workflow",
-   "n": 30,
-   "score": 63,
-   "fiab": 0.4,
-   "prod": 1.0,
+   "n": 10,
+   "score": 67,
+   "fiab": 0.7,
+   "prod": null,
    "efic": 1.0,
    "valor": 0.0,
    "nivel": "medio",
-   "nombre": "Revision diaria",
+   "nombre": "Correo diario",
    "minutos_medios": 0.3
   }
  ],
  "ranking": [
   {
-   "id": "director-yarvis.yml",
+   "id": "c16-publicar.yml",
    "tipo": "workflow",
    "n": 6,
+   "score": 100,
+   "fiab": 1.0,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "C16 revisar veto y publicar",
+   "minutos_medios": 0.1
+  },
+  {
+   "id": "director-yarvis.yml",
+   "tipo": "workflow",
+   "n": 9,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -128,12 +140,12 @@
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Director (informa a YARVIS)",
-   "minutos_medios": 0.3
+   "minutos_medios": 0.2
   },
   {
    "id": "mejora.yml",
    "tipo": "workflow",
-   "n": 10,
+   "n": 12,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -146,10 +158,10 @@
   {
    "id": "mantenimiento.yml",
    "tipo": "workflow",
-   "n": 22,
-   "score": 84,
+   "n": 25,
+   "score": 83,
    "fiab": 1.0,
-   "prod": 0.64,
+   "prod": 0.62,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "alto",
@@ -157,9 +169,22 @@
    "minutos_medios": 0.3
   },
   {
+   "id": "engine.yml",
+   "tipo": "workflow",
+   "n": 30,
+   "score": 76,
+   "fiab": 1.0,
+   "prod": 0.53,
+   "efic": 0.67,
+   "valor": 0.5,
+   "nivel": "alto",
+   "nombre": "Motor",
+   "minutos_medios": 8.6
+  },
+  {
    "id": "resultados.yml",
    "tipo": "workflow",
-   "n": 19,
+   "n": 20,
    "score": 75,
    "fiab": 1.0,
    "prod": null,
@@ -167,20 +192,7 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Resultados Telegram",
-   "minutos_medios": 332.2
-  },
-  {
-   "id": "engine.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 73,
-   "fiab": 1.0,
-   "prod": 0.44,
-   "efic": 0.68,
-   "valor": 0.5,
-   "nivel": "medio",
-   "nombre": "Motor",
-   "minutos_medios": 8.5
+   "minutos_medios": 332.4
   },
   {
    "id": "premium.yml",
@@ -188,12 +200,25 @@
    "n": 30,
    "score": 73,
    "fiab": 1.0,
-   "prod": 0.1,
+   "prod": 0.11,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "medio",
    "nombre": "Premium",
    "minutos_medios": 0.3
+  },
+  {
+   "id": "revision.yml",
+   "tipo": "workflow",
+   "n": 30,
+   "score": 70,
+   "fiab": 0.57,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 0.0,
+   "nivel": "medio",
+   "nombre": "Revision diaria",
+   "minutos_medios": 0.2
   },
   {
    "id": "correo.yml",
@@ -207,25 +232,12 @@
    "nivel": "medio",
    "nombre": "Correo diario",
    "minutos_medios": 0.3
-  },
-  {
-   "id": "revision.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 63,
-   "fiab": 0.4,
-   "prod": 1.0,
-   "efic": 1.0,
-   "valor": 0.0,
-   "nivel": "medio",
-   "nombre": "Revision diaria",
-   "minutos_medios": 0.3
   }
  ],
- "segundos": 15.3,
+ "segundos": 15.0,
  "ventas": false,
  "rol": "Analista de Modelos y Resultados",
  "motor": "aprendizaje",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Estadio · SportEVLab, Analista de Modelos y Resultados"
 }

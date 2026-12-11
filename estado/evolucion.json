@@ -3,13 +3,22 @@
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "revision.yml",
+   "unidad": "correo.yml",
    "tipo": "workflow",
-   "score": 63,
-   "area": "Datos y producto",
+   "score": 67,
+   "area": "Captación por email",
    "punto_flojo": "fiab",
    "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
-   "sustitutos": [],
+   "sustitutos": [
+    {
+     "id": "secuencia_reenganche",
+     "idea": "Secuencia de 3 correos para suscriptores que llevan 30 días sin abrir"
+    },
+    {
+     "id": "segmentos_intereses",
+     "idea": "Segmentar la lista por interés (según la página donde se apuntaron) y preparar un envío distinto por segmento"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -18,7 +27,7 @@
   "SEO y páginas nuevas": 54,
   "Ventas y conversión": 27,
   "Captación por email": 25,
-  "Redes sociales": 38,
+  "Redes sociales": 39,
   "Marketplaces y afiliados": 18,
   "Comunidad y soporte": 28,
   "Datos y producto": 78,
@@ -36,6 +45,6 @@
  "ventas": false,
  "rol": "Analista de Modelos y Resultados",
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Estadio · SportEVLab, Analista de Modelos y Resultados"
 }
