@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-10 23:51 UTC",
+ "actualizado": "2026-12-11 11:49 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-12-09T00:00:00Z",
+ "datos_hasta": "2026-12-11T00:00:00Z",
  "total": {
-  "n": 1511,
-  "aciertos": 992,
+  "n": 1514,
+  "aciertos": 994,
   "acierto": 0.6565,
   "ic": [
    0.6322,
    0.68
   ],
-  "brier": 0.2197
+  "brier": 0.2196
  },
  "base_local": {
-  "n": 1511,
-  "acierto": 0.5599
+  "n": 1514,
+  "acierto": 0.5594
  },
  "base_balance": {
-  "n": 1113,
-  "acierto": 0.6208,
-  "nuestro": 0.6721
+  "n": 1116,
+  "acierto": 0.621,
+  "nuestro": 0.672
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 979,
-   "conf": 0.7132,
-   "acierto": 0.7038,
+   "n": 981,
+   "conf": 0.7133,
+   "acierto": 0.7034,
    "ic": [
-    0.6744,
-    0.7315
+    0.674,
+    0.7311
    ]
   },
   {
    "min": 0.7,
-   "n": 491,
-   "conf": 0.7784,
-   "acierto": 0.7393,
+   "n": 492,
+   "conf": 0.7785,
+   "acierto": 0.7398,
    "ic": [
-    0.6987,
-    0.7762
+    0.6993,
+    0.7766
    ]
   },
   {
    "min": 0.8,
-   "n": 161,
-   "conf": 0.8482,
-   "acierto": 0.8261,
+   "n": 162,
+   "conf": 0.8483,
+   "acierto": 0.8272,
    "ic": [
-    0.7601,
-    0.8768
+    0.7615,
+    0.8776
    ]
   }
  ],
@@ -58,16 +58,16 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 532,
+   "n": 533,
    "prometido": 0.5478,
-   "real": 0.5695
+   "real": 0.5704
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 488,
+   "n": 489,
    "prometido": 0.6477,
-   "real": 0.668
+   "real": 0.6667
   },
   {
    "desde": 70,
@@ -79,9 +79,9 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 143,
-   "prometido": 0.839,
-   "real": 0.8112
+   "n": 144,
+   "prometido": 0.8392,
+   "real": 0.8125
   },
   {
    "desde": 90,
@@ -103,21 +103,21 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 464,
-   "aciertos": 301,
-   "acierto": 0.6487,
+   "n": 467,
+   "aciertos": 303,
+   "acierto": 0.6488,
    "ic": [
-    0.6042,
-    0.6908
+    0.6045,
+    0.6907
    ],
-   "brier": 0.2253
+   "brier": 0.2252
   }
  },
  "fases": {
   "regular": {
-   "n": 1496,
-   "aciertos": 981,
-   "acierto": 0.6557,
+   "n": 1499,
+   "aciertos": 983,
+   "acierto": 0.6558,
    "ic": [
     0.6313,
     0.6794
@@ -137,27 +137,54 @@
  },
  "elige": {
   "local": {
-   "n": 937,
-   "aciertos": 632,
-   "acierto": 0.6745,
+   "n": 939,
+   "aciertos": 633,
+   "acierto": 0.6741,
    "ic": [
-    0.6438,
-    0.7037
+    0.6435,
+    0.7033
    ],
    "brier": 0.212
   },
   "visitante": {
-   "n": 574,
-   "aciertos": 360,
-   "acierto": 0.6272,
+   "n": 575,
+   "aciertos": 361,
+   "acierto": 0.6278,
    "ic": [
-    0.5869,
-    0.6658
+    0.5876,
+    0.6664
    ],
-   "brier": 0.2322
+   "brier": 0.2321
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-11T00:00:00Z",
+   "local": "St. Lawrence Saints",
+   "visitante": "Vermont Catamounts",
+   "marcador": "2-5",
+   "fav": "Vermont Catamounts",
+   "pp": 0.5913,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-11T00:00:00Z",
+   "local": "Army Black Knights",
+   "visitante": "Penn State Nittany Lions",
+   "marcador": "1-2",
+   "fav": "Army Black Knights",
+   "pp": 0.6421,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-10T23:30:00Z",
+   "local": "Dartmouth Big Green",
+   "visitante": "Stonehill Stonehill",
+   "marcador": "6-1",
+   "fav": "Dartmouth Big Green",
+   "pp": 0.8717,
+   "ok": true
+  },
   {
    "fecha": "2026-12-09T00:00:00Z",
    "local": "Cornell Big Red",
@@ -227,7 +254,7 @@
    "visitante": "Niagara Purple Eagles",
    "marcador": "3-2",
    "fav": "Niagara Purple Eagles",
-   "pp": 0.5397,
+   "pp": 0.5396,
    "ok": false
   },
   {
@@ -353,34 +380,7 @@
    "visitante": "Minnesota Golden Gophers",
    "marcador": "7-5",
    "fav": "Minnesota Golden Gophers",
-   "pp": 0.573,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Union Dutchmen",
-   "visitante": "Harvard Crimson",
-   "marcador": "3-4",
-   "fav": "Union Dutchmen",
-   "pp": 0.5656,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Vermont Catamounts",
-   "visitante": "Providence Friars",
-   "marcador": "1-5",
-   "fav": "Providence Friars",
-   "pp": 0.7316,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T22:00:00Z",
-   "local": "Colgate Raiders",
-   "visitante": "Boston University Terriers",
-   "marcador": "5-4",
-   "fav": "Boston University Terriers",
-   "pp": 0.6315,
+   "pp": 0.5729,
    "ok": false
   }
  ],
@@ -396,16 +396,16 @@
   },
   "sd": 2.882,
   "motor": {
-   "n": 1511,
+   "n": 1514,
    "acierto": 0.6565,
-   "brier": 0.2197,
-   "logloss": 0.6298
+   "brier": 0.2196,
+   "logloss": 0.6296
   },
   "elo_basico": {
-   "n": 1511,
-   "acierto": 0.64,
-   "brier": 0.2251,
-   "logloss": 0.6414
+   "n": 1514,
+   "acierto": 0.6394,
+   "brier": 0.225,
+   "logloss": 0.6413
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1511,
-   "acierto": 0.5599
+   "n": 1514,
+   "acierto": 0.5594
   },
   "temporadas_prueba": [
    2026,

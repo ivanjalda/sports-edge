@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-10 23:51 UTC",
+ "actualizado": "2026-12-11 11:49 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-12-08T01:15:00Z",
+ "datos_hasta": "2026-12-11T01:15:00Z",
  "total": {
-  "n": 476,
-  "aciertos": 309,
-  "acierto": 0.6492,
+  "n": 477,
+  "aciertos": 310,
+  "acierto": 0.6499,
   "ic": [
-   0.6052,
-   0.6907
+   0.606,
+   0.6914
   ],
-  "brier": 0.2185
+  "brier": 0.2184
  },
  "base_local": {
-  "n": 476,
-  "acierto": 0.5315
+  "n": 477,
+  "acierto": 0.5304
  },
  "base_balance": {
-  "n": 284,
-  "acierto": 0.7077,
-  "nuestro": 0.6796
+  "n": 285,
+  "acierto": 0.7088,
+  "nuestro": 0.6807
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 164,
+   "n": 165,
    "prometido": 0.5508,
-   "real": 0.5488
+   "real": 0.5515
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 192,
-   "aciertos": 123,
-   "acierto": 0.6406,
+   "n": 193,
+   "aciertos": 124,
+   "acierto": 0.6425,
    "ic": [
-    0.5706,
-    0.7051
+    0.5727,
+    0.7067
    ],
-   "brier": 0.2146
+   "brier": 0.2145
   }
  },
  "fases": {
   "regular": {
-   "n": 463,
-   "aciertos": 300,
-   "acierto": 0.6479,
+   "n": 464,
+   "aciertos": 301,
+   "acierto": 0.6487,
    "ic": [
-    0.6034,
-    0.6901
+    0.6042,
+    0.6908
    ],
    "brier": 0.2195
   },
@@ -147,17 +147,26 @@
    "brier": 0.2105
   },
   "visitante": {
-   "n": 204,
-   "aciertos": 130,
-   "acierto": 0.6373,
+   "n": 205,
+   "aciertos": 131,
+   "acierto": 0.639,
    "ic": [
-    0.5693,
-    0.7001
+    0.5713,
+    0.7017
    ],
-   "brier": 0.2291
+   "brier": 0.229
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-11T01:15:00Z",
+   "local": "New England Patriots",
+   "visitante": "Minnesota Vikings",
+   "marcador": "9-10",
+   "fav": "Minnesota Vikings",
+   "pp": 0.5513,
+   "ok": true
+  },
   {
    "fecha": "2026-12-08T01:15:00Z",
    "local": "Seattle Seahawks",
@@ -373,15 +382,6 @@
    "fav": "New York Giants",
    "pp": 0.6848,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Cincinnati Bengals",
-   "visitante": "New Orleans Saints",
-   "marcador": "19-9",
-   "fav": "Cincinnati Bengals",
-   "pp": 0.8236,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.22,
+  "sd": 14.213,
   "motor": {
-   "n": 476,
-   "acierto": 0.6492,
-   "brier": 0.2185,
-   "logloss": 0.6256
+   "n": 477,
+   "acierto": 0.6499,
+   "brier": 0.2184,
+   "logloss": 0.6255
   },
   "elo_basico": {
-   "n": 476,
-   "acierto": 0.6408,
-   "brier": 0.2199,
-   "logloss": 0.6281
+   "n": 477,
+   "acierto": 0.6394,
+   "brier": 0.22,
+   "logloss": 0.6283
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 476,
-   "acierto": 0.5315
+   "n": 477,
+   "acierto": 0.5304
   },
   "temporadas_prueba": [
    2025,

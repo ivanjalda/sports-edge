@@ -1,67 +1,15 @@
 {
- "actualizado": "2026-12-10 23:51 UTC",
+ "actualizado": "2026-12-11 11:49 UTC",
  "liga": "NFL",
- "datos_hasta": "2026-12-08T01:15:00Z",
- "dias_desde_datos": 2,
+ "datos_hasta": "2026-12-11T01:15:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-11T01:15:00Z",
+ "proximo": "2026-12-13T18:00:00Z",
  "predicciones": [
-  {
-   "id": "401873109",
-   "fecha": "2026-12-11T01:15:00Z",
-   "local": "New England Patriots",
-   "visitante": "Minnesota Vikings",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4487,
-   "pv": 0.5513,
-   "elo_l": 1578,
-   "elo_v": 1643,
-   "bal_l": [
-    7,
-    5
-   ],
-   "bal_v": [
-    9,
-    3
-   ],
-   "creada": "2026-12-07 03:50 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.45,
-      "casa": "Matchbook"
-     },
-     "L": {
-      "c": 3.15,
-      "casa": "Matchbook"
-     }
-    },
-    "mercado": {
-     "L": 0.3242,
-     "V": 0.6758
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.4134,
-     "V": -0.2006
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-07 20:36 UTC",
-    "valor": [],
-    "L": 3.15,
-    "V": 1.45
-   }
-  },
   {
    "id": "401873119",
    "fecha": "2026-12-13T18:00:00Z",
@@ -737,9 +685,84 @@
     "L": 2.34,
     "V": 1.73
    }
+  },
+  {
+   "id": "401873123",
+   "fecha": "2026-12-15T01:15:00Z",
+   "local": "Jacksonville Jaguars",
+   "visitante": "Pittsburgh Steelers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5588,
+   "pv": 0.4412,
+   "elo_l": 1622,
+   "elo_v": 1610,
+   "bal_l": [
+    8,
+    4
+   ],
+   "bal_v": [
+    8,
+    4
+   ],
+   "creada": "2026-12-11 11:49 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401873109",
+   "fecha": "2026-12-11T01:15:00Z",
+   "local": "New England Patriots",
+   "visitante": "Minnesota Vikings",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4487,
+   "pv": 0.5513,
+   "elo_l": 1578,
+   "elo_v": 1643,
+   "bal_l": [
+    7,
+    5
+   ],
+   "bal_v": [
+    9,
+    3
+   ],
+   "creada": "2026-12-07 03:50 UTC",
+   "resultado": "V",
+   "marcador": "9-10",
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.45,
+      "casa": "Matchbook"
+     },
+     "L": {
+      "c": 3.15,
+      "casa": "Matchbook"
+     }
+    },
+    "mercado": {
+     "L": 0.3242,
+     "V": 0.6758
+    },
+    "casas": 20,
+    "ev": {
+     "L": 0.4134,
+     "V": -0.2006
+    },
+    "valor": [],
+    "actualizado": "2026-12-10 23:51 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-07 20:36 UTC",
+    "valor": [],
+    "L": 3.15,
+    "V": 1.45
+   }
+  },
   {
    "id": "401873108",
    "fecha": "2026-12-08T01:15:00Z",
@@ -1727,68 +1750,16 @@
     "L": 2.08,
     "V": 1.9
    }
-  },
-  {
-   "id": "401873087",
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Cincinnati Bengals",
-   "visitante": "New Orleans Saints",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8236,
-   "pv": 0.1764,
-   "elo_l": 1628,
-   "elo_v": 1389,
-   "bal_l": [
-    7,
-    3
-   ],
-   "bal_v": [
-    3,
-    7
-   ],
-   "creada": "2026-11-26 04:23 UTC",
-   "resultado": "L",
-   "marcador": "19-9",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.21,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 5.5,
-      "casa": "Unibet (SE)"
-     }
-    },
-    "mercado": {
-     "L": 0.8116,
-     "V": 0.1884
-    },
-    "casas": 20,
-    "ev": {
-     "L": -0.0034,
-     "V": -0.0298
-    },
-    "valor": [],
-    "actualizado": "2026-11-29 16:06 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-11-26 17:37 UTC",
-    "valor": [],
-    "L": 1.2,
-    "V": 5.7
-   }
   }
  ],
  "directo": {
-  "total": 70,
-  "resueltas": 56,
-  "aciertos": 37,
-  "acierto": 0.6607,
+  "total": 71,
+  "resueltas": 57,
+  "aciertos": 38,
+  "acierto": 0.6667,
   "ic": [
-   0.53,
-   0.7708
+   0.5372,
+   0.7751
   ],
   "brier": 0.2014,
   "apuestas": 0,
@@ -1821,14 +1792,14 @@
    "p": 5
   },
   {
-   "equipo": "Detroit Lions",
-   "elo": 1651,
-   "g": 9,
+   "equipo": "Minnesota Vikings",
+   "elo": 1652,
+   "g": 10,
    "p": 3
   },
   {
-   "equipo": "Minnesota Vikings",
-   "elo": 1643,
+   "equipo": "Detroit Lions",
+   "elo": 1651,
    "g": 9,
    "p": 3
   },
@@ -1863,16 +1834,16 @@
    "p": 4
   },
   {
-   "equipo": "New England Patriots",
-   "elo": 1578,
-   "g": 7,
-   "p": 5
-  },
-  {
    "equipo": "Cincinnati Bengals",
    "elo": 1575,
    "g": 8,
    "p": 4
+  },
+  {
+   "equipo": "New England Patriots",
+   "elo": 1570,
+   "g": 7,
+   "p": 6
   },
   {
    "equipo": "Green Bay Packers",
