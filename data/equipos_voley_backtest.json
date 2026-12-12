@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-11 11:49 UTC",
+ "actualizado": "2026-12-12 00:16 UTC",
  "liga": "NCAA",
  "desde": "20250822",
- "datos_hasta": "2026-12-11T02:30:00Z",
+ "datos_hasta": "2026-12-11T19:14:00Z",
  "total": {
-  "n": 10093,
-  "aciertos": 7437,
-  "acierto": 0.7368,
+  "n": 10095,
+  "aciertos": 7439,
+  "acierto": 0.7369,
   "ic": [
    0.7282,
-   0.7453
+   0.7454
   ],
   "brier": 0.1738
  },
  "base_local": {
-  "n": 10093,
-  "acierto": 0.5764
+  "n": 10095,
+  "acierto": 0.5765
  },
  "base_balance": {
-  "n": 7947,
-  "acierto": 0.6996,
-  "nuestro": 0.7542
+  "n": 7949,
+  "acierto": 0.6997,
+  "nuestro": 0.7543
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 7480,
+   "n": 7482,
    "conf": 0.7655,
-   "acierto": 0.8017,
+   "acierto": 0.8018,
    "ic": [
-    0.7925,
-    0.8106
+    0.7926,
+    0.8107
    ]
   },
   {
    "min": 0.7,
-   "n": 5136,
+   "n": 5138,
    "conf": 0.8185,
-   "acierto": 0.8598,
+   "acierto": 0.8599,
    "ic": [
-    0.85,
-    0.869
+    0.8501,
+    0.8691
    ]
   },
   {
@@ -72,9 +72,9 @@
   {
    "desde": 70,
    "hasta": 80,
-   "n": 2317,
+   "n": 2319,
    "prometido": 0.7496,
-   "real": 0.7915
+   "real": 0.7917
   },
   {
    "desde": 80,
@@ -103,14 +103,14 @@
    "brier": 0.1766
   },
   "2026": {
-   "n": 5017,
-   "aciertos": 3715,
-   "acierto": 0.7405,
+   "n": 5019,
+   "aciertos": 3717,
+   "acierto": 0.7406,
    "ic": [
-    0.7282,
-    0.7524
+    0.7283,
+    0.7525
    ],
-   "brier": 0.171
+   "brier": 0.1709
   }
  },
  "fases": {
@@ -125,24 +125,24 @@
    "brier": 0.1739
   },
   "playoff": {
-   "n": 52,
-   "aciertos": 40,
-   "acierto": 0.7692,
+   "n": 54,
+   "aciertos": 42,
+   "acierto": 0.7778,
    "ic": [
-    0.6387,
-    0.8628
+    0.6506,
+    0.868
    ],
-   "brier": 0.1467
+   "brier": 0.1435
   }
  },
  "elige": {
   "local": {
-   "n": 6184,
-   "aciertos": 4673,
+   "n": 6186,
+   "aciertos": 4675,
    "acierto": 0.7557,
    "ic": [
-    0.7448,
-    0.7662
+    0.7449,
+    0.7663
    ],
    "brier": 0.1651
   },
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-11T19:14:00Z",
+   "local": "Kentucky Wildcats",
+   "visitante": "Purdue Boilermakers",
+   "marcador": "3-0",
+   "fav": "Kentucky Wildcats",
+   "pp": 0.7809,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-11T17:00:00Z",
+   "local": "Wisconsin Badgers",
+   "visitante": "Indiana Hoosiers",
+   "marcador": "3-0",
+   "fav": "Wisconsin Badgers",
+   "pp": 0.723,
+   "ok": true
+  },
   {
    "fecha": "2026-12-11T02:30:00Z",
    "local": "Florida Gators",
@@ -364,24 +382,6 @@
    "fav": "Florida Gators",
    "pp": 0.8677,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Kentucky Wildcats",
-   "visitante": "Washington Huskies",
-   "marcador": "3-0",
-   "fav": "Kentucky Wildcats",
-   "pp": 0.906,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-05T00:00:00Z",
-   "local": "Louisville Cardinals",
-   "visitante": "Marquette Golden Eagles",
-   "marcador": "3-0",
-   "fav": "Louisville Cardinals",
-   "pp": 0.7878,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,15 +396,15 @@
   },
   "sd": 2.363,
   "motor": {
-   "n": 10093,
-   "acierto": 0.7368,
+   "n": 10095,
+   "acierto": 0.7369,
    "brier": 0.1738,
    "logloss": 0.5199
   },
   "elo_basico": {
-   "n": 10093,
-   "acierto": 0.7312,
-   "brier": 0.188,
+   "n": 10095,
+   "acierto": 0.7313,
+   "brier": 0.1879,
    "logloss": 0.5591
   },
   "escalas": {
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 10093,
-   "acierto": 0.5764
+   "n": 10095,
+   "acierto": 0.5765
   },
   "temporadas_prueba": [
    2025,

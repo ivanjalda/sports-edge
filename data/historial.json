@@ -21908,7 +21908,8 @@
     "1": 2.43,
     "X": 3.65,
     "2": 3.01
-   }
+   },
+   "anulado": true
   },
   {
    "id": 561987,
@@ -23925,8 +23926,8 @@
    "local": "Elche CF",
    "visitante": "Sevilla FC",
    "creada": "2026-12-05T03:45:29Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "0-0",
    "p_local": 0.4061,
    "p_empate": 0.2769,
    "p_visitante": 0.317,
@@ -23992,8 +23993,8 @@
    "local": "Udinese Calcio",
    "visitante": "Frosinone Calcio",
    "creada": "2026-12-05T03:45:29Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "2-3",
    "p_local": 0.3243,
    "p_empate": 0.2504,
    "p_visitante": 0.4253,
@@ -24059,8 +24060,8 @@
    "local": "Hamburger SV",
    "visitante": "FC Schalke 04",
    "creada": "2026-12-05T03:45:29Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "1-3",
    "p_local": 0.5076,
    "p_empate": 0.2764,
    "p_visitante": 0.2159,
@@ -24111,8 +24112,8 @@
    "local": "AJ Auxerre",
    "visitante": "Toulouse FC",
    "creada": "2026-12-05T03:45:29Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.3198,
    "p_empate": 0.287,
    "p_visitante": 0.3932,
@@ -24178,8 +24179,8 @@
    "local": "Académico de Viseu FC",
    "visitante": "FC Arouca",
    "creada": "2026-12-05T03:45:29Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "X",
+   "marcador": "1-1",
    "p_local": 0.4118,
    "p_empate": 0.2831,
    "p_visitante": 0.3051,
@@ -29166,7 +29167,342 @@
     "X": 3.38,
     "2": 2.0
    }
+  },
+  {
+   "id": 558482,
+   "liga": "Serie A",
+   "fecha": "2026-12-18T17:30:00Z",
+   "local": "Frosinone Calcio",
+   "visitante": "SS Lazio",
+   "creada": "2026-12-12T00:11:45Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3528,
+   "p_empate": 0.2445,
+   "p_visitante": 0.4027,
+   "xg_local": 1.65,
+   "xg_visitante": 1.77,
+   "n_partidos": 52,
+   "mercados": {
+    "over15": 0.8647,
+    "over25": 0.6636,
+    "over35": 0.4454,
+    "btts": 0.6795,
+    "marcador": "1-1",
+    "p_marcador": 0.1052,
+    "ht_local": 0.3011,
+    "ht_empate": 0.3668,
+    "ht_visitante": 0.3321,
+    "ht_gol": 0.7776
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Antonio Raimondo",
+      "g": 8,
+      "p": 0.3142
+     },
+     {
+      "n": "Giacomo Calò",
+      "g": 5,
+      "p": 0.21
+     },
+     {
+      "n": "Tomáš Bobček",
+      "g": 4,
+      "p": 0.1719
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Tijjani Noslin",
+      "g": 6,
+      "p": 0.2824
+     },
+     {
+      "n": "Davide Frattesi",
+      "g": 5,
+      "p": 0.2416
+     },
+     {
+      "n": "Gustav Isaksen",
+      "g": 5,
+      "p": 0.2416
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-12 00:16 UTC",
+    "valor": [],
+    "1": 2.94,
+    "X": 4.1,
+    "2": 2.44
+   }
+  },
+  {
+   "id": 558486,
+   "liga": "Serie A",
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "US Lecce",
+   "visitante": "FC Internazionale Milano",
+   "creada": "2026-12-12T00:11:45Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.1106,
+   "p_empate": 0.1973,
+   "p_visitante": 0.6921,
+   "xg_local": 0.8,
+   "xg_visitante": 2.25,
+   "n_partidos": 166,
+   "mercados": {
+    "over15": 0.8169,
+    "over25": 0.5881,
+    "over35": 0.364,
+    "btts": 0.5029,
+    "marcador": "0-2",
+    "p_marcador": 0.1194,
+    "ht_local": 0.1302,
+    "ht_empate": 0.3609,
+    "ht_visitante": 0.5088,
+    "ht_gol": 0.7388
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Tiago Gabriel",
+      "g": 2,
+      "p": 0.108
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Marcus Thuram-Ulien",
+      "g": 9,
+      "p": 0.3972
+     },
+     {
+      "n": "Francesco Esposito",
+      "g": 8,
+      "p": 0.3624
+     },
+     {
+      "n": "Lautaro Martínez",
+      "g": 5,
+      "p": 0.2452
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-12 00:16 UTC",
+    "valor": [],
+    "1": 9.6,
+    "X": 6.2,
+    "2": 1.34
+   }
+  },
+  {
+   "id": 565894,
+   "liga": "Bundesliga",
+   "fecha": "2026-12-18T19:30:00Z",
+   "local": "FC Bayern München",
+   "visitante": "SV Werder Bremen",
+   "creada": "2026-12-12T00:11:45Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.8048,
+   "p_empate": 0.1243,
+   "p_visitante": 0.0709,
+   "xg_local": 3.22,
+   "xg_visitante": 0.95,
+   "n_partidos": 148,
+   "mercados": {
+    "over15": 0.9241,
+    "over25": 0.7839,
+    "over35": 0.5958,
+    "btts": 0.5931,
+    "marcador": "3-0",
+    "p_marcador": 0.0865,
+    "ht_local": 0.625,
+    "ht_empate": 0.2671,
+    "ht_visitante": 0.1079,
+    "ht_gol": 0.843
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Michael Olise",
+      "g": 7,
+      "p": 0.5167
+     },
+     {
+      "n": "Luis Díaz",
+      "g": 4,
+      "p": 0.34
+     },
+     {
+      "n": "Harry Kane",
+      "g": 4,
+      "p": 0.34
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Niclas Füllkrug",
+      "g": 11,
+      "p": 0.3416
+     },
+     {
+      "n": "Eren Dinkci",
+      "g": 4,
+      "p": 0.141
+     },
+     {
+      "n": "Marco Grüll",
+      "g": 2,
+      "p": 0.0732
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-12 00:16 UTC",
+    "valor": [],
+    "1": 1.35,
+    "X": 7.1,
+    "2": 9.05
+   }
+  },
+  {
+   "id": 558794,
+   "liga": "Eredivisie",
+   "fecha": "2026-12-18T19:00:00Z",
+   "local": "Telstar 1963",
+   "visitante": "Willem II Tilburg",
+   "creada": "2026-12-12T00:11:45Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5858,
+   "p_empate": 0.2268,
+   "p_visitante": 0.1874,
+   "xg_local": 2.08,
+   "xg_visitante": 1.11,
+   "n_partidos": 49,
+   "mercados": {
+    "over15": 0.8371,
+    "over25": 0.618,
+    "over35": 0.3952,
+    "btts": 0.5969,
+    "marcador": "1-1",
+    "p_marcador": 0.1047,
+    "ht_local": 0.4435,
+    "ht_empate": 0.3666,
+    "ht_visitante": 0.1899,
+    "ht_gol": 0.7571
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Tyrone Owusu",
+      "g": 5,
+      "p": 0.4055
+     },
+     {
+      "n": "Patrick Brouwer",
+      "g": 3,
+      "p": 0.268
+     },
+     {
+      "n": "Abdelnour Soualhia",
+      "g": 3,
+      "p": 0.268
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Devin Haen",
+      "g": 5,
+      "p": 0.3273
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-12 00:16 UTC",
+    "valor": [],
+    "1": 1.78,
+    "X": 4.25,
+    "2": 4.75
+   }
+  },
+  {
+   "id": 562021,
+   "liga": "Championship",
+   "fecha": "2026-12-18T20:00:00Z",
+   "local": "West Bromwich Albion FC",
+   "visitante": "Sheffield United FC",
+   "creada": "2026-12-12T00:11:45Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4424,
+   "p_empate": 0.2955,
+   "p_visitante": 0.2621,
+   "xg_local": 1.39,
+   "xg_visitante": 1.02,
+   "n_partidos": 158,
+   "mercados": {
+    "over15": 0.706,
+    "over25": 0.4324,
+    "over35": 0.2229,
+    "btts": 0.4922,
+    "marcador": "1-1",
+    "p_marcador": 0.14,
+    "ht_local": 0.3379,
+    "ht_empate": 0.4365,
+    "ht_visitante": 0.2256,
+    "ht_gol": 0.6701
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jimmy Morgan",
+      "g": 7,
+      "p": 0.2622
+     },
+     {
+      "n": "Isaac Price",
+      "g": 7,
+      "p": 0.2622
+     },
+     {
+      "n": "Aune Heggebø",
+      "g": 6,
+      "p": 0.2294
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Patrick Bamford",
+      "g": 7,
+      "p": 0.2118
+     },
+     {
+      "n": "Sydie Peck",
+      "g": 6,
+      "p": 0.1845
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-12 00:16 UTC",
+    "valor": [],
+    "1": 2.0,
+    "X": 3.65,
+    "2": 3.85
+   }
   }
  ],
- "actualizado": "2026-12-11 11:44 UTC"
+ "actualizado": "2026-12-12 00:11 UTC"
 }

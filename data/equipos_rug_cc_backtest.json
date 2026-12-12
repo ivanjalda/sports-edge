@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-11 11:49 UTC",
+ "actualizado": "2026-12-12 00:16 UTC",
  "liga": "Champions Cup",
- "desde": "20241206",
- "datos_hasta": "2026-05-23T13:45:00Z",
+ "desde": "20251205",
+ "datos_hasta": "2026-12-11T20:00:00Z",
  "total": {
-  "n": 126,
-  "aciertos": 94,
-  "acierto": 0.746,
+  "n": 65,
+  "aciertos": 47,
+  "acierto": 0.7231,
   "ic": [
-   0.6635,
-   0.814
+   0.6042,
+   0.8171
   ],
-  "brier": 0.1825
+  "brier": 0.1826
  },
  "base_local": {
-  "n": 126,
-  "acierto": 0.7222
+  "n": 65,
+  "acierto": 0.6769
  },
  "base_balance": {
-  "n": 10,
+  "n": 5,
   "acierto": 0.8,
   "nuestro": 0.8
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 95,
-   "conf": 0.7583,
-   "acierto": 0.7895,
+   "n": 55,
+   "conf": 0.7411,
+   "acierto": 0.7636,
    "ic": [
-    0.6971,
-    0.8594
+    0.6365,
+    0.8563
    ]
   },
   {
    "min": 0.7,
-   "n": 66,
-   "conf": 0.8077,
-   "acierto": 0.803,
+   "n": 34,
+   "conf": 0.8002,
+   "acierto": 0.8235,
    "ic": [
-    0.6916,
-    0.8811
+    0.6649,
+    0.9165
    ]
   },
   {
    "min": 0.8,
-   "n": 34,
-   "conf": 0.8722,
-   "acierto": 0.9118,
+   "n": 16,
+   "conf": 0.8661,
+   "acierto": 0.9375,
    "ic": [
-    0.7704,
-    0.9695
+    0.7167,
+    0.9889
    ]
   }
  ],
@@ -58,50 +58,40 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 31,
-   "prometido": 0.5526,
-   "real": 0.6129
+   "n": 10,
+   "prometido": 0.5552,
+   "real": 0.5
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 29,
-   "prometido": 0.6457,
-   "real": 0.7586
+   "n": 21,
+   "prometido": 0.6454,
+   "real": 0.6667
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 32,
-   "prometido": 0.7391,
-   "real": 0.6875
+   "n": 18,
+   "prometido": 0.7415,
+   "real": 0.7222
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 27,
-   "prometido": 0.8586,
-   "real": 0.8889
+   "n": 13,
+   "prometido": 0.8545,
+   "real": 0.9231
   },
   {
    "desde": 90,
    "hasta": 100,
-   "n": 7,
-   "prometido": 0.9246,
+   "n": 3,
+   "prometido": 0.9164,
    "real": 1.0
   }
  ],
  "temporadas": {
-  "2025": {
-   "n": 63,
-   "aciertos": 49,
-   "acierto": 0.7778,
-   "ic": [
-    0.6609,
-    0.8628
-   ],
-   "brier": 0.1802
-  },
   "2026": {
    "n": 63,
    "aciertos": 45,
@@ -111,43 +101,71 @@
     0.811
    ],
    "brier": 0.1849
+  },
+  "2027": {
+   "n": 2,
+   "aciertos": 2,
+   "acierto": 1.0,
+   "ic": [
+    0.3424,
+    1.0
+   ],
+   "brier": 0.1112
   }
  },
  "fases": {
   "regular": {
-   "n": 126,
-   "aciertos": 94,
-   "acierto": 0.746,
+   "n": 65,
+   "aciertos": 47,
+   "acierto": 0.7231,
    "ic": [
-    0.6635,
-    0.814
+    0.6042,
+    0.8171
    ],
-   "brier": 0.1825
+   "brier": 0.1826
   }
  },
  "elige": {
   "local": {
-   "n": 91,
-   "aciertos": 75,
-   "acierto": 0.8242,
+   "n": 48,
+   "aciertos": 37,
+   "acierto": 0.7708,
    "ic": [
-    0.7333,
-    0.8888
+    0.6346,
+    0.8669
    ],
-   "brier": 0.1594
+   "brier": 0.1607
   },
   "visitante": {
-   "n": 35,
-   "aciertos": 19,
-   "acierto": 0.5429,
+   "n": 17,
+   "aciertos": 10,
+   "acierto": 0.5882,
    "ic": [
-    0.3819,
-    0.6953
+    0.3601,
+    0.7839
    ],
-   "brier": 0.2427
+   "brier": 0.2444
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-11T20:00:00Z",
+   "local": "Stade Francais Paris",
+   "visitante": "Northampton Saints",
+   "marcador": "31-38",
+   "fav": "Northampton Saints",
+   "pp": 0.5939,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-11T20:00:00Z",
+   "local": "Glasgow Warriors",
+   "visitante": "Pau",
+   "marcador": "43-12",
+   "fav": "Glasgow Warriors",
+   "pp": 0.7603,
+   "ok": true
+  },
   {
    "fecha": "2026-05-23T13:45:00Z",
    "local": "Leinster",
@@ -354,24 +372,6 @@
    "fav": "Stormers",
    "pp": 0.6023,
    "ok": true
-  },
-  {
-   "fecha": "2026-01-17T15:15:00Z",
-   "local": "Bayonne",
-   "visitante": "Leinster",
-   "marcador": "13-22",
-   "fav": "Leinster",
-   "pp": 0.8883,
-   "ok": true
-  },
-  {
-   "fecha": "2026-01-17T13:00:00Z",
-   "local": "Sharks",
-   "visitante": "Clermont Auvergne",
-   "marcador": "50-12",
-   "fav": "Sharks",
-   "pp": 0.7827,
-   "ok": true
   }
  ],
  "motor": {
@@ -384,18 +384,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 20.535,
+  "sd": 20.528,
   "motor": {
-   "n": 126,
-   "acierto": 0.746,
-   "brier": 0.1825,
-   "logloss": 0.5403
+   "n": 65,
+   "acierto": 0.7231,
+   "brier": 0.1826,
+   "logloss": 0.5398
   },
   "elo_basico": {
-   "n": 126,
-   "acierto": 0.7698,
-   "brier": 0.1859,
-   "logloss": 0.5543
+   "n": 65,
+   "acierto": 0.7231,
+   "brier": 0.1849,
+   "logloss": 0.5517
   },
   "escalas": {
    "temporada": true,
@@ -405,12 +405,12 @@
    "descanso": false
   },
   "local": {
-   "n": 126,
-   "acierto": 0.7222
+   "n": 65,
+   "acierto": 0.6769
   },
   "temporadas_prueba": [
-   2025,
-   2026
+   2026,
+   2027
   ]
  },
  "valor_activo": false

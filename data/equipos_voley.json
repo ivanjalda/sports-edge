@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-11 11:49 UTC",
+ "actualizado": "2026-12-12 00:16 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-11T02:30:00Z",
+ "datos_hasta": "2026-12-11T19:14:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-11T17:00:00Z",
+ "proximo": "2026-12-12T02:00:00Z",
  "predicciones": [
-  {
-   "id": "401933352",
-   "fecha": "2026-12-11T17:00:00Z",
-   "local": "Wisconsin Badgers",
-   "visitante": "Indiana Hoosiers",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.723,
-   "pv": 0.277,
-   "elo_l": 1915,
-   "elo_v": 1773,
-   "bal_l": [
-    24,
-    8
-   ],
-   "bal_v": [
-    19,
-    11
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401933353",
-   "fecha": "2026-12-11T19:30:00Z",
-   "local": "Kentucky Wildcats",
-   "visitante": "Purdue Boilermakers",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7809,
-   "pv": 0.2191,
-   "elo_l": 1942,
-   "elo_v": 1851,
-   "bal_l": [
-    25,
-    5
-   ],
-   "bal_v": [
-    22,
-    9
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401933354",
    "fecha": "2026-12-11T23:30:00Z",
@@ -150,6 +104,52 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401933353",
+   "fecha": "2026-12-11T19:30:00Z",
+   "local": "Kentucky Wildcats",
+   "visitante": "Purdue Boilermakers",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.7809,
+   "pv": 0.2191,
+   "elo_l": 1942,
+   "elo_v": 1851,
+   "bal_l": [
+    25,
+    5
+   ],
+   "bal_v": [
+    22,
+    9
+   ],
+   "creada": "2026-12-09 22:09 UTC",
+   "resultado": "L",
+   "marcador": "3-0"
+  },
+  {
+   "id": "401933352",
+   "fecha": "2026-12-11T17:00:00Z",
+   "local": "Wisconsin Badgers",
+   "visitante": "Indiana Hoosiers",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.723,
+   "pv": 0.277,
+   "elo_l": 1915,
+   "elo_v": 1773,
+   "bal_l": [
+    24,
+    8
+   ],
+   "bal_v": [
+    19,
+    11
+   ],
+   "creada": "2026-12-09 22:09 UTC",
+   "resultado": "L",
+   "marcador": "3-0"
+  },
   {
    "id": "401933351",
    "fecha": "2026-12-11T02:30:00Z",
@@ -563,64 +563,18 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "L",
    "marcador": "3-2"
-  },
-  {
-   "id": "401933334",
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "Arizona State Sun Devils",
-   "visitante": "UCLA Bruins",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.8614,
-   "pv": 0.1386,
-   "elo_l": 1931,
-   "elo_v": 1744,
-   "bal_l": [
-    26,
-    4
-   ],
-   "bal_v": [
-    19,
-    11
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
-  },
-  {
-   "id": "401933287",
-   "fecha": "2026-12-05T00:30:00Z",
-   "local": "Penn State Nittany Lions",
-   "visitante": "Fairfield Stags",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7693,
-   "pv": 0.2307,
-   "elo_l": 1875,
-   "elo_v": 1691,
-   "bal_l": [
-    23,
-    6
-   ],
-   "bal_v": [
-    26,
-    5
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "3-1"
   }
  ],
  "directo": {
   "total": 608,
-  "resueltas": 599,
-  "aciertos": 470,
-  "acierto": 0.7846,
+  "resueltas": 601,
+  "aciertos": 472,
+  "acierto": 0.7854,
   "ic": [
-   0.75,
-   0.8157
+   0.7508,
+   0.8163
   ],
-  "brier": 0.1481,
+  "brier": 0.1478,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -646,8 +600,8 @@
   },
   {
    "equipo": "Kentucky Wildcats",
-   "elo": 1942,
-   "g": 25,
+   "elo": 1954,
+   "g": 26,
    "p": 5
   },
   {
@@ -664,8 +618,8 @@
   },
   {
    "equipo": "Wisconsin Badgers",
-   "elo": 1915,
-   "g": 24,
+   "elo": 1927,
+   "g": 25,
    "p": 8
   },
   {
@@ -699,12 +653,6 @@
    "p": 9
   },
   {
-   "equipo": "Purdue Boilermakers",
-   "elo": 1851,
-   "g": 22,
-   "p": 9
-  },
-  {
    "equipo": "Tennessee Volunteers",
    "elo": 1848,
    "g": 24,
@@ -715,6 +663,12 @@
    "elo": 1840,
    "g": 25,
    "p": 5
+  },
+  {
+   "equipo": "Purdue Boilermakers",
+   "elo": 1839,
+   "g": 22,
+   "p": 10
   },
   {
    "equipo": "Creighton Bluejays",
@@ -777,12 +731,6 @@
    "p": 9
   },
   {
-   "equipo": "Indiana Hoosiers",
-   "elo": 1773,
-   "g": 19,
-   "p": 11
-  },
-  {
    "equipo": "North Carolina Tar Heels",
    "elo": 1766,
    "g": 21,
@@ -799,6 +747,12 @@
    "elo": 1762,
    "g": 23,
    "p": 8
+  },
+  {
+   "equipo": "Indiana Hoosiers",
+   "elo": 1761,
+   "g": 19,
+   "p": 12
   },
   {
    "equipo": "Northern Iowa Panthers",
