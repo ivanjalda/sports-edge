@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-12 12:02 UTC",
+ "actualizado": "2026-12-12 23:01 UTC",
  "liga": "NHL",
  "desde": "20251007",
- "datos_hasta": "2026-12-12T03:00:00Z",
+ "datos_hasta": "2026-12-12T18:00:00Z",
  "total": {
-  "n": 1899,
-  "aciertos": 1044,
-  "acierto": 0.5498,
+  "n": 1901,
+  "aciertos": 1045,
+  "acierto": 0.5497,
   "ic": [
    0.5273,
    0.572
@@ -14,13 +14,13 @@
   "brier": 0.2463
  },
  "base_local": {
-  "n": 1899,
-  "acierto": 0.5203
+  "n": 1901,
+  "acierto": 0.5197
  },
  "base_balance": {
-  "n": 1664,
-  "acierto": 0.5571,
-  "nuestro": 0.5475
+  "n": 1666,
+  "acierto": 0.557,
+  "nuestro": 0.5474
  },
  "tramos": [
   {
@@ -58,7 +58,7 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1159,
+   "n": 1161,
    "prometido": 0.5492,
    "real": 0.5125
   },
@@ -103,23 +103,23 @@
    "brier": 0.2492
   },
   "2027": {
-   "n": 505,
-   "aciertos": 296,
-   "acierto": 0.5861,
+   "n": 507,
+   "aciertos": 297,
+   "acierto": 0.5858,
    "ic": [
-    0.5427,
-    0.6283
+    0.5424,
+    0.6279
    ],
-   "brier": 0.2381
+   "brier": 0.2382
   }
  },
  "fases": {
   "regular": {
-   "n": 1817,
-   "aciertos": 1001,
+   "n": 1819,
+   "aciertos": 1002,
    "acierto": 0.5509,
    "ic": [
-    0.528,
+    0.5279,
     0.5736
    ],
    "brier": 0.2462
@@ -137,27 +137,45 @@
  },
  "elige": {
   "local": {
-   "n": 1577,
+   "n": 1578,
    "aciertos": 855,
-   "acierto": 0.5422,
+   "acierto": 0.5418,
    "ic": [
-    0.5175,
-    0.5666
+    0.5172,
+    0.5663
    ],
    "brier": 0.2475
   },
   "visitante": {
-   "n": 322,
-   "aciertos": 189,
-   "acierto": 0.587,
+   "n": 323,
+   "aciertos": 190,
+   "acierto": 0.5882,
    "ic": [
-    0.5325,
-    0.6394
+    0.5338,
+    0.6406
    ],
-   "brier": 0.2401
+   "brier": 0.2402
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-12T18:00:00Z",
+   "local": "Columbus Blue Jackets",
+   "visitante": "Montreal Canadiens",
+   "marcador": "2-5",
+   "fav": "Columbus Blue Jackets",
+   "pp": 0.5522,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-12T18:00:00Z",
+   "local": "Boston Bruins",
+   "visitante": "New Jersey Devils",
+   "marcador": "3-5",
+   "fav": "New Jersey Devils",
+   "pp": 0.5059,
+   "ok": true
+  },
   {
    "fecha": "2026-12-12T03:00:00Z",
    "local": "San Jose Sharks",
@@ -364,24 +382,6 @@
    "fav": "Pittsburgh Penguins",
    "pp": 0.6596,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-09T00:00:00Z",
-   "local": "Winnipeg Jets",
-   "visitante": "Philadelphia Flyers",
-   "marcador": "4-3",
-   "fav": "Winnipeg Jets",
-   "pp": 0.5633,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-09T00:00:00Z",
-   "local": "Carolina Hurricanes",
-   "visitante": "New York Rangers",
-   "marcador": "6-0",
-   "fav": "Carolina Hurricanes",
-   "pp": 0.7761,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,14 +396,14 @@
   },
   "sd": 2.612,
   "motor": {
-   "n": 1899,
-   "acierto": 0.5498,
+   "n": 1901,
+   "acierto": 0.5497,
    "brier": 0.2463,
-   "logloss": 0.6856
+   "logloss": 0.6857
   },
   "elo_basico": {
-   "n": 1899,
-   "acierto": 0.5513,
+   "n": 1901,
+   "acierto": 0.5508,
    "brier": 0.2466,
    "logloss": 0.6863
   },
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1899,
-   "acierto": 0.5203
+   "n": 1901,
+   "acierto": 0.5197
   },
   "temporadas_prueba": [
    2026,

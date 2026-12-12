@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-12 12:02 UTC",
+ "actualizado": "2026-12-12 23:01 UTC",
  "liga": "UFC",
  "desde": "20250111",
  "datos_hasta": "2026-12-05T18:00:00Z",
  "total": {
-  "n": 885,
+  "n": 886,
   "aciertos": 543,
-  "acierto": 0.6136,
+  "acierto": 0.6129,
   "ic": [
-   0.5811,
-   0.6451
+   0.5804,
+   0.6444
   ],
   "brier": 0.2381
  },
  "base_local": {
-  "n": 885,
-  "acierto": 0.5525
+  "n": 886,
+  "acierto": 0.553
  },
  "base_balance": {
   "n": 0,
@@ -55,9 +55,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 704,
+   "n": 705,
    "prometido": 0.5448,
-   "real": 0.5966
+   "real": 0.5957
   },
   {
    "desde": 60,
@@ -90,12 +90,12 @@
  ],
  "temporadas": {
   "2025": {
-   "n": 482,
+   "n": 483,
    "aciertos": 301,
-   "acierto": 0.6245,
+   "acierto": 0.6232,
    "ic": [
-    0.5804,
-    0.6666
+    0.5792,
+    0.6653
    ],
    "brier": 0.237
   },
@@ -107,17 +107,17 @@
     0.5519,
     0.6472
    ],
-   "brier": 0.2395
+   "brier": 0.2394
   }
  },
  "fases": {
   "regular": {
-   "n": 885,
+   "n": 886,
    "aciertos": 543,
-   "acierto": 0.6136,
+   "acierto": 0.6129,
    "ic": [
-    0.5811,
-    0.6451
+    0.5804,
+    0.6444
    ],
    "brier": 0.2381
   }
@@ -131,15 +131,15 @@
     0.6175,
     0.7043
    ],
-   "brier": 0.2328
+   "brier": 0.2327
   },
   "visitante": {
-   "n": 432,
+   "n": 433,
    "aciertos": 243,
-   "acierto": 0.5625,
+   "acierto": 0.5612,
    "ic": [
-    0.5154,
-    0.6085
+    0.5141,
+    0.6072
    ],
    "brier": 0.2437
   }
@@ -383,16 +383,16 @@
   },
   "sd": 0.993,
   "motor": {
-   "n": 885,
-   "acierto": 0.6136,
+   "n": 886,
+   "acierto": 0.6129,
    "brier": 0.2381,
-   "logloss": 0.669
+   "logloss": 0.6689
   },
   "elo_basico": {
-   "n": 885,
-   "acierto": 0.6158,
+   "n": 886,
+   "acierto": 0.6151,
    "brier": 0.2404,
-   "logloss": 0.6739
+   "logloss": 0.6738
   },
   "escalas": {
    "temporada": true,
@@ -402,8 +402,8 @@
    "descanso": false
   },
   "local": {
-   "n": 885,
-   "acierto": 0.5525
+   "n": 886,
+   "acierto": 0.553
   },
   "temporadas_prueba": [
    2025,
