@@ -6,6 +6,8 @@ import html
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
@@ -371,6 +373,52 @@ def construir(px, ahora, lang):
     return mensajes
 
 
+def personales(px, ahora):
+    """Telegram personal: cada usuario que activo su chat privado con el bot Premium recibe sus pronosticos.
+    Socios Premium: todos los de sus deportes favoritos. Gratis: los 3 mas claros e invitacion a Premium.
+    Los chats y la lista de socios estan en Firebase (colecciones privadas), nunca en el repositorio."""
+    tok = os.environ.get("TELEGRAM_PREMIUM_TOKEN", "").strip()
+    cfg = leer("premium.json", {}) or {}
+    if not tok or not os.environ.get("FIREBASE_CUENTA") or not cfg.get("activo"):
+        return
+    try:
+        import firebase_admin
+        from firebase_admin import credentials, firestore
+        if not firebase_admin._apps:
+            firebase_admin.initialize_app(credentials.Certificate(json.loads(os.environ["FIREBASE_CUENTA"])))
+        db = firestore.client()
+        socios = {d.id for d in db.collection("socios").where("activo", "==", True).stream()}
+        prem = {"precio": cfg.get("precio", u"5 \u20ac"), "precio_en": cfg.get("precio_en", u"\u20ac5")}
+        ok = mal = 0
+        for d in db.collection("telegram_privado").stream():
+            c = d.to_dict() or {}
+            chat, lang = c.get("chat"), ("en" if c.get("lang") == "en" else "es")
+            if not chat:
+                continue
+            if d.id in socios:
+                u = db.collection("usuarios").document(d.id).get().to_dict() or {}
+                deps = set(u.get("deportes") or [])
+                mios = [x for x in px if x["dep"] in deps] if deps else px
+                mensajes = construir(mios or px, ahora, lang)
+            else:
+                mensajes = construir_publico(px, ahora, lang, prem)
+            try:
+                for m in mensajes:
+                    enviar(m, chat, tok)
+                    time.sleep(0.05)
+                ok += 1
+            except urllib.error.HTTPError as ex:
+                mal += 1
+                if ex.code in (400, 403):   # bloqueo el bot o borro el chat: se le da de baja
+                    d.reference.delete()
+                    db.collection("usuarios").document(d.id).set({"tg_privado": False}, merge=True)
+            except Exception:
+                mal += 1
+        print("Telegram personal: %d chats enviados, %d con error" % (ok, mal))
+    except Exception as ex:
+        print("Aviso Telegram personal: %s" % ex)
+
+
 def main():
     if not TOKEN and not os.environ.get("TELEGRAM_PRUEBA"):
         print("Telegram no configurado (falta TELEGRAM_TOKEN). No se envia nada.")
@@ -398,6 +446,8 @@ def main():
             except Exception as ex:
                 fallos += 1
                 print("ERROR enviando a Telegram %s (%s): %s" % (lang, canal, ex))
+    if not os.environ.get("TELEGRAM_PRUEBA"):
+        personales(px, ahora)
     if fallos and not enviados:
         sys.exit(1)
 
