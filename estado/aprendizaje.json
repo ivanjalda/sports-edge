@@ -119,7 +119,7 @@
   {
    "id": "c16-publicar.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -132,7 +132,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -145,7 +145,7 @@
   {
    "id": "mejora.yml",
    "tipo": "workflow",
-   "n": 12,
+   "n": 13,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -158,10 +158,10 @@
   {
    "id": "mantenimiento.yml",
    "tipo": "workflow",
-   "n": 25,
-   "score": 83,
+   "n": 26,
+   "score": 86,
    "fiab": 1.0,
-   "prod": 0.62,
+   "prod": 0.69,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "alto",
@@ -172,9 +172,9 @@
    "id": "engine.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 76,
+   "score": 77,
    "fiab": 1.0,
-   "prod": 0.53,
+   "prod": 0.56,
    "efic": 0.67,
    "valor": 0.5,
    "nivel": "alto",
@@ -184,7 +184,7 @@
   {
    "id": "resultados.yml",
    "tipo": "workflow",
-   "n": 20,
+   "n": 21,
    "score": 75,
    "fiab": 1.0,
    "prod": null,
@@ -192,7 +192,7 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Resultados Telegram",
-   "minutos_medios": 332.4
+   "minutos_medios": 326.3
   },
   {
    "id": "premium.yml",
@@ -211,14 +211,14 @@
    "id": "revision.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 70,
-   "fiab": 0.57,
+   "score": 72,
+   "fiab": 0.6,
    "prod": 1.0,
    "efic": 1.0,
    "valor": 0.0,
    "nivel": "medio",
    "nombre": "Revision diaria",
-   "minutos_medios": 0.2
+   "minutos_medios": 0.3
   },
   {
    "id": "correo.yml",
@@ -234,10 +234,10 @@
    "minutos_medios": 0.3
   }
  ],
- "segundos": 15.0,
+ "segundos": 12.8,
  "ventas": false,
  "rol": "Analista de Modelos y Resultados",
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Estadio · SportEVLab, Analista de Modelos y Resultados"
 }

@@ -1,19 +1,24 @@
 {
- "fecha": "2026-12-11",
- "motores_hoy": 60,
- "ok": 41,
- "avisos": 19,
+ "fecha": "2026-12-12",
+ "motores_hoy": 64,
+ "ok": 44,
+ "avisos": 20,
  "errores": 0,
- "segundos": 19.4,
+ "segundos": 16.2,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md",
-  "llms.txt"
+  "MOTORES.md"
  ],
  "propuestas": [
   "propuestas/cro_paginas.md",
   "propuestas/mejor_cuota_ejemplos.md",
-  "propuestas/records_contenido.md"
+  "propuestas/newsletter_semanal.md",
+  "propuestas/records_contenido.md",
+  "propuestas/reddit_quora.md",
+  "propuestas/x_hilos.md",
+  "propuestas/youtube_guiones.md"
  ],
- "ia": {}
+ "ia": {
+  "claves_disponibles": 0
+ }
 }

@@ -1,6 +1,6 @@
 # CRO: puntuación de páginas clave
 
-> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-11
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-12
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Páginas clave (peor primero)
