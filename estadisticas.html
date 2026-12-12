@@ -92,6 +92,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
   <div class="lead" id="lead"></div>
   <div class="sports" id="sports"></div>
   <div id="m"></div>
+  <div id="cal"></div>
 </main>
 <footer id="foot"></footer>
 
@@ -136,7 +137,10 @@ es:{nodata:"Sin datos",l1:"← Predicciones",l2:"Guía",title:"Zona de estadíst
  l_tot:"Predicciones guardadas",l_res:"Resueltas",l_hit:"Acierto",l_brier:"Calibración (Brier)",l_roi:"ROI simulado de valor",l_bets:"apuestas",
  method:"Método: los parámetros del modelo se fijaron antes de ver estos datos. Las variantes se prueban en un laboratorio aparte, eligiendo con unos partidos y confirmando con otros, y solo entran en el motor si mejoran en los partidos de confirmación. Con pocos partidos hay mucho margen de error, por eso se muestra el intervalo de confianza.",
  empty:"Todavía no hay datos de backtest. Se generan al ejecutar el motor.",
- foot:"Solo para mayores de 18 años. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad."},
+ foot:"Solo para mayores de 18 años. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad.",
+ c_h:"¿Aciertan nuestras probabilidades?",c_n:"Con todas las predicciones ya resueltas de todos los deportes, comparamos la probabilidad que dimos a nuestro favorito con las veces que de verdad acertó. Si somos honestos, las dos cifras son parecidas.",
+ c_rng:"Probabilidad dada",c_n2:"Predicciones",c_prom:"Prometido (media)",c_real:"Acierto real",c_dif:"Diferencia",c_ok:"Honesto",c_dev:"Desviado",c_few:"Pocos datos",c_none:"Todavía no hay datos de calibración.",
+ c_leg:"Desviado = al menos 30 predicciones y más de 8 puntos de diferencia entre lo prometido y lo real.",c_tot:"predicciones resueltas"},
 en:{nodata:"No data",l1:"← Predictions",l2:"Guide",title:"Statistics",
  lead:"Here you can check whether the engine works. Everything is calculated from real results and updates by itself. Each sport has its own section.",
  soon:"Coming soon",soon1:"This sport will have its own statistics here once its engine runs on real, verifiable data.",
@@ -159,7 +163,10 @@ en:{nodata:"No data",l1:"← Predictions",l2:"Guide",title:"Statistics",
  l_tot:"Saved predictions",l_res:"Settled",l_hit:"Hit rate",l_brier:"Calibration (Brier)",l_roi:"Simulated value ROI",l_bets:"bets",
  method:"Method: the model's parameters were fixed before seeing this data. Variants are tested in a separate lab, choosing with some matches and confirming with others, and they only enter the engine if they improve on the confirmation matches. With few matches there is a wide margin of error, which is why the confidence interval is shown.",
  empty:"No backtest data yet. It is generated when the engine runs.",
- foot:"18+ only. Past results do not guarantee future results. Please gamble responsibly."}
+ foot:"18+ only. Past results do not guarantee future results. Please gamble responsibly.",
+ c_h:"Are our probabilities honest?",c_n:"Using every settled prediction from every sport, we compare the probability we gave our favourite with how often it really won. If we are honest, the two figures are close.",
+ c_rng:"Probability given",c_n2:"Predictions",c_prom:"Promised (average)",c_real:"Real hit rate",c_dif:"Difference",c_ok:"Honest",c_dev:"Off target",c_few:"Not enough data",c_none:"No calibration data yet.",
+ c_leg:"Off target = at least 30 predictions and more than 8 points between promised and real.",c_tot:"settled predictions"}
 };
 var lang="es", sport="futbol", sec="resumen", exLiga="all";
 try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")==0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}
@@ -168,7 +175,7 @@ try{
   for(var i=0;i<SPORTS.length;i++){ if(SPORTS[i].id===hs[0]) sport=hs[0]; }
   if(SECS.indexOf(hs[1])>=0) sec=hs[1];
 }catch(e){}
-var D={bt:null,st:null,va:null};
+var D={bt:null,st:null,va:null,ca:null};
 
 function setLang(l){ lang=l; try{localStorage.setItem("lang",l)}catch(e){} render(); }
 function go(s,x){ if(s==="tenis"){ location.href="tenis.html#stats"; return; } if(["baloncesto","hockey","americano","mma","beisbol","voleibol","rugby","esports"].indexOf(s)>=0){ location.href="equipos.html?dep="+s+"#stats"; return; } if(s==="motor"){ location.href="carreras.html"; return; } if(s==="golf"){ location.href="carreras.html?grupo=golf"; return; } sport=s; sec=x||"resumen"; try{ location.hash=s+"-"+sec; }catch(e){} render(); }
@@ -253,12 +260,24 @@ function secDirecto(){
     +'</div>';
 }
 
+function secCal(){
+  var c=D.ca, o='<h2>'+t("c_h")+'</h2><div class="note">'+t("c_n")+'</div>';
+  if(!c||!c.tramos||!c.total||!c.total.en_tramos) return o+'<div class="empty">'+t("c_none")+'</div>';
+  o+='<table><tr><th>'+t("c_rng")+'</th><th>'+t("c_n2")+'</th><th>'+t("c_prom")+'</th><th>'+t("c_real")+'</th><th>'+t("c_dif")+'</th><th></th></tr>';
+  for(var i=0;i<c.tramos.length;i++){ var k=c.tramos[i]; if(!k.n) continue;
+    var dif=num(k.diferencia)?((k.diferencia>0?"+":"")+dec(k.diferencia,1)+" "+(lang==="es"?"pts":"pts")):"";
+    var est=k.desviado?'<span class="ko">'+t("c_dev")+'</span>':(k.n>=30?'<span class="ok">'+t("c_ok")+'</span>':'<span style="color:var(--mut)">'+t("c_few")+'</span>');
+    o+='<tr><td>'+k.desde+'–'+k.hasta+'%</td><td>'+k.n+'</td><td>'+pc(k.prometido,1)+'</td><td><b>'+pc(k.real,1)+'</b></td><td>'+dif+'</td><td>'+est+'</td></tr>'; }
+  return o+'</table><div class="leg">'+t("c_leg")+' · '+c.total.resueltas+' '+t("c_tot")+' · '+t("upd")+': '+esc(c.actualizado)+'</div>';
+}
+
 function render(){
   if(window.navRender) navRender(lang,"stats");
   document.documentElement.lang=lang;
   document.getElementById("h1").textContent=t("title");
   document.getElementById("lead").textContent=t("lead");
   document.getElementById("foot").textContent=t("foot");
+  document.getElementById("cal").innerHTML=secCal();
 
   var sb="", def=null;
   for(var i=0;i<SPORTS.length;i++){
@@ -284,7 +303,7 @@ function render(){
   box.innerHTML=tabs+body;
 }
 function load(f,k){ return fetch("data/"+f+"?v="+Date.now()).then(function(r){return r.json();}).then(function(j){D[k]=j;}).catch(function(){D[k]=null;}); }
-Promise.all([load("backtest.json","bt"),load("estadisticas.json","st"),load("valor.json","va")]).then(render);
+Promise.all([load("backtest.json","bt"),load("estadisticas.json","st"),load("valor.json","va"),load("calibracion.json","ca")]).then(render);
 render();
 </script>
 </body>

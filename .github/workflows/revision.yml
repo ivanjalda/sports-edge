@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/revision.json data/revision_huellas.json
+          git add data/revision.json data/revision_huellas.json data/enlaces.json
           git diff --cached --quiet && exit 0
           git commit -m "Revision diaria"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
