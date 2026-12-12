@@ -1,67 +1,15 @@
 {
- "actualizado": "2026-12-12 00:16 UTC",
+ "actualizado": "2026-12-12 12:02 UTC",
  "liga": "NBA",
- "datos_hasta": "2026-12-11T03:30:00Z",
+ "datos_hasta": "2026-12-12T01:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-12T01:00:00Z",
+ "proximo": "2026-12-12T22:00:00Z",
  "predicciones": [
-  {
-   "id": "401909456",
-   "fecha": "2026-12-12T01:00:00Z",
-   "local": "Boston Celtics",
-   "visitante": "San Antonio Spurs",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.4156,
-   "pv": 0.5844,
-   "elo_l": 1649,
-   "elo_v": 1699,
-   "bal_l": [
-    16,
-    8
-   ],
-   "bal_v": [
-    20,
-    5
-   ],
-   "creada": "2026-12-10 03:00 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 2.3,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 1.76,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4399,
-     "V": 0.5601
-    },
-    "casas": 16,
-    "ev": {
-     "L": -0.0441,
-     "V": 0.0285
-    },
-    "valor": [],
-    "actualizado": "2026-12-12 00:16 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-10 03:00 UTC",
-    "valor": [],
-    "L": 2.3,
-    "V": 1.7
-   }
-  },
   {
    "id": "401910090",
    "fecha": "2026-12-12T22:00:00Z",
@@ -592,9 +540,84 @@
    "creada": "2026-12-12 00:16 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401910103",
+   "fecha": "2026-12-14T02:00:00Z",
+   "local": "Sacramento Kings",
+   "visitante": "New Orleans Pelicans",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4928,
+   "pv": 0.5072,
+   "elo_l": 1322,
+   "elo_v": 1376,
+   "bal_l": [
+    3,
+    20
+   ],
+   "bal_v": [
+    7,
+    18
+   ],
+   "creada": "2026-12-12 12:02 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401909456",
+   "fecha": "2026-12-12T01:00:00Z",
+   "local": "Boston Celtics",
+   "visitante": "San Antonio Spurs",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.4156,
+   "pv": 0.5844,
+   "elo_l": 1649,
+   "elo_v": 1699,
+   "bal_l": [
+    16,
+    8
+   ],
+   "bal_v": [
+    20,
+    5
+   ],
+   "creada": "2026-12-10 03:00 UTC",
+   "resultado": "L",
+   "marcador": "94-84",
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.3,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.76,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.4399,
+     "V": 0.5601
+    },
+    "casas": 16,
+    "ev": {
+     "L": -0.0441,
+     "V": 0.0285
+    },
+    "valor": [],
+    "actualizado": "2026-12-12 00:16 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-10 03:00 UTC",
+    "valor": [],
+    "L": 2.3,
+    "V": 1.7
+   }
+  },
   {
    "id": "401937117",
    "fecha": "2026-12-11T03:30:00Z",
@@ -1582,70 +1605,18 @@
     "L": 1.83,
     "V": 2.18
    }
-  },
-  {
-   "id": "401937102",
-   "fecha": "2026-12-07T02:00:00Z",
-   "local": "Denver Nuggets",
-   "visitante": "Sacramento Kings",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8557,
-   "pv": 0.1443,
-   "elo_l": 1547,
-   "elo_v": 1316,
-   "bal_l": [
-    11,
-    9
-   ],
-   "bal_v": [
-    2,
-    19
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": "L",
-   "marcador": "115-102",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.15,
-      "casa": "Unibet (SE)"
-     },
-     "V": {
-      "c": 8.0,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.8565,
-     "V": 0.1435
-    },
-    "casas": 25,
-    "ev": {
-     "L": -0.0159,
-     "V": 0.1544
-    },
-    "valor": [],
-    "actualizado": "2026-12-06 16:14 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-05 16:12 UTC",
-    "valor": [],
-    "L": 1.13,
-    "V": 6.8
-   }
   }
  ],
  "directo": {
-  "total": 209,
-  "resueltas": 195,
+  "total": 210,
+  "resueltas": 196,
   "aciertos": 120,
-  "acierto": 0.6154,
+  "acierto": 0.6122,
   "ic": [
-   0.5455,
-   0.6808
+   0.5425,
+   0.6777
   ],
-  "brier": 0.2471,
+  "brier": 0.2476,
   "apuestas": 18,
   "ganadas": 7,
   "roi": -0.205
@@ -1653,14 +1624,14 @@
  "ranking": [
   {
    "equipo": "San Antonio Spurs",
-   "elo": 1699,
+   "elo": 1690,
    "g": 20,
-   "p": 5
+   "p": 6
   },
   {
    "equipo": "Boston Celtics",
-   "elo": 1649,
-   "g": 16,
+   "elo": 1658,
+   "g": 17,
    "p": 8
   },
   {

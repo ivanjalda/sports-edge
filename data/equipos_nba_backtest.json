@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-12 00:16 UTC",
+ "actualizado": "2026-12-12 12:02 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-12-11T03:30:00Z",
+ "datos_hasta": "2026-12-12T01:00:00Z",
  "total": {
-  "n": 1677,
+  "n": 1678,
   "aciertos": 1138,
-  "acierto": 0.6786,
+  "acierto": 0.6782,
   "ic": [
-   0.6559,
-   0.7005
+   0.6555,
+   0.7001
   ],
   "brier": 0.2115
  },
  "base_local": {
-  "n": 1677,
-  "acierto": 0.5456
+  "n": 1678,
+  "acierto": 0.5459
  },
  "base_balance": {
-  "n": 1493,
-  "acierto": 0.6664,
-  "nuestro": 0.6845
+  "n": 1494,
+  "acierto": 0.666,
+  "nuestro": 0.6841
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 484,
+   "n": 485,
    "prometido": 0.5471,
-   "real": 0.5888
+   "real": 0.5876
   },
   {
    "desde": 60,
@@ -103,26 +103,26 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 355,
+   "n": 356,
    "aciertos": 231,
-   "acierto": 0.6507,
+   "acierto": 0.6489,
    "ic": [
-    0.5997,
-    0.6984
+    0.5979,
+    0.6966
    ],
-   "brier": 0.2287
+   "brier": 0.229
   }
  },
  "fases": {
   "regular": {
-   "n": 1592,
+   "n": 1593,
    "aciertos": 1084,
-   "acierto": 0.6809,
+   "acierto": 0.6805,
    "ic": [
-    0.6576,
-    0.7033
+    0.6572,
+    0.7029
    ],
-   "brier": 0.2109
+   "brier": 0.211
   },
   "playoff": {
    "n": 85,
@@ -147,17 +147,26 @@
    "brier": 0.2124
   },
   "visitante": {
-   "n": 619,
+   "n": 620,
    "aciertos": 421,
-   "acierto": 0.6801,
+   "acierto": 0.679,
    "ic": [
-    0.6424,
-    0.7157
+    0.6413,
+    0.7146
    ],
-   "brier": 0.2099
+   "brier": 0.2101
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-12T01:00:00Z",
+   "local": "Boston Celtics",
+   "visitante": "San Antonio Spurs",
+   "marcador": "94-84",
+   "fav": "San Antonio Spurs",
+   "pp": 0.5844,
+   "ok": false
+  },
   {
    "fecha": "2026-12-11T03:30:00Z",
    "local": "LA Clippers",
@@ -373,15 +382,6 @@
    "fav": "Cleveland Cavaliers",
    "pp": 0.5376,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-06T22:00:00Z",
-   "local": "Utah Jazz",
-   "visitante": "Milwaukee Bucks",
-   "marcador": "136-109",
-   "fav": "Utah Jazz",
-   "pp": 0.5068,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 16.015,
+  "sd": 16.013,
   "motor": {
-   "n": 1677,
-   "acierto": 0.6786,
+   "n": 1678,
+   "acierto": 0.6782,
    "brier": 0.2115,
-   "logloss": 0.6119
+   "logloss": 0.6121
   },
   "elo_basico": {
-   "n": 1677,
-   "acierto": 0.6631,
+   "n": 1678,
+   "acierto": 0.6627,
    "brier": 0.2162,
-   "logloss": 0.6243
+   "logloss": 0.6244
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1677,
-   "acierto": 0.5456
+   "n": 1678,
+   "acierto": 0.5459
   },
   "temporadas_prueba": [
    2026,
