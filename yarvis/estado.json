@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T23:25:24+00:00",
+ "actualizado": "2026-12-12T14:45:17+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -74,74 +74,58 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T12:05:46Z",
+   "fallos_recientes": 1
+  },
   "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T22:25:47Z",
+   "fecha": "2026-12-12T11:59:12Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T12:05:28Z",
    "fallos_recientes": 0
   },
   "resultados.yml": {
    "resultado": "cancelled",
-   "fecha": "2026-12-11T18:21:31Z",
+   "fecha": "2026-12-12T10:37:21Z",
    "fallos_recientes": 0
   },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T15:30:01Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T11:53:04Z",
-   "fallos_recientes": 4
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T11:52:47Z",
+   "fecha": "2026-12-12T07:47:20Z",
    "fallos_recientes": 0
   },
   "equipo-estadio.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T06:01:14Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T06:00:14Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T05:51:30Z",
+   "fecha": "2026-12-12T06:00:35Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T01:30:46Z",
+   "fecha": "2026-12-12T01:28:52Z",
    "fallos_recientes": 0
   },
   "c16-viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T23:27:27Z",
+   "fecha": "2026-12-11T23:52:53Z",
    "fallos_recientes": 0
   },
-  "c16-competencia.yml": {
+  "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T22:20:47Z",
+   "fecha": "2026-12-11T23:46:56Z",
    "fallos_recientes": 0
   },
-  "equipo-podium.yml": {
+  "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T19:57:50Z",
+   "fecha": "2026-12-11T23:25:29Z",
    "fallos_recientes": 0
   }
  },
- "problemas": [
-  {
-   "gravedad": "medio",
-   "codigo": "inestable_revision.yml",
-   "texto": "revision.yml falló 4 de sus 10 últimas ejecuciones"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "tiktok",
