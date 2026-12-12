@@ -214,6 +214,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
         <div class="box"><h2>🔁 Tareas automáticas (GitHub)</h2><ul class="pn-l" id="pn-gh"></ul></div>
         <div class="box"><h2>🩺 Revisión diaria</h2><div id="pn-rev"></div></div>
         <div class="box"><h2>🏆 Deportes favoritos de los usuarios</h2><ul class="pn-l" id="pn-deps"></ul></div>
+        <div class="box"><h2>💎 Embudo de ventas</h2><div class="nota" style="margin-bottom:8px">De cuenta gratis a socio Premium (sin contar tu cuenta).</div><ul class="pn-l" id="pn-emb"></ul></div>
       </div>
       <div class="pn-g" style="grid-template-columns:1fr 1fr;margin-top:16px">
         <div class="box"><h2>🔧 Mantenimiento automático</h2><div class="nota" style="margin-bottom:8px">Cada 2 horas busca fallos y los arregla solo.</div><div id="pn-mant"></div></div>
@@ -537,6 +538,12 @@ function pintarPanel(){
       +L(pv.brevo_quedan_hoy==null?"g":pv.brevo_quedan_hoy>50,"Correos que quedan hoy (Brevo)",pv.brevo_quedan_hoy==null?"—":nf(pv.brevo_quedan_hoy)+" de 300");
     $("pn-us-n").textContent="Solo tú ves estos datos.";
     var dp=us.deportes||{}, ks=Object.keys(dp).sort(function(a,b){ return dp[b]-dp[a]; }), mx=ks.length?dp[ks[0]]:1;
+    var em=pv.embudo, eh=pv.embudo_historial||[], e7=eh.length>7?eh[eh.length-8]:null;
+    $("pn-emb").innerHTML=em?[["👤 Cuentas","cuentas"],["✅ Verificadas","verificadas"],["🤖 Telegram personal","telegram_personal"],["💎 Socios Premium","socios"]].map(function(x){
+        var v=em[x[1]]||0, d=e7?v-(e7[x[1]]||0):null;
+        return '<li><span>'+x[0]+'</span><span><b>'+v+'</b>'+(d!==null?' <small style="color:var(--mut)">('+(d>=0?"+":"")+d+' en 7 días)</small>':'')+'</span></li>';
+      }).join("")+'<li><span>📈 Conversión a Premium</span><span><b>'+String(em.conversion||0).replace(".",",")+' %</b></span></li>'
+      :'<div class="vacio">Aparecerá en la próxima actualización del panel (cada 30 minutos).</div>';
     $("pn-deps").innerHTML=ks.length?ks.map(function(k){ var nm=(DEPS.filter(function(d){return d[0]===k;})[0]||[k,"🎯",k])[2]; return '<li style="display:block"><div style="display:flex;justify-content:space-between"><span>'+(ICO[k]||"🎯")+" "+esc(nm)+'</span><span>'+dp[k]+'</span></div><div class="pn-bar"><i style="width:'+Math.round(dp[k]/mx*100)+'%"></i></div></li>'; }).join(""):'<div class="vacio">Aún ningún usuario ha elegido deportes.</div>';
   } else {
     $("pn-us").innerHTML='<div class="vacio">Los datos de usuarios aparecerán en cuanto termine la próxima tarea automática (Motor o Telegram).</div>'; $("pn-us-n").textContent=""; $("pn-deps").innerHTML='<div class="vacio">—</div>';
