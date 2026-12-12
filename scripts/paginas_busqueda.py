@@ -230,14 +230,27 @@ def indice(lang):
 <style>%(css)s</style></head><body><header id="top"></header><main>
 <section class="lp-hero"><div><span class="lp-tag">SportEVLab</span><h1>%(h1)s</h1><p class="lp-lead">%(d)s</p></div>
 <div class="lp-cta"><a class="p" href="premium.html">%(premb)s</a><a class="f" href="cuenta.html">%(freeb)s</a></div></section>
+<div id="lp-dest"></div>
 <h2>%(h1)s</h2><div class="lp-g">%(tar)s<a href="%(oc)s/">🌐 %(ol)s</a></div>
 <p class="lp-rg">🔞 %(rg)s</p></main>
 <footer>© SportEVLab · Community16 LLC · <a href="legal.html" style="color:var(--blue)">Legal</a></footer>
-<script src="/nav.js"></script><script>window.setLang=function(l){ if(l!=="%(lang)s") location.href="/%(oc)s/"; }; if(window.navRender) navRender("%(lang)s","diario");</script>
+<script src="/nav.js"></script><script>window.setLang=function(l){ if(l!=="%(lang)s") location.href="/%(oc)s/"; }; if(window.navRender) navRender("%(lang)s","diario");
+/* «Lo mas buscado hoy»: orden que calcula cada dia el motor de competencia (data/destacados.json) */
+fetch("data/destacados.json?v="+Date.now()).then(function(r){ return r.ok?r.json():null; }).then(function(d){
+  if(!d||!d.destacados||!d.destacados.length) return;
+  var n={nfl:"NFL",nba:"NBA",ncaab:"%(ncaab)s",ncaaf:"%(ncaaf)s",nhl:"NHL",mlb:"MLB",ufc:"UFC",soccer:"%(soccer)s"};
+  document.getElementById("lp-dest").innerHTML='<h2>%(dest)s</h2><div class="lp-g">'+d.destacados.map(function(x){
+    return '<a href="'+x["%(lang)s"]+'"><b>🔥 '+(n[x.liga]||x.liga)+'</b><p>%(destp)s</p></a>'; }).join("")+'</div>';
+}).catch(function(){});</script>
 </body></html>
 """ % {"lang": lang, "olang": olang, "t": escape(T["hub_t"]), "d": escape(T["hub_d"]), "u": WEB + CARPETA[lang] + "/",
        "ou": WEB + CARPETA[olang] + "/", "css": CSS, "h1": escape(T["hub_h1"]), "premb": T["premb"], "freeb": T["freeb"],
-       "tar": tarjetas, "oc": CARPETA[olang], "ol": T["otra_lang"], "rg": escape(T["rg"])}
+       "tar": tarjetas, "oc": CARPETA[olang], "ol": T["otra_lang"], "rg": escape(T["rg"]),
+       "ncaab": "College Basketball" if lang == "en" else "Baloncesto NCAA",
+       "ncaaf": "College Football" if lang == "en" else "Fútbol americano NCAA",
+       "soccer": "Soccer" if lang == "en" else "Fútbol",
+       "dest": "Most searched today" if lang == "en" else "Lo más buscado hoy",
+       "destp": "Picks for today →" if lang == "en" else "Pronósticos de hoy →"}
     with open(os.path.join(RAIZ, CARPETA[lang], "index.html"), "w", encoding="utf-8") as f:
         f.write(h)
     return WEB + CARPETA[lang] + "/"
