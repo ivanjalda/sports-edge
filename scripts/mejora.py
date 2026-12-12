@@ -487,6 +487,10 @@ def main():
     hoy = HOY.strftime("%Y-%m-%d")
     urls = [WEB + "diario/" + hoy + ".html", WEB + "diario/", WEB, WEB + "premium.html", WEB + "directo.html",
             WEB + "futbol.html", WEB + "tenis.html", WEB + "estadisticas.html"]
+    # paginas de busqueda en ingles y espanol (sus pronosticos cambian cada dia)
+    for carpeta in ("picks", "pronosticos"):
+        urls += [WEB + carpeta + "/" + (os.path.basename(f) if not f.endswith("index.html") else "")
+                 for f in sorted(glob.glob(os.path.join(carpeta, "*.html")))]
     # el aviso a los buscadores solo funciona cuando la clave ya esta publicada en la web
     estado = indexnow(urls) if os.environ.get("INDEXNOW", "1") == "1" else None
     hechos = ["Página nueva del día: %s (%d partidos, %d favoritos)" % (ruta, n, top),
