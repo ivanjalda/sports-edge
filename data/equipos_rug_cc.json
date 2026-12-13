@@ -1,26 +1,27 @@
 {
- "actualizado": "2026-12-13 09:49 UTC",
+ "actualizado": "2026-12-13 22:41 UTC",
  "liga": "Champions Cup",
- "datos_hasta": "2026-12-12T20:00:00Z",
+ "datos_hasta": "2026-12-13T17:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-13T13:00:00Z",
- "predicciones": [
+ "proximo": null,
+ "predicciones": [],
+ "recientes": [
   {
-   "id": "604267",
-   "fecha": "2026-12-13T13:00:00Z",
-   "local": "Exeter Chiefs",
-   "visitante": "Connacht",
+   "id": "604269",
+   "fecha": "2026-12-13T17:30:00Z",
+   "local": "Racing 92",
+   "visitante": "Gloucester Rugby",
    "neutral": false,
    "playoff": false,
-   "pl": 0.6174,
-   "pv": 0.3826,
-   "elo_l": 1450,
-   "elo_v": 1458,
+   "pl": 0.6744,
+   "pv": 0.3256,
+   "elo_l": 1489,
+   "elo_v": 1454,
    "bal_l": [
     0,
     0
@@ -30,8 +31,8 @@
     0
    ],
    "creada": "2026-12-12 00:16 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "52-24"
   },
   {
    "id": "604268",
@@ -53,20 +54,20 @@
     0
    ],
    "creada": "2026-12-12 00:16 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "31-17"
   },
   {
-   "id": "604269",
-   "fecha": "2026-12-13T17:30:00Z",
-   "local": "Racing 92",
-   "visitante": "Gloucester Rugby",
+   "id": "604267",
+   "fecha": "2026-12-13T13:00:00Z",
+   "local": "Exeter Chiefs",
+   "visitante": "Connacht",
    "neutral": false,
    "playoff": false,
-   "pl": 0.6744,
-   "pv": 0.3256,
-   "elo_l": 1489,
-   "elo_v": 1454,
+   "pl": 0.6174,
+   "pv": 0.3826,
+   "elo_l": 1450,
+   "elo_v": 1458,
    "bal_l": [
     0,
     0
@@ -76,11 +77,9 @@
     0
    ],
    "creada": "2026-12-12 00:16 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "V",
+   "marcador": "19-28"
+  },
   {
    "id": "604265",
    "fecha": "2026-12-12T20:00:00Z",
@@ -222,14 +221,14 @@
  ],
  "directo": {
   "total": 9,
-  "resueltas": 6,
-  "aciertos": 2,
-  "acierto": 0.3333,
+  "resueltas": 9,
+  "aciertos": 4,
+  "acierto": 0.4444,
   "ic": [
-   0.0968,
-   0.7
+   0.1888,
+   0.7334
   ],
-  "brier": 0.3432,
+  "brier": 0.2848,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -237,8 +236,8 @@
  "ranking": [
   {
    "equipo": "Bordeaux Begles",
-   "elo": 1766,
-   "g": 0,
+   "elo": 1774,
+   "g": 1,
    "p": 0
   },
   {
@@ -297,8 +296,14 @@
   },
   {
    "equipo": "Stormers",
-   "elo": 1527,
+   "elo": 1519,
    "g": 0,
+   "p": 1
+  },
+  {
+   "equipo": "Racing 92",
+   "elo": 1515,
+   "g": 1,
    "p": 0
   },
   {
@@ -314,6 +319,12 @@
    "p": 0
   },
   {
+   "equipo": "Connacht",
+   "elo": 1499,
+   "g": 1,
+   "p": 0
+  },
+  {
    "equipo": "Sharks",
    "elo": 1497,
    "g": 0,
@@ -323,12 +334,6 @@
    "equipo": "Leicester Tigers",
    "elo": 1495,
    "g": 1,
-   "p": 0
-  },
-  {
-   "equipo": "Racing 92",
-   "elo": 1489,
-   "g": 0,
    "p": 0
   },
   {
@@ -386,24 +391,6 @@
    "p": 1
   },
   {
-   "equipo": "Connacht",
-   "elo": 1458,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Gloucester Rugby",
-   "elo": 1454,
-   "g": 0,
-   "p": 0
-  },
-  {
-   "equipo": "Exeter Chiefs",
-   "elo": 1450,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Pau",
    "elo": 1447,
    "g": 0,
@@ -412,6 +399,12 @@
   {
    "equipo": "Montpellier Herault",
    "elo": 1437,
+   "g": 0,
+   "p": 1
+  },
+  {
+   "equipo": "Gloucester Rugby",
+   "elo": 1428,
    "g": 0,
    "p": 1
   },
@@ -436,6 +429,12 @@
   {
    "equipo": "Cardiff Blues",
    "elo": 1415,
+   "g": 0,
+   "p": 1
+  },
+  {
+   "equipo": "Exeter Chiefs",
+   "elo": 1409,
    "g": 0,
    "p": 1
   },

@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-13 09:49 UTC",
+ "actualizado": "2026-12-13 22:41 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-13T04:07:00Z",
+ "datos_hasta": "2026-12-13T20:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-13T20:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-15T23:30:00Z",
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401904808",
    "fecha": "2026-12-13T20:00:00Z",
@@ -30,11 +31,9 @@
     7
    ],
    "creada": "2026-12-12 00:16 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "6-3"
+  },
   {
    "id": "401905075",
    "fecha": "2026-12-13T04:07:00Z",
@@ -471,41 +470,18 @@
    "creada": "2026-12-10 10:46 UTC",
    "resultado": "L",
    "marcador": "6-2"
-  },
-  {
-   "id": "401905086",
-   "fecha": "2026-12-12T04:00:00Z",
-   "local": "Alaska Anchorage Seawolves",
-   "visitante": "Long Island University Long Island University",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4459,
-   "pv": 0.5541,
-   "elo_l": 1364,
-   "elo_v": 1441,
-   "bal_l": [
-    2,
-    16
-   ],
-   "bal_v": [
-    4,
-    13
-   ],
-   "creada": "2026-12-10 10:46 UTC",
-   "resultado": "V",
-   "marcador": "1-4"
   }
  ],
  "directo": {
   "total": 255,
-  "resueltas": 254,
-  "aciertos": 144,
-  "acierto": 0.5669,
+  "resueltas": 255,
+  "aciertos": 145,
+  "acierto": 0.5686,
   "ic": [
-   0.5054,
-   0.6264
+   0.5073,
+   0.628
   ],
-  "brier": 0.2228,
+  "brier": 0.2221,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -555,8 +531,8 @@
   },
   {
    "equipo": "Dartmouth Big Green",
-   "elo": 1597,
-   "g": 9,
+   "elo": 1601,
+   "g": 10,
    "p": 1
   },
   {
@@ -746,16 +722,16 @@
    "p": 9
   },
   {
-   "equipo": "New Hampshire Wildcats",
-   "elo": 1497,
-   "g": 9,
-   "p": 8
-  },
-  {
    "equipo": "Harvard Crimson",
    "elo": 1494,
    "g": 7,
    "p": 5
+  },
+  {
+   "equipo": "New Hampshire Wildcats",
+   "elo": 1493,
+   "g": 9,
+   "p": 9
   },
   {
    "equipo": "American International Yellow Jackets",
