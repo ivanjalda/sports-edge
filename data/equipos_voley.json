@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-12 23:01 UTC",
+ "actualizado": "2026-12-13 09:49 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-12T02:00:00Z",
+ "datos_hasta": "2026-12-13T02:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-12T23:30:00Z",
+ "proximo": "2026-12-13T18:00:00Z",
  "predicciones": [
-  {
-   "id": "401933356",
-   "fecha": "2026-12-12T23:30:00Z",
-   "local": "Pittsburgh Panthers",
-   "visitante": "Florida Gators",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.7191,
-   "pv": 0.2809,
-   "elo_l": 2025,
-   "elo_v": 1888,
-   "bal_l": [
-    32,
-    1
-   ],
-   "bal_v": [
-    26,
-    3
-   ],
-   "creada": "2026-12-11 11:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401933357",
-   "fecha": "2026-12-13T02:00:00Z",
-   "local": "Louisville Cardinals",
-   "visitante": "SMU Mustangs",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.5274,
-   "pv": 0.4726,
-   "elo_l": 1963,
-   "elo_v": 1933,
-   "bal_l": [
-    31,
-    4
-   ],
-   "bal_v": [
-    28,
-    5
-   ],
-   "creada": "2026-12-11 11:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401933358",
    "fecha": "2026-12-13T18:00:00Z",
@@ -104,6 +58,52 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401933357",
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Louisville Cardinals",
+   "visitante": "SMU Mustangs",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.5274,
+   "pv": 0.4726,
+   "elo_l": 1963,
+   "elo_v": 1933,
+   "bal_l": [
+    31,
+    4
+   ],
+   "bal_v": [
+    28,
+    5
+   ],
+   "creada": "2026-12-11 11:49 UTC",
+   "resultado": "L",
+   "marcador": "3-2"
+  },
+  {
+   "id": "401933356",
+   "fecha": "2026-12-12T23:30:00Z",
+   "local": "Pittsburgh Panthers",
+   "visitante": "Florida Gators",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.7191,
+   "pv": 0.2809,
+   "elo_l": 2025,
+   "elo_v": 1888,
+   "bal_l": [
+    32,
+    1
+   ],
+   "bal_v": [
+    26,
+    3
+   ],
+   "creada": "2026-12-11 11:49 UTC",
+   "resultado": "L",
+   "marcador": "3-0"
+  },
   {
    "id": "401933355",
    "fecha": "2026-12-12T02:00:00Z",
@@ -517,62 +517,16 @@
    "creada": "2026-12-03 08:48 UTC",
    "resultado": "L",
    "marcador": "3-0"
-  },
-  {
-   "id": "401933328",
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "Vanderbilt Commodores",
-   "visitante": "Belmont Bruins",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.8057,
-   "pv": 0.1943,
-   "elo_l": 1802,
-   "elo_v": 1607,
-   "bal_l": [
-    22,
-    4
-   ],
-   "bal_v": [
-    17,
-    12
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
-  },
-  {
-   "id": "401933283",
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "TCU Horned Frogs",
-   "visitante": "Towson Tigers",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7826,
-   "pv": 0.2174,
-   "elo_l": 1775,
-   "elo_v": 1585,
-   "bal_l": [
-    21,
-    8
-   ],
-   "bal_v": [
-    18,
-    11
-   ],
-   "creada": "2026-12-03 08:48 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
   }
  ],
  "directo": {
   "total": 610,
-  "resueltas": 603,
-  "aciertos": 474,
-  "acierto": 0.7861,
+  "resueltas": 605,
+  "aciertos": 476,
+  "acierto": 0.7868,
   "ic": [
-   0.7516,
-   0.8169
+   0.7524,
+   0.8176
   ],
   "brier": 0.1476,
   "apuestas": 0,
@@ -588,26 +542,20 @@
   },
   {
    "equipo": "Pittsburgh Panthers",
-   "elo": 2025,
-   "g": 32,
+   "elo": 2035,
+   "g": 33,
    "p": 1
   },
   {
    "equipo": "Louisville Cardinals",
-   "elo": 1963,
-   "g": 31,
+   "elo": 1971,
+   "g": 32,
    "p": 4
   },
   {
    "equipo": "Kentucky Wildcats",
    "elo": 1954,
    "g": 26,
-   "p": 5
-  },
-  {
-   "equipo": "SMU Mustangs",
-   "elo": 1933,
-   "g": 28,
    "p": 5
   },
   {
@@ -623,6 +571,12 @@
    "p": 8
   },
   {
+   "equipo": "SMU Mustangs",
+   "elo": 1924,
+   "g": 28,
+   "p": 6
+  },
+  {
    "equipo": "Penn State Nittany Lions",
    "elo": 1906,
    "g": 26,
@@ -636,9 +590,9 @@
   },
   {
    "equipo": "Florida Gators",
-   "elo": 1888,
+   "elo": 1877,
    "g": 26,
-   "p": 3
+   "p": 4
   },
   {
    "equipo": "Kansas Jayhawks",

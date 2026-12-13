@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-12 23:01 UTC",
+ "actualizado": "2026-12-13 09:49 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-06T01:00:00Z",
- "dias_desde_datos": 6,
+ "dias_desde_datos": 7,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-15T22:30:00Z",
  "predicciones": [
-  {
-   "id": "401862844",
-   "fecha": "2026-12-12T20:00:00Z",
-   "local": "Army Black Knights",
-   "visitante": "Navy Midshipmen",
-   "neutral": true,
-   "playoff": false,
-   "pl": 0.5387,
-   "pv": 0.4613,
-   "elo_l": 1535,
-   "elo_v": 1522,
-   "bal_l": [
-    5,
-    5
-   ],
-   "bal_v": [
-    4,
-    6
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874403",
    "fecha": "2026-12-15T22:30:00Z",
@@ -76,6 +53,29 @@
     4
    ],
    "creada": "2026-12-12 12:02 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401932016",
+   "fecha": "2026-12-17T00:30:00Z",
+   "local": "Fresno State Bulldogs",
+   "visitante": "South Alabama Jaguars",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.4602,
+   "pv": 0.5398,
+   "elo_l": 1484,
+   "elo_v": 1494,
+   "bal_l": [
+    6,
+    6
+   ],
+   "bal_v": [
+    7,
+    5
+   ],
+   "creada": "2026-12-13 09:49 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -543,7 +543,7 @@
   }
  ],
  "directo": {
-  "total": 208,
+  "total": 209,
   "resueltas": 205,
   "aciertos": 150,
   "acierto": 0.7317,

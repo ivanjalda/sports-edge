@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-12 23:01 UTC",
+ "actualizado": "2026-12-13 09:49 UTC",
  "liga": "NBA",
  "desde": "20251021",
- "datos_hasta": "2026-12-12T01:00:00Z",
+ "datos_hasta": "2026-12-13T03:00:00Z",
  "total": {
-  "n": 1678,
-  "aciertos": 1138,
-  "acierto": 0.6782,
+  "n": 1686,
+  "aciertos": 1143,
+  "acierto": 0.6779,
   "ic": [
-   0.6555,
-   0.7001
+   0.6552,
+   0.6998
   ],
-  "brier": 0.2115
+  "brier": 0.2116
  },
  "base_local": {
-  "n": 1678,
-  "acierto": 0.5459
+  "n": 1686,
+  "acierto": 0.5445
  },
  "base_balance": {
-  "n": 1494,
-  "acierto": 0.666,
-  "nuestro": 0.6841
+  "n": 1502,
+  "acierto": 0.6658,
+  "nuestro": 0.6838
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1193,
-   "conf": 0.7342,
-   "acierto": 0.715,
+   "n": 1196,
+   "conf": 0.7341,
+   "acierto": 0.7149,
    "ic": [
-    0.6887,
-    0.7399
+    0.6886,
+    0.7398
    ]
   },
   {
    "min": 0.7,
-   "n": 699,
-   "conf": 0.7938,
-   "acierto": 0.7568,
+   "n": 700,
+   "conf": 0.7939,
+   "acierto": 0.7571,
    "ic": [
-    0.7236,
-    0.7871
+    0.724,
+    0.7875
    ]
   },
   {
    "min": 0.8,
-   "n": 294,
-   "conf": 0.8573,
-   "acierto": 0.8299,
+   "n": 295,
+   "conf": 0.8572,
+   "acierto": 0.8305,
    "ic": [
-    0.7828,
-    0.8686
+    0.7835,
+    0.869
    ]
   }
  ],
@@ -58,16 +58,16 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 485,
-   "prometido": 0.5471,
-   "real": 0.5876
+   "n": 490,
+   "prometido": 0.5472,
+   "real": 0.5878
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 494,
-   "prometido": 0.6499,
-   "real": 0.6559
+   "n": 496,
+   "prometido": 0.6497,
+   "real": 0.6552
   },
   {
    "desde": 70,
@@ -79,9 +79,9 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 245,
+   "n": 246,
    "prometido": 0.8449,
-   "real": 0.8122
+   "real": 0.813
   },
   {
    "desde": 90,
@@ -103,24 +103,24 @@
    "brier": 0.2068
   },
   "2027": {
-   "n": 356,
-   "aciertos": 231,
-   "acierto": 0.6489,
+   "n": 364,
+   "aciertos": 236,
+   "acierto": 0.6484,
    "ic": [
-    0.5979,
-    0.6966
+    0.598,
+    0.6956
    ],
-   "brier": 0.229
+   "brier": 0.2287
   }
  },
  "fases": {
   "regular": {
-   "n": 1593,
-   "aciertos": 1084,
-   "acierto": 0.6805,
+   "n": 1601,
+   "aciertos": 1089,
+   "acierto": 0.6802,
    "ic": [
-    0.6572,
-    0.7029
+    0.6569,
+    0.7026
    ],
    "brier": 0.211
   },
@@ -137,27 +137,99 @@
  },
  "elige": {
   "local": {
-   "n": 1058,
-   "aciertos": 717,
-   "acierto": 0.6777,
+   "n": 1063,
+   "aciertos": 719,
+   "acierto": 0.6764,
    "ic": [
-    0.6489,
-    0.7052
+    0.6477,
+    0.7038
    ],
-   "brier": 0.2124
+   "brier": 0.2125
   },
   "visitante": {
-   "n": 620,
-   "aciertos": 421,
-   "acierto": 0.679,
+   "n": 623,
+   "aciertos": 424,
+   "acierto": 0.6806,
    "ic": [
-    0.6413,
-    0.7146
+    0.643,
+    0.716
    ],
-   "brier": 0.2101
+   "brier": 0.2099
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-13T03:00:00Z",
+   "local": "Portland Trail Blazers",
+   "visitante": "Atlanta Hawks",
+   "marcador": "114-121",
+   "fav": "Portland Trail Blazers",
+   "pp": 0.5083,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T02:30:00Z",
+   "local": "Utah Jazz",
+   "visitante": "Denver Nuggets",
+   "marcador": "123-137",
+   "fav": "Denver Nuggets",
+   "pp": 0.626,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Phoenix Suns",
+   "visitante": "Minnesota Timberwolves",
+   "marcador": "119-131",
+   "fav": "Minnesota Timberwolves",
+   "pp": 0.5989,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T01:30:00Z",
+   "local": "Miami Heat",
+   "visitante": "New York Knicks",
+   "marcador": "104-98",
+   "fav": "Miami Heat",
+   "pp": 0.5138,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T01:00:00Z",
+   "local": "Cleveland Cavaliers",
+   "visitante": "Golden State Warriors",
+   "marcador": "106-116",
+   "fav": "Cleveland Cavaliers",
+   "pp": 0.5903,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T00:30:00Z",
+   "local": "Philadelphia 76ers",
+   "visitante": "Orlando Magic",
+   "marcador": "100-118",
+   "fav": "Philadelphia 76ers",
+   "pp": 0.6101,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T00:00:00Z",
+   "local": "Washington Wizards",
+   "visitante": "Charlotte Hornets",
+   "marcador": "90-96",
+   "fav": "Charlotte Hornets",
+   "pp": 0.5718,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Memphis Grizzlies",
+   "visitante": "Milwaukee Bucks",
+   "marcador": "136-103",
+   "fav": "Memphis Grizzlies",
+   "pp": 0.8282,
+   "ok": true
+  },
   {
    "fecha": "2026-12-12T01:00:00Z",
    "local": "Boston Celtics",
@@ -310,78 +382,6 @@
    "fav": "Golden State Warriors",
    "pp": 0.5225,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-08T01:00:00Z",
-   "local": "Chicago Bulls",
-   "visitante": "Brooklyn Nets",
-   "marcador": "91-118",
-   "fav": "Chicago Bulls",
-   "pp": 0.7183,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-08T00:30:00Z",
-   "local": "Toronto Raptors",
-   "visitante": "Charlotte Hornets",
-   "marcador": "117-111",
-   "fav": "Toronto Raptors",
-   "pp": 0.6466,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-08T00:00:00Z",
-   "local": "Indiana Pacers",
-   "visitante": "Miami Heat",
-   "marcador": "138-110",
-   "fav": "Miami Heat",
-   "pp": 0.6544,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-07T02:00:00Z",
-   "local": "Denver Nuggets",
-   "visitante": "Sacramento Kings",
-   "marcador": "115-102",
-   "fav": "Denver Nuggets",
-   "pp": 0.8557,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-07T00:00:00Z",
-   "local": "Oklahoma City Thunder",
-   "visitante": "Los Angeles Lakers",
-   "marcador": "113-117",
-   "fav": "Oklahoma City Thunder",
-   "pp": 0.5667,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-07T00:00:00Z",
-   "local": "Minnesota Timberwolves",
-   "visitante": "LA Clippers",
-   "marcador": "105-104",
-   "fav": "Minnesota Timberwolves",
-   "pp": 0.8044,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-06T23:00:00Z",
-   "local": "New York Knicks",
-   "visitante": "Washington Wizards",
-   "marcador": "112-115",
-   "fav": "New York Knicks",
-   "pp": 0.9097,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-06T23:00:00Z",
-   "local": "Cleveland Cavaliers",
-   "visitante": "Orlando Magic",
-   "marcador": "105-118",
-   "fav": "Cleveland Cavaliers",
-   "pp": 0.5376,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 16.013,
+  "sd": 16.014,
   "motor": {
-   "n": 1678,
-   "acierto": 0.6782,
-   "brier": 0.2115,
+   "n": 1686,
+   "acierto": 0.6779,
+   "brier": 0.2116,
    "logloss": 0.6121
   },
   "elo_basico": {
-   "n": 1678,
-   "acierto": 0.6627,
-   "brier": 0.2162,
-   "logloss": 0.6244
+   "n": 1686,
+   "acierto": 0.6619,
+   "brier": 0.2165,
+   "logloss": 0.6248
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1678,
-   "acierto": 0.5459
+   "n": 1686,
+   "acierto": 0.5445
   },
   "temporadas_prueba": [
    2026,

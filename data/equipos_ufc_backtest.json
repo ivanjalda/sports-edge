@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-12 23:01 UTC",
+ "actualizado": "2026-12-13 09:49 UTC",
  "liga": "UFC",
  "desde": "20250111",
- "datos_hasta": "2026-12-05T18:00:00Z",
+ "datos_hasta": "2026-12-13T02:00:00Z",
  "total": {
-  "n": 886,
-  "aciertos": 543,
-  "acierto": 0.6129,
+  "n": 899,
+  "aciertos": 549,
+  "acierto": 0.6107,
   "ic": [
-   0.5804,
-   0.6444
+   0.5784,
+   0.642
   ],
-  "brier": 0.2381
+  "brier": 0.2383
  },
  "base_local": {
-  "n": 886,
-  "acierto": 0.553
+  "n": 899,
+  "acierto": 0.5506
  },
  "base_balance": {
   "n": 0,
@@ -25,12 +25,12 @@
  "tramos": [
   {
    "min": 0.6,
-   "n": 181,
+   "n": 183,
    "conf": 0.6375,
-   "acierto": 0.6796,
+   "acierto": 0.6776,
    "ic": [
-    0.6084,
-    0.7432
+    0.6068,
+    0.7411
    ]
   },
   {
@@ -55,16 +55,16 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 705,
-   "prometido": 0.5448,
-   "real": 0.5957
+   "n": 716,
+   "prometido": 0.5446,
+   "real": 0.5936
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 174,
-   "prometido": 0.6341,
-   "real": 0.6782
+   "n": 176,
+   "prometido": 0.6342,
+   "real": 0.6761
   },
   {
    "desde": 70,
@@ -90,61 +90,142 @@
  ],
  "temporadas": {
   "2025": {
-   "n": 483,
+   "n": 485,
    "aciertos": 301,
-   "acierto": 0.6232,
+   "acierto": 0.6206,
    "ic": [
-    0.5792,
-    0.6653
+    0.5766,
+    0.6627
    ],
-   "brier": 0.237
+   "brier": 0.2373
   },
   "2026": {
-   "n": 403,
-   "aciertos": 242,
-   "acierto": 0.6005,
+   "n": 414,
+   "aciertos": 248,
+   "acierto": 0.599,
    "ic": [
-    0.5519,
-    0.6472
+    0.5511,
+    0.6451
    ],
-   "brier": 0.2394
+   "brier": 0.2395
   }
  },
  "fases": {
   "regular": {
-   "n": 886,
-   "aciertos": 543,
-   "acierto": 0.6129,
+   "n": 899,
+   "aciertos": 549,
+   "acierto": 0.6107,
    "ic": [
-    0.5804,
-    0.6444
+    0.5784,
+    0.642
    ],
-   "brier": 0.2381
+   "brier": 0.2383
   }
  },
  "elige": {
   "local": {
-   "n": 453,
-   "aciertos": 300,
-   "acierto": 0.6623,
+   "n": 457,
+   "aciertos": 301,
+   "acierto": 0.6586,
    "ic": [
-    0.6175,
-    0.7043
+    0.614,
+    0.7006
    ],
-   "brier": 0.2327
+   "brier": 0.2332
   },
   "visitante": {
-   "n": 433,
-   "aciertos": 243,
-   "acierto": 0.5612,
+   "n": 442,
+   "aciertos": 248,
+   "acierto": 0.5611,
    "ic": [
-    0.5141,
-    0.6072
+    0.5145,
+    0.6066
    ],
-   "brier": 0.2437
+   "brier": 0.2436
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Charles Oliveira",
+   "visitante": "Diego Lopes",
+   "marcador": "0-1",
+   "fav": "Charles Oliveira",
+   "pp": 0.5065,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Alex Pereira",
+   "visitante": "Sergei Pavlovich",
+   "marcador": "1-0",
+   "fav": "Sergei Pavlovich",
+   "pp": 0.5238,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "Brandon Moreno",
+   "visitante": "Charles Johnson",
+   "marcador": "1-0",
+   "fav": "Brandon Moreno",
+   "pp": 0.5065,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T02:00:00Z",
+   "local": "King Green",
+   "visitante": "Jared Gordon",
+   "marcador": "0-1",
+   "fav": "King Green",
+   "pp": 0.6276,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T00:00:00Z",
+   "local": "Kyler Phillips",
+   "visitante": "Ethyn Ewing",
+   "marcador": "0-1",
+   "fav": "Ethyn Ewing",
+   "pp": 0.6489,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T00:00:00Z",
+   "local": "Chris Gutierrez",
+   "visitante": "Cody Haddon",
+   "marcador": "0-1",
+   "fav": "Cody Haddon",
+   "pp": 0.5468,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Jacqueline Cavalcanti",
+   "visitante": "Michelle Montague",
+   "marcador": "0-1",
+   "fav": "Michelle Montague",
+   "pp": 0.5504,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Malcolm Wellmaker",
+   "visitante": "John Yannis",
+   "marcador": "0-1",
+   "fav": "Malcolm Wellmaker",
+   "pp": 0.5135,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-12T22:00:00Z",
+   "local": "Angela Hill",
+   "visitante": "Shanelle Dyer",
+   "marcador": "1-0",
+   "fav": "Shanelle Dyer",
+   "pp": 0.5746,
+   "ok": false
+  },
   {
    "fecha": "2026-12-05T18:00:00Z",
    "local": "Israel Adesanya",
@@ -288,87 +369,6 @@
    "fav": "Diyar Nurgozhay",
    "pp": 0.5576,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-15T02:00:00Z",
-   "local": "Ciryl Gane",
-   "visitante": "Josh Hokit",
-   "marcador": "1-0",
-   "fav": "Ciryl Gane",
-   "pp": 0.573,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-15T02:00:00Z",
-   "local": "Kayla Harrison",
-   "visitante": "Amanda Nunes",
-   "marcador": "1-0",
-   "fav": "Kayla Harrison",
-   "pp": 0.5282,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-15T02:00:00Z",
-   "local": "Caio Borralho",
-   "visitante": "Yousri Belgaroui",
-   "marcador": "1-0",
-   "fav": "Caio Borralho",
-   "pp": 0.5635,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-15T02:00:00Z",
-   "local": "Bilal Hasan",
-   "visitante": "Luis Gurule",
-   "marcador": "0-1",
-   "fav": "Bilal Hasan",
-   "pp": 0.5889,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-15T00:00:00Z",
-   "local": "Stephen Thompson",
-   "visitante": "Charles Radtke",
-   "marcador": "1-0",
-   "fav": "Charles Radtke",
-   "pp": 0.6361,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-15T00:00:00Z",
-   "local": "Drew Dober",
-   "visitante": "Chris Duncan",
-   "marcador": "0-1",
-   "fav": "Chris Duncan",
-   "pp": 0.5005,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-15T00:00:00Z",
-   "local": "Jim Miller",
-   "visitante": "Terrance McKinney",
-   "marcador": "0-1",
-   "fav": "Jim Miller",
-   "pp": 0.5826,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-15T00:00:00Z",
-   "local": "Donte Johnson",
-   "visitante": "Cesar Almeida",
-   "marcador": "0-1",
-   "fav": "Donte Johnson",
-   "pp": 0.5826,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-14T22:00:00Z",
-   "local": "Jared Gordon",
-   "visitante": "Melquizael Costa",
-   "marcador": "0-1",
-   "fav": "Melquizael Costa",
-   "pp": 0.6766,
-   "ok": true
   }
  ],
  "motor": {
@@ -383,16 +383,16 @@
   },
   "sd": 0.993,
   "motor": {
-   "n": 886,
-   "acierto": 0.6129,
-   "brier": 0.2381,
-   "logloss": 0.6689
+   "n": 899,
+   "acierto": 0.6107,
+   "brier": 0.2383,
+   "logloss": 0.6694
   },
   "elo_basico": {
-   "n": 886,
-   "acierto": 0.6151,
-   "brier": 0.2404,
-   "logloss": 0.6738
+   "n": 899,
+   "acierto": 0.6129,
+   "brier": 0.2406,
+   "logloss": 0.6741
   },
   "escalas": {
    "temporada": true,
@@ -402,8 +402,8 @@
    "descanso": false
   },
   "local": {
-   "n": 886,
-   "acierto": 0.553
+   "n": 899,
+   "acierto": 0.5506
   },
   "temporadas_prueba": [
    2025,
