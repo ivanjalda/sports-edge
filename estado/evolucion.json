@@ -1,7 +1,76 @@
 {
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
+  {
+   "unidad": "actions_salud",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_mixto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "duplicados_texto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "noindex_accidental",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "publicidad_normas",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "revision_borradores",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
   {
    "unidad": "correo.yml",
    "tipo": "workflow",
@@ -23,19 +92,19 @@
   "Comunidad y soporte": 28,
   "Datos y producto": 78,
   "Calidad y cumplimiento": 49,
-  "Fiabilidad y coste": 140,
+  "Fiabilidad y coste": 139,
   "Analítica y competencia": 12,
   "Retención y recuperación": 9,
   "Mercados e idiomas": 12
  },
  "solo_propone": true,
  "acciones": [
-  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+  "Revisar propuestas/evolucion.md: 7 sustituciones y 0 motores nuevos"
  ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Modelos y Resultados",
  "motor": "evolucion",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Estadio · SportEVLab, Analista de Modelos y Resultados"
 }

@@ -1,45 +1,43 @@
 {
- "estado": "aviso",
- "resumen": "417 pronósticos resueltos · mayor desvío entre lo esperado y lo acertado (tramos con n≥20): 12 puntos",
+ "estado": "ok",
+ "resumen": "450 pronósticos resueltos · mayor desvío entre lo esperado y lo acertado (tramos con n≥20): 9 puntos",
  "detalle": [
   {
    "tramo": "0-40 %",
-   "n": 67,
-   "acierto": 0.358,
+   "n": 78,
+   "acierto": 0.333,
    "esperado": 0.376
   },
   {
    "tramo": "40-50 %",
-   "n": 150,
-   "acierto": 0.453,
-   "esperado": 0.448
+   "n": 158,
+   "acierto": 0.456,
+   "esperado": 0.447
   },
   {
    "tramo": "50-60 %",
-   "n": 133,
+   "n": 137,
    "acierto": 0.504,
-   "esperado": 0.541
+   "esperado": 0.54
   },
   {
    "tramo": "60-70 %",
-   "n": 44,
-   "acierto": 0.682,
-   "esperado": 0.644
+   "n": 49,
+   "acierto": 0.673,
+   "esperado": 0.642
   },
   {
    "tramo": "70-100 %",
-   "n": 23,
-   "acierto": 0.652,
-   "esperado": 0.769
+   "n": 28,
+   "acierto": 0.679,
+   "esperado": 0.77
   }
  ],
- "acciones": [
-  "Recalibrar el modelo: el tramo se desvía 12 puntos"
- ],
+ "acciones": [],
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Modelos y Resultados",
  "motor": "calibracion_probabilidades",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Estadio · SportEVLab, Analista de Modelos y Resultados"
 }
