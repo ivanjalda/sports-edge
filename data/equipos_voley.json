@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-13 22:41 UTC",
+ "actualizado": "2026-12-14 10:13 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-13T18:00:00Z",
+ "datos_hasta": "2026-12-13T20:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-17T05:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-17T23:30:00Z",
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401933359",
    "fecha": "2026-12-13T20:30:00Z",
@@ -30,11 +31,9 @@
     6
    ],
    "creada": "2026-12-12 12:02 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "V",
+   "marcador": "2-3"
+  },
   {
    "id": "401933358",
    "fecha": "2026-12-13T18:00:00Z",
@@ -471,41 +470,18 @@
    "creada": "2026-12-04 11:17 UTC",
    "resultado": "L",
    "marcador": "3-0"
-  },
-  {
-   "id": "401933338",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "BYU Cougars",
-   "visitante": "Texas A&M Aggies",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7928,
-   "pv": 0.2072,
-   "elo_l": 1911,
-   "elo_v": 1786,
-   "bal_l": [
-    26,
-    2
-   ],
-   "bal_v": [
-    17,
-    12
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "3-2"
   }
  ],
  "directo": {
   "total": 610,
-  "resueltas": 606,
+  "resueltas": 607,
   "aciertos": 476,
-  "acierto": 0.7855,
+  "acierto": 0.7842,
   "ic": [
-   0.7511,
-   0.8163
+   0.7497,
+   0.8151
   ],
-  "brier": 0.148,
+  "brier": 0.1487,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -513,9 +489,9 @@
  "ranking": [
   {
    "equipo": "Nebraska Cornhuskers",
-   "elo": 2085,
+   "elo": 2065,
    "g": 34,
-   "p": 0
+   "p": 1
   },
   {
    "equipo": "Pittsburgh Panthers",
@@ -548,15 +524,15 @@
    "p": 5
   },
   {
-   "equipo": "SMU Mustangs",
-   "elo": 1924,
-   "g": 28,
+   "equipo": "Penn State Nittany Lions",
+   "elo": 1926,
+   "g": 27,
    "p": 6
   },
   {
-   "equipo": "Penn State Nittany Lions",
-   "elo": 1906,
-   "g": 26,
+   "equipo": "SMU Mustangs",
+   "elo": 1924,
+   "g": 28,
    "p": 6
   },
   {
