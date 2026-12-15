@@ -33,7 +33,9 @@
   var css=
     /* Modo dia: misma familia de colores que Equity Intelligence (gris claro, dorado y verde) */
     ":root[data-theme=light]{--bg:#f3f4f6;--card:#ffffff;--card2:#f7f7f5;--line:#e2e4e8;--txt:#1f2328;--mut:#5c6370;"+
-      "--acc:#1e7a4c;--blue:#8a6a00;--red:#c0392b;--amb:#a15c00}"+
+      "--acc:#1e7a4c;--blue:#8a6a00;--red:#c0392b;--amb:#a15c00;--gold:#8a6a00}"+
+    /* Modo dia: el dorado claro (#e9b949) no se lee sobre blanco; Premium y su precio en dorado oscuro */
+    ":root[data-theme=light] #top .se-prem{color:#8a6a00!important}:root[data-theme=light] .oferta .tg{color:#8a6a00}"+
     ":root[data-theme=light] body{background:var(--bg);color:var(--txt)}"+
     ":root[data-theme=light] #top{background:#ffffff}"+
     ":root[data-theme=light] #top .se-logo{color:#111827}"+
