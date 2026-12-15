@@ -276,7 +276,7 @@ function valorBlock(p){
     o+='<div class="vc'+(isv?' vv':'')+'"><div class="vn">'+esc(names[k])+(isv?'<span class="vb">'+t("vbadge")+'</span>':'')+'</div>'
       +'<div class="vl">'+t("vmodel")+': <b>'+pct(probs[k])+'</b></div>'
       +'<div class="vl">'+t("vmarket")+': <b>'+pct(c.mercado[k])+'</b></div>'
-      +'<div class="vl">'+t("vbest")+': <b>'+dec(mj.c,2)+'</b> ('+esc(mj.casa)+')</div>'
+      +'<div class="vl">'+t("vbest")+': <b>'+dec(mj.c,2)+'</b> ('+esc((window.seCasa?seCasa(mj.casa,lang):mj.casa))+')</div>'
       +'<div class="vl">'+t("vev")+': <b class="'+(ev>=0?'ok':'ko')+'">'+(ev>=0?'+':'')+dec(ev*100,1)+'%</b></div></div>';
   }
   o+='</div><div class="vnote">'+t("vnote")+'<br>'+t("vsrc")+': '+c.casas+' · '+t("vupd")+' '+esc(c.actualizado||"")+'</div>';

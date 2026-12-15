@@ -345,7 +345,7 @@ function fila(x,valorMode){
   var pick=x.pick, prob=x.prob, cu=x.cuota, casa=x.casa;
   if(valorMode&&x.vk&&x.vk.length&&x.c&&x.c.mejor){ var k=x.vk[0]; pick=x.nm[k]; prob=x.pr[k]; cu=x.c.mejor[k]&&x.c.mejor[k].c; casa=x.c.mejor[k]&&x.c.mejor[k].casa; }
   var lab=valorMode?t("vpick"):t("pick");
-  var cuo=cu?(t("best")+" "+dec(cu,2)+(casa?" "+t("at")+" "+esc(casa):"")):"";
+  var cuo=cu?(t("best")+" "+dec(cu,2)+(casa?" "+t("at")+" "+esc((window.seCasa?seCasa(casa,lang):casa)):"")):"";
   return '<a class="it" href="'+esc(x.url)+'"><span class="ic">'+DEP[x.dep].ic+'</span>'
     +'<span class="tm">'+esc(fwhen(x.fecha))+'<br>'+esc(ligaTxt(x.comp||""))+'</span>'
     +'<span class="mt">'+esc(x.a)+(x.b?' – '+esc(x.b):'')+(x.valor?'<span class="vb">'+t("vb")+'</span>':'')
@@ -422,7 +422,7 @@ function render(){
   var ph=conC[0]||top[0], el=document.getElementById("pick-hoy");
   if(ph&&el){
     var usq=function(d){ return d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1)); };
-    var cq=ph.cuota?t("ph_c").replace("%q",lang==="en"?usq(ph.cuota):dec(ph.cuota,2)).replace("%h",esc(ph.casa||"")).replace("%i",pc(1/ph.cuota)):"";
+    var cq=ph.cuota?t("ph_c").replace("%q",lang==="en"?usq(ph.cuota):dec(ph.cuota,2)).replace("%h",esc((window.seCasa?seCasa(ph.casa,lang):ph.casa)||"")).replace("%i",pc(1/ph.cuota)):"";
     el.innerHTML='<a class="ph" href="'+esc(ph.url)+'"><span class="ic">'+DEP[ph.dep].ic+'</span><div><span class="tg">'+t("ph_t")+'</span>'
       +'<h3>'+esc(ph.pick)+' <small style="color:var(--mut);font-weight:500">· '+esc(ph.a)+(ph.b?' – '+esc(ph.b):'')+'</small></h3>'
       +'<p>'+t("ph_r").replace("%p",pc(ph.prob)).replace("%c",cq)+' '+esc(fwhen(ph.fecha))+' · '+esc(ligaTxt(ph.comp||""))+'</p></div>'
