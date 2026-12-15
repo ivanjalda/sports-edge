@@ -1,107 +1,15 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "NBA",
- "datos_hasta": "2026-12-14T02:00:00Z",
+ "datos_hasta": "2026-12-15T00:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-15T00:00:00Z",
+ "proximo": "2026-12-16T01:00:00Z",
  "predicciones": [
-  {
-   "id": "401910104",
-   "fecha": "2026-12-15T00:00:00Z",
-   "local": "Charlotte Hornets",
-   "visitante": "Toronto Raptors",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4407,
-   "pv": 0.5593,
-   "elo_l": 1459,
-   "elo_v": 1515,
-   "bal_l": [
-    6,
-    17
-   ],
-   "bal_v": [
-    10,
-    13
-   ],
-   "creada": "2026-12-13 09:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401910105",
-   "fecha": "2026-12-15T00:00:00Z",
-   "local": "Detroit Pistons",
-   "visitante": "Brooklyn Nets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.871,
-   "pv": 0.129,
-   "elo_l": 1626,
-   "elo_v": 1372,
-   "bal_l": [
-    15,
-    8
-   ],
-   "bal_v": [
-    8,
-    15
-   ],
-   "creada": "2026-12-13 09:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401910106",
-   "fecha": "2026-12-15T00:00:00Z",
-   "local": "Orlando Magic",
-   "visitante": "Philadelphia 76ers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6082,
-   "pv": 0.3918,
-   "elo_l": 1534,
-   "elo_v": 1530,
-   "bal_l": [
-    12,
-    11
-   ],
-   "bal_v": [
-    18,
-    8
-   ],
-   "creada": "2026-12-13 09:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401910107",
-   "fecha": "2026-12-15T00:30:00Z",
-   "local": "Boston Celtics",
-   "visitante": "Washington Wizards",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.9227,
-   "pv": 0.0773,
-   "elo_l": 1658,
-   "elo_v": 1339,
-   "bal_l": [
-    17,
-    8
-   ],
-   "bal_v": [
-    9,
-    16
-   ],
-   "creada": "2026-12-13 09:49 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401910108",
    "fecha": "2026-12-15T01:00:00Z",
@@ -284,7 +192,36 @@
    ],
    "creada": "2026-12-14 10:13 UTC",
    "resultado": null,
-   "marcador": null
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.68,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.56,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.3699,
+     "V": 0.6301
+    },
+    "casas": 19,
+    "ev": {
+     "L": -0.1547,
+     "V": 0.068
+    },
+    "valor": [],
+    "actualizado": "2026-12-15 03:19 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-15 03:19 UTC",
+    "valor": [],
+    "L": 2.68,
+    "V": 1.56
+   }
   },
   {
    "id": "401910116",
@@ -308,9 +245,400 @@
    "creada": "2026-12-14 10:13 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401910117",
+   "fecha": "2026-12-17T00:00:00Z",
+   "local": "Boston Celtics",
+   "visitante": "Washington Wizards",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.9172,
+   "pv": 0.0828,
+   "elo_l": 1663,
+   "elo_v": 1337,
+   "bal_l": [
+    19,
+    8
+   ],
+   "bal_v": [
+    9,
+    17
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910118",
+   "fecha": "2026-12-17T00:00:00Z",
+   "local": "Charlotte Hornets",
+   "visitante": "LA Clippers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5764,
+   "pv": 0.4236,
+   "elo_l": 1467,
+   "elo_v": 1445,
+   "bal_l": [
+    7,
+    17
+   ],
+   "bal_v": [
+    5,
+    19
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910119",
+   "fecha": "2026-12-17T00:00:00Z",
+   "local": "Detroit Pistons",
+   "visitante": "Phoenix Suns",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7133,
+   "pv": 0.2867,
+   "elo_l": 1605,
+   "elo_v": 1484,
+   "bal_l": [
+    15,
+    10
+   ],
+   "bal_v": [
+    10,
+    14
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910120",
+   "fecha": "2026-12-17T00:00:00Z",
+   "local": "Indiana Pacers",
+   "visitante": "Golden State Warriors",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5091,
+   "pv": 0.4909,
+   "elo_l": 1438,
+   "elo_v": 1501,
+   "bal_l": [
+    10,
+    15
+   ],
+   "bal_v": [
+    14,
+    10
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910121",
+   "fecha": "2026-12-17T00:00:00Z",
+   "local": "Orlando Magic",
+   "visitante": "Cleveland Cavaliers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6537,
+   "pv": 0.3463,
+   "elo_l": 1546,
+   "elo_v": 1493,
+   "bal_l": [
+    13,
+    11
+   ],
+   "bal_v": [
+    10,
+    15
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910122",
+   "fecha": "2026-12-17T00:30:00Z",
+   "local": "Brooklyn Nets",
+   "visitante": "Dallas Mavericks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3799,
+   "pv": 0.6201,
+   "elo_l": 1377,
+   "elo_v": 1481,
+   "bal_l": [
+    9,
+    16
+   ],
+   "bal_v": [
+    13,
+    10
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910123",
+   "fecha": "2026-12-17T00:30:00Z",
+   "local": "Toronto Raptors",
+   "visitante": "San Antonio Spurs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2746,
+   "pv": 0.7254,
+   "elo_l": 1505,
+   "elo_v": 1691,
+   "bal_l": [
+    10,
+    15
+   ],
+   "bal_v": [
+    21,
+    6
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910124",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "Chicago Bulls",
+   "visitante": "Utah Jazz",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6544,
+   "pv": 0.3456,
+   "elo_l": 1420,
+   "elo_v": 1371,
+   "bal_l": [
+    10,
+    14
+   ],
+   "bal_v": [
+    7,
+    19
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910125",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "Memphis Grizzlies",
+   "visitante": "Miami Heat",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4946,
+   "pv": 0.5054,
+   "elo_l": 1502,
+   "elo_v": 1560,
+   "bal_l": [
+    17,
+    9
+   ],
+   "bal_v": [
+    16,
+    8
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910126",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "New Orleans Pelicans",
+   "visitante": "New York Knicks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2724,
+   "pv": 0.7276,
+   "elo_l": 1385,
+   "elo_v": 1613,
+   "bal_l": [
+    8,
+    18
+   ],
+   "bal_v": [
+    13,
+    12
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910127",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "Oklahoma City Thunder",
+   "visitante": "Sacramento Kings",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8908,
+   "pv": 0.1092,
+   "elo_l": 1600,
+   "elo_v": 1314,
+   "bal_l": [
+    13,
+    12
+   ],
+   "bal_v": [
+    3,
+    21
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910128",
+   "fecha": "2026-12-17T01:30:00Z",
+   "local": "Houston Rockets",
+   "visitante": "Milwaukee Bucks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.888,
+   "pv": 0.112,
+   "elo_l": 1626,
+   "elo_v": 1356,
+   "bal_l": [
+    19,
+    6
+   ],
+   "bal_v": [
+    5,
+    21
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910129",
+   "fecha": "2026-12-17T02:30:00Z",
+   "local": "Minnesota Timberwolves",
+   "visitante": "Los Angeles Lakers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6225,
+   "pv": 0.3775,
+   "elo_l": 1613,
+   "elo_v": 1597,
+   "bal_l": [
+    19,
+    7
+   ],
+   "bal_v": [
+    18,
+    6
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401910107",
+   "fecha": "2026-12-15T00:30:00Z",
+   "local": "Boston Celtics",
+   "visitante": "Washington Wizards",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.9227,
+   "pv": 0.0773,
+   "elo_l": 1658,
+   "elo_v": 1339,
+   "bal_l": [
+    17,
+    8
+   ],
+   "bal_v": [
+    9,
+    16
+   ],
+   "creada": "2026-12-13 09:49 UTC",
+   "resultado": "L",
+   "marcador": "134-103"
+  },
+  {
+   "id": "401910104",
+   "fecha": "2026-12-15T00:00:00Z",
+   "local": "Charlotte Hornets",
+   "visitante": "Toronto Raptors",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4407,
+   "pv": 0.5593,
+   "elo_l": 1459,
+   "elo_v": 1515,
+   "bal_l": [
+    6,
+    17
+   ],
+   "bal_v": [
+    10,
+    13
+   ],
+   "creada": "2026-12-13 09:49 UTC",
+   "resultado": "L",
+   "marcador": "110-99"
+  },
+  {
+   "id": "401910105",
+   "fecha": "2026-12-15T00:00:00Z",
+   "local": "Detroit Pistons",
+   "visitante": "Brooklyn Nets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.871,
+   "pv": 0.129,
+   "elo_l": 1626,
+   "elo_v": 1372,
+   "bal_l": [
+    15,
+    8
+   ],
+   "bal_v": [
+    8,
+    15
+   ],
+   "creada": "2026-12-13 09:49 UTC",
+   "resultado": "V",
+   "marcador": "106-108"
+  },
+  {
+   "id": "401910106",
+   "fecha": "2026-12-15T00:00:00Z",
+   "local": "Orlando Magic",
+   "visitante": "Philadelphia 76ers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6082,
+   "pv": 0.3918,
+   "elo_l": 1534,
+   "elo_v": 1530,
+   "bal_l": [
+    12,
+    11
+   ],
+   "bal_v": [
+    18,
+    8
+   ],
+   "creada": "2026-12-13 09:49 UTC",
+   "resultado": "L",
+   "marcador": "133-101"
+  },
   {
    "id": "401910103",
    "fecha": "2026-12-14T02:00:00Z",
@@ -1055,226 +1383,18 @@
     "L": 4.4,
     "V": 1.27
    }
-  },
-  {
-   "id": "401937114",
-   "fecha": "2026-12-11T03:00:00Z",
-   "local": "Golden State Warriors",
-   "visitante": "Denver Nuggets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4607,
-   "pv": 0.5393,
-   "elo_l": 1477,
-   "elo_v": 1549,
-   "bal_l": [
-    12,
-    10
-   ],
-   "bal_v": [
-    12,
-    9
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "L",
-   "marcador": "142-117",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.85,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 2.16,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4708,
-     "V": 0.5292
-    },
-    "casas": 24,
-    "ev": {
-     "L": -0.0049,
-     "V": -0.0023
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-10 03:00 UTC",
-    "valor": [],
-    "L": 2.04,
-    "V": 1.91
-   }
-  },
-  {
-   "id": "401937115",
-   "fecha": "2026-12-11T03:00:00Z",
-   "local": "Los Angeles Lakers",
-   "visitante": "Utah Jazz",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8433,
-   "pv": 0.1567,
-   "elo_l": 1603,
-   "elo_v": 1371,
-   "bal_l": [
-    18,
-    5
-   ],
-   "bal_v": [
-    6,
-    18
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "V",
-   "marcador": "119-120",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.45,
-      "casa": "Matchbook"
-     },
-     "V": {
-      "c": 3.2,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.6757,
-     "V": 0.3243
-    },
-    "casas": 24,
-    "ev": {
-     "L": 0.2228,
-     "V": -0.4986
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-10 03:00 UTC",
-    "valor": [],
-    "L": 1.44,
-    "V": 3.2
-   }
-  },
-  {
-   "id": "401937116",
-   "fecha": "2026-12-11T03:00:00Z",
-   "local": "Sacramento Kings",
-   "visitante": "Minnesota Timberwolves",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.1684,
-   "pv": 0.8316,
-   "elo_l": 1314,
-   "elo_v": 1614,
-   "bal_l": [
-    2,
-    20
-   ],
-   "bal_v": [
-    18,
-    6
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "L",
-   "marcador": "109-106",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.25,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 4.8,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.2195,
-     "V": 0.7805
-    },
-    "casas": 24,
-    "ev": {
-     "L": -0.1917,
-     "V": 0.0395
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-10 03:00 UTC",
-    "valor": [],
-    "L": 4.5,
-    "V": 1.27
-   }
-  },
-  {
-   "id": "401937113",
-   "fecha": "2026-12-11T02:00:00Z",
-   "local": "Phoenix Suns",
-   "visitante": "Oklahoma City Thunder",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4701,
-   "pv": 0.5299,
-   "elo_l": 1501,
-   "elo_v": 1587,
-   "bal_l": [
-    10,
-    12
-   ],
-   "bal_v": [
-    11,
-    12
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "V",
-   "marcador": "104-123",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.65,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 2.5,
-      "casa": "Matchbook"
-     }
-    },
-    "mercado": {
-     "L": 0.4009,
-     "V": 0.5991
-    },
-    "casas": 24,
-    "ev": {
-     "L": 0.1753,
-     "V": -0.1257
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-09 22:09 UTC",
-    "valor": [],
-    "L": 2.38,
-    "V": 1.7
-   }
   }
  ],
  "directo": {
-  "total": 223,
-  "resueltas": 210,
-  "aciertos": 129,
-  "acierto": 0.6143,
+  "total": 236,
+  "resueltas": 214,
+  "aciertos": 131,
+  "acierto": 0.6121,
   "ic": [
-   0.547,
-   0.6775
+   0.5454,
+   0.6749
   ],
-  "brier": 0.2463,
+  "brier": 0.2474,
   "apuestas": 18,
   "ganadas": 7,
   "roi": -0.205
@@ -1288,8 +1408,8 @@
   },
   {
    "equipo": "Boston Celtics",
-   "elo": 1661,
-   "g": 18,
+   "elo": 1663,
+   "g": 19,
    "p": 8
   },
   {
@@ -1312,9 +1432,9 @@
   },
   {
    "equipo": "Detroit Pistons",
-   "elo": 1612,
+   "elo": 1605,
    "g": 15,
-   "p": 9
+   "p": 10
   },
   {
    "equipo": "Oklahoma City Thunder",
@@ -1341,6 +1461,12 @@
    "p": 8
   },
   {
+   "equipo": "Orlando Magic",
+   "elo": 1546,
+   "g": 13,
+   "p": 11
+  },
+  {
    "equipo": "Denver Nuggets",
    "elo": 1541,
    "g": 13,
@@ -1353,22 +1479,16 @@
    "p": 10
   },
   {
-   "equipo": "Orlando Magic",
-   "elo": 1534,
-   "g": 12,
-   "p": 11
-  },
-  {
    "equipo": "Philadelphia 76ers",
-   "elo": 1530,
+   "elo": 1518,
    "g": 18,
-   "p": 8
+   "p": 9
   },
   {
    "equipo": "Toronto Raptors",
-   "elo": 1512,
+   "elo": 1505,
    "g": 10,
-   "p": 14
+   "p": 15
   },
   {
    "equipo": "Memphis Grizzlies",
@@ -1402,8 +1522,8 @@
   },
   {
    "equipo": "Charlotte Hornets",
-   "elo": 1459,
-   "g": 6,
+   "elo": 1467,
+   "g": 7,
    "p": 17
   },
   {
@@ -1431,16 +1551,16 @@
    "p": 18
   },
   {
+   "equipo": "Brooklyn Nets",
+   "elo": 1377,
+   "g": 9,
+   "p": 16
+  },
+  {
    "equipo": "Utah Jazz",
    "elo": 1371,
    "g": 7,
    "p": 19
-  },
-  {
-   "equipo": "Brooklyn Nets",
-   "elo": 1369,
-   "g": 8,
-   "p": 16
   },
   {
    "equipo": "Milwaukee Bucks",
@@ -1450,9 +1570,9 @@
   },
   {
    "equipo": "Washington Wizards",
-   "elo": 1339,
+   "elo": 1337,
    "g": 9,
-   "p": 16
+   "p": 17
   },
   {
    "equipo": "Sacramento Kings",

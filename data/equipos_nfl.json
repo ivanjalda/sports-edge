@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "NFL",
  "datos_hasta": "2026-12-14T01:20:00Z",
- "dias_desde_datos": 0,
+ "dias_desde_datos": 1,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-15T01:15:00Z",
+ "proximo": "2026-12-18T01:15:00Z",
  "predicciones": [
   {
    "id": "401873123",
@@ -83,7 +83,36 @@
    ],
    "creada": "2026-12-14 10:13 UTC",
    "resultado": null,
-   "marcador": null
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 7.2,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.15,
+      "casa": "888sport"
+     }
+    },
+    "mercado": {
+     "L": 0.1565,
+     "V": 0.8435
+    },
+    "casas": 20,
+    "ev": {
+     "L": -0.2685,
+     "V": 0.0332
+    },
+    "valor": [],
+    "actualizado": "2026-12-15 03:19 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-15 03:19 UTC",
+    "valor": [],
+    "L": 7.2,
+    "V": 1.15
+   }
   }
  ],
  "recientes": [

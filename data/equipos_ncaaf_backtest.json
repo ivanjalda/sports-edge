@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "NCAA",
  "desde": "20250823",
- "datos_hasta": "2026-12-06T01:00:00Z",
+ "datos_hasta": "2026-12-12T20:00:00Z",
  "total": {
-  "n": 1650,
-  "aciertos": 1180,
-  "acierto": 0.7152,
+  "n": 1651,
+  "aciertos": 1181,
+  "acierto": 0.7153,
   "ic": [
-   0.6929,
-   0.7364
+   0.6931,
+   0.7366
   ],
-  "brier": 0.1873
+  "brier": 0.1874
  },
  "base_local": {
-  "n": 1650,
-  "acierto": 0.6079
+  "n": 1651,
+  "acierto": 0.6081
  },
  "base_balance": {
-  "n": 801,
-  "acierto": 0.6754,
-  "nuestro": 0.7041
+  "n": 802,
+  "acierto": 0.6758,
+  "nuestro": 0.7045
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 381,
-   "prometido": 0.5497,
-   "real": 0.5486
+   "n": 382,
+   "prometido": 0.5496,
+   "real": 0.5497
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.1823
   },
   "2026": {
-   "n": 801,
-   "aciertos": 570,
-   "acierto": 0.7116,
+   "n": 802,
+   "aciertos": 571,
+   "acierto": 0.712,
    "ic": [
-    0.6793,
-    0.7419
+    0.6797,
+    0.7422
    ],
    "brier": 0.1927
   }
  },
  "fases": {
   "regular": {
-   "n": 1604,
-   "aciertos": 1154,
-   "acierto": 0.7195,
+   "n": 1605,
+   "aciertos": 1155,
+   "acierto": 0.7196,
    "ic": [
-    0.697,
-    0.7409
+    0.6971,
+    0.7411
    ],
    "brier": 0.1864
   },
@@ -137,12 +137,12 @@
  },
  "elige": {
   "local": {
-   "n": 1065,
-   "aciertos": 799,
-   "acierto": 0.7502,
+   "n": 1066,
+   "aciertos": 800,
+   "acierto": 0.7505,
    "ic": [
-    0.7234,
-    0.7753
+    0.7236,
+    0.7755
    ],
    "brier": 0.1734
   },
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-12T20:00:00Z",
+   "local": "Army Black Knights",
+   "visitante": "Navy Midshipmen",
+   "marcador": "27-24",
+   "fav": "Army Black Knights",
+   "pp": 0.5387,
+   "ok": true
+  },
   {
    "fecha": "2026-12-06T01:00:00Z",
    "local": "UTSA Roadrunners",
@@ -272,7 +281,7 @@
    "visitante": "Texas State Bobcats",
    "marcador": "37-31",
    "fav": "Texas State Bobcats",
-   "pp": 0.7453,
+   "pp": 0.7454,
    "ok": false
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Boise State Broncos",
    "pp": 0.9557,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-28T21:15:00Z",
-   "local": "Rutgers Scarlet Knights",
-   "visitante": "Michigan State Spartans",
-   "marcador": "21-25",
-   "fav": "Michigan State Spartans",
-   "pp": 0.5321,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 30.0,
    "c_sede": 0.0
   },
-  "sd": 20.613,
+  "sd": 20.61,
   "motor": {
-   "n": 1650,
-   "acierto": 0.7152,
-   "brier": 0.1873,
+   "n": 1651,
+   "acierto": 0.7153,
+   "brier": 0.1874,
    "logloss": 0.5555
   },
   "elo_basico": {
-   "n": 1650,
-   "acierto": 0.7085,
+   "n": 1651,
+   "acierto": 0.7087,
    "brier": 0.1927,
-   "logloss": 0.5692
+   "logloss": 0.5693
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 1650,
-   "acierto": 0.6079
+   "n": 1651,
+   "acierto": 0.6081
   },
   "temporadas_prueba": [
    2025,

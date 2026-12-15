@@ -28933,8 +28933,8 @@
    "local": "Atalanta BC",
    "visitante": "Genoa CFC",
    "creada": "2026-12-07T20:31:07Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "3-0",
    "p_local": 0.5451,
    "p_empate": 0.2577,
    "p_visitante": 0.1972,
@@ -29000,8 +29000,8 @@
    "local": "Juventus FC",
    "visitante": "AC Monza",
    "creada": "2026-12-07T20:31:07Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "2",
+   "marcador": "1-2",
    "p_local": 0.6898,
    "p_empate": 0.1993,
    "p_visitante": 0.111,
@@ -29067,8 +29067,8 @@
    "local": "Sport Lisboa e Benfica",
    "visitante": "Sporting Clube de Braga",
    "creada": "2026-12-07T20:31:07Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "3-2",
    "p_local": 0.6127,
    "p_empate": 0.2287,
    "p_visitante": 0.1586,
@@ -33292,7 +33292,262 @@
      }
     ]
    }
+  },
+  {
+   "id": 560701,
+   "liga": "Premier League",
+   "fecha": "2026-12-21T20:00:00Z",
+   "local": "Chelsea FC",
+   "visitante": "Aston Villa FC",
+   "creada": "2026-12-15T03:14:00Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4357,
+   "p_empate": 0.2497,
+   "p_visitante": 0.3146,
+   "xg_local": 1.77,
+   "xg_visitante": 1.49,
+   "n_partidos": 167,
+   "mercados": {
+    "over15": 0.8466,
+    "over25": 0.6325,
+    "over35": 0.4108,
+    "btts": 0.6526,
+    "marcador": "1-1",
+    "p_marcador": 0.1113,
+    "ht_local": 0.3499,
+    "ht_empate": 0.3754,
+    "ht_visitante": 0.2746,
+    "ht_gol": 0.763
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Morgan Rogers",
+      "g": 6,
+      "p": 0.2981
+     },
+     {
+      "n": "João Pedro",
+      "g": 5,
+      "p": 0.2555
+     },
+     {
+      "n": "Cole Palmer",
+      "g": 4,
+      "p": 0.2102
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Nicolas Jackson",
+      "g": 9,
+      "p": 0.3914
+     },
+     {
+      "n": "Alysson",
+      "g": 6,
+      "p": 0.2819
+     },
+     {
+      "n": "Johan Manzambi",
+      "g": 3,
+      "p": 0.1526
+     }
+    ]
+   }
+  },
+  {
+   "id": 564788,
+   "liga": "LaLiga",
+   "fecha": "2026-12-21T20:00:00Z",
+   "local": "Athletic Club",
+   "visitante": "Real Betis Balompié",
+   "creada": "2026-12-15T03:14:00Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4171,
+   "p_empate": 0.2791,
+   "p_visitante": 0.3037,
+   "xg_local": 1.48,
+   "xg_visitante": 1.24,
+   "n_partidos": 168,
+   "mercados": {
+    "over15": 0.7666,
+    "over25": 0.5107,
+    "over35": 0.2898,
+    "btts": 0.5602,
+    "marcador": "1-1",
+    "p_marcador": 0.133,
+    "ht_local": 0.3222,
+    "ht_empate": 0.4239,
+    "ht_visitante": 0.2539,
+    "ht_gol": 0.6912
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Álex Berenguer",
+      "g": 6,
+      "p": 0.2893
+     },
+     {
+      "n": "Nico Williams",
+      "g": 3,
+      "p": 0.157
+     },
+     {
+      "n": "Oihan Sancet",
+      "g": 3,
+      "p": 0.157
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Abdessamad Ezzalzouli",
+      "g": 5,
+      "p": 0.1986
+     },
+     {
+      "n": "Isco",
+      "g": 4,
+      "p": 0.1623
+     },
+     {
+      "n": "Rodrigo Riquelme",
+      "g": 3,
+      "p": 0.1244
+     }
+    ]
+   }
+  },
+  {
+   "id": 567383,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-21T18:45:00Z",
+   "local": "Rio Ave FC",
+   "visitante": "Sport Lisboa e Benfica",
+   "creada": "2026-12-15T03:14:00Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.0923,
+   "p_empate": 0.1709,
+   "p_visitante": 0.7369,
+   "xg_local": 0.81,
+   "xg_visitante": 2.52,
+   "n_partidos": 150,
+   "mercados": {
+    "over15": 0.8525,
+    "over25": 0.6467,
+    "over35": 0.4262,
+    "btts": 0.5191,
+    "marcador": "0-2",
+    "p_marcador": 0.1134,
+    "ht_local": 0.119,
+    "ht_empate": 0.3348,
+    "ht_visitante": 0.5463,
+    "ht_gol": 0.7654
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jalen Blesa",
+      "g": 4,
+      "p": 0.2206
+     },
+     {
+      "n": "Tamble Monteiro",
+      "g": 3,
+      "p": 0.1705
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Vangelis Pavlidis",
+      "g": 16,
+      "p": 0.626
+     },
+     {
+      "n": "Gianluca Prestianni",
+      "g": 8,
+      "p": 0.3884
+     },
+     {
+      "n": "Rafa Silva",
+      "g": 2,
+      "p": 0.1157
+     }
+    ]
+   }
+  },
+  {
+   "id": 567387,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-21T20:45:00Z",
+   "local": "FC Famalicão",
+   "visitante": "FC Porto",
+   "creada": "2026-12-15T03:14:00Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.1734,
+   "p_empate": 0.2718,
+   "p_visitante": 0.5548,
+   "xg_local": 0.8,
+   "xg_visitante": 1.61,
+   "n_partidos": 150,
+   "mercados": {
+    "over15": 0.7047,
+    "over25": 0.4321,
+    "over35": 0.2227,
+    "btts": 0.4514,
+    "marcador": "0-1",
+    "p_marcador": 0.1334,
+    "ht_local": 0.1631,
+    "ht_empate": 0.4415,
+    "ht_visitante": 0.3954,
+    "ht_gol": 0.6491
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Georgios Koutsias",
+      "g": 8,
+      "p": 0.2739
+     },
+     {
+      "n": "Marcos Vinicios",
+      "g": 2,
+      "p": 0.0769
+     },
+     {
+      "n": "Víctor Rofino",
+      "g": 2,
+      "p": 0.0769
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Gabriel Veiga",
+      "g": 7,
+      "p": 0.2821
+     },
+     {
+      "n": "Borja Sainz",
+      "g": 7,
+      "p": 0.2821
+     },
+     {
+      "n": "Victor Froholdt",
+      "g": 5,
+      "p": 0.2108
+     }
+    ]
+   }
   }
  ],
- "actualizado": "2026-12-14 10:09 UTC"
+ "actualizado": "2026-12-15 03:14 UTC"
 }

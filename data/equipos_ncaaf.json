@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-06T01:00:00Z",
- "dias_desde_datos": 8,
+ "datos_hasta": "2026-12-12T20:00:00Z",
+ "dias_desde_datos": 2,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -78,9 +78,101 @@
    "creada": "2026-12-13 09:49 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401874405",
+   "fecha": "2026-12-18T16:00:00Z",
+   "local": "Florida Atlantic Owls",
+   "visitante": "UConn Huskies",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6071,
+   "pv": 0.3929,
+   "elo_l": 1587,
+   "elo_v": 1573,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    6,
+    5
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874406",
+   "fecha": "2026-12-18T19:30:00Z",
+   "local": "Alabama Crimson Tide",
+   "visitante": "Cincinnati Bearcats",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.8749,
+   "pv": 0.1251,
+   "elo_l": 1732,
+   "elo_v": 1496,
+   "bal_l": [
+    8,
+    3
+   ],
+   "bal_v": [
+    5,
+    6
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874295",
+   "fecha": "2026-12-19T01:00:00Z",
+   "local": "BYU Cougars",
+   "visitante": "Indiana Hoosiers",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.453,
+   "pv": 0.547,
+   "elo_l": 1747,
+   "elo_v": 1854,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401862844",
+   "fecha": "2026-12-12T20:00:00Z",
+   "local": "Army Black Knights",
+   "visitante": "Navy Midshipmen",
+   "neutral": true,
+   "playoff": false,
+   "pl": 0.5387,
+   "pv": 0.4613,
+   "elo_l": 1535,
+   "elo_v": 1522,
+   "bal_l": [
+    5,
+    5
+   ],
+   "bal_v": [
+    4,
+    6
+   ],
+   "creada": "2026-12-09 07:06 UTC",
+   "resultado": "L",
+   "marcador": "27-24"
+  },
   {
    "id": "401869534",
    "fecha": "2026-12-06T01:00:00Z",
@@ -517,41 +609,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "L",
    "marcador": "41-17"
-  },
-  {
-   "id": "401856765",
-   "fecha": "2026-11-29T00:00:00Z",
-   "local": "Vanderbilt Commodores",
-   "visitante": "Tennessee Volunteers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.1329,
-   "pv": 0.8671,
-   "elo_l": 1468,
-   "elo_v": 1755,
-   "bal_l": [
-    3,
-    7
-   ],
-   "bal_v": [
-    8,
-    2
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "V",
-   "marcador": "12-26"
   }
  ],
  "directo": {
-  "total": 209,
-  "resueltas": 205,
-  "aciertos": 150,
-  "acierto": 0.7317,
+  "total": 212,
+  "resueltas": 206,
+  "aciertos": 151,
+  "acierto": 0.733,
   "ic": [
-   0.6672,
-   0.7877
+   0.6687,
+   0.7888
   ],
-  "brier": 0.1864,
+  "brier": 0.1865,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -900,6 +969,12 @@
    "p": 4
   },
   {
+   "equipo": "Army Black Knights",
+   "elo": 1553,
+   "g": 6,
+   "p": 5
+  },
+  {
    "equipo": "Baylor Bears",
    "elo": 1551,
    "g": 5,
@@ -960,12 +1035,6 @@
    "p": 5
   },
   {
-   "equipo": "Army Black Knights",
-   "elo": 1535,
-   "g": 5,
-   "p": 5
-  },
-  {
    "equipo": "Arizona State Sun Devils",
    "elo": 1531,
    "g": 5,
@@ -984,12 +1053,6 @@
    "p": 6
   },
   {
-   "equipo": "Navy Midshipmen",
-   "elo": 1522,
-   "g": 4,
-   "p": 6
-  },
-  {
    "equipo": "Tulsa Golden Hurricane",
    "elo": 1519,
    "g": 6,
@@ -1000,6 +1063,12 @@
    "elo": 1507,
    "g": 5,
    "p": 6
+  },
+  {
+   "equipo": "Navy Midshipmen",
+   "elo": 1503,
+   "g": 4,
+   "p": 7
   },
   {
    "equipo": "Idaho State Bengals",

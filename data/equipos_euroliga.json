@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "Euroliga",
  "datos_hasta": "2026-12-11T19:45:00Z",
- "dias_desde_datos": 2,
+ "dias_desde_datos": 3,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
@@ -104,25 +104,25 @@
    "cuota": {
     "mejor": {
      "V": {
-      "c": 2.95,
-      "casa": "Betsson"
+      "c": 4.3,
+      "casa": "Betfair"
      },
      "L": {
-      "c": 1.46,
+      "c": 1.28,
       "casa": "1xBet"
      }
     },
     "mercado": {
-     "L": 0.6727,
-     "V": 0.3273
+     "L": 0.7587,
+     "V": 0.2413
     },
-    "casas": 16,
+    "casas": 19,
     "ev": {
-     "L": 0.1121,
-     "V": -0.297
+     "L": -0.025,
+     "V": 0.0247
     },
     "valor": [],
-    "actualizado": "2026-12-13 22:41 UTC"
+    "actualizado": "2026-12-15 03:19 UTC"
    },
    "cuota_guardada": {
     "fecha": "2026-12-13 22:41 UTC",
@@ -156,25 +156,25 @@
    "cuota": {
     "mejor": {
      "V": {
-      "c": 2.43,
-      "casa": "1xBet"
+      "c": 2.5,
+      "casa": "Betfair"
      },
      "L": {
-      "c": 1.6,
+      "c": 1.63,
       "casa": "1xBet"
      }
     },
     "mercado": {
-     "L": 0.6053,
-     "V": 0.3947
+     "L": 0.5929,
+     "V": 0.4071
     },
-    "casas": 16,
+    "casas": 21,
     "ev": {
-     "L": 0.0725,
-     "V": -0.1988
+     "L": 0.0926,
+     "V": -0.1758
     },
     "valor": [],
-    "actualizado": "2026-12-13 22:41 UTC"
+    "actualizado": "2026-12-15 03:19 UTC"
    },
    "cuota_guardada": {
     "fecha": "2026-12-13 22:41 UTC",
@@ -226,6 +226,75 @@
     4
    ],
    "creada": "2026-12-13 22:41 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_167",
+   "fecha": "2026-12-16T17:00:00Z",
+   "local": "Besiktas Fuzul Istanbul",
+   "visitante": "Armani Olimpia Milan",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6042,
+   "pv": 0.3958,
+   "elo_l": 1459,
+   "elo_v": 1485,
+   "bal_l": [
+    6,
+    10
+   ],
+   "bal_v": [
+    6,
+    10
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_170",
+   "fecha": "2026-12-16T19:15:00Z",
+   "local": "Panathinaikos AKTOR Athens",
+   "visitante": "Crvena Zvezda Meridianbet Belgrade",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7347,
+   "pv": 0.2653,
+   "elo_l": 1614,
+   "elo_v": 1537,
+   "bal_l": [
+    12,
+    4
+   ],
+   "bal_v": [
+    9,
+    7
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_168",
+   "fecha": "2026-12-16T19:30:00Z",
+   "local": "Kosner Baskonia Vitoria-Gasteiz",
+   "visitante": "FC Barcelona",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4908,
+   "pv": 0.5092,
+   "elo_l": 1421,
+   "elo_v": 1528,
+   "bal_l": [
+    4,
+    12
+   ],
+   "bal_v": [
+    8,
+    8
+   ],
+   "creada": "2026-12-15 03:19 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -780,7 +849,7 @@
   }
  ],
  "directo": {
-  "total": 67,
+  "total": 70,
   "resueltas": 60,
   "aciertos": 36,
   "acierto": 0.6,

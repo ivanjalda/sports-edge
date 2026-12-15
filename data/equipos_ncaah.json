@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14 10:13 UTC",
+ "actualizado": "2026-12-15 03:19 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-13T20:00:00Z",
- "dias_desde_datos": 0,
+ "dias_desde_datos": 1,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -30,6 +30,29 @@
     12
    ],
    "creada": "2026-12-14 10:13 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401904566",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "St. Cloud State Huskies",
+   "visitante": "Bemidji State Beavers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4964,
+   "pv": 0.5036,
+   "elo_l": 1470,
+   "elo_v": 1460,
+   "bal_l": [
+    4,
+    11
+   ],
+   "bal_v": [
+    5,
+    11
+   ],
+   "creada": "2026-12-15 03:19 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -497,7 +520,7 @@
   }
  ],
  "directo": {
-  "total": 256,
+  "total": 257,
   "resueltas": 255,
   "aciertos": 145,
   "acierto": 0.5686,
