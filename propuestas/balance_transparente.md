@@ -1,17 +1,17 @@
 # Post semanal: balance público
 
-> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-09
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-15
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Balance público de la semana
-- NCAA · Voleibol: 78.7 % de acierto en 595 pronósticos resueltos (fallamos el 21.3 %).
-- NCAA · Fútbol americano: 73.2 % de acierto en 205 pronósticos resueltos (fallamos el 26.8 %).
-- NCAA · Baloncesto: 71.5 % de acierto en 1266 pronósticos resueltos (fallamos el 28.5 %).
-- Eurocup: 66.7 % de acierto en 30 pronósticos resueltos (fallamos el 33.3 %).
-- NFL: 66.1 % de acierto en 56 pronósticos resueltos (fallamos el 33.9 %).
-- NBA: 62.1 % de acierto en 182 pronósticos resueltos (fallamos el 37.9 %).
-- NCAA · Hockey: 57.7 % de acierto en 215 pronósticos resueltos (fallamos el 42.3 %).
-- Euroliga: 56.0 % de acierto en 50 pronósticos resueltos (fallamos el 44.0 %).
+- NCAA · Voleibol: 78.4 % de acierto en 607 pronósticos resueltos (fallamos el 21.6 %).
+- NCAA · Fútbol americano: 73.3 % de acierto en 206 pronósticos resueltos (fallamos el 26.7 %).
+- NCAA · Baloncesto: 72.1 % de acierto en 1464 pronósticos resueltos (fallamos el 27.9 %).
+- NFL: 67.1 % de acierto en 70 pronósticos resueltos (fallamos el 32.9 %).
+- Eurocup: 65.0 % de acierto en 40 pronósticos resueltos (fallamos el 35.0 %).
+- NBA: 61.2 % de acierto en 214 pronósticos resueltos (fallamos el 38.8 %).
+- Euroliga: 60.0 % de acierto en 60 pronósticos resueltos (fallamos el 40.0 %).
+- NCAA · Hockey: 56.9 % de acierto en 255 pronósticos resueltos (fallamos el 43.1 %).
 
 No es una garantía ni un consejo de apuestas.
 Solo +18 (España) / +21 (EE. UU., según estado). Contenido informativo: no es consejo de apuestas ni garantiza resultados; apostar conlleva riesgo de pérdida. Juega con responsabilidad: España jugarbien.es · EE. UU. 1-800-GAMBLER.

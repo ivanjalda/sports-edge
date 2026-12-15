@@ -3,7 +3,20 @@
  "resumen": "7 páginas con avisos de juego responsable incompletos",
  "detalle": [
   [
+   "valor-esperado.html",
+   [
+    "ayuda España"
+   ]
+  ],
+  [
    "estadisticas.html",
+   [
+    "ayuda España",
+    "ayuda EE. UU."
+   ]
+  ],
+  [
+   "equipos.html",
    [
     "ayuda España",
     "ayuda EE. UU."
@@ -24,19 +37,6 @@
    ]
   ],
   [
-   "equipos.html",
-   [
-    "ayuda España",
-    "ayuda EE. UU."
-   ]
-  ],
-  [
-   "valor-esperado.html",
-   [
-    "ayuda España"
-   ]
-  ],
-  [
    "carreras.html",
    [
     "ayuda España",
@@ -52,7 +52,7 @@
   ]
  ],
  "acciones": [
-  "Completar aviso en estadisticas.html: ayuda España, ayuda EE. UU."
+  "Completar aviso en valor-esperado.html: ayuda España"
  ],
  "dueno": [
   "Añadir los avisos de juego responsable que faltan en 7 páginas"
@@ -61,6 +61,6 @@
  "ventas": false,
  "rol": "Cumplimiento y Juego Responsable",
  "motor": "juego_responsable_avisos",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Estadio · SportEVLab, Cumplimiento y Juego Responsable"
 }
