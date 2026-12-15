@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 03:19 UTC",
+ "actualizado": "2026-12-15 16:16 UTC",
  "liga": "Top 14",
  "datos_hasta": "2026-12-06T20:05:00Z",
  "dias_desde_datos": 8,
@@ -9,7 +9,123 @@
  },
  "con_cuotas": false,
  "proximo": "2026-12-19T13:30:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "604442",
+   "fecha": "2026-12-19T13:30:00Z",
+   "local": "Lyon",
+   "visitante": "Toulon",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7459,
+   "pv": 0.2541,
+   "elo_l": 1545,
+   "elo_v": 1528,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    6,
+    5
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604438",
+   "fecha": "2026-12-19T15:35:00Z",
+   "local": "Bayonne",
+   "visitante": "Perpignan",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8291,
+   "pv": 0.1709,
+   "elo_l": 1467,
+   "elo_v": 1407,
+   "bal_l": [
+    5,
+    6
+   ],
+   "bal_v": [
+    3,
+    8
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604440",
+   "fecha": "2026-12-19T15:35:00Z",
+   "local": "Clermont Auvergne",
+   "visitante": "Montpellier Herault",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6282,
+   "pv": 0.3718,
+   "elo_l": 1535,
+   "elo_v": 1606,
+   "bal_l": [
+    5,
+    6
+   ],
+   "bal_v": [
+    7,
+    4
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604441",
+   "fecha": "2026-12-19T15:35:00Z",
+   "local": "La Rochelle",
+   "visitante": "Castres Olympique",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8574,
+   "pv": 0.1426,
+   "elo_l": 1541,
+   "elo_v": 1428,
+   "bal_l": [
+    6,
+    5
+   ],
+   "bal_v": [
+    3,
+    8
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604444",
+   "fecha": "2026-12-19T15:35:00Z",
+   "local": "Racing 92",
+   "visitante": "Vannes",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7976,
+   "pv": 0.2024,
+   "elo_l": 1517,
+   "elo_v": 1429,
+   "bal_l": [
+    4,
+    7
+   ],
+   "bal_v": [
+    3,
+    7
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "604436",
@@ -335,7 +451,7 @@
   }
  ],
  "directo": {
-  "total": 14,
+  "total": 19,
   "resueltas": 14,
   "aciertos": 10,
   "acierto": 0.7143,
