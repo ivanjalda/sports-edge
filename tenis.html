@@ -209,7 +209,7 @@ function pPred(){
         +'<div class="v'+(!b1?' best':'')+'"><b>'+pc(p.p2)+'</b><small>'+odd(p.p2)+'</small></div>'
         +'<span class="pl2">'+esc(p.j2)+(v2?'<span class="vb">'+t("vbadge")+'</span>':'')+'</span></div>';
       if(c && c.mejor && c.mercado && c.ev){
-        o+='<div class="cq">'+t("bestodds")+': <b>'+esc(p.j1)+' '+dec(c.mejor["1"].c,2)+'</b> ('+esc(c.mejor["1"].casa)+') · <b>'+esc(p.j2)+' '+dec(c.mejor["2"].c,2)+'</b> ('+esc(c.mejor["2"].casa)+')<br>'
+        o+='<div class="cq">'+t("bestodds")+': <b>'+esc(p.j1)+' '+dec(c.mejor["1"].c,2)+'</b> ('+esc((window.seCasa?seCasa(c.mejor["1"].casa,lang):c.mejor["1"].casa))+') · <b>'+esc(p.j2)+' '+dec(c.mejor["2"].c,2)+'</b> ('+esc((window.seCasa?seCasa(c.mejor["2"].casa,lang):c.mejor["2"].casa))+')<br>'
           +t("market")+': '+pc(c.mercado["1"])+' / '+pc(c.mercado["2"])+' · '+t("edge")+': <b>'+(c.ev["1"]>=0?"+":"")+dec(c.ev["1"]*100,1)+'%</b> / <b>'+(c.ev["2"]>=0?"+":"")+dec(c.ev["2"]*100,1)+'%</b></div>';
       } else { o+='<div class="cq">'+t("nocuota")+'</div>'; }
       o+='</div>';

@@ -1,3 +1,13 @@
+/* Casa de apuestas que se enseña: en la web en inglés (EE. UU.) solo se nombran casas con licencia en EE. UU.;
+   las demás cuotas son de casas europeas y se dicen así, para no mandar a nadie de EE. UU. a una casa sin licencia allí */
+(function(){
+  var US=/^(draftkings|fanduel|betmgm|caesars|betrivers|espn ?bet|fanatics|hard ?rock|betparx|bally ?bet)/i;
+  window.seCasa=function(casa,lang){
+    if(!casa) return "";
+    if(lang!=="en"||US.test(String(casa).trim())) return casa;
+    return "a European sportsbook";
+  };
+})();
 /* SportEVLab - piezas comunes a todas las paginas:
    cabecera con menu, modo dia/noche, ancho de pagina y columnas laterales de noticias.
    Cada pagina pone <header id="top"></header>, carga este archivo y llama a navRender(lang, "seccion")
@@ -238,7 +248,7 @@
         +'<div class="se-pm">'+esc(x.a)+(x.b?' – '+esc(x.b):'')+'</div>'
         +'<div class="se-pp"><span>'+t.pick+': <strong>'+esc(nom)+'</strong></span><b>'+Math.round(x.prob*100)+'%</b></div>'
         +'<div class="se-pbar"><i style="width:'+Math.round(x.prob*100)+'%"></i></div>'
-        +(x.c?'<div class="se-pc">'+t.odds+' '+String(x.c.toFixed(2)).replace(".",ultimo.lang==="es"?",":".")+(x.casa?' '+t.at+' '+esc(x.casa):'')+'</div>':'')+'</a>';
+        +(x.c?'<div class="se-pc">'+t.odds+' '+String(x.c.toFixed(2)).replace(".",ultimo.lang==="es"?",":".")+(x.casa?' '+t.at+' '+esc(window.seCasa(x.casa,ultimo.lang)):'')+'</div>':'')+'</a>';
     }).join("")+'<a class="se-pk" style="border-left-color:var(--blue);text-align:center;font-weight:700;font-size:13px" href="index.html">'+t.allpicks+'</a>';
   }
 

@@ -295,6 +295,9 @@ def cuota_en(x):
         return escape(c)
     dec = float(m.group(1))
     casa = m.group(2) or ""
+    # para EE. UU. solo se nombran casas con licencia allí; las demás son europeas y se dice así (igual que nav.js)
+    if casa and not re.match(r"(draftkings|fanduel|betmgm|caesars|betrivers|espn ?bet|fanatics|hard ?rock|betparx|bally ?bet)", casa.strip(), re.I):
+        casa = "European sportsbook"
     return "%s (%.2f)%s" % (americana(dec), dec, (" · " + casa) if casa else "")  # casa ya viene escapada
 
 
