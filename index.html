@@ -591,18 +591,18 @@ fetch("data/panel.json?v="+Date.now()).then(function(r){ return r.json(); }).the
   cargar(); setInterval(cargar,60000);
 })();
 </script>
-<footer style="width:100%;color:var(--mut);font-size:12px;line-height:1.6;padding:24px 12px;text-align:center;border-top:1px solid var(--line);margin-top:30px;background:var(--card);">
-  <div style="width:100%;max-width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px;align-items:center;">
-    <div style="color:var(--txt);font-weight:600;font-size:12px;">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;">
+<footer style="width:100%;color:var(--mut);font-size:13px;line-height:1.6;padding:28px 16px;text-align:center;border-top:1px solid var(--line);margin-top:30px;background:var(--card);box-sizing:border-box;">
+  <div style="width:100%;max-width:100%;margin:0 auto;display:flex;flex-direction:column;gap:12px;align-items:center;">
+    <div style="color:var(--txt);font-weight:600;font-size:13px;width:100%;word-break:break-word;">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;width:100%;">
       <a href="mailto:contacto@sportevlab.com" style="color:var(--blue);text-decoration:none;font-weight:500;">contacto@sportevlab.com</a>
       <span style="color:var(--line);">·</span>
       <a href="tel:+15054375675" style="color:var(--blue);text-decoration:none;font-weight:500;">+1 505 437 5675</a>
     </div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:4px;">
-      <a href="legal.html#aviso" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Aviso Legal</a>
-      <a href="privacidad.html" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Privacidad</a>
-    </div>
+    <nav aria-label="Enlaces legales" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;width:100%;margin-top:6px;">
+      <a href="legal.html#aviso" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:700;font-size:13px;transition:border-color .2s ease;cursor:pointer;">Aviso Legal</a>
+      <a href="privacidad.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:700;font-size:13px;transition:border-color .2s ease;cursor:pointer;">Privacidad</a>
+    </nav>
   </div>
 </footer>
 <script src="analitica.js" defer></script>
