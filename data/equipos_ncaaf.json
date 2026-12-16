@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-15 16:16 UTC",
+ "actualizado": "2026-12-16 02:54 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-12T20:00:00Z",
- "dias_desde_datos": 2,
+ "datos_hasta": "2026-12-15T22:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-15T22:30:00Z",
+ "proximo": "2026-12-17T00:30:00Z",
  "predicciones": [
-  {
-   "id": "401874403",
-   "fecha": "2026-12-15T22:30:00Z",
-   "local": "Tulsa Golden Hurricane",
-   "visitante": "Kennesaw State Owls",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.5592,
-   "pv": 0.4408,
-   "elo_l": 1519,
-   "elo_v": 1507,
-   "bal_l": [
-    6,
-    5
-   ],
-   "bal_v": [
-    5,
-    6
-   ],
-   "creada": "2026-12-12 00:16 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874404",
    "fecha": "2026-12-16T02:00:00Z",
@@ -147,9 +124,101 @@
    "creada": "2026-12-15 03:19 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401874296",
+   "fecha": "2026-12-19T17:00:00Z",
+   "local": "Tennessee Volunteers",
+   "visitante": "Iowa Hawkeyes",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.5363,
+   "pv": 0.4637,
+   "elo_l": 1770,
+   "elo_v": 1795,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874297",
+   "fecha": "2026-12-19T20:30:00Z",
+   "local": "Texas Longhorns",
+   "visitante": "Boise State Broncos",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6481,
+   "pv": 0.3519,
+   "elo_l": 1778,
+   "elo_v": 1726,
+   "bal_l": [
+    10,
+    3
+   ],
+   "bal_v": [
+    11,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874298",
+   "fecha": "2026-12-20T00:30:00Z",
+   "local": "Miami Hurricanes",
+   "visitante": "Texas Tech Red Raiders",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6506,
+   "pv": 0.3494,
+   "elo_l": 1816,
+   "elo_v": 1786,
+   "bal_l": [
+    10,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401874403",
+   "fecha": "2026-12-15T22:30:00Z",
+   "local": "Tulsa Golden Hurricane",
+   "visitante": "Kennesaw State Owls",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.5592,
+   "pv": 0.4408,
+   "elo_l": 1519,
+   "elo_v": 1507,
+   "bal_l": [
+    6,
+    5
+   ],
+   "bal_v": [
+    5,
+    6
+   ],
+   "creada": "2026-12-12 00:16 UTC",
+   "resultado": "L",
+   "marcador": "29-23"
+  },
   {
    "id": "401862844",
    "fecha": "2026-12-12T20:00:00Z",
@@ -586,39 +655,16 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "V",
    "marcador": "27-33"
-  },
-  {
-   "id": "401858315",
-   "fecha": "2026-11-29T00:30:00Z",
-   "local": "California Golden Bears",
-   "visitante": "Pittsburgh Panthers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.2851,
-   "pv": 0.7149,
-   "elo_l": 1327,
-   "elo_v": 1493,
-   "bal_l": [
-    3,
-    8
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "41-17"
   }
  ],
  "directo": {
-  "total": 212,
-  "resueltas": 206,
-  "aciertos": 151,
-  "acierto": 0.733,
+  "total": 215,
+  "resueltas": 207,
+  "aciertos": 152,
+  "acierto": 0.7343,
   "ic": [
-   0.6687,
-   0.7888
+   0.6703,
+   0.7898
   ],
   "brier": 0.1865,
   "apuestas": 0,
@@ -987,6 +1033,12 @@
    "p": 6
   },
   {
+   "equipo": "Tulsa Golden Hurricane",
+   "elo": 1545,
+   "g": 7,
+   "p": 5
+  },
+  {
    "equipo": "Appalachian State Mountaineers",
    "elo": 1545,
    "g": 0,
@@ -1053,18 +1105,6 @@
    "p": 6
   },
   {
-   "equipo": "Tulsa Golden Hurricane",
-   "elo": 1519,
-   "g": 6,
-   "p": 5
-  },
-  {
-   "equipo": "Kennesaw State Owls",
-   "elo": 1507,
-   "g": 5,
-   "p": 6
-  },
-  {
    "equipo": "Navy Midshipmen",
    "elo": 1503,
    "g": 4,
@@ -1117,6 +1157,12 @@
    "elo": 1481,
    "g": 5,
    "p": 6
+  },
+  {
+   "equipo": "Kennesaw State Owls",
+   "elo": 1481,
+   "g": 5,
+   "p": 7
   },
   {
    "equipo": "Wyoming Cowboys",

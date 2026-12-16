@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-15 16:16 UTC",
+ "actualizado": "2026-12-16 02:53 UTC",
  "total": {
-  "n": 1153,
-  "aciertos": 581,
-  "acierto": 0.5039,
+  "n": 1158,
+  "aciertos": 584,
+  "acierto": 0.5043,
   "ic": [
-   0.4751,
-   0.5327
+   0.4756,
+   0.5331
   ],
-  "brier": 0.6147,
+  "brier": 0.6145,
   "brier_azar": 0.6667,
-  "siempre_local": 0.4536,
-  "over25": 0.5542,
-  "btts": 0.5473
+  "siempre_local": 0.4542,
+  "over25": 0.5561,
+  "btts": 0.5475
  },
  "ligas": {
   "Premier League": {
-   "n": 99,
-   "aciertos": 47,
-   "acierto": 0.4747,
+   "n": 100,
+   "aciertos": 48,
+   "acierto": 0.48,
    "ic": [
-    0.3792,
-    0.5722
+    0.3846,
+    0.5768
    ],
-   "brier": 0.6386,
+   "brier": 0.6372,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4444,
-   "over25": 0.5859,
-   "btts": 0.4444
+   "siempre_local": 0.45,
+   "over25": 0.59,
+   "btts": 0.45
   },
   "LaLiga": {
-   "n": 110,
+   "n": 111,
    "aciertos": 55,
-   "acierto": 0.5,
+   "acierto": 0.4955,
    "ic": [
-    0.4082,
-    0.5918
+    0.4042,
+    0.5871
    ],
-   "brier": 0.5881,
+   "brier": 0.589,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3909,
-   "over25": 0.6091,
-   "btts": 0.5636
+   "siempre_local": 0.3874,
+   "over25": 0.6126,
+   "btts": 0.5586
   },
   "Serie A": {
-   "n": 98,
-   "aciertos": 57,
-   "acierto": 0.5816,
+   "n": 100,
+   "aciertos": 58,
+   "acierto": 0.58,
    "ic": [
-    0.4827,
-    0.6744
+    0.4821,
+    0.672
    ],
-   "brier": 0.5611,
+   "brier": 0.5646,
    "brier_azar": 0.6667,
    "siempre_local": 0.5,
-   "over25": 0.5612,
-   "btts": 0.5612
+   "over25": 0.57,
+   "btts": 0.56
   },
   "Bundesliga": {
    "n": 72,
@@ -86,18 +86,18 @@
    "btts": 0.5926
   },
   "Primeira Liga": {
-   "n": 78,
-   "aciertos": 39,
-   "acierto": 0.5,
+   "n": 79,
+   "aciertos": 40,
+   "acierto": 0.5063,
    "ic": [
-    0.3917,
-    0.6083
+    0.3984,
+    0.6137
    ],
-   "brier": 0.58,
+   "brier": 0.5749,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3846,
-   "over25": 0.5256,
-   "btts": 0.5769
+   "siempre_local": 0.3924,
+   "over25": 0.5316,
+   "btts": 0.5823
   },
   "Eredivisie": {
    "n": 96,
@@ -145,32 +145,32 @@
  "tramos": [
   {
    "min": 0.45,
-   "n": 764,
-   "conf": 0.5791,
-   "acierto": 0.5393,
+   "n": 767,
+   "conf": 0.5792,
+   "acierto": 0.5398,
    "ic": [
-    0.5038,
-    0.5743
+    0.5044,
+    0.5748
    ]
   },
   {
    "min": 0.55,
-   "n": 402,
-   "conf": 0.6528,
-   "acierto": 0.6194,
+   "n": 404,
+   "conf": 0.6527,
+   "acierto": 0.6188,
    "ic": [
-    0.571,
-    0.6655
+    0.5705,
+    0.6648
    ]
   },
   {
    "min": 0.65,
-   "n": 165,
-   "conf": 0.7316,
-   "acierto": 0.6303,
+   "n": 166,
+   "conf": 0.7312,
+   "acierto": 0.6325,
    "ic": [
-    0.5545,
-    0.7002
+    0.557,
+    0.7021
    ]
   }
  ],
@@ -185,44 +185,44 @@
   {
    "desde": 10,
    "hasta": 20,
-   "n": 491,
-   "prometido": 0.1637,
-   "real": 0.2037
+   "n": 495,
+   "prometido": 0.1638,
+   "real": 0.204
   },
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1336,
+   "n": 1340,
    "prometido": 0.2478,
-   "real": 0.25
+   "real": 0.2493
   },
   {
    "desde": 30,
    "hasta": 40,
-   "n": 574,
-   "prometido": 0.349,
-   "real": 0.3449
+   "n": 576,
+   "prometido": 0.3489,
+   "real": 0.3455
   },
   {
    "desde": 40,
    "hasta": 50,
-   "n": 425,
-   "prometido": 0.4495,
-   "real": 0.4659
+   "n": 427,
+   "prometido": 0.4494,
+   "real": 0.466
   },
   {
    "desde": 50,
    "hasta": 60,
-   "n": 281,
-   "prometido": 0.5473,
-   "real": 0.4911
+   "n": 282,
+   "prometido": 0.5472,
+   "real": 0.4929
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 174,
-   "prometido": 0.6417,
-   "real": 0.6149
+   "n": 176,
+   "prometido": 0.6418,
+   "real": 0.6136
   },
   {
    "desde": 70,
@@ -247,6 +247,56 @@
   }
  ],
  "ejemplos": [
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-14T20:15:00Z",
+   "local": "Sport Lisboa e Benfica",
+   "visitante": "Sporting Clube de Braga",
+   "marcador": "3-2",
+   "pick": "1",
+   "pp": 0.6563,
+   "res": "1"
+  },
+  {
+   "liga": "LaLiga",
+   "fecha": "2026-12-14T20:00:00Z",
+   "local": "RCD Espanyol de Barcelona",
+   "visitante": "RC Celta de Vigo",
+   "marcador": "1-1",
+   "pick": "1",
+   "pp": 0.4204,
+   "res": "X"
+  },
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-14T20:00:00Z",
+   "local": "Hull City AFC",
+   "visitante": "Tottenham Hotspur FC",
+   "marcador": "2-0",
+   "pick": "1",
+   "pp": 0.4207,
+   "res": "1"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-14T19:45:00Z",
+   "local": "Juventus FC",
+   "visitante": "AC Monza",
+   "marcador": "1-2",
+   "pick": "1",
+   "pp": 0.6432,
+   "res": "2"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-14T17:30:00Z",
+   "local": "Atalanta BC",
+   "visitante": "Genoa CFC",
+   "marcador": "3-0",
+   "pick": "1",
+   "pp": 0.5282,
+   "res": "1"
+  },
   {
    "liga": "Primeira Liga",
    "fecha": "2026-12-13T20:30:00Z",
@@ -446,56 +496,6 @@
    "pick": "X",
    "pp": 0.3568,
    "res": "1"
-  },
-  {
-   "liga": "Serie A",
-   "fecha": "2026-12-13T14:00:00Z",
-   "local": "FC Internazionale Milano",
-   "visitante": "Torino FC",
-   "marcador": "3-3",
-   "pick": "1",
-   "pp": 0.7186,
-   "res": "X"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-13T14:00:00Z",
-   "local": "Arsenal FC",
-   "visitante": "AFC Bournemouth",
-   "marcador": "4-1",
-   "pick": "1",
-   "pp": 0.5276,
-   "res": "1"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-13T14:00:00Z",
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Everton FC",
-   "marcador": "2-1",
-   "pick": "1",
-   "pp": 0.676,
-   "res": "1"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-13T14:00:00Z",
-   "local": "Sunderland AFC",
-   "visitante": "Nottingham Forest FC",
-   "marcador": "2-2",
-   "pick": "2",
-   "pp": 0.3563,
-   "res": "X"
-  },
-  {
-   "liga": "Eredivisie",
-   "fecha": "2026-12-13T13:30:00Z",
-   "local": "Willem II Tilburg",
-   "visitante": "ADO Den Haag",
-   "marcador": "0-0",
-   "pick": "2",
-   "pp": 0.5788,
-   "res": "X"
   }
  ]
 }

@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-15 16:16 UTC",
+ "actualizado": "2026-12-16 02:54 UTC",
  "liga": "NCAA",
  "desde": "20250823",
- "datos_hasta": "2026-12-12T20:00:00Z",
+ "datos_hasta": "2026-12-15T22:30:00Z",
  "total": {
-  "n": 1651,
-  "aciertos": 1181,
-  "acierto": 0.7153,
+  "n": 1652,
+  "aciertos": 1182,
+  "acierto": 0.7155,
   "ic": [
-   0.6931,
-   0.7366
+   0.6933,
+   0.7367
   ],
   "brier": 0.1874
  },
  "base_local": {
-  "n": 1651,
-  "acierto": 0.6081
+  "n": 1652,
+  "acierto": 0.6084
  },
  "base_balance": {
-  "n": 802,
-  "acierto": 0.6758,
-  "nuestro": 0.7045
+  "n": 803,
+  "acierto": 0.6762,
+  "nuestro": 0.7049
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 382,
-   "prometido": 0.5496,
-   "real": 0.5497
+   "n": 383,
+   "prometido": 0.5497,
+   "real": 0.5509
   },
   {
    "desde": 60,
@@ -103,12 +103,12 @@
    "brier": 0.1823
   },
   "2026": {
-   "n": 802,
-   "aciertos": 571,
-   "acierto": 0.712,
+   "n": 803,
+   "aciertos": 572,
+   "acierto": 0.7123,
    "ic": [
-    0.6797,
-    0.7422
+    0.6801,
+    0.7426
    ],
    "brier": 0.1927
   }
@@ -125,24 +125,24 @@
    "brier": 0.1864
   },
   "playoff": {
-   "n": 46,
-   "aciertos": 26,
-   "acierto": 0.5652,
+   "n": 47,
+   "aciertos": 27,
+   "acierto": 0.5745,
    "ic": [
-    0.4225,
-    0.6979
+    0.4328,
+    0.7049
    ],
-   "brier": 0.2217
+   "brier": 0.2211
   }
  },
  "elige": {
   "local": {
-   "n": 1066,
-   "aciertos": 800,
-   "acierto": 0.7505,
+   "n": 1067,
+   "aciertos": 801,
+   "acierto": 0.7507,
    "ic": [
-    0.7236,
-    0.7755
+    0.7239,
+    0.7757
    ],
    "brier": 0.1734
   },
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-15T22:30:00Z",
+   "local": "Tulsa Golden Hurricane",
+   "visitante": "Kennesaw State Owls",
+   "marcador": "29-23",
+   "fav": "Tulsa Golden Hurricane",
+   "pp": 0.5592,
+   "ok": true
+  },
   {
    "fecha": "2026-12-12T20:00:00Z",
    "local": "Army Black Knights",
@@ -326,7 +335,7 @@
    "visitante": "Washington Huskies",
    "marcador": "27-33",
    "fav": "Oregon Ducks",
-   "pp": 0.8267,
+   "pp": 0.8268,
    "ok": false
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Oklahoma State Cowboys",
    "pp": 0.7458,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-28T23:00:00Z",
-   "local": "Colorado State Rams",
-   "visitante": "Boise State Broncos",
-   "marcador": "28-49",
-   "fav": "Boise State Broncos",
-   "pp": 0.9557,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,16 +394,16 @@
    "c_micro": 30.0,
    "c_sede": 0.0
   },
-  "sd": 20.61,
+  "sd": 20.607,
   "motor": {
-   "n": 1651,
-   "acierto": 0.7153,
+   "n": 1652,
+   "acierto": 0.7155,
    "brier": 0.1874,
-   "logloss": 0.5555
+   "logloss": 0.5556
   },
   "elo_basico": {
-   "n": 1651,
-   "acierto": 0.7087,
+   "n": 1652,
+   "acierto": 0.7082,
    "brier": 0.1927,
    "logloss": 0.5693
   },
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 1651,
-   "acierto": 0.6081
+   "n": 1652,
+   "acierto": 0.6084
   },
   "temporadas_prueba": [
    2025,

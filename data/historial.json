@@ -28819,8 +28819,8 @@
    "local": "Hull City AFC",
    "visitante": "Tottenham Hotspur FC",
    "creada": "2026-12-07T20:31:07Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "2-0",
    "p_local": 0.4164,
    "p_empate": 0.2859,
    "p_visitante": 0.2977,
@@ -33547,7 +33547,127 @@
      }
     ]
    }
+  },
+  {
+   "id": 567384,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-22T18:45:00Z",
+   "local": "Sporting Clube de Braga",
+   "visitante": "Académico de Viseu FC",
+   "creada": "2026-12-16T02:49:32Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5861,
+   "p_empate": 0.2387,
+   "p_visitante": 0.1751,
+   "xg_local": 1.93,
+   "xg_visitante": 0.97,
+   "n_partidos": 14,
+   "mercados": {
+    "over15": 0.7951,
+    "over25": 0.5531,
+    "over35": 0.3294,
+    "btts": 0.541,
+    "marcador": "1-1",
+    "p_marcador": 0.1136,
+    "ht_local": 0.4316,
+    "ht_empate": 0.3933,
+    "ht_visitante": 0.1751,
+    "ht_gol": 0.7164
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Pau Victor Delgado",
+      "g": 6,
+      "p": 0.4564
+     },
+     {
+      "n": "Gabriel Martínez",
+      "g": 3,
+      "p": 0.2627
+     },
+     {
+      "n": "Ricardo Horta",
+      "g": 3,
+      "p": 0.2627
+     }
+    ],
+    "visitante": [
+     {
+      "n": "André Clovis",
+      "g": 5,
+      "p": 0.2362
+     },
+     {
+      "n": "João Guilherme",
+      "g": 4,
+      "p": 0.1939
+     },
+     {
+      "n": "Soufiane Messeguem",
+      "g": 3,
+      "p": 0.1493
+     }
+    ]
+   }
+  },
+  {
+   "id": 567385,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-22T20:45:00Z",
+   "local": "Sporting Clube de Portugal",
+   "visitante": "GD Estoril Praia",
+   "creada": "2026-12-16T02:49:32Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.8053,
+   "p_empate": 0.1307,
+   "p_visitante": 0.064,
+   "xg_local": 2.98,
+   "xg_visitante": 0.79,
+   "n_partidos": 149,
+   "mercados": {
+    "over15": 0.8951,
+    "over25": 0.7253,
+    "over35": 0.5187,
+    "btts": 0.5249,
+    "marcador": "2-0",
+    "p_marcador": 0.1025,
+    "ht_local": 0.6113,
+    "ht_empate": 0.2908,
+    "ht_visitante": 0.098,
+    "ht_gol": 0.8061
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Luis Suárez",
+      "g": 9,
+      "p": 0.579
+     },
+     {
+      "n": "Rodrigo Zalazar",
+      "g": 5,
+      "p": 0.3816
+     },
+     {
+      "n": "Flávio Gonçalves",
+      "g": 3,
+      "p": 0.2505
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Yanis Begraoui",
+      "g": 3,
+      "p": 0.2564
+     }
+    ]
+   }
   }
  ],
- "actualizado": "2026-12-15 16:11 UTC"
+ "actualizado": "2026-12-16 02:49 UTC"
 }

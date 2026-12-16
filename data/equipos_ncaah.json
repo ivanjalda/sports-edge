@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-15 16:16 UTC",
+ "actualizado": "2026-12-16 02:54 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-13T20:00:00Z",
- "dias_desde_datos": 1,
+ "datos_hasta": "2026-12-15T23:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-15T23:30:00Z",
+ "proximo": "2026-12-17T01:00:00Z",
  "predicciones": [
-  {
-   "id": "401904445",
-   "fecha": "2026-12-15T23:30:00Z",
-   "local": "Dartmouth Big Green",
-   "visitante": "Holy Cross Crusaders",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8239,
-   "pv": 0.1761,
-   "elo_l": 1601,
-   "elo_v": 1472,
-   "bal_l": [
-    10,
-    1
-   ],
-   "bal_v": [
-    6,
-    12
-   ],
-   "creada": "2026-12-14 10:13 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904566",
    "fecha": "2026-12-17T01:00:00Z",
@@ -58,6 +35,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401904445",
+   "fecha": "2026-12-15T23:30:00Z",
+   "local": "Dartmouth Big Green",
+   "visitante": "Holy Cross Crusaders",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8239,
+   "pv": 0.1761,
+   "elo_l": 1601,
+   "elo_v": 1472,
+   "bal_l": [
+    10,
+    1
+   ],
+   "bal_v": [
+    6,
+    12
+   ],
+   "creada": "2026-12-14 10:13 UTC",
+   "resultado": "L",
+   "marcador": "5-1"
+  },
   {
    "id": "401904808",
    "fecha": "2026-12-13T20:00:00Z",
@@ -494,41 +494,18 @@
    "creada": "2026-12-10 23:51 UTC",
    "resultado": "L",
    "marcador": "4-1"
-  },
-  {
-   "id": "401905074",
-   "fecha": "2026-12-12T04:07:00Z",
-   "local": "Alaska Bulldogs",
-   "visitante": "Union Dutchmen",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5206,
-   "pv": 0.4794,
-   "elo_l": 1475,
-   "elo_v": 1517,
-   "bal_l": [
-    6,
-    10
-   ],
-   "bal_v": [
-    8,
-    9
-   ],
-   "creada": "2026-12-10 10:46 UTC",
-   "resultado": "L",
-   "marcador": "6-2"
   }
  ],
  "directo": {
   "total": 257,
-  "resueltas": 255,
-  "aciertos": 145,
-  "acierto": 0.5686,
+  "resueltas": 256,
+  "aciertos": 146,
+  "acierto": 0.5703,
   "ic": [
-   0.5073,
-   0.628
+   0.5091,
+   0.6295
   ],
-  "brier": 0.2221,
+  "brier": 0.2214,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -559,6 +536,12 @@
    "p": 4
   },
   {
+   "equipo": "Dartmouth Big Green",
+   "elo": 1605,
+   "g": 11,
+   "p": 1
+  },
+  {
    "equipo": "North Dakota Fighting Hawks",
    "elo": 1604,
    "g": 11,
@@ -575,12 +558,6 @@
    "elo": 1602,
    "g": 10,
    "p": 5
-  },
-  {
-   "equipo": "Dartmouth Big Green",
-   "elo": 1601,
-   "g": 10,
-   "p": 1
   },
   {
    "equipo": "Wisconsin Badgers",
@@ -811,16 +788,16 @@
    "p": 7
   },
   {
-   "equipo": "Holy Cross Crusaders",
-   "elo": 1472,
-   "g": 6,
-   "p": 12
-  },
-  {
    "equipo": "St. Cloud State Huskies",
    "elo": 1470,
    "g": 4,
    "p": 11
+  },
+  {
+   "equipo": "Holy Cross Crusaders",
+   "elo": 1468,
+   "g": 6,
+   "p": 13
   },
   {
    "equipo": "Air Force Falcons",
