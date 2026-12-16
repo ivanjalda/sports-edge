@@ -39,10 +39,10 @@ def limpiar(txt):
     return txt
 
 
-def motor(id, rol, desc, fuente, freq="diaria", ventas=False, aplica=False, ia=False, al_final=False):
+def motor(id, rol, desc, fuente, freq="diaria", ventas=False, aplica=False, ia=False):
     """Registra un motor. freq: diaria | semanal | mensual (el día se reparte solo según el nombre)."""
     def deco(fn):
-        MOTORES.append(dict(id=id, rol=rol, desc=desc, fuente=fuente, freq=freq, ventas=ventas, aplica=aplica, ia=ia, al_final=al_final, fn=fn))
+        MOTORES.append(dict(id=id, rol=rol, desc=desc, fuente=fuente, freq=freq, ventas=ventas, aplica=aplica, ia=ia, fn=fn))
         return fn
     return deco
 
@@ -72,7 +72,6 @@ class Ctx:
         self._ia_llamadas = 0
         self.ia_max = int(env("MOTORES_IA_MAX") or 24)
         self.ia_proveedor = {}
-        self.res = {}  # resultados de la pasada (lo rellena ejecutar.py antes de los motores al_final)
 
     # ---- archivos ----
     def ruta(self, *a):
@@ -151,7 +150,6 @@ class Ctx:
         self.aplicados.append(rel)
         with self._lock:
             self._cache.pop("paginas", None)
-            self._cache.pop("pag_contenido", None)
         return True
 
     # ---- IA gratuita (Gemini → Groq → OpenRouter → Cloudflare); degrada sin romper ----
@@ -186,7 +184,7 @@ class Ctx:
             key = env(k)
             if not key:
                 continue
-            for modelo in [m.strip() for m in (env("GEMINI_MODELS") or "").split(",") if m.strip()] + ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]:
+            for modelo in ("gemini-flash-latest", "gemini-flash-lite-latest"):
                 try:
                     r = self._post("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, key),
                                    {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"parts": [{"text": prompt}]}],
@@ -194,9 +192,8 @@ class Ctx:
                     return r["candidates"][0]["content"]["parts"][0]["text"]
                 except urllib.error.HTTPError as e:
                     self.ia_proveedor["gemini_http_" + str(e.code)] = self.ia_proveedor.get("gemini_http_" + str(e.code), 0) + 1
-                    if e.code == 403:
-                        break  # esa clave no vale: probar la siguiente
-                    continue  # 404 (modelo retirado) o 429 (cupo de ese modelo): probar el siguiente modelo
+                    if e.code in (429, 403):
+                        break  # esa clave sin cupo: probar la siguiente
                 except Exception as e:  # noqa: BLE001
                     self.ia_proveedor["gemini_error"] = limpiar(str(e))[:60]
                     continue
