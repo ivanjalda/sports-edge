@@ -1,119 +1,15 @@
 {
- "actualizado": "2026-12-16 02:54 UTC",
+ "actualizado": "2026-12-16 10:02 UTC",
  "liga": "NBA",
- "datos_hasta": "2026-12-15T03:00:00Z",
+ "datos_hasta": "2026-12-16T04:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-16T04:00:00Z",
+ "proximo": "2026-12-17T00:00:00Z",
  "predicciones": [
-  {
-   "id": "401910115",
-   "fecha": "2026-12-16T01:00:00Z",
-   "local": "Cleveland Cavaliers",
-   "visitante": "San Antonio Spurs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3154,
-   "pv": 0.6846,
-   "elo_l": 1493,
-   "elo_v": 1691,
-   "bal_l": [
-    10,
-    15
-   ],
-   "bal_v": [
-    21,
-    6
-   ],
-   "creada": "2026-12-14 10:13 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 2.68,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 1.56,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.3699,
-     "V": 0.6301
-    },
-    "casas": 19,
-    "ev": {
-     "L": -0.1547,
-     "V": 0.068
-    },
-    "valor": [],
-    "actualizado": "2026-12-15 03:19 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-15 03:19 UTC",
-    "valor": [],
-    "L": 2.68,
-    "V": 1.56
-   }
-  },
-  {
-   "id": "401910116",
-   "fecha": "2026-12-16T04:00:00Z",
-   "local": "Portland Trail Blazers",
-   "visitante": "Denver Nuggets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5866,
-   "pv": 0.4134,
-   "elo_l": 1538,
-   "elo_v": 1541,
-   "bal_l": [
-    15,
-    10
-   ],
-   "bal_v": [
-    13,
-    10
-   ],
-   "creada": "2026-12-14 10:13 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.78,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 2.26,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4394,
-     "V": 0.5606
-    },
-    "casas": 25,
-    "ev": {
-     "L": 0.3257,
-     "V": -0.2641
-    },
-    "valor": [],
-    "actualizado": "2026-12-16 02:54 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-16 02:54 UTC",
-    "valor": [],
-    "L": 2.26,
-    "V": 1.78
-   }
-  },
   {
    "id": "401910117",
    "fecha": "2026-12-17T00:00:00Z",
@@ -804,6 +700,110 @@
  ],
  "recientes": [
   {
+   "id": "401910116",
+   "fecha": "2026-12-16T04:00:00Z",
+   "local": "Portland Trail Blazers",
+   "visitante": "Denver Nuggets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5866,
+   "pv": 0.4134,
+   "elo_l": 1538,
+   "elo_v": 1541,
+   "bal_l": [
+    15,
+    10
+   ],
+   "bal_v": [
+    13,
+    10
+   ],
+   "creada": "2026-12-14 10:13 UTC",
+   "resultado": "V",
+   "marcador": "111-120",
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.78,
+      "casa": "Betfair"
+     },
+     "L": {
+      "c": 2.26,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.4394,
+     "V": 0.5606
+    },
+    "casas": 25,
+    "ev": {
+     "L": 0.3257,
+     "V": -0.2641
+    },
+    "valor": [],
+    "actualizado": "2026-12-16 02:54 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-16 02:54 UTC",
+    "valor": [],
+    "L": 2.26,
+    "V": 1.78
+   }
+  },
+  {
+   "id": "401910115",
+   "fecha": "2026-12-16T01:00:00Z",
+   "local": "Cleveland Cavaliers",
+   "visitante": "San Antonio Spurs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3154,
+   "pv": 0.6846,
+   "elo_l": 1493,
+   "elo_v": 1691,
+   "bal_l": [
+    10,
+    15
+   ],
+   "bal_v": [
+    21,
+    6
+   ],
+   "creada": "2026-12-14 10:13 UTC",
+   "resultado": "V",
+   "marcador": "113-117",
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 2.68,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.56,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.3699,
+     "V": 0.6301
+    },
+    "casas": 19,
+    "ev": {
+     "L": -0.1547,
+     "V": 0.068
+    },
+    "valor": [],
+    "actualizado": "2026-12-15 03:19 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-15 03:19 UTC",
+    "valor": [],
+    "L": 2.68,
+    "V": 1.56
+   }
+  },
+  {
    "id": "401910114",
    "fecha": "2026-12-15T03:00:00Z",
    "local": "Los Angeles Lakers",
@@ -1332,122 +1332,18 @@
     "L": 1.75,
     "V": 2.2
    }
-  },
-  {
-   "id": "401910096",
-   "fecha": "2026-12-13T02:30:00Z",
-   "local": "Utah Jazz",
-   "visitante": "Denver Nuggets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.374,
-   "pv": 0.626,
-   "elo_l": 1378,
-   "elo_v": 1535,
-   "bal_l": [
-    7,
-    18
-   ],
-   "bal_v": [
-    12,
-    10
-   ],
-   "creada": "2026-12-11 11:49 UTC",
-   "resultado": "V",
-   "marcador": "123-137",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.49,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 3.0,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.3336,
-     "V": 0.6664
-    },
-    "casas": 23,
-    "ev": {
-     "L": 0.122,
-     "V": -0.0673
-    },
-    "valor": [],
-    "actualizado": "2026-12-12 23:01 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-12 00:16 UTC",
-    "valor": [],
-    "L": 2.98,
-    "V": 1.45
-   }
-  },
-  {
-   "id": "401910095",
-   "fecha": "2026-12-13T02:00:00Z",
-   "local": "Phoenix Suns",
-   "visitante": "Minnesota Timberwolves",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4011,
-   "pv": 0.5989,
-   "elo_l": 1491,
-   "elo_v": 1607,
-   "bal_l": [
-    10,
-    13
-   ],
-   "bal_v": [
-    18,
-    7
-   ],
-   "creada": "2026-12-11 11:49 UTC",
-   "resultado": "V",
-   "marcador": "119-131",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 1.88,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 2.12,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4677,
-     "V": 0.5323
-    },
-    "casas": 23,
-    "ev": {
-     "L": -0.1497,
-     "V": 0.1259
-    },
-    "valor": [],
-    "actualizado": "2026-12-12 23:01 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-12 00:16 UTC",
-    "valor": [],
-    "L": 2.29,
-    "V": 1.7
-   }
   }
  ],
  "directo": {
   "total": 239,
-  "resueltas": 221,
-  "aciertos": 136,
-  "acierto": 0.6154,
+  "resueltas": 223,
+  "aciertos": 137,
+  "acierto": 0.6143,
   "ic": [
-   0.5498,
-   0.677
+   0.549,
+   0.6758
   ],
-  "brier": 0.2451,
+  "brier": 0.2449,
   "apuestas": 18,
   "ganadas": 7,
   "roi": -0.205
@@ -1455,8 +1351,8 @@
  "ranking": [
   {
    "equipo": "San Antonio Spurs",
-   "elo": 1691,
-   "g": 21,
+   "elo": 1694,
+   "g": 22,
    "p": 6
   },
   {
@@ -1514,22 +1410,22 @@
    "p": 10
   },
   {
+   "equipo": "Denver Nuggets",
+   "elo": 1549,
+   "g": 14,
+   "p": 10
+  },
+  {
    "equipo": "Orlando Magic",
    "elo": 1546,
    "g": 13,
    "p": 11
   },
   {
-   "equipo": "Denver Nuggets",
-   "elo": 1541,
-   "g": 13,
-   "p": 10
-  },
-  {
    "equipo": "Portland Trail Blazers",
-   "elo": 1538,
+   "elo": 1529,
    "g": 15,
-   "p": 10
+   "p": 11
   },
   {
    "equipo": "Philadelphia 76ers",
@@ -1563,9 +1459,9 @@
   },
   {
    "equipo": "Cleveland Cavaliers",
-   "elo": 1493,
+   "elo": 1491,
    "g": 10,
-   "p": 15
+   "p": 16
   },
   {
    "equipo": "Dallas Mavericks",
