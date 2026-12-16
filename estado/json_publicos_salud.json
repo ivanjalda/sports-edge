@@ -1,34 +1,34 @@
 {
  "estado": "aviso",
- "resumen": "121 JSON revisados · 0 inválidos · 4 con fecha de hace más de 3 días: data/laboratorio.json, data/carreras_motogp.json, data/telegram_directo.json",
+ "resumen": "122 JSON revisados · 0 inválidos · 4 con fecha de hace más de 3 días: data/laboratorio.json, data/carreras_motogp.json, data/telegram_directo.json",
  "detalle": {
   "invalidos": [],
   "viejos": [
    [
     "data/laboratorio.json",
-    5
+    6
    ],
    [
     "data/carreras_motogp.json",
-    11
+    12
    ],
    [
     "data/telegram_directo.json",
-    32
+    33
    ],
    [
     "data/competencia.json",
-    6
+    7
    ]
   ]
  },
  "acciones": [
   "Revisar por qué no se actualiza data/laboratorio.json"
  ],
- "segundos": 2.7,
+ "segundos": 2.6,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "json_publicos_salud",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Estadio · SportEVLab, Ingeniería Web"
 }

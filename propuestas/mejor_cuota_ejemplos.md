@@ -1,6 +1,6 @@
 # Ejemplo educativo de cuota vs probabilidad
 
-> borrador educativo · Equipo Estadio · SportEVLab · generado el 2026-12-15
+> borrador educativo · Equipo Estadio · SportEVLab · generado el 2026-12-16
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Ejemplo educativo

@@ -1,16 +1,16 @@
 # Récords y rachas para contenido
 
-> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-15
+> borrador de ventas · Equipo Estadio · SportEVLab · generado el 2026-12-16
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Curiosidades de récords (fuente: histórico propio)
-- Eurocup: 925 partidos analizados (2022-10-11 a 2026-12-09). Racha: {'n': 15, 'quien': 'Paris Basketball', 'hasta': '2024-04-12'}
-- Euroliga: 1551 partidos analizados (2022-10-06 a 2026-12-11). Racha: {'n': 15, 'quien': 'Real Madrid', 'hasta': '2023-11-28'}
+- Eurocup: 931 partidos analizados (2022-10-11 a 2026-12-15). Racha: {'n': 15, 'quien': 'Paris Basketball', 'hasta': '2024-04-12'}
+- Euroliga: 1558 partidos analizados (2022-10-06 a 2026-12-15). Racha: {'n': 15, 'quien': 'Real Madrid', 'hasta': '2023-11-28'}
 - League of Legends: 8135 partidos analizados (2022-01-10 a 2026-11-14). Racha: {'n': 27, 'quien': 'Gen.G', 'hasta': '2025-07-23'}
 - MLB: 9893 partidos analizados (2023-03-30 a 2026-10-29). Racha: {'n': 15, 'quien': 'Boston Red Sox', 'hasta': '2026-07-22'}
-- NBA: 4344 partidos analizados (2023-10-24 a 2026-12-15). Racha: {'n': 16, 'quien': 'Cleveland Cavaliers', 'hasta': '2025-03-15'}
-- NCAA baloncesto: 21142 partidos analizados (2023-11-06 a 2026-12-15). Racha: {'n': 31, 'quien': 'Miami (OH) RedHawks', 'hasta': '2026-03-07'}
-- NCAA fútbol americano: 3791 partidos analizados (2023-08-26 a 2026-12-12). Racha: {'n': 22, 'quien': 'Indiana Hoosiers', 'hasta': '2026-10-10'}
-- NCAA hockey: 3699 partidos analizados (2023-10-07 a 2026-12-13). Racha: {'n': 21, 'quien': 'Denver Pioneers', 'hasta': '2024-11-17'}
+- NBA: 4351 partidos analizados (2023-10-24 a 2026-12-15). Racha: {'n': 16, 'quien': 'Cleveland Cavaliers', 'hasta': '2025-03-15'}
+- NCAA baloncesto: 21178 partidos analizados (2023-11-06 a 2026-12-16). Racha: {'n': 31, 'quien': 'Miami (OH) RedHawks', 'hasta': '2026-03-07'}
+- NCAA fútbol americano: 3792 partidos analizados (2023-08-26 a 2026-12-15). Racha: {'n': 22, 'quien': 'Indiana Hoosiers', 'hasta': '2026-10-10'}
+- NCAA hockey: 3700 partidos analizados (2023-10-07 a 2026-12-15). Racha: {'n': 21, 'quien': 'Denver Pioneers', 'hasta': '2024-11-17'}
 
 Solo +18 (España) / +21 (EE. UU., según estado). Contenido informativo: no es consejo de apuestas ni garantiza resultados; apostar conlleva riesgo de pérdida. Juega con responsabilidad: España jugarbien.es · EE. UU. 1-800-GAMBLER.
