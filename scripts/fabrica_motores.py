@@ -458,6 +458,183 @@ TAREAS = {
 '''),
 }
 
+
+# --- Motores anadidos (auditorias reales por seccion); autoprobados por comprobar.py ---
+_EXTRA_TAREAS = {}
+_EXTRA_TAREAS['ancho_completo'] = dict(rol=ING, scope=True, freq='semanal', fuente='HTML del sitio', desc='Ancho completo (regla del dueno) en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = [rel for rel, h in sorted(pags.items()) if re.search(r'(?i)max-width\s*:\s*\d{3,4}px', h or "")]
+    if malos:
+        return U.resultado("aviso", "%d paginas con ancho fijo en px en %s (regla: ocupar todo el ancho)" % (len(malos), SECCION),
+                           ["Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"], malos, n=len(malos))
+    return U.resultado("ok", "Sin anchos fijos en px en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['logo_marca'] = dict(rol=ING, scope=True, freq='semanal', fuente='HTML del sitio', desc='Logo o nombre de marca visible en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    marca = (perfil.MARCA or "").lower()
+    malos = []
+    for rel, h in sorted(pags.items()):
+        hl = (h or "").lower()
+        if marca and marca not in hl and "logo" not in hl:
+            malos.append(rel)
+    if malos:
+        return U.resultado("aviso", "%d paginas sin el nombre de marca ni logo en %s" % (len(malos), SECCION),
+                           ["Mostrar el logo o el nombre de la marca en cada pagina (regla del dueno)"], malos, n=len(malos))
+    return U.resultado("ok", "Marca o logo presente en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['og_imagen'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Imagen social (og:image) declarada y real en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = []
+    for rel, h in sorted(pags.items()):
+        img = ""
+        for t in U.etiquetas(h, "meta"):
+            if U.attr(t, "property").lower() == "og:image" or U.attr(t, "name").lower() == "og:image":
+                img = U.attr(t, "content"); break
+        if not img:
+            malos.append(rel + " (sin og:image)")
+        else:
+            destino = U.rel_local(rel, img)
+            if destino and not U.existe_repo(destino):
+                malos.append(rel + " (og:image no existe)")
+    if malos:
+        return U.resultado("aviso", "%d paginas con og:image ausente o rota en %s" % (len(malos), SECCION),
+                           ["Declarar og:image con una imagen real del repositorio"], malos, n=len(malos))
+    return U.resultado("ok", "og:image correcto en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['twitter_card'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Tarjeta de Twitter/X declarada en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = [rel for rel, h in sorted(pags.items()) if not any(U.attr(t,"name").lower()=="twitter:card" for t in U.etiquetas(h,"meta"))]
+    if malos:
+        return U.resultado("aviso", "%d paginas sin twitter:card en %s" % (len(malos), SECCION),
+                           ["Anadir <meta name=twitter:card content=summary_large_image>"], malos, n=len(malos))
+    return U.resultado("ok", "twitter:card en todas las paginas de %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['meta_charset'] = dict(rol=ING, scope=True, freq='mensual', fuente='HTML del sitio', desc='Codificacion <meta charset> en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = [rel for rel,h in sorted(pags.items()) if not re.search(r'(?i)<meta[^>]+charset', h or "")]
+    if malos:
+        return U.resultado("aviso", "%d paginas sin <meta charset> en %s" % (len(malos), SECCION),
+                           ["Declarar <meta charset=utf-8> al principio del <head>"], malos, n=len(malos))
+    return U.resultado("ok", "charset declarado en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['html_lang'] = dict(rol=ING, scope=True, freq='mensual', fuente='HTML del sitio', desc='Atributo lang en <html> en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = [rel for rel,h in sorted(pags.items()) if not re.search(r'(?i)<html[^>]+\blang\s*=', h or "")]
+    if malos:
+        return U.resultado("aviso", "%d paginas sin atributo lang en <html> en %s" % (len(malos), SECCION),
+                           ["Poner <html lang=es> o el idioma correcto de la pagina"], malos, n=len(malos))
+    return U.resultado("ok", "Atributo lang presente en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['img_src_existe'] = dict(rol=ING, scope=True, freq='diaria', fuente='HTML del sitio', desc='Imagenes internas que existen en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = []
+    for rel, h in sorted(pags.items()):
+        for t in U.etiquetas(h, "img"):
+            src = U.attr(t, "src")
+            if not src or src.startswith("data:") or U.es_externo(src):
+                continue
+            destino = U.rel_local(rel, src)
+            if destino and not U.existe_repo(destino):
+                malos.append("%s -> %s" % (rel, src))
+    if malos:
+        return U.resultado("aviso", "%d imagenes internas que no existen en %s" % (len(malos), SECCION),
+                           ["Corregir la ruta o subir la imagen que falta"], malos, n=len(malos))
+    return U.resultado("ok", "Todas las imagenes internas existen en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['enlace_externo_seguro'] = dict(rol=ING, scope=True, freq='semanal', fuente='HTML del sitio', desc='Enlaces externos en nueva pestana seguros en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = []
+    for rel, h in sorted(pags.items()):
+        for t in U.etiquetas(h, "a"):
+            href = U.attr(t,"href")
+            if U.es_externo(href) and "_blank" in U.attr(t,"target").lower() and "noopener" not in U.attr(t,"rel").lower():
+                malos.append("%s -> %s" % (rel, href[:50]))
+    if malos:
+        return U.resultado("aviso", "%d enlaces externos en nueva pestana sin rel=noopener en %s" % (len(malos), SECCION),
+                           ["Anadir rel=noopener a los enlaces con target=_blank (seguridad)"], malos, n=len(malos))
+    return U.resultado("ok", "Enlaces externos seguros en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['titulos_unicos'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Titulos unicos dentro de la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    vistos = {}
+    for rel, h in sorted(pags.items()):
+        t = (titulo_de(h) or "").strip().lower()
+        if t:
+            vistos.setdefault(t, []).append(rel)
+    dup = {t:v for t,v in vistos.items() if len(v) > 1}
+    if dup:
+        muestra = ["%s: %s" % (t[:30], ", ".join(v)) for t,v in list(dup.items())]
+        return U.resultado("aviso", "%d titulos repetidos dentro de %s" % (len(dup), SECCION),
+                           ["Dar a cada pagina un <title> unico"], muestra, n=len(dup))
+    return U.resultado("ok", "Titulos unicos en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['metas_unicas'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Meta descripciones unicas dentro de la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    vistos = {}
+    for rel, h in sorted(pags.items()):
+        d = (meta_desc(h) or "").strip().lower()
+        if d:
+            vistos.setdefault(d, []).append(rel)
+    dup = {d:v for d,v in vistos.items() if len(v) > 1}
+    if dup:
+        muestra = [", ".join(v) for v in list(dup.values())]
+        return U.resultado("aviso", "%d meta descripciones repetidas en %s" % (len(dup), SECCION),
+                           ["Escribir una meta descripcion unica por pagina"], muestra, n=len(dup))
+    return U.resultado("ok", "Meta descripciones unicas en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['h2_presente'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Subtitulos H2 presentes en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = [rel for rel,h in sorted(pags.items()) if not re.search(r"(?is)<h2\b", h or "")]
+    if malos:
+        return U.resultado("aviso", "%d paginas sin ningun <h2> en %s" % (len(malos), SECCION),
+                           ["Estructurar el contenido con subtitulos <h2>"], malos, n=len(malos))
+    return U.resultado("ok", "Subtitulos H2 presentes en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['sin_placeholder'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Sin texto de relleno en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    pat = re.compile(r"(?i)lorem ipsum|texto de ejemplo|placeholder|\bTODO\b|xxxxx")
+    malos = [rel for rel,h in sorted(pags.items()) if pat.search(U.texto(h))]
+    if malos:
+        return U.resultado("aviso", "%d paginas con texto de relleno o pendiente en %s" % (len(malos), SECCION),
+                           ["Sustituir el texto de relleno por contenido real"], malos, n=len(malos))
+    return U.resultado("ok", "Sin texto de relleno en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['canonical_absoluto'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Canonical absoluto (https) en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = []
+    for rel, h in sorted(pags.items()):
+        can = ""
+        for t in U.etiquetas(h, "link"):
+            if "canonical" in U.attr(t,"rel").lower():
+                can = U.attr(t,"href"); break
+        if not can:
+            malos.append(rel + " (sin canonical)")
+        elif not can.startswith("https://"):
+            malos.append(rel + " (canonical no absoluto)")
+    if malos:
+        return U.resultado("aviso", "%d paginas con canonical ausente o no absoluto en %s" % (len(malos), SECCION),
+                           ["Declarar <link rel=canonical href=https://...> absoluto"], malos, n=len(malos))
+    return U.resultado("ok", "Canonical absoluto en %s" % SECCION, n=0)
+''')
+_EXTRA_TAREAS['heading_orden'] = dict(rol=SEO, scope=True, freq='semanal', fuente='HTML del sitio', desc='Orden de encabezados sin saltos en la seccion {sec}', cuerpo=r'''
+    pags = U.paginas_de(ctx, SECCION)
+    malos = []
+    for rel, h in sorted(pags.items()):
+        niveles = [int(x) for x in re.findall(r"(?is)<h([1-6])\b", h or "")]
+        prev = 0; salta = False
+        for n in niveles:
+            if prev and n > prev + 1:
+                salta = True; break
+            prev = n
+        if salta:
+            malos.append(rel)
+    if malos:
+        return U.resultado("aviso", "%d paginas que saltan niveles de encabezado en %s" % (len(malos), SECCION),
+                           ["No saltar de H1 a H3 sin H2 (orden de encabezados)"], malos, n=len(malos))
+    return U.resultado("ok", "Orden de encabezados correcto en %s" % SECCION, n=0)
+''')
+TAREAS.update(_EXTRA_TAREAS)
+
 PLANTILLA = '''# -*- coding: utf-8 -*-
 """%(marca)s · %(desc)s (motor %(id)s, generado por la fábrica el %(fecha)s; solo este negocio)."""
 import re
