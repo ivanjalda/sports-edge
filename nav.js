@@ -261,8 +261,32 @@
   /* ---------- cabecera ---------- */
   (function(){ try{ if(!document.querySelector("link[rel=icon]")){ var l=document.createElement("link"); l.rel="icon"; l.type="image/svg+xml"; l.href="img/icono.svg"; document.head.appendChild(l); } }catch(e){} })();
   document.addEventListener("click",function(){ var d=document.querySelector("#top .se-dd.abierto"); if(d) d.classList.remove("abierto"); });
+  /* Pestaña, descripción y vista al compartir en el idioma del visitante (páginas que no lo hacían solas) */
+  var META_EN={
+    "premium":["SportEVLab Premium · Every prediction on Telegram and email","SportEVLab Premium: every prediction of the day across 12 sports on Telegram, live results and a daily email. Calculated from real results."],
+    "stats":["SportEVLab · Statistics","SportEVLab's public track record: how many predictions we get right in each sport, compared with the sportsbooks and with a simple rule."],
+    "cuenta":["SportEVLab · My account","Your SportEVLab space: your favourite sports and teams, your predictions and your email and Telegram alerts, in English or Spanish."],
+    "guia":["SportEVLab · Guide","SportEVLab guide: how to read our predictions, probabilities and odds, step by step."],
+    "futbol":["SportEVLab · Football","Football predictions for the top leagues: probabilities for 1X2, double chance, over 2.5 goals and both teams to score, with the best odds and our real track record."],
+    "tenis":["SportEVLab · Tennis","ATP and WTA tennis predictions: each match's win probability by surface and form, with real odds and statistics."],
+    "legal":["SportEVLab · Legal","Privacy policy, cookie policy, legal notice and responsible gambling at SportEVLab (Community16 LLC)."],
+    "motor":["SportEVLab · Motorsport","Formula 1, MotoGP, NASCAR and golf predictions: each driver's and player's chances of winning, a podium and the top 10, from our own engine tested on real races."],
+    "golf":["SportEVLab · Golf","Formula 1, MotoGP, NASCAR and golf predictions: each driver's and player's chances of winning, a podium and the top 10, from our own engine tested on real races."]
+  };
+  var META_ES=null;
+  function metaIdioma(lang,activo){
+    try{
+      var k=activo; if(/carreras\.html$/.test(location.pathname)) k=(activo==="golf"?"golf":"motor");
+      var en=META_EN[k]; if(!en) return;
+      var d=document.querySelector('meta[name="description"]'), ot=document.querySelector('meta[property="og:title"]'), od=document.querySelector('meta[property="og:description"]');
+      if(!META_ES) META_ES=[document.title,d?d.content:"",ot?ot.content:"",od?od.content:""];
+      var v=lang==="en"?[en[0],en[1],en[0],en[1]]:META_ES;
+      document.title=v[0]; if(d) d.content=v[1]; if(ot) ot.content=v[2]; if(od&&v[3]) od.content=v[3];
+    }catch(e){}
+  }
   window.navRender=function(lang,activo){
     ultimo={lang:lang,act:activo};
+    metaIdioma(lang,activo);
     var el=document.getElementById("top"); if(!el) return;
     var t=TX[lang]||TX.es, n="";
     for(var i=0;i<ITEMS.length;i++){ var it=ITEMS[i];
