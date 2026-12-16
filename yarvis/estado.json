@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-15T12:00:47+00:00",
+ "actualizado": "2026-12-16T05:55:57+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -42,6 +42,9 @@
   "c16-publicar.yml": [
    "*/30 * * * *"
   ],
+  "c16-seo-diario.yml": [
+   "48 10 * * *"
+  ],
   "c16-viralidad.yml": [
    "40 6 * * *"
   ],
@@ -74,59 +77,64 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T04:51:18Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T03:42:18Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T03:12:21Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:57:26Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:35:56Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-16T02:10:28Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:34:40Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T13:31:17Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T12:52:46Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T12:00:54Z",
+   "fallos_recientes": 0
+  },
   "equipo-estadio.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T10:13:55Z",
    "fallos_recientes": 0
   },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T07:56:16Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T07:04:32Z",
-   "fallos_recientes": 0
-  },
   "c16-prediccion.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T05:20:21Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T04:59:59Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T03:22:14Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T02:34:17Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-15T03:58:39Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T17:44:14Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T14:36:42Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T13:59:10Z",
    "fallos_recientes": 0
   }
  },
