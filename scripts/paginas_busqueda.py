@@ -122,7 +122,8 @@ h2{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--blue)
 .lp-prem a{border-radius:12px;padding:13px 22px;font-weight:800;text-decoration:none;background:var(--gold);color:#1a1300}
 .lp-rg{color:var(--mut);font-size:13px;margin-top:20px}
 footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top:1px solid var(--line);margin-top:30px}
-@media(max-width:820px){main{padding:14px}.lp-hero{grid-template-columns:1fr;padding:22px}h1{font-size:28px}.lp-t th,.lp-t td{padding:10px;font-size:13.5px}}"""
+@media(max-width:820px){main{padding:14px}.lp-hero{grid-template-columns:1fr;padding:22px}h1{font-size:28px}.lp-t th,.lp-t td{padding:10px;font-size:13.5px}}
+@media(max-width:520px){.lp-t th,.lp-t td{padding:9px 7px;font-size:13px}.lp-h{white-space:normal;width:22%}.lp-t td{overflow-wrap:anywhere}}"""
 
 
 def url(lang, slug):
@@ -183,7 +184,7 @@ def pagina(lang, liga):
 <div class="lp-cta"><a class="p" href="premium.html">%(premb)s</a><a class="f" href="cuenta.html">%(freeb)s</a><a class="f" href="%(dep)s">%(allb)s</a></div></section>
 <div id="lp-rec"></div>
 <h2>%(ic)s %(h1)s</h2>
-<div id="lp-picks"><p class="lp-none">%(carga)s</p></div>
+<div id="lp-picks"><p class="lp-none">%(carga)s</p></div>%(tzs)s
 <div class="lp-prem"><div><b>%(prem_h)s</b><p>%(prem)s</p></div><a href="premium.html">%(premb)s</a></div>
 <div id="lp-ult"></div>
 <h2>%(how_h)s</h2>
@@ -203,7 +204,7 @@ def pagina(lang, liga):
 """ % {"lang": lang, "olang": olang, "t": escape(titulo), "d": escape(desc), "u": url(lang, slug), "ou": url(olang, otro),
        "uen": url("en", sen), "ld": json.dumps(ld, ensure_ascii=False), "css": CSS, "ic": ic, "nen": escape(nen),
        "h1": escape(T["h1"] % nombre), "lead": escape(T["lead"] % nombre), "premb": T["premb"], "freeb": T["freeb"],
-       "dep": dep, "allb": escape(T["allb"] % nombre), "carga": T["carga"], "prem_h": T["prem_h"], "prem": T["prem"],
+       "dep": dep, "allb": escape(T["allb"] % nombre), "carga": T["carga"], "tzs": ('<p class="lp-tz" id="lp-tzs">Game times: Eastern Time (ET).</p>' if lang == "en" else ""), "prem_h": T["prem_h"], "prem": T["prem"],
        "how_h": escape(T["how_h"] % nombre), "how": "".join("<div><p>%s</p></div>" % escape(x) for x in T["how"]),
        "faq_h": T["faq_h"], "faq": "".join("<div><b>%s</b><p>%s</p></div>" % (escape(q), escape(a)) for q, a in faq),
        "otras": T["otras"], "otrasl": otras, "ourl": CARPETA[olang] + "/" + otro + ".html", "otra_lang": T["otra_lang"],
