@@ -186,7 +186,7 @@ class Ctx:
             key = env(k)
             if not key:
                 continue
-            for modelo in ("gemini-flash-latest", "gemini-flash-lite-latest"):
+            for modelo in [m.strip() for m in (env("GEMINI_MODELS") or "").split(",") if m.strip()] + ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]:
                 try:
                     r = self._post("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, key),
                                    {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"parts": [{"text": prompt}]}],
@@ -194,8 +194,9 @@ class Ctx:
                     return r["candidates"][0]["content"]["parts"][0]["text"]
                 except urllib.error.HTTPError as e:
                     self.ia_proveedor["gemini_http_" + str(e.code)] = self.ia_proveedor.get("gemini_http_" + str(e.code), 0) + 1
-                    if e.code in (429, 403):
-                        break  # esa clave sin cupo: probar la siguiente
+                    if e.code == 403:
+                        break  # esa clave no vale: probar la siguiente
+                    continue  # 404 (modelo retirado) o 429 (cupo de ese modelo): probar el siguiente modelo
                 except Exception as e:  # noqa: BLE001
                     self.ia_proveedor["gemini_error"] = limpiar(str(e))[:60]
                     continue
