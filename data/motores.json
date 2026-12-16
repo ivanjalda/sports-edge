@@ -1,7 +1,7 @@
 {
  "marca": "SportEVLab",
- "generado": "2026-12-16T17:01:12.178559+00:00",
- "total": 12,
+ "generado": "2026-12-16T17:02:06.590529+00:00",
+ "total": 24,
  "tope": 200,
  "motores": [
   {
@@ -41,12 +41,102 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "enlaces_rotos_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "favicon",
    "rol": "Ingeniería Web",
    "desc": "Favicon declarado en todas las páginas",
    "fuente": "HTML del sitio",
    "freq": "mensual",
    "modulo": "m_favicon",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "feed_valido",
+   "rol": "Analista de Datos",
+   "desc": "Feeds RSS/Atom con XML válido",
+   "fuente": "feeds RSS/XML",
+   "freq": "semanal",
+   "modulo": "m_feed_valido",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "lang_html",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Atributo lang en <html> de todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_lang_html",
    "creado": "2026-12-16"
   },
   {
@@ -74,6 +164,24 @@
    "fuente": "robots.txt",
    "freq": "semanal",
    "modulo": "m_robots_sitemap",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_raiz",
    "creado": "2026-12-16"
   },
   {
