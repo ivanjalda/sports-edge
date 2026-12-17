@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-16 17:53 UTC",
+ "actualizado": "2026-12-17 02:47 UTC",
  "liga": "Eurocup",
  "desde": "20250930",
- "datos_hasta": "2026-12-15T19:30:00Z",
+ "datos_hasta": "2026-12-16T19:30:00Z",
  "total": {
-  "n": 345,
-  "aciertos": 237,
-  "acierto": 0.687,
+  "n": 355,
+  "aciertos": 245,
+  "acierto": 0.6901,
   "ic": [
-   0.6362,
-   0.7336
+   0.6402,
+   0.736
   ],
-  "brier": 0.2136
+  "brier": 0.2126
  },
  "base_local": {
-  "n": 345,
-  "acierto": 0.5942
+  "n": 355,
+  "acierto": 0.5944
  },
  "base_balance": {
-  "n": 180,
-  "acierto": 0.6833,
-  "nuestro": 0.7278
+  "n": 189,
+  "acierto": 0.6825,
+  "nuestro": 0.7302
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 213,
-   "conf": 0.7179,
-   "acierto": 0.7324,
+   "n": 218,
+   "conf": 0.719,
+   "acierto": 0.7339,
    "ic": [
-    0.6692,
-    0.7873
+    0.6716,
+    0.7882
    ]
   },
   {
    "min": 0.7,
-   "n": 108,
-   "conf": 0.7877,
-   "acierto": 0.8056,
+   "n": 111,
+   "conf": 0.7891,
+   "acierto": 0.8108,
    "ic": [
-    0.721,
-    0.8692
+    0.728,
+    0.8728
    ]
   },
   {
    "min": 0.8,
-   "n": 45,
-   "conf": 0.8486,
-   "acierto": 0.8,
+   "n": 48,
+   "conf": 0.848,
+   "acierto": 0.8125,
    "ic": [
-    0.6618,
-    0.891
+    0.6806,
+    0.8981
    ]
   }
  ],
@@ -58,36 +58,36 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 132,
-   "prometido": 0.5503,
-   "real": 0.6136
+   "n": 137,
+   "prometido": 0.5502,
+   "real": 0.6204
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 105,
+   "n": 107,
    "prometido": 0.6463,
-   "real": 0.6571
+   "real": 0.6542
   },
   {
    "desde": 70,
    "hasta": 80,
    "n": 63,
-   "prometido": 0.7441,
+   "prometido": 0.7442,
    "real": 0.8095
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 38,
-   "prometido": 0.8356,
-   "real": 0.8158
+   "n": 41,
+   "prometido": 0.8359,
+   "real": 0.8293
   },
   {
    "desde": 90,
    "hasta": 100,
    "n": 7,
-   "prometido": 0.919,
+   "prometido": 0.9191,
    "real": 0.7143
   }
  ],
@@ -103,58 +103,148 @@
    "brier": 0.2147
   },
   "2027": {
-   "n": 150,
-   "aciertos": 103,
-   "acierto": 0.6867,
+   "n": 160,
+   "aciertos": 111,
+   "acierto": 0.6937,
    "ic": [
-    0.6086,
-    0.7555
+    0.6185,
+    0.7599
    ],
-   "brier": 0.2122
+   "brier": 0.2101
   }
  },
  "fases": {
   "regular": {
-   "n": 345,
-   "aciertos": 237,
-   "acierto": 0.687,
+   "n": 355,
+   "aciertos": 245,
+   "acierto": 0.6901,
    "ic": [
-    0.6362,
-    0.7336
+    0.6402,
+    0.736
    ],
-   "brier": 0.2136
+   "brier": 0.2126
   }
  },
  "elige": {
   "local": {
-   "n": 231,
-   "aciertos": 164,
-   "acierto": 0.71,
+   "n": 239,
+   "aciertos": 170,
+   "acierto": 0.7113,
    "ic": [
-    0.6484,
-    0.7647
+    0.6509,
+    0.765
    ],
-   "brier": 0.2052
+   "brier": 0.204
   },
   "visitante": {
-   "n": 114,
-   "aciertos": 73,
-   "acierto": 0.6404,
+   "n": 116,
+   "aciertos": 75,
+   "acierto": 0.6466,
    "ic": [
-    0.549,
-    0.7225
+    0.5561,
+    0.7276
    ],
-   "brier": 0.2307
+   "brier": 0.2304
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-16T19:30:00Z",
+   "local": "Maxima Roma",
+   "visitante": "La Laguna Tenerife",
+   "marcador": "80-85",
+   "fav": "La Laguna Tenerife",
+   "pp": 0.5462,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T19:00:00Z",
+   "local": "Hapoel Midtown Jerusalem",
+   "visitante": "Recoletas Salud San Pablo Burgos",
+   "marcador": "96-79",
+   "fav": "Hapoel Midtown Jerusalem",
+   "pp": 0.8927,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T18:30:00Z",
+   "local": "Cosea JL Bourg-en-Bresse",
+   "visitante": "Neptunas Klaipeda",
+   "marcador": "91-84",
+   "fav": "Cosea JL Bourg-en-Bresse",
+   "pp": 0.8005,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T18:30:00Z",
+   "local": "BOSNA BH Telecom Sarajevo",
+   "visitante": "ratiopharm ulm",
+   "marcador": "84-91",
+   "fav": "BOSNA BH Telecom Sarajevo",
+   "pp": 0.5698,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-16T18:00:00Z",
+   "local": "Buducnost VOLI Podgorica",
+   "visitante": "Tofas Bursa",
+   "marcador": "103-90",
+   "fav": "Buducnost VOLI Podgorica",
+   "pp": 0.5085,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T18:00:00Z",
+   "local": "NINERS Chemnitz",
+   "visitante": "Dolomiti Energia Trento",
+   "marcador": "123-129",
+   "fav": "NINERS Chemnitz",
+   "pp": 0.6403,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-16T18:00:00Z",
+   "local": "PAOK Thessaloniki",
+   "visitante": "Lietkabelis Panevezys",
+   "marcador": "88-78",
+   "fav": "PAOK Thessaloniki",
+   "pp": 0.8197,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T17:30:00Z",
+   "local": "Cedevita Olimpija Ljubljana",
+   "visitante": "Riga Zelli",
+   "marcador": "76-48",
+   "fav": "Cedevita Olimpija Ljubljana",
+   "pp": 0.6544,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T17:00:00Z",
+   "local": "U-BT Cluj-Napoca",
+   "visitante": "Siauliai Basketball",
+   "marcador": "110-98",
+   "fav": "U-BT Cluj-Napoca",
+   "pp": 0.5741,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-16T16:30:00Z",
+   "local": "Turk Telekom Ankara",
+   "visitante": "Umana Reyer Venice",
+   "marcador": "97-100",
+   "fav": "Umana Reyer Venice",
+   "pp": 0.5325,
+   "ok": true
+  },
   {
    "fecha": "2026-12-15T19:30:00Z",
    "local": "Kids&Us Manresa",
    "visitante": "Bahcesehir College Istanbul",
    "marcador": "65-77",
    "fav": "Bahcesehir College Istanbul",
-   "pp": 0.7062,
+   "pp": 0.7064,
    "ok": true
   },
   {
@@ -163,7 +253,7 @@
    "visitante": "Le Mans Sarthe Basket",
    "marcador": "99-97",
    "fav": "Rostock Seawolves",
-   "pp": 0.5244,
+   "pp": 0.5243,
    "ok": true
   },
   {
@@ -172,7 +262,7 @@
    "visitante": "Slask Wroclaw",
    "marcador": "77-75",
    "fav": "Napoli Basketball",
-   "pp": 0.9154,
+   "pp": 0.9155,
    "ok": true
   },
   {
@@ -181,7 +271,7 @@
    "visitante": "Aris Thessaloniki",
    "marcador": "86-104",
    "fav": "Aris Thessaloniki",
-   "pp": 0.5515,
+   "pp": 0.5516,
    "ok": true
   },
   {
@@ -190,7 +280,7 @@
    "visitante": "London Lions",
    "marcador": "88-89",
    "fav": "London Lions",
-   "pp": 0.5376,
+   "pp": 0.5378,
    "ok": true
   },
   {
@@ -199,7 +289,7 @@
    "visitante": "Roma Basketball",
    "marcador": "57-79",
    "fav": "Roma Basketball",
-   "pp": 0.5021,
+   "pp": 0.5022,
    "ok": true
   },
   {
@@ -208,7 +298,7 @@
    "visitante": "Aris Thessaloniki",
    "marcador": "100-73",
    "fav": "Aris Thessaloniki",
-   "pp": 0.7798,
+   "pp": 0.78,
    "ok": false
   },
   {
@@ -226,7 +316,7 @@
    "visitante": "Cedevita Olimpija Ljubljana",
    "marcador": "85-59",
    "fav": "Hapoel Midtown Jerusalem",
-   "pp": 0.8204,
+   "pp": 0.8205,
    "ok": true
   },
   {
@@ -235,7 +325,7 @@
    "visitante": "U-BT Cluj-Napoca",
    "marcador": "100-74",
    "fav": "Umana Reyer Venice",
-   "pp": 0.7713,
+   "pp": 0.7714,
    "ok": true
   },
   {
@@ -262,7 +352,7 @@
    "visitante": "Kids&Us Manresa",
    "marcador": "91-73",
    "fav": "Kids&Us Manresa",
-   "pp": 0.5692,
+   "pp": 0.5693,
    "ok": false
   },
   {
@@ -271,7 +361,7 @@
    "visitante": "Rostock Seawolves",
    "marcador": "81-93",
    "fav": "Riga Zelli",
-   "pp": 0.6639,
+   "pp": 0.664,
    "ok": false
   },
   {
@@ -280,98 +370,8 @@
    "visitante": "Cosea JL Bourg-en-Bresse",
    "marcador": "72-77",
    "fav": "Tofas Bursa",
-   "pp": 0.6869,
+   "pp": 0.687,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-09T17:00:00Z",
-   "local": "Lietkabelis Panevezys",
-   "visitante": "Roma Basketball",
-   "marcador": "95-86",
-   "fav": "Lietkabelis Panevezys",
-   "pp": 0.508,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-08T20:00:00Z",
-   "local": "La Laguna Tenerife",
-   "visitante": "London Lions",
-   "marcador": "90-69",
-   "fav": "La Laguna Tenerife",
-   "pp": 0.7112,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-08T19:00:00Z",
-   "local": "Le Mans Sarthe Basket",
-   "visitante": "Baglietto Derthona Tortona",
-   "marcador": "81-95",
-   "fav": "Le Mans Sarthe Basket",
-   "pp": 0.6635,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-08T18:00:00Z",
-   "local": "PAOK Thessaloniki",
-   "visitante": "BOSNA BH Telecom Sarajevo",
-   "marcador": "92-71",
-   "fav": "PAOK Thessaloniki",
-   "pp": 0.7205,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-08T17:00:00Z",
-   "local": "Neptunas Klaipeda",
-   "visitante": "NINERS Chemnitz",
-   "marcador": "78-82",
-   "fav": "NINERS Chemnitz",
-   "pp": 0.5689,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-08T16:30:00Z",
-   "local": "Siauliai Basketball",
-   "visitante": "Skyliners Frankfurt",
-   "marcador": "85-92",
-   "fav": "Siauliai Basketball",
-   "pp": 0.612,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-08T16:00:00Z",
-   "local": "Bahcesehir College Istanbul",
-   "visitante": "Balkan Botevgrad",
-   "marcador": "108-68",
-   "fav": "Bahcesehir College Istanbul",
-   "pp": 0.898,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-18T19:30:00Z",
-   "local": "Kids&Us Manresa",
-   "visitante": "PAOK Thessaloniki",
-   "marcador": "80-88",
-   "fav": "Kids&Us Manresa",
-   "pp": 0.5847,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-18T19:00:00Z",
-   "local": "Dolomiti Energia Trento",
-   "visitante": "Neptunas Klaipeda",
-   "marcador": "96-83",
-   "fav": "Dolomiti Energia Trento",
-   "pp": 0.6119,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-18T18:30:00Z",
-   "local": "Skyliners Frankfurt",
-   "visitante": "Umana Reyer Venice",
-   "marcador": "97-107",
-   "fav": "Umana Reyer Venice",
-   "pp": 0.6126,
-   "ok": true
   }
  ],
  "motor": {
@@ -384,18 +384,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.749,
+  "sd": 14.719,
   "motor": {
-   "n": 345,
-   "acierto": 0.687,
-   "brier": 0.2136,
-   "logloss": 0.6184
+   "n": 355,
+   "acierto": 0.6901,
+   "brier": 0.2126,
+   "logloss": 0.6159
   },
   "elo_basico": {
-   "n": 345,
-   "acierto": 0.6464,
-   "brier": 0.2195,
-   "logloss": 0.629
+   "n": 355,
+   "acierto": 0.6451,
+   "brier": 0.2193,
+   "logloss": 0.6282
   },
   "escalas": {
    "temporada": true,
@@ -405,8 +405,8 @@
    "descanso": true
   },
   "local": {
-   "n": 345,
-   "acierto": 0.5942
+   "n": 355,
+   "acierto": 0.5944
   },
   "temporadas_prueba": [
    2026,

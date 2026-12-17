@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-16 17:53 UTC",
+ "actualizado": "2026-12-17 02:47 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-15T23:30:00Z",
- "dias_desde_datos": 0,
+ "dias_desde_datos": 1,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-17T01:00:00Z",
+ "proximo": "2026-12-19T01:07:00Z",
  "predicciones": [
   {
    "id": "401904566",
@@ -30,6 +30,29 @@
     11
    ],
    "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401904533",
+   "fecha": "2026-12-19T01:07:00Z",
+   "local": "Augustana (SD) Vikings",
+   "visitante": "Alaska Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6428,
+   "pv": 0.3572,
+   "elo_l": 1536,
+   "elo_v": 1488,
+   "bal_l": [
+    13,
+    2
+   ],
+   "bal_v": [
+    8,
+    10
+   ],
+   "creada": "2026-12-17 02:47 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -497,7 +520,7 @@
   }
  ],
  "directo": {
-  "total": 257,
+  "total": 258,
   "resueltas": 256,
   "aciertos": 146,
   "acierto": 0.5703,

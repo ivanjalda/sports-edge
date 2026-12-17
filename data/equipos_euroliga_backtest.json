@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-16 17:53 UTC",
+ "actualizado": "2026-12-17 02:47 UTC",
  "liga": "Euroliga",
  "desde": "20250930",
- "datos_hasta": "2026-12-15T19:45:00Z",
+ "datos_hasta": "2026-12-16T19:30:00Z",
  "total": {
-  "n": 569,
+  "n": 572,
   "aciertos": 359,
-  "acierto": 0.6309,
+  "acierto": 0.6276,
   "ic": [
-   0.5905,
-   0.6696
+   0.5873,
+   0.6663
   ],
-  "brier": 0.2241
+  "brier": 0.225
  },
  "base_local": {
-  "n": 569,
-  "acierto": 0.6098
+  "n": 572,
+  "acierto": 0.6084
  },
  "base_balance": {
-  "n": 421,
-  "acierto": 0.5748,
-  "nuestro": 0.6485
+  "n": 423,
+  "acierto": 0.5721,
+  "nuestro": 0.6454
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 378,
-   "conf": 0.7045,
-   "acierto": 0.672,
+   "n": 380,
+   "conf": 0.7043,
+   "acierto": 0.6684,
    "ic": [
-    0.6231,
-    0.7174
+    0.6196,
+    0.7139
    ]
   },
   {
    "min": 0.7,
-   "n": 192,
-   "conf": 0.7593,
-   "acierto": 0.7604,
+   "n": 193,
+   "conf": 0.7592,
+   "acierto": 0.7565,
    "ic": [
-    0.6953,
-    0.8153
+    0.6913,
+    0.8116
    ]
   },
   {
@@ -58,23 +58,23 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 191,
-   "prometido": 0.5474,
-   "real": 0.5497
+   "n": 192,
+   "prometido": 0.5472,
+   "real": 0.5469
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 186,
-   "prometido": 0.6478,
-   "real": 0.5806
+   "n": 187,
+   "prometido": 0.6476,
+   "real": 0.5775
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 159,
-   "prometido": 0.7438,
-   "real": 0.7358
+   "n": 160,
+   "prometido": 0.7437,
+   "real": 0.7312
   },
   {
    "desde": 80,
@@ -103,26 +103,26 @@
    "brier": 0.2203
   },
   "2027": {
-   "n": 167,
+   "n": 170,
    "aciertos": 100,
-   "acierto": 0.5988,
+   "acierto": 0.5882,
    "ic": [
-    0.523,
-    0.6701
+    0.5131,
+    0.6595
    ],
-   "brier": 0.2332
+   "brier": 0.236
   }
  },
  "fases": {
   "regular": {
-   "n": 550,
+   "n": 553,
    "aciertos": 346,
-   "acierto": 0.6291,
+   "acierto": 0.6257,
    "ic": [
-    0.588,
-    0.6684
+    0.5846,
+    0.665
    ],
-   "brier": 0.2245
+   "brier": 0.2254
   },
   "playoff": {
    "n": 19,
@@ -137,27 +137,54 @@
  },
  "elige": {
   "local": {
-   "n": 483,
+   "n": 485,
    "aciertos": 310,
-   "acierto": 0.6418,
+   "acierto": 0.6392,
    "ic": [
-    0.5981,
-    0.6833
+    0.5955,
+    0.6807
    ],
-   "brier": 0.2226
+   "brier": 0.2235
   },
   "visitante": {
-   "n": 86,
+   "n": 87,
    "aciertos": 49,
-   "acierto": 0.5698,
+   "acierto": 0.5632,
    "ic": [
-    0.4644,
-    0.6692
+    0.4585,
+    0.6626
    ],
-   "brier": 0.2329
+   "brier": 0.2332
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-16T19:30:00Z",
+   "local": "Kosner Baskonia Vitoria-Gasteiz",
+   "visitante": "FC Barcelona",
+   "marcador": "78-72",
+   "fav": "FC Barcelona",
+   "pp": 0.5092,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-16T19:15:00Z",
+   "local": "Panathinaikos AKTOR Athens",
+   "visitante": "Crvena Zvezda Meridianbet Belgrade",
+   "marcador": "91-103",
+   "fav": "Panathinaikos AKTOR Athens",
+   "pp": 0.7347,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-16T17:00:00Z",
+   "local": "Besiktas Fuzul Istanbul",
+   "visitante": "Armani Olimpia Milan",
+   "marcador": "77-84",
+   "fav": "Besiktas Fuzul Istanbul",
+   "pp": 0.6042,
+   "ok": false
+  },
   {
    "fecha": "2026-12-15T19:45:00Z",
    "local": "Paris Basketball",
@@ -355,33 +382,6 @@
    "fav": "Virtus Bologna",
    "pp": 0.563,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-03T19:45:00Z",
-   "local": "Real Madrid",
-   "visitante": "FC Barcelona",
-   "marcador": "89-77",
-   "fav": "Real Madrid",
-   "pp": 0.7455,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-03T19:00:00Z",
-   "local": "FC Bayern Munich",
-   "visitante": "Paris Basketball",
-   "marcador": "77-87",
-   "fav": "FC Bayern Munich",
-   "pp": 0.5282,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-03T18:45:00Z",
-   "local": "Hapoel IBI Tel Aviv",
-   "visitante": "Armani Olimpia Milan",
-   "marcador": "74-83",
-   "fav": "Hapoel IBI Tel Aviv",
-   "pp": 0.7339,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 12.382,
+  "sd": 12.379,
   "motor": {
-   "n": 569,
-   "acierto": 0.6221,
-   "brier": 0.225,
-   "logloss": 0.6403
+   "n": 572,
+   "acierto": 0.6189,
+   "brier": 0.2258,
+   "logloss": 0.6421
   },
   "elo_basico": {
-   "n": 569,
-   "acierto": 0.6309,
-   "brier": 0.2241,
-   "logloss": 0.6384
+   "n": 572,
+   "acierto": 0.6276,
+   "brier": 0.225,
+   "logloss": 0.6402
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 569,
-   "acierto": 0.6098
+   "n": 572,
+   "acierto": 0.6084
   },
   "temporadas_prueba": [
    2026,
