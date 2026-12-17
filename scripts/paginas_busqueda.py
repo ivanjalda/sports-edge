@@ -227,7 +227,7 @@ def indice(lang):
 <title>%(t)s</title><meta name="description" content="%(d)s"><link rel="canonical" href="%(u)s">
 <link rel="alternate" hreflang="%(lang)s" href="%(u)s"><link rel="alternate" hreflang="%(olang)s" href="%(ou)s">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><meta name="theme-color" content="#0b0f17">
-<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:image" content="https://sportevlab.com/img/og-image.jpg">
+<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:image" content="https://sportevlab.com/img/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>%(css)s</style></head><body><header id="top"></header><main>
 <section class="lp-hero"><div><span class="lp-tag">SportEVLab</span><h1>%(h1)s</h1><p class="lp-lead">%(d)s</p></div>
 <div class="lp-cta"><a class="p" href="premium.html">%(premb)s</a><a class="f" href="cuenta.html">%(freeb)s</a></div></section>

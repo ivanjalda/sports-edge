@@ -160,6 +160,12 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
 .lvc .p strong{color:var(--txt)}
 .lvc .ok{color:var(--acc);font-weight:700} .lvc .ko{color:var(--red);font-weight:700} .lvc .go{color:var(--amb);font-weight:700}
 .lvs .nada{font-size:12px;color:var(--mut)}
+.pdep{margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.pdep b{display:block;font-size:14px;margin-bottom:8px}
+.pdep nav{display:flex;flex-wrap:wrap;gap:8px}
+.pdep a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:20px;background:var(--card2);color:var(--txt);text-decoration:none;font-size:13.5px;font-weight:600}
+.pdep a:hover{border-color:var(--acc)}
+.pdep a.all{border-color:var(--acc);color:var(--acc)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es SportEVLab?", "acceptedAnswer": {"@type": "Answer", "text": "Una web de pronósticos deportivos calculados con modelos propios a partir de resultados reales, en 12 deportes, con el historial público de cada acierto y cada fallo."}}, {"@type": "Question", "name": "¿Los pronósticos son gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: en la web se ven gratis. Premium (5 € al mes) envía todos los pronósticos del día a tu Telegram privado y a tu correo, con resultados en directo."}}, {"@type": "Question", "name": "¿Cuánto aciertan?", "acceptedAnswer": {"@type": "Answer", "text": "El acierto en directo de cada deporte está en la portada y en Estadísticas, con todas las predicciones ya resueltas. Acertar el favorito no es lo mismo que ganar dinero apostando: no prometemos ganancias."}}, {"@type": "Question", "name": "Is SportEVLab available in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The whole site works in English and Spanish, with US odds and dedicated pages such as NFL, NBA and college basketball picks today. 21+ in most US states."}}]}</script>
 </head>
@@ -183,6 +189,10 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
     </div>
     <div class="redes" id="redes"><a href="https://www.instagram.com/sportevlab/" target="_blank" rel="noopener">📸 Instagram</a><a href="https://www.facebook.com/profile.php?id=61597202183637" target="_blank" rel="noopener">👍 Facebook</a><a href="https://t.me/sportevlab" target="_blank" rel="noopener">📲 Telegram</a><a href="diario/" id="redes-diario">📰 Diario</a></div>
   </section>
+  <!-- c16-por-deporte -->
+  <section class="pdep" id="pdep-en" lang="en"><b>🏟️ Free picks today by sport</b><nav aria-label="Picks by sport"><a class="all" href="picks/">All picks today</a><a href="picks/nba-picks-today.html">NBA</a><a href="picks/nfl-picks-today.html">NFL</a><a href="picks/college-basketball-picks-today.html">College basketball</a><a href="picks/college-football-picks-today.html">College football</a><a href="picks/nhl-picks-today.html">NHL</a><a href="picks/mlb-picks-today.html">MLB</a><a href="picks/soccer-picks-today.html">Soccer</a><a href="picks/ufc-picks.html">UFC</a></nav></section>
+  <section class="pdep" id="pdep-es" lang="es"><b>🏟️ Pronósticos gratis de hoy por deporte</b><nav aria-label="Pronósticos por deporte"><a class="all" href="pronosticos/">Todos los pronósticos de hoy</a><a href="pronosticos/pronosticos-futbol-hoy.html">Fútbol</a><a href="pronosticos/pronosticos-nba-hoy.html">NBA</a><a href="pronosticos/pronosticos-nfl-hoy.html">NFL</a><a href="pronosticos/pronosticos-baloncesto-universitario-ncaa.html">Baloncesto NCAA</a><a href="pronosticos/pronosticos-futbol-americano-universitario-ncaa.html">Fútbol americano NCAA</a><a href="pronosticos/pronosticos-nhl-hoy.html">NHL</a><a href="pronosticos/pronosticos-mlb-hoy.html">MLB</a><a href="pronosticos/pronosticos-ufc.html">UFC</a></nav></section>
+  <!-- /c16-por-deporte -->
   <div class="lvs" id="lvs" style="display:none"></div>
   <div class="kpis" id="kpis"></div>
   <h2 id="h-hist">Nuestro historial real: aciertos y fallos</h2><div class="note" id="n-hist"></div>
@@ -385,6 +395,7 @@ function tickClocks(){
 }
 
 function render(){
+  try{ var pe=document.getElementById("pdep-en"),ps=document.getElementById("pdep-es"); if(pe&&ps){ pe.style.display=lang==="en"?"":"none"; ps.style.display=lang==="en"?"none":""; } }catch(e){}
   try{ var rd=document.getElementById("redes-diario"); if(rd){ rd.href=lang==="en"?"diario/en/":"diario/"; rd.textContent=lang==="en"?"📰 Daily":"📰 Diario"; } }catch(e){}
   document.documentElement.lang=lang;
   /* titulo y descripcion en el idioma de la pagina (el HTML trae los de espanol) */
