@@ -66,7 +66,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
   <div class="ligas" id="deps"></div>
   <div id="m"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no son garantía de resultados · Statistical probabilities, not guarantees.</footer>
 <script src="nav.js"></script>
 <script>
 /* Palmares historico: solo datos reales. Los que cambian con el tiempo llevan la fecha en que se comprobaron y su fuente. */
@@ -158,8 +158,7 @@ function render(){
   document.title="SportEVLab · "+t("h1").replace("🏆 ","");
   document.getElementById("h1").textContent=t("h1");
   document.getElementById("lead").textContent=t("lead");
-  document.getElementById("foot").textContent="🔞 18+";
-  document.getElementById("deps").innerHTML=DEPS.map(function(d){ return '<div class="lg'+(dep===d[0]?' on':'')+'" onclick="setD(\''+d[0]+'\')">'+d[1]+' '+(lang==="es"?d[2]:d[3])+'</div>'; }).join("");
+    document.getElementById("deps").innerHTML=DEPS.map(function(d){ return '<div class="lg'+(dep===d[0]?' on':'')+'" onclick="setD(\''+d[0]+'\')">'+d[1]+' '+(lang==="es"?d[2]:d[3])+'</div>'; }).join("");
   var P=(PAL[dep]||[]).filter(function(x){ return !x.oculto; });
   var o='<h2>'+t("hist")+'</h2>'+(P.length?'<div class="grid">'+P.map(tarjeta).join("")+'</div>':'');
   o+='<h2>'+t("ours")+'</h2><div class="note">'+t("ours_n")+'</div>';
