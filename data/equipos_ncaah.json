@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 02:47 UTC",
+ "actualizado": "2026-12-17 14:03 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-15T23:30:00Z",
  "dias_desde_datos": 1,
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-19T01:07:00Z",
  "predicciones": [
-  {
-   "id": "401904566",
-   "fecha": "2026-12-17T01:00:00Z",
-   "local": "St. Cloud State Huskies",
-   "visitante": "Bemidji State Beavers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4964,
-   "pv": 0.5036,
-   "elo_l": 1470,
-   "elo_v": 1460,
-   "bal_l": [
-    4,
-    11
-   ],
-   "bal_v": [
-    5,
-    11
-   ],
-   "creada": "2026-12-15 03:19 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904533",
    "fecha": "2026-12-19T01:07:00Z",
@@ -58,6 +35,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401904566",
+   "fecha": "2026-12-17T01:00:00Z",
+   "local": "St. Cloud State Huskies",
+   "visitante": "Bemidji State Beavers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4964,
+   "pv": 0.5036,
+   "elo_l": 1470,
+   "elo_v": 1460,
+   "bal_l": [
+    4,
+    11
+   ],
+   "bal_v": [
+    5,
+    11
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": "E",
+   "marcador": "2-2"
+  },
   {
    "id": "401904445",
    "fecha": "2026-12-15T23:30:00Z",
@@ -494,41 +494,18 @@
    "creada": "2026-12-10 23:51 UTC",
    "resultado": "V",
    "marcador": "2-4"
-  },
-  {
-   "id": "401913609",
-   "fecha": "2026-12-12T22:00:00Z",
-   "local": "Ohio State Buckeyes",
-   "visitante": "UConn Huskies",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5303,
-   "pv": 0.4697,
-   "elo_l": 1499,
-   "elo_v": 1518,
-   "bal_l": [
-    5,
-    11
-   ],
-   "bal_v": [
-    6,
-    9
-   ],
-   "creada": "2026-12-10 23:51 UTC",
-   "resultado": "L",
-   "marcador": "4-1"
   }
  ],
  "directo": {
   "total": 258,
-  "resueltas": 256,
+  "resueltas": 257,
   "aciertos": 146,
-  "acierto": 0.5703,
+  "acierto": 0.5681,
   "ic": [
-   0.5091,
-   0.6295
+   0.507,
+   0.6272
   ],
-  "brier": 0.2214,
+  "brier": 0.2205,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null

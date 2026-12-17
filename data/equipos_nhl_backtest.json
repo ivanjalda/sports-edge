@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-17 02:47 UTC",
+ "actualizado": "2026-12-17 14:03 UTC",
  "liga": "NHL",
  "desde": "20251007",
- "datos_hasta": "2026-12-16T02:30:00Z",
+ "datos_hasta": "2026-12-17T03:00:00Z",
  "total": {
-  "n": 1932,
-  "aciertos": 1061,
-  "acierto": 0.5492,
+  "n": 1936,
+  "aciertos": 1064,
+  "acierto": 0.5496,
   "ic": [
-   0.5269,
-   0.5712
+   0.5273,
+   0.5716
   ],
   "brier": 0.2464
  },
  "base_local": {
-  "n": 1932,
-  "acierto": 0.5186
+  "n": 1936,
+  "acierto": 0.5191
  },
  "base_balance": {
-  "n": 1697,
-  "acierto": 0.5551,
-  "nuestro": 0.5468
+  "n": 1701,
+  "acierto": 0.555,
+  "nuestro": 0.5473
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 756,
-   "conf": 0.651,
-   "acierto": 0.6071,
+   "n": 759,
+   "conf": 0.6513,
+   "acierto": 0.6074,
    "ic": [
-    0.5719,
-    0.6413
+    0.5722,
+    0.6415
    ]
   },
   {
    "min": 0.7,
-   "n": 88,
-   "conf": 0.7318,
-   "acierto": 0.7045,
+   "n": 91,
+   "conf": 0.7315,
+   "acierto": 0.7033,
    "ic": [
-    0.6023,
-    0.7897
+    0.6028,
+    0.7874
    ]
   },
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1176,
+   "n": 1177,
    "prometido": 0.5491,
-   "real": 0.5119
+   "real": 0.5123
   },
   {
    "desde": 60,
@@ -72,9 +72,9 @@
   {
    "desde": 70,
    "hasta": 80,
-   "n": 87,
-   "prometido": 0.7311,
-   "real": 0.7126
+   "n": 90,
+   "prometido": 0.7307,
+   "real": 0.7111
   },
   {
    "desde": 80,
@@ -103,26 +103,26 @@
    "brier": 0.2492
   },
   "2027": {
-   "n": 538,
-   "aciertos": 313,
-   "acierto": 0.5818,
+   "n": 542,
+   "aciertos": 316,
+   "acierto": 0.583,
    "ic": [
-    0.5397,
-    0.6227
+    0.5411,
+    0.6238
    ],
-   "brier": 0.2392
+   "brier": 0.239
   }
  },
  "fases": {
   "regular": {
-   "n": 1850,
-   "aciertos": 1018,
-   "acierto": 0.5503,
+   "n": 1854,
+   "aciertos": 1021,
+   "acierto": 0.5507,
    "ic": [
-    0.5275,
-    0.5728
+    0.528,
+    0.5732
    ],
-   "brier": 0.2464
+   "brier": 0.2463
   },
   "playoff": {
    "n": 82,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 1605,
-   "aciertos": 868,
-   "acierto": 0.5408,
+   "n": 1609,
+   "aciertos": 871,
+   "acierto": 0.5413,
    "ic": [
-    0.5164,
-    0.5651
+    0.5169,
+    0.5656
    ],
-   "brier": 0.2478
+   "brier": 0.2477
   },
   "visitante": {
    "n": 327,
@@ -158,6 +158,42 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-17T03:00:00Z",
+   "local": "Vegas Golden Knights",
+   "visitante": "San Jose Sharks",
+   "marcador": "3-4",
+   "fav": "Vegas Golden Knights",
+   "pp": 0.7174,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-17T02:00:00Z",
+   "local": "Anaheim Ducks",
+   "visitante": "Vancouver Canucks",
+   "marcador": "4-2",
+   "fav": "Anaheim Ducks",
+   "pp": 0.7302,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-17T02:00:00Z",
+   "local": "Colorado Avalanche",
+   "visitante": "New York Islanders",
+   "marcador": "5-3",
+   "fav": "Colorado Avalanche",
+   "pp": 0.7148,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-17T00:30:00Z",
+   "local": "Philadelphia Flyers",
+   "visitante": "New York Rangers",
+   "marcador": "4-2",
+   "fav": "Philadelphia Flyers",
+   "pp": 0.5815,
+   "ok": true
+  },
   {
    "fecha": "2026-12-16T02:30:00Z",
    "local": "Dallas Stars",
@@ -346,42 +382,6 @@
    "fav": "Seattle Kraken",
    "pp": 0.514,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-13T03:00:00Z",
-   "local": "Los Angeles Kings",
-   "visitante": "Vancouver Canucks",
-   "marcador": "2-3",
-   "fav": "Los Angeles Kings",
-   "pp": 0.6868,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-13T02:00:00Z",
-   "local": "Colorado Avalanche",
-   "visitante": "Washington Capitals",
-   "marcador": "0-2",
-   "fav": "Colorado Avalanche",
-   "pp": 0.6774,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-13T01:00:00Z",
-   "local": "Dallas Stars",
-   "visitante": "St. Louis Blues",
-   "marcador": "8-4",
-   "fav": "Dallas Stars",
-   "pp": 0.6396,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-13T00:00:00Z",
-   "local": "Chicago Blackhawks",
-   "visitante": "Utah Mammoth",
-   "marcador": "1-7",
-   "fav": "Utah Mammoth",
-   "pp": 0.546,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 2.613,
+  "sd": 2.612,
   "motor": {
-   "n": 1932,
-   "acierto": 0.5492,
+   "n": 1936,
+   "acierto": 0.5496,
    "brier": 0.2464,
-   "logloss": 0.686
+   "logloss": 0.6858
   },
   "elo_basico": {
-   "n": 1932,
-   "acierto": 0.5497,
-   "brier": 0.247,
-   "logloss": 0.687
+   "n": 1936,
+   "acierto": 0.5501,
+   "brier": 0.2469,
+   "logloss": 0.6869
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1932,
-   "acierto": 0.5186
+   "n": 1936,
+   "acierto": 0.5191
   },
   "temporadas_prueba": [
    2026,
