@@ -168,8 +168,8 @@ def pagina_hoy():
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Diario · %s</span><h1>Pronósticos deportivos de hoy</h1>'
              '<p class="lead">%s. Hemos analizado <b>%d partidos</b> de las próximas 24 horas con nuestros %s. '
-             'Cada probabilidad sale de resultados reales y todos los aciertos y fallos quedan publicados.</p></div></section>'
-             % (HOY.strftime("%d/%m/%Y"), fecha_larga(HOY).capitalize(), len(px), "26 motores propios"))
+             'Cada probabilidad sale de resultados reales y todos los aciertos y fallos quedan publicados.</p>%s</div></section>'
+             % (HOY.strftime("%d/%m/%Y"), fecha_larga(HOY).capitalize(), len(px), "26 motores propios", cta_hero("es")))
     k = ['<div class="kpi"><div class="v">%d</div><div class="k">partidos analizados hoy</div></div>' % len(px)]
     for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
         k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM.get(d, d)))
@@ -225,7 +225,7 @@ def indice():
     desc = "Cada día, una página nueva con los pronósticos deportivos del día, los resultados de ayer y el acierto real publicado."
     h = [cabeza(titulo, desc, WEB + DIR + "/", hreflang(""))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
-             '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p></div></section>' % desc)
+             '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p>%s</div></section>' % (desc, cta_hero("es")))
     h.append('<div class="prem"><div><b>💎 Todos los pronósticos, cada día</b><p>Telegram privado y correo cada mañana por 5 € al mes.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">Ver Premium</a><a class="btn" href="cuenta.html">Crear cuenta gratis</a></div></div>')
     h.append('<h2>Todos los días</h2><ul class="lista">')
     for p in pags:
@@ -347,8 +347,8 @@ def pagina_hoy_en():
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Daily · %s</span><h1>Sports picks and predictions today</h1>'
              '<p class="lead">%s. We analyzed <b>%d games</b> in the next 24 hours with our 26 in-house models. '
-             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p></div></section>'
-             % (HOY.strftime("%m/%d/%Y"), fecha_en(dia_us), len(px)))
+             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p>%s</div></section>'
+             % (HOY.strftime("%m/%d/%Y"), fecha_en(dia_us), len(px), cta_hero("en")))
     k = ['<div class="kpi"><div class="v">%d</div><div class="k">games analyzed today</div></div>' % len(px)]
     for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
         k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM_EN.get(d, d)))
@@ -412,7 +412,7 @@ def indice_en():
     desc = "A new page every day with today's sports predictions, yesterday's results and our real, published accuracy."
     h = [cabeza_en(titulo, desc, WEB + DIR_EN + "/", hreflang(""))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
-             '<span class="tag">📰 Daily</span><h1>Daily sports picks and predictions</h1><p class="lead">%s</p></div></section>' % desc)
+             '<span class="tag">📰 Daily</span><h1>Daily sports picks and predictions</h1><p class="lead">%s</p>%s</div></section>' % (desc, cta_hero("en")))
     h.append('<div class="prem"><div><b>💎 Every prediction, every day</b><p>Private Telegram and a morning email for €5 a month '
              '(billed in euros; your bank converts it to dollars).</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">See Premium</a><a class="btn" href="cuenta.html">Create a free account</a></div></div>')
     h.append('<h2>Every day</h2><ul class="lista">')
@@ -441,6 +441,22 @@ FILA_ES = re.compile(r'<tr( class="lock")?><td class="h">(\S+) (\d\d):(\d\d)</td
                      r'<td><b>(.*?)</b> <small[^>]*>(.*?)</small></td><td class="n">(\d+) ?%</td></tr>')
 CTAS_EN = ('<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">See Premium</a>'
            '<a class="btn" href="cuenta.html">Create a free account</a></div>')
+
+
+def cta_hero(lang):
+    """Botones de Premium y cuenta gratis dentro de la cabecera, para que se vean en la primera pantalla del movil."""
+    if lang == "en":
+        return ('<div class="hcta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">'
+                '<a class="btn g" href="premium.html">💎 See Premium · €5/mo</a><a class="btn" href="cuenta.html">Free account</a></div>')
+    return ('<div class="hcta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">'
+            '<a class="btn g" href="premium.html">💎 Ver Premium · 5 €/mes</a><a class="btn" href="cuenta.html">Cuenta gratis</a></div>')
+
+
+def _cta_arriba(s, lang):
+    """Pone los botones de la cabecera en una pagina antigua del diario si aun no los tiene."""
+    if 'class="hcta"' in s or '</p></div></section>' not in s:
+        return s
+    return s.replace('</p></div></section>', '</p>' + cta_hero(lang) + '</div></section>', 1)
 
 
 def casa_us(casa):
@@ -493,8 +509,8 @@ def par_en_desde_es(nombre):
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Daily · %s</span><h1>Sports picks and predictions today</h1>'
              '<p class="lead">%s. We analyzed <b>%d games</b> in the next 24 hours with our %s in-house models. '
-             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p></div></section>'
-             % (d.strftime("%m/%d/%Y"), fecha_en(d), n_tot, motores))
+             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p>%s</div></section>'
+             % (d.strftime("%m/%d/%Y"), fecha_en(d), n_tot, motores, cta_hero("en")))
     k = ['<div class="kpi"><div class="v">%d</div><div class="k">games analyzed today</div></div>' % n_tot]
     for v, nom in kp:
         k.append('<div class="kpi"><div class="v">%s</div><div class="k">%s</div></div>' % (v, ES_A_EN_DEP.get(nom, nom)))
@@ -570,6 +586,7 @@ def enlazar_es(nombre):
     s = s.replace('lang=l; if(window.navRender)',
                   'lang=l; if(l==="en"){var a=document.querySelector(\'link[hreflang="en"]\'); if(a){location.href=a.href;return;}} if(window.navRender)', 1)
     s = _boton_cuenta(s, "Ver Premium", "Crear cuenta gratis")
+    s = _cta_arriba(s, "es")
     s = re.sub(r"<style>.*?</style>", lambda m: "<style>%s</style>" % CSS, s, count=1, flags=re.S)   # CSS actual: sin desborde en movil
     if s != o:
         with open(ruta, "w", encoding="utf-8") as f:
@@ -585,6 +602,7 @@ def limpiar_en(nombre):
     s = re.sub(r'(<small style="color:var\(--mut\)">[-+]\d+ \([0-9.]+\) · )([^<]*)(</small>)',
                lambda m: m.group(1) + casa_us(m.group(2).replace("&amp;", "&")) + m.group(3), s)
     s = _boton_cuenta(s, "See Premium", "Create a free account")
+    s = _cta_arriba(s, "en")
     if s != o:
         with open(ruta, "w", encoding="utf-8") as f:
             f.write(s)
