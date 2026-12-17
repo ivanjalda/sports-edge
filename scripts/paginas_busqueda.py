@@ -126,6 +126,22 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
 @media(max-width:520px){.lp-t th,.lp-t td{padding:9px 7px;font-size:13px}.lp-h{white-space:normal;width:22%}.lp-t td{overflow-wrap:anywhere}}"""
 
 
+
+# Enlace al diario del dia (mas paginas vistas por visita y mas ocasiones de ver Premium)
+DIARIO = {"en": ("diario/en/", "📰 Today's daily report", "Top picks of the day, yesterday's results and our live accuracy on one page."),
+          "es": ("diario/", "📰 Diario de hoy", "Los favoritos del día, los resultados de ayer y nuestro acierto en directo en una página.")}
+
+
+def diario_tarjeta(lang):
+    u, b, t = DIARIO[lang]
+    return '<a href="%s"><b>%s</b><p>%s</p></a>' % (u, b, t)
+
+
+def diario_enlace(lang):
+    u, b, _ = DIARIO[lang]
+    return '<a href="%s">%s</a>' % (u, b)
+
+
 def url(lang, slug):
     return WEB + CARPETA[lang] + "/" + slug + ".html"
 
@@ -150,7 +166,7 @@ def pagina(lang, liga):
         cfg["futbol"] = True
         cfg["ligas"] = futbol
     otras = "".join('<a href="%s/%s.html">%s %s</a>' % (CARPETA[lang], (l[3] if lang == "en" else l[4]), l[7],
-                    escape((T["h1"] % (l[5] if lang == "en" else l[6])))) for l in LIGAS if l[0] != clave)
+                    escape((T["h1"] % (l[5] if lang == "en" else l[6])))) for l in LIGAS if l[0] != clave) + diario_enlace(lang)
     h = """<!DOCTYPE html>
 <html lang="%(lang)s">
 <head>
@@ -221,7 +237,7 @@ def indice(lang):
     olang = "es" if lang == "en" else "en"
     tarjetas = "".join('<a href="%s/%s.html"><b>%s %s</b><p>%s</p></a>' % (
         CARPETA[lang], l[3] if lang == "en" else l[4], l[7], escape(T["h1"] % (l[5] if lang == "en" else l[6])),
-        escape((T["desc"] % (l[5] if lang == "en" else l[6]))[:120] + "…")) for l in LIGAS)
+        escape((T["desc"] % (l[5] if lang == "en" else l[6]))[:120] + "…")) for l in LIGAS) + diario_tarjeta(lang)
     h = """<!DOCTYPE html>
 <html lang="%(lang)s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="/">
 <title>%(t)s</title><meta name="description" content="%(d)s"><link rel="canonical" href="%(u)s">
