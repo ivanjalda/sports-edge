@@ -24,7 +24,7 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 18 | enlace_externo_seguro_pronosticos | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion pronosticos | semanal | pendiente ·  |
 | 19 | enlace_externo_seguro_raiz | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion (raíz) | semanal | ok · Enlaces externos seguros en (raíz) |
 | 20 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | pendiente ·  |
-| 21 | enlaces_rotos_diario | Ingeniería Web | Enlaces internos rotos en la sección diario | diaria | aviso · 305 enlaces internos rotos en diario |
+| 21 | enlaces_rotos_diario | Ingeniería Web | Enlaces internos rotos en la sección diario | diaria | aviso · 494 enlaces internos rotos en diario |
 | 22 | enlaces_rotos_picks | Ingeniería Web | Enlaces internos rotos en la sección picks | diaria | aviso · 116 enlaces internos rotos en picks |
 | 23 | enlaces_rotos_pronosticos | Ingeniería Web | Enlaces internos rotos en la sección pronosticos | diaria | aviso · 116 enlaces internos rotos en pronosticos |
 | 24 | enlaces_rotos_raiz | Ingeniería Web | Enlaces internos rotos en la sección (raíz) | diaria | aviso · 15 enlaces internos rotos en (raíz) |
@@ -82,11 +82,11 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 76 | open_graph_raiz | Jefa de SEO | Open Graph para compartir en redes en la sección (raíz) | semanal | pendiente ·  |
 | 77 | predicciones_frescas | Analista de Datos | El motor de predicción está activo y al día | diaria | ok · Motor de predicción activo (ajustado: 2026-12-11 11:43 UTC) |
 | 78 | robots_sitemap | Cumplimiento y Transparencia | robots.txt presente y con el sitemap indicado | semanal | ok · robots.txt presente y con el sitemap indicado |
-| 79 | seo_meta_diario | Jefa de SEO | Meta descripción en la sección diario | semanal | ok · Meta descripción presente en 27 páginas de diario |
+| 79 | seo_meta_diario | Jefa de SEO | Meta descripción en la sección diario | semanal | ok · Meta descripción presente en 36 páginas de diario |
 | 80 | seo_meta_picks | Jefa de SEO | Meta descripción en la sección picks | semanal | pendiente ·  |
 | 81 | seo_meta_pronosticos | Jefa de SEO | Meta descripción en la sección pronosticos | semanal | pendiente ·  |
 | 82 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
-| 83 | seo_titulos_diario | Jefa de SEO | Títulos <title> mejorables en la sección diario | semanal | ok · Títulos correctos en 27 páginas de diario |
+| 83 | seo_titulos_diario | Jefa de SEO | Títulos <title> mejorables en la sección diario | semanal | ok · Títulos correctos en 36 páginas de diario |
 | 84 | seo_titulos_picks | Jefa de SEO | Títulos <title> mejorables en la sección picks | semanal | aviso · 9 páginas con el título mejorable en picks |
 | 85 | seo_titulos_pronosticos | Jefa de SEO | Títulos <title> mejorables en la sección pronosticos | semanal | pendiente ·  |
 | 86 | seo_titulos_raiz | Jefa de SEO | Títulos <title> mejorables en la sección (raíz) | semanal | aviso · 2 páginas con el título mejorable en (raíz) |
