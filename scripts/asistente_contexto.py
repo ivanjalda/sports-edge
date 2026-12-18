@@ -31,6 +31,11 @@ FAQ = u"""DUDAS FRECUENTES DE LA WEB (sportevlab.com)
 - Juego responsable: solo mayores de 18 años. Ayuda gratuita: España FEJAR 900 200 225 (jugarbien.es), EE. UU. 1-800-GAMBLER, Reino Unido GamCare 0808 8020 133.
 - Cómo funciona el motor: fuerza de cada equipo o jugador (Elo) según contra quién gana o pierde, ventaja de jugar en casa, descanso y forma reciente; en fútbol se calculan goles esperados; en carreras se simulan miles de carreras. Se valida con temporadas que el motor no ha visto.
 - Probabilidad implícita = 1 / cuota. Valor esperado = probabilidad × cuota − 1. «Valor detectado» (experimental) = nuestra probabilidad × la mejor cuota supera lo apostado en un 5 % o más; aún no está demostrado que dé beneficio.
+- Premium: 5 € al mes (en inglés €5/month). Incluye todos los pronósticos del día de los 12 deportes, el canal privado de Telegram, el Telegram personal con los pronósticos de tus deportes favoritos, resultados en directo, balance de cada noche y el correo diario. Se contrata en Mi cuenta → Mis avisos (o en premium.html) y se paga con tarjeta en la página segura de Stripe; en el banco aparece como COMMUNITY16. Se cancela cuando se quiera desde Mi cuenta → «Gestionar o cancelar mi suscripción» y sigue activa hasta el final del mes pagado. Condiciones completas en legal.html → Suscripción Premium.
+- Gratis (con cuenta): ver todos los pronósticos en la web, favoritos y el Telegram personal con los 3 pronósticos más claros de cada mañana.
+- Telegram personal: Mi cuenta → Mis avisos → «Activar mi Telegram personal»; se abre el bot @SportEVLabPremiumBot y hay que pulsar «Iniciar». /stop en el chat para dejar de recibirlo.
+- No prometemos ganancias: acertar el favorito no significa ganar dinero apostando. El historial completo de aciertos y fallos está en estadisticas.html.
+- Reembolsos, cobros, problemas con el pago o cualquier duda que el asistente no pueda resolver: escribir a contacto@sportevlab.com (contestamos en español o inglés). El asistente no puede ver pagos ni cuentas de nadie.
 - Las horas son de Madrid."""
 
 

@@ -266,13 +266,21 @@ var TP={es:{h:"💎 SportEVLab Premium",mes:"/mes",oferta:"Recibe todos los pron
   b:"Hazte Premium",mas:"Ver qué incluye",nota:"Pago seguro con Stripe. Cancelas cuando quieras. En tu banco aparece como COMMUNITY16.",
   si:"💎 Eres Premium",renueva:"Se renueva el %s",termina:"Termina el %s (no se renovará)",tg:"📲 Entrar en mi canal privado de Telegram",
   tgesp:"Tu enlace personal al canal privado aparecerá aquí en unos minutos.",tgnota:"Enlace personal y de un solo uso: no lo compartas.",gest:"Gestionar o cancelar mi suscripción",
-  ok:"✅ ¡Pago recibido! Tu Premium se activa en unos minutos (recarga esta página).",solo:"El correo diario es para socios Premium."},
+  ok:"✅ ¡Pago recibido! Tu Premium se activa en unos minutos (recarga esta página).",solo:"El correo diario es para socios Premium.",
+  tp_h:"🤖 Tu Telegram personal",tp_free:"Gratis: cada mañana, los 3 pronósticos más claros del día en un chat privado solo para ti.",
+  tp_prem:"Premium: cada mañana, todos los pronósticos de tus deportes favoritos en un chat privado solo para ti.",
+  tp_b:"📲 Activar mi Telegram personal",tp_ok:"✅ Tu Telegram personal está activado.",tp_otra:"Volver a abrir el chat",
+  tp_nota:"Se abre Telegram: pulsa «Iniciar». Tu enlace es personal: no lo compartas. Para dejar de recibirlo, escribe /stop en el chat."},
  en:{h:"💎 SportEVLab Premium",mes:"/month",oferta:"Get every prediction of the day in your private Telegram and your inbox.",
   lista:["📲 Private Telegram channel with every prediction","🔴 Live results every 30 minutes","📊 Nightly balance","📧 Daily email with the full analysis"],
   b:"Go Premium",mas:"See what's included",nota:"Secure payment with Stripe. Cancel any time. Your bank shows COMMUNITY16.",
   si:"💎 You are Premium",renueva:"Renews on %s",termina:"Ends on %s (will not renew)",tg:"📲 Join my private Telegram channel",
   tgesp:"Your personal link to the private channel will appear here in a few minutes.",tgnota:"Personal single-use link: do not share it.",gest:"Manage or cancel my subscription",
-  ok:"✅ Payment received! Your Premium activates in a few minutes (reload this page).",solo:"The daily email is for Premium members."}};
+  ok:"✅ Payment received! Your Premium activates in a few minutes (reload this page).",solo:"The daily email is for Premium members.",
+  tp_h:"🤖 Your personal Telegram",tp_free:"Free: every morning, the day's 3 clearest picks in a private chat just for you.",
+  tp_prem:"Premium: every morning, every prediction for your favourite sports in a private chat just for you.",
+  tp_b:"📲 Turn on my personal Telegram",tp_ok:"✅ Your personal Telegram is on.",tp_otra:"Open the chat again",
+  tp_nota:"Telegram opens: tap «Start». Your link is personal: do not share it. To stop it, send /stop in the chat."}};
 /* Viene de un boton «Hazte Premium» sin cuenta: se explica que son 2 pasos */
 function pintarPaso(){
   var el=document.getElementById("prem-paso"); if(!el) return;
@@ -298,6 +306,14 @@ function pintarPremium(){
       +'<h2>'+tp.h+'</h2><div class="pp">'+(lang==="es"?PREM.precio:PREM.precio_en)+'<small>'+tp.mes+'</small></div><div>'+tp.oferta+'</div>'
       +'<ul>'+tp.lista.map(function(x){ return '<li>'+x+'</li>'; }).join("")+'</ul>'
       +'<a class="bprem" href="'+esc(pago)+'">'+tp.b+'</a><a class="bsec" href="premium.html">'+tp.mas+'</a><div class="nota" style="margin-top:10px">'+tp.nota+'</div>';
+  }
+  var bot=(PREM.bot||"").replace("@","");
+  if(bot){
+    h+='<div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line)"><h2 style="font-size:16px">'+tp.tp_h+'</h2>'
+      +'<div class="nota">'+(P.premium?tp.tp_prem:tp.tp_free)+'</div>'
+      +(P.tg_privado?'<div class="msg ok" style="display:block;margin-top:10px">'+tp.tp_ok+'</div>':'')
+      +'<div style="margin-top:10px"><a class="'+(P.tg_privado?'bsec':'bprem')+'" style="margin-left:0" href="#" onclick="tgPersonal();return false">'+(P.tg_privado?tp.tp_otra:tp.tp_b)+'</a></div>'
+      +'<div class="nota" style="margin-top:8px">'+tp.tp_nota+'</div></div>';
   }
   bx.innerHTML=h;
 }
@@ -652,6 +668,7 @@ async function cargarPerfil(u) {
       P.premium = d.premium === true; P.premium_estado = d.premium_estado || ""; P.premium_renueva = d.premium_renueva;
       P.premium_hasta = d.premium_hasta && d.premium_hasta.toDate ? d.premium_hasta.toDate() : null;
       P.tg_link_premium = d.tg_link_premium || "";
+      P.tg_codigo = d.tg_codigo || ""; P.tg_privado = d.tg_privado === true;
     } else { P.nombre = P.nombre || u.displayName || ""; await guardar({}, true); }
   } catch (e) { console.log(e); }
 }
@@ -703,6 +720,18 @@ window.togDep = async function (d) {
 window.togEq = async function (n) {
   const i = P.equipos.indexOf(n); if (i >= 0) P.equipos.splice(i, 1); else if (P.equipos.length < 60) P.equipos.push(n); render();
   try { await guardar({ equipos: P.equipos }); } catch (e) { console.log(e); }
+};
+/* Telegram personal: codigo aleatorio guardado en la cuenta; el bot lo recibe con /start <codigo> */
+window.tgPersonal = async function () {
+  const bot = (PREM.bot || "").replace("@", ""); if (!bot || !auth.currentUser) return;
+  const w = window.open("about:blank", "_blank");
+  if (!P.tg_codigo) {
+    const a = new Uint8Array(16); crypto.getRandomValues(a);
+    P.tg_codigo = Array.from(a, (b) => "abcdefghijkmnpqrstuvwxyz23456789"[b % 32]).join("");
+    try { await guardar({ tg_codigo: P.tg_codigo }); } catch (e) { console.log(e); }
+  }
+  const url = "https://t.me/" + bot + "?start=" + P.tg_codigo;
+  if (w) w.location.href = url; else location.href = url;
 };
 window.guardarAvisos = async function () {
   P.email_diario = $("p-email").checked; P.promo = $("p-promo").checked;
