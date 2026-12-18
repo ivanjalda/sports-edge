@@ -326,6 +326,10 @@ def ciclo(estado, ahora, balance):
             except Exception:
                 reciente = False
             r = p["resultado"]
+            if not isinstance(r, dict) or "acierto" not in r or not r.get("ganador_n"):
+                # resultado incompleto o mal formado: no se avisa (y no se rompe el resto del ciclo)
+                print("Aviso: resultado incompleto en %s (%s); no se envia." % (serie, p.get("nombre")))
+                continue
             estado["enviados"][k] = {"dia": dia, "dep": "motor", "ok": bool(r["acierto"])}
             if not reciente or primera:
                 continue
@@ -516,14 +520,19 @@ def bucle():
                                         capture_output=True, text=True).stdout.strip()
                 if cambio and not PRUEBA:
                     subir("Premium: suscripciones revisadas")
-            # 2) resultados y 3) balance
+        except Exception as ex:
+            print("Aviso en la manana/correo/Premium: %s" % ex)
+        # 2) resultados y 3) balance: si fallan, NO se deshace lo de la manana (antes se reenviaban
+        #    los pronosticos cada 10 minutos porque un error aqui borraba la marca de «ya enviado»)
+        antes_ciclo = json.dumps(estado, sort_keys=True)
+        try:
             balance = (loc.hour, loc.minute) >= HORA_BALANCE
             mensajes = ciclo(estado, ahora, balance)
             if not mandar(mensajes):
-                estado = json.loads(antes)   # no se apunta nada si no se pudo enviar
+                estado = json.loads(antes_ciclo)   # no se apunta nada si no se pudo enviar
         except Exception as ex:
-            print("Aviso en el ciclo: %s" % ex)
-            estado = json.loads(antes)
+            print("Aviso en el ciclo: %s: %s" % (ex.__class__.__name__, ex))
+            estado = json.loads(antes_ciclo)
         if json.dumps(estado, sort_keys=True) != antes and not PRUEBA:
             guardar(ESTADO, estado)
             subir("Telegram: resultados enviados")
