@@ -1,0 +1,470 @@
+{
+ "actualizado": "2026-12-18 12:56 UTC",
+ "criterio": {
+  "min_n": 30,
+  "margen_puntos": 8.0
+ },
+ "total": {
+  "resueltas": 3851,
+  "en_tramos": 3611,
+  "bajo_50": 240,
+  "aciertos": 2503
+ },
+ "tramos": [
+  {
+   "desde": 50,
+   "hasta": 60,
+   "n": 1000,
+   "prometido": 0.547,
+   "real": 0.537,
+   "diferencia": -1.0,
+   "desviado": false
+  },
+  {
+   "desde": 60,
+   "hasta": 70,
+   "n": 882,
+   "prometido": 0.6477,
+   "real": 0.6156,
+   "diferencia": -3.2,
+   "desviado": false
+  },
+  {
+   "desde": 70,
+   "hasta": 80,
+   "n": 700,
+   "prometido": 0.7463,
+   "real": 0.7229,
+   "diferencia": -2.3,
+   "desviado": false
+  },
+  {
+   "desde": 80,
+   "hasta": 90,
+   "n": 629,
+   "prometido": 0.8474,
+   "real": 0.8394,
+   "diferencia": -0.8,
+   "desviado": false
+  },
+  {
+   "desde": 90,
+   "hasta": 100,
+   "n": 400,
+   "prometido": 0.9463,
+   "real": 0.9725,
+   "diferencia": 2.6,
+   "desviado": false
+  }
+ ],
+ "dep": {
+  "americano": {
+   "resueltas": 280,
+   "aciertos": 201,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 52,
+     "prometido": 0.5485,
+     "real": 0.5192,
+     "diferencia": -2.9,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 64,
+     "prometido": 0.6485,
+     "real": 0.7344,
+     "diferencia": 8.6,
+     "desviado": true
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 83,
+     "prometido": 0.7437,
+     "real": 0.6747,
+     "diferencia": -6.9,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 52,
+     "prometido": 0.8493,
+     "real": 0.8654,
+     "diferencia": 1.6,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 29,
+     "prometido": 0.9362,
+     "real": 0.8966,
+     "diferencia": -4.0,
+     "desviado": false
+    }
+   ]
+  },
+  "baloncesto": {
+   "resueltas": 1921,
+   "aciertos": 1359,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 396,
+     "prometido": 0.5479,
+     "real": 0.5354,
+     "diferencia": -1.3,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 447,
+     "prometido": 0.6507,
+     "real": 0.604,
+     "diferencia": -4.7,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 386,
+     "prometido": 0.7475,
+     "real": 0.6969,
+     "diferencia": -5.1,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 410,
+     "prometido": 0.8459,
+     "real": 0.8146,
+     "diferencia": -3.1,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 282,
+     "prometido": 0.9474,
+     "real": 0.9716,
+     "diferencia": 2.4,
+     "desviado": false
+    }
+   ]
+  },
+  "futbol": {
+   "resueltas": 219,
+   "aciertos": 123,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 139,
+     "prometido": 0.5401,
+     "real": 0.5036,
+     "diferencia": -3.7,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 52,
+     "prometido": 0.6429,
+     "real": 0.6538,
+     "diferencia": 1.1,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 19,
+     "prometido": 0.7384,
+     "real": 0.6316,
+     "diferencia": -10.7,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 9,
+     "prometido": 0.8372,
+     "real": 0.7778,
+     "diferencia": -5.9,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 0,
+     "prometido": null,
+     "real": null,
+     "diferencia": null,
+     "desviado": false
+    }
+   ]
+  },
+  "hockey": {
+   "resueltas": 500,
+   "aciertos": 289,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 245,
+     "prometido": 0.5452,
+     "real": 0.5429,
+     "diferencia": -0.2,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 175,
+     "prometido": 0.6426,
+     "real": 0.5429,
+     "diferencia": -10.0,
+     "desviado": true
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 61,
+     "prometido": 0.7355,
+     "real": 0.7541,
+     "diferencia": 1.9,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 17,
+     "prometido": 0.8439,
+     "real": 0.7647,
+     "diferencia": -7.9,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 2,
+     "prometido": 0.9068,
+     "real": 1.0,
+     "diferencia": 9.3,
+     "desviado": false
+    }
+   ]
+  },
+  "mma": {
+   "resueltas": 27,
+   "aciertos": 14,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 17,
+     "prometido": 0.549,
+     "real": 0.4706,
+     "diferencia": -7.8,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 10,
+     "prometido": 0.6507,
+     "real": 0.6,
+     "diferencia": -5.1,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 0,
+     "prometido": null,
+     "real": null,
+     "diferencia": null,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 0,
+     "prometido": null,
+     "real": null,
+     "diferencia": null,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 0,
+     "prometido": null,
+     "real": null,
+     "diferencia": null,
+     "desviado": false
+    }
+   ]
+  },
+  "rugby": {
+   "resueltas": 33,
+   "aciertos": 22,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 10,
+     "prometido": 0.5596,
+     "real": 0.6,
+     "diferencia": 4.0,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 8,
+     "prometido": 0.6555,
+     "real": 0.5,
+     "diferencia": -15.5,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 6,
+     "prometido": 0.7549,
+     "real": 0.5,
+     "diferencia": -25.5,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 9,
+     "prometido": 0.8466,
+     "real": 1.0,
+     "diferencia": 15.3,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 0,
+     "prometido": null,
+     "real": null,
+     "diferencia": null,
+     "desviado": false
+    }
+   ]
+  },
+  "tenis": {
+   "resueltas": 23,
+   "aciertos": 18,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 8,
+     "prometido": 0.5408,
+     "real": 0.625,
+     "diferencia": 8.4,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 7,
+     "prometido": 0.6218,
+     "real": 1.0,
+     "diferencia": 37.8,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 4,
+     "prometido": 0.715,
+     "real": 0.5,
+     "diferencia": -21.5,
+     "desviado": false
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 3,
+     "prometido": 0.8488,
+     "real": 1.0,
+     "diferencia": 15.1,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 1,
+     "prometido": 0.9196,
+     "real": 1.0,
+     "diferencia": 8.0,
+     "desviado": false
+    }
+   ]
+  },
+  "voleibol": {
+   "resueltas": 608,
+   "aciertos": 477,
+   "tramos": [
+    {
+     "desde": 50,
+     "hasta": 60,
+     "n": 133,
+     "prometido": 0.5538,
+     "real": 0.5714,
+     "diferencia": 1.8,
+     "desviado": false
+    },
+    {
+     "desde": 60,
+     "hasta": 70,
+     "n": 119,
+     "prometido": 0.6462,
+     "real": 0.6723,
+     "diferencia": 2.6,
+     "desviado": false
+    },
+    {
+     "desde": 70,
+     "hasta": 80,
+     "n": 141,
+     "prometido": 0.7507,
+     "real": 0.8369,
+     "diferencia": 8.6,
+     "desviado": true
+    },
+    {
+     "desde": 80,
+     "hasta": 90,
+     "n": 129,
+     "prometido": 0.8528,
+     "real": 0.907,
+     "diferencia": 5.4,
+     "desviado": false
+    },
+    {
+     "desde": 90,
+     "hasta": 100,
+     "n": 86,
+     "prometido": 0.947,
+     "real": 1.0,
+     "diferencia": 5.3,
+     "desviado": false
+    }
+   ]
+  }
+ }
+}
