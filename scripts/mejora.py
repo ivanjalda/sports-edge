@@ -168,8 +168,8 @@ def pagina_hoy():
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Diario · %s</span><h1>Pronósticos deportivos de hoy</h1>'
              '<p class="lead">%s. Hemos analizado <b>%d partidos</b> de las próximas 24 horas con nuestros %s. '
-             'Cada probabilidad sale de resultados reales y todos los aciertos y fallos quedan publicados.</p></div></section>'
-             % (HOY.strftime("%d/%m/%Y"), fecha_larga(HOY).capitalize(), len(px), "26 motores propios"))
+             'Cada probabilidad sale de resultados reales y todos los aciertos y fallos quedan publicados.</p>%s</div></section>'
+             % (HOY.strftime("%d/%m/%Y"), fecha_larga(HOY).capitalize(), len(px), "26 motores propios", cta_hero("es")))
     k = ['<div class="kpi"><div class="v">%d</div><div class="k">partidos analizados hoy</div></div>' % len(px)]
     for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
         k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM.get(d, d)))
@@ -188,7 +188,7 @@ def pagina_hoy():
         h.append('<p class="lead">Hoy no hay partidos en las próximas horas. Mañana publicamos los siguientes.</p>')
 
     h.append('<div class="prem"><div><b>💎 %s</b><p>Premium: todos los pronósticos del día en Telegram, resultados en directo y correo cada mañana. 5 € al mes, cancelas cuando quieras.</p></div>'
-             '<a class="btn g" href="premium.html">Ver Premium</a></div>'
+             '<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">Ver Premium</a><a class="btn" href="cuenta.html">Crear cuenta gratis</a></div></div>'
              % ("Ver los %d pronósticos restantes de hoy" % resto if resto > 0 else "Recibe cada pronóstico al momento"))
 
     if res:
@@ -225,8 +225,8 @@ def indice():
     desc = "Cada día, una página nueva con los pronósticos deportivos del día, los resultados de ayer y el acierto real publicado."
     h = [cabeza(titulo, desc, WEB + DIR + "/", hreflang(""))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
-             '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p></div></section>' % desc)
-    h.append('<div class="prem"><div><b>💎 Todos los pronósticos, cada día</b><p>Telegram privado y correo cada mañana por 5 € al mes.</p></div><a class="btn g" href="premium.html">Ver Premium</a></div>')
+             '<span class="tag">📰 Diario</span><h1>Diario de pronósticos deportivos</h1><p class="lead">%s</p>%s</div></section>' % (desc, cta_hero("es")))
+    h.append('<div class="prem"><div><b>💎 Todos los pronósticos, cada día</b><p>Telegram privado y correo cada mañana por 5 € al mes.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">Ver Premium</a><a class="btn" href="cuenta.html">Crear cuenta gratis</a></div></div>')
     h.append('<h2>Todos los días</h2><ul class="lista">')
     for p in pags:
         d = datetime.strptime(p, "%Y-%m-%d")
@@ -295,6 +295,9 @@ def cuota_en(x):
         return escape(c)
     dec = float(m.group(1))
     casa = m.group(2) or ""
+    # para EE. UU. solo se nombran casas con licencia allí; las demás son europeas y se dice así (igual que nav.js)
+    if casa and not re.match(r"(draftkings|fanduel|betmgm|caesars|betrivers|espn ?bet|fanatics|hard ?rock|betparx|bally ?bet)", casa.strip(), re.I):
+        casa = "European sportsbook"
     return "%s (%.2f)%s" % (americana(dec), dec, (" · " + casa) if casa else "")  # casa ya viene escapada
 
 
@@ -344,8 +347,8 @@ def pagina_hoy_en():
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
              '<span class="tag">📰 Daily · %s</span><h1>Sports picks and predictions today</h1>'
              '<p class="lead">%s. We analyzed <b>%d games</b> in the next 24 hours with our 26 in-house models. '
-             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p></div></section>'
-             % (HOY.strftime("%m/%d/%Y"), fecha_en(dia_us), len(px)))
+             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p>%s</div></section>'
+             % (HOY.strftime("%m/%d/%Y"), fecha_en(dia_us), len(px), cta_hero("en")))
     k = ['<div class="kpi"><div class="v">%d</div><div class="k">games analyzed today</div></div>' % len(px)]
     for d, n in sorted(cuenta.items(), key=lambda z: -z[1])[:5]:
         k.append('<div class="kpi"><div class="v">%s %d</div><div class="k">%s</div></div>' % (IC.get(d, ""), n, NOM_EN.get(d, d)))
@@ -365,7 +368,7 @@ def pagina_hoy_en():
 
     h.append('<div class="prem"><div><b>💎 %s</b><p>Premium: every prediction of the day on Telegram, live results and a morning email. '
              '€5 a month, billed in euros (your bank converts it to dollars). Cancel anytime.</p></div>'
-             '<a class="btn g" href="premium.html">See Premium</a></div>'
+             '<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">See Premium</a><a class="btn" href="cuenta.html">Create a free account</a></div></div>'
              % ("Unlock the other %d predictions today" % resto if resto > 0 else "Get every pick the moment it's out"))
 
     if res:
@@ -409,9 +412,9 @@ def indice_en():
     desc = "A new page every day with today's sports predictions, yesterday's results and our real, published accuracy."
     h = [cabeza_en(titulo, desc, WEB + DIR_EN + "/", hreflang(""))]
     h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
-             '<span class="tag">📰 Daily</span><h1>Daily sports picks and predictions</h1><p class="lead">%s</p></div></section>' % desc)
+             '<span class="tag">📰 Daily</span><h1>Daily sports picks and predictions</h1><p class="lead">%s</p>%s</div></section>' % (desc, cta_hero("en")))
     h.append('<div class="prem"><div><b>💎 Every prediction, every day</b><p>Private Telegram and a morning email for €5 a month '
-             '(billed in euros; your bank converts it to dollars).</p></div><a class="btn g" href="premium.html">See Premium</a></div>')
+             '(billed in euros; your bank converts it to dollars).</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">See Premium</a><a class="btn" href="cuenta.html">Create a free account</a></div></div>')
     h.append('<h2>Every day</h2><ul class="lista">')
     for p in pags:
         d = datetime.strptime(p, "%Y-%m-%d")
@@ -421,6 +424,211 @@ def indice_en():
     with open(os.path.join(DIR_EN, "index.html"), "w", encoding="utf-8") as f:
         f.write("".join(h))
     return pags
+
+
+# ---------------------------------------------------------------------------------------------------
+# Pares en ingles de dias antiguos (se rellenan solos a partir de la pagina espanola ya publicada)
+# ---------------------------------------------------------------------------------------------------
+import re  # noqa: E402
+
+ES_A_EN_DEP = {NOM[k]: NOM_EN[k] for k in NOM}
+COMP_ES_EN = {"Seis Naciones": "Six Nations", "NCAA femenina": "NCAA Women"}
+DEP_ES_TXT_EN = {"fútbol americano": "football", "fútbol": "soccer", "baloncesto": "basketball", "voleibol": "volleyball",
+                 "béisbol": "baseball", "tenis": "tennis", "esports": "esports"}
+CASAS_US = r"(draftkings|fanduel|betmgm|caesars|betrivers|espn ?bet|fanatics|hard ?rock|betparx|bally ?bet)"
+SM = '<small style="color:var(--mut)">%s</small>'
+FILA_ES = re.compile(r'<tr( class="lock")?><td class="h">(\S+) (\d\d):(\d\d)</td><td>(.*?) – (.*?)<br><small[^>]*>(.*?)</small></td>'
+                     r'<td><b>(.*?)</b> <small[^>]*>(.*?)</small></td><td class="n">(\d+) ?%</td></tr>')
+CTAS_EN = ('<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">See Premium</a>'
+           '<a class="btn" href="cuenta.html">Create a free account</a></div>')
+
+
+def cta_hero(lang):
+    """Botones de Premium y cuenta gratis dentro de la cabecera, para que se vean en la primera pantalla del movil."""
+    if lang == "en":
+        return ('<div class="hcta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">'
+                '<a class="btn g" href="premium.html">💎 See Premium · €5/mo</a><a class="btn" href="cuenta.html">Free account</a></div>')
+    return ('<div class="hcta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">'
+            '<a class="btn g" href="premium.html">💎 Ver Premium · 5 €/mes</a><a class="btn" href="cuenta.html">Cuenta gratis</a></div>')
+
+
+def _cta_arriba(s, lang):
+    """Pone los botones de la cabecera en una pagina antigua del diario si aun no los tiene."""
+    if 'class="hcta"' in s or '</p></div></section>' not in s:
+        return s
+    return s.replace('</p></div></section>', '</p>' + cta_hero(lang) + '</div></section>', 1)
+
+
+def casa_us(casa):
+    """Solo se nombran casas con licencia en EE. UU.; el resto se dice 'European sportsbook'."""
+    casa = (casa or "").strip()
+    if casa and not re.match(CASAS_US, casa, re.I):
+        return "European sportsbook"
+    return casa
+
+
+def hora_et_desde_madrid(hh, mm):
+    t = (int(hh) * 60 + int(mm) - 6 * 60) % (24 * 60)   # Madrid (CET) -> ET: seis horas menos
+    h, m = divmod(t, 60)
+    return "%d:%02d %s ET" % (h % 12 or 12, m, "AM" if h < 12 else "PM")
+
+
+def cuota_es_a_en(txt):
+    m = re.match(r"cuota ([0-9]+(?:,[0-9]+)?) \((.*)\)$", txt.strip())
+    if not m:
+        return ""
+    dec = float(m.group(1).replace(",", "."))
+    return "%s (%.2f) · %s" % (americana(dec), dec, casa_us(m.group(2)))
+
+
+def par_en_desde_es(nombre):
+    """Crea diario/en/<nombre>.html traduciendo la pagina espanola ya publicada (mismos datos, horas ET,
+    cuota americana primero). No inventa nada: solo reordena y traduce lo que la pagina espanola ya dice."""
+    es = open(os.path.join(DIR, nombre + ".html"), encoding="utf-8").read()
+    d = datetime.strptime(nombre, "%Y-%m-%d")
+    n_tot = int(re.search(r'<div class="v">(\d+)</div><div class="k">partidos analizados hoy', es).group(1))
+    motores = (re.search(r"con nuestros (\d+) motores", es) or [0, 26])[1]
+    ld = re.search(r'"datePublished": "([^"]+)", "dateModified": "([^"]+)"', es)
+    pub, mod = (ld.group(1), ld.group(2)) if ld else (nombre + "T12:00:00Z",) * 2
+    kp = re.findall(r'<div class="kpi"><div class="v">(.*?)</div><div class="k">(.*?)</div></div>', es)[1:]
+    mdesc = re.search(r'analizados de (.*?)\. Favoritos', es)
+    if mdesc:
+        deps_txt = ", ".join(DEP_ES_TXT_EN.get(x.strip().lower(), x.strip().lower()) for x in mdesc.group(1).split(","))
+    else:
+        deps_txt = "several sports"
+    url = WEB + DIR_EN + "/" + nombre + ".html"
+    titulo = "Sports Picks & Predictions Today %s · SportEVLab" % d.strftime("%m/%d/%Y")
+    desc = ("Free sports predictions for %s: %d games analyzed across %s. Top picks with their win probability, "
+            "American odds, yesterday's results and our real, published accuracy." % (fecha_en(d), n_tot, deps_txt))[:300]
+    jl = {"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc,
+          "datePublished": pub, "dateModified": mod, "inLanguage": "en", "mainEntityOfPage": url,
+          "image": WEB + "img/og-image.jpg", "author": {"@type": "Organization", "name": "SportEVLab", "url": WEB},
+          "publisher": {"@type": "Organization", "name": "SportEVLab",
+                        "logo": {"@type": "ImageObject", "url": WEB + "img/favicon-512.png"}}}
+    h = [cabeza_en(titulo, desc, url, hreflang(nombre) + '<script type="application/ld+json">%s</script>\n' % json.dumps(jl, ensure_ascii=False))]
+    h.append('<section class="hero"><img src="/img/favicon-512.png" alt="SportEVLab" width="86" height="86"><div>'
+             '<span class="tag">📰 Daily · %s</span><h1>Sports picks and predictions today</h1>'
+             '<p class="lead">%s. We analyzed <b>%d games</b> in the next 24 hours with our %s in-house models. '
+             'Every probability comes from real results, and every hit and miss stays published. Times are US Eastern (ET).</p>%s</div></section>'
+             % (d.strftime("%m/%d/%Y"), fecha_en(d), n_tot, motores, cta_hero("en")))
+    k = ['<div class="kpi"><div class="v">%d</div><div class="k">games analyzed today</div></div>' % n_tot]
+    for v, nom in kp:
+        k.append('<div class="kpi"><div class="v">%s</div><div class="k">%s</div></div>' % (v, ES_A_EN_DEP.get(nom, nom)))
+    h.append('<div class="kpis">%s</div>' % "".join(k))
+
+    h.append('<h2>⭐ Today\'s clearest picks</h2>')
+    filas = FILA_ES.findall(es)
+    if filas:
+        out = ['<tr><th>Time (ET)</th><th>Game</th><th>Pick · odds</th><th style="text-align:right">Win %</th></tr>']
+        for lock, ic, hh, mm, a, b, comp, pick, cuota, prob in filas:
+            out.append('<tr%s><td class="h">%s %s</td><td>%s – %s<br>%s</td><td><b>%s</b> %s</td><td class="n">%s%%</td></tr>'
+                       % (lock or "", ic, hora_et_desde_madrid(hh, mm), a, b, SM % COMP_ES_EN.get(comp, comp),
+                          "Draw" if pick == "Empate" else pick, SM % escape(cuota_es_a_en(cuota)), prob))
+        h.append("<table>%s</table>" % "".join(out))
+    else:
+        h.append('<p class="lead">No games in the next few hours. We publish the next ones tomorrow.</p>')
+    resto = re.search(r"Ver los (\d+) pronósticos restantes", es)
+    h.append('<div class="prem"><div><b>💎 %s</b><p>Premium: every prediction of the day on Telegram, live results and a morning email. '
+             '€5 a month, billed in euros (your bank converts it to dollars). Cancel anytime.</p></div>%s</div>'
+             % ("Unlock the other %s predictions today" % resto.group(1) if resto else "Get every pick the moment it's out", CTAS_EN))
+
+    m = re.search(r'<h2>✅ Resultados de ayer</h2><table>.*?</table>', es)
+    if m:
+        h.append('<h2>✅ Yesterday\'s results</h2><table><tr><th>Sport</th><th style="text-align:right">Hits</th></tr>')
+        for ic, dep, a, t, p in re.findall(r'<tr><td>(\S+) (.*?)</td><td class="n">(\d+) de (\d+) \((\d+) ?%\)</td></tr>', m.group(0)):
+            h.append('<tr><td>%s %s</td><td class="n">%s of %s (%s%%)</td></tr>' % (ic, ES_A_EN_DEP.get(dep, dep), a, t, p))
+        h.append("</table>")
+    m = re.search(r'<h2>📊 Acierto en directo acumulado</h2><table>.*?</table>', es)
+    if m:
+        h.append('<h2>📊 Live accuracy to date</h2><table><tr><th>Sport</th><th style="text-align:right">Accuracy</th><th style="text-align:right">Picks</th></tr>')
+        for ic, dep, p, t in re.findall(r'<tr><td>(\S+) (.*?)</td><td class="n">(\d+) ?%</td><td class="n"[^>]*>(\d+)</td></tr>', m.group(0)):
+            h.append('<tr><td>%s %s</td><td class="n">%s%%</td><td class="n" style="color:var(--mut)">%s</td></tr>' % (ic, ES_A_EN_DEP.get(dep, dep), p, t))
+        h.append("</table>")
+
+    h.append('<h2>🇺🇸 Picks by league</h2><div class="deps">')
+    for slug, txt in PICKS_EN:
+        if os.path.exists(os.path.join("picks", slug + ".html")):
+            h.append('<a href="picks/%s.html">%s<small>Updated every day →</small></a>' % (slug, txt))
+    h.append('</div><h2>🔎 All predictions by sport</h2><div class="deps">')
+    for href, ic, dep, num in re.findall(r'<a href="((?:futbol|tenis)\.html|equipos\.html\?dep=\w+)">(\S+) (.*?)<small>(\d+) partidos hoy', es):
+        h.append('<a href="%s">%s %s<small>%s %s today →</small></a>' % (href, ic, ES_A_EN_DEP.get(dep, dep), num, "game" if num == "1" else "games"))
+    h.append('<a href="directo.html">🔴 Live<small>Scores and predictions →</small></a>'
+             '<a href="%s/">📰 Previous days<small>The whole daily →</small></a>'
+             '<a href="%s/%s.html">🇪🇸 Leer en español<small>Versión en español →</small></a></div>' % (DIR_EN, DIR, nombre))
+    h.append('<p class="aviso">Probabilities calculated by SportEVLab from real data. They are not guarantees or betting advice. '
+             'If you bet, do it legally and responsibly, and only if you are of legal age in your state (21+ in most of the US).</p>')
+    h.append(PIE_EN)
+    os.makedirs(DIR_EN, exist_ok=True)
+    ruta = os.path.join(DIR_EN, nombre + ".html")
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write("".join(h))
+    return ruta
+
+
+def _boton_cuenta(s, premium, cuenta):
+    if 'href="cuenta.html">%s' % cuenta in s:
+        return s
+    a = '<a class="btn g" href="premium.html">%s</a></div>' % premium
+    return s.replace(a, '<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn g" href="premium.html">%s</a>'
+                        '<a class="btn" href="cuenta.html">%s</a></div></div>' % (premium, cuenta))
+
+
+def enlazar_es(nombre):
+    """Anade a una pagina espanola antigua el hreflang, el enlace 'Read in English' y el boton de cuenta gratis."""
+    ruta = os.path.join(DIR, nombre + ".html")
+    s = o = open(ruta, encoding="utf-8").read()
+    if 'hreflang="en"' not in s:
+        s = s.replace('<meta name="twitter:card" content="summary_large_image">\n',
+                      '<meta name="twitter:card" content="summary_large_image">\n' + hreflang(nombre), 1)
+    if "diario/en/%s.html" % nombre not in s:
+        s = s.replace('</div><p class="aviso">',
+                      '<a href="diario/en/%s.html">🇺🇸 Read in English<small>US Eastern times and American odds →</small></a></div><p class="aviso">' % nombre, 1)
+    s = s.replace('lang=l; if(window.navRender)',
+                  'lang=l; if(l==="en"){var a=document.querySelector(\'link[hreflang="en"]\'); if(a){location.href=a.href;return;}} if(window.navRender)', 1)
+    s = _boton_cuenta(s, "Ver Premium", "Crear cuenta gratis")
+    s = _cta_arriba(s, "es")
+    s = re.sub(r"<style>.*?</style>", lambda m: "<style>%s</style>" % CSS, s, count=1, flags=re.S)   # CSS actual: sin desborde en movil
+    if s != o:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(s)
+        return True
+    return False
+
+
+def limpiar_en(nombre):
+    """En las paginas inglesas antiguas solo se nombran casas con licencia en EE. UU. y se anade el boton de cuenta gratis."""
+    ruta = os.path.join(DIR_EN, nombre + ".html")
+    s = o = open(ruta, encoding="utf-8").read()
+    s = re.sub(r'(<small style="color:var\(--mut\)">[-+]\d+ \([0-9.]+\) · )([^<]*)(</small>)',
+               lambda m: m.group(1) + casa_us(m.group(2).replace("&amp;", "&")) + m.group(3), s)
+    s = _boton_cuenta(s, "See Premium", "Create a free account")
+    s = _cta_arriba(s, "en")
+    if s != o:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(s)
+        return True
+    return False
+
+
+def completar_pares_en():
+    """Garantiza que cada dia espanol tenga su pareja inglesa, enlazada y con el aviso correcto. Devuelve lo hecho."""
+    hechos = {"creadas": [], "enlazadas": [], "limpias": []}
+    for p in sorted(glob.glob(os.path.join(DIR, "20??-??-??.html"))):
+        nombre = os.path.basename(p)[:-5]
+        try:
+            if not os.path.exists(os.path.join(DIR_EN, nombre + ".html")):
+                par_en_desde_es(nombre)
+                hechos["creadas"].append(nombre)
+                u = WEB + DIR_EN + "/" + nombre + ".html"
+                if u not in URLS_EN:
+                    URLS_EN.append(u)
+            if enlazar_es(nombre):
+                hechos["enlazadas"].append(nombre)
+            if os.path.exists(os.path.join(DIR_EN, nombre + ".html")) and limpiar_en(nombre):
+                hechos["limpias"].append(nombre)
+        except Exception as ex:   # un dia raro nunca debe romper el resto
+            print("Pareja inglesa de %s no completada: %s" % (nombre, ex))
+    return hechos
 
 
 def sitemap(pags):
@@ -479,8 +687,9 @@ def main():
     pags = indice()
     try:
         ruta_en = pagina_hoy_en()
-        indice_en()
         print("Página del día en inglés: %s" % ruta_en)
+        print("Pares EN de días anteriores: %s" % completar_pares_en())
+        indice_en()
     except Exception as ex:  # la version inglesa nunca debe romper la espanola
         print("Diario en inglés no generado hoy: %s" % ex)
     total = sitemap(pags)

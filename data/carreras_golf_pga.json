@@ -1,1629 +1,8 @@
 {
  "serie": "golf_pga",
  "nombre": "PGA Tour",
- "actualizado": "2026-12-08 19:26 UTC",
- "proximo": {
-  "id": "golf_pga-401909147",
-  "nombre": "PGA Tour Q-School presented by Korn Ferry",
-  "circuito": "",
-  "pais": "",
-  "fecha": "2026-12-10T08:00:00Z",
-  "clasif": null,
-  "sprint": false,
-  "tipo": "previa",
-  "pilotos": [
-   {
-    "id": "5209442",
-    "n": "Neal Shipley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 64.4,
-    "pw": 0.0415,
-    "pp": 0.1302,
-    "p10": 0.3727
-   },
-   {
-    "id": "3449",
-    "n": "Chris Kirk",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 53.1,
-    "pw": 0.028,
-    "pp": 0.0923,
-    "p10": 0.2808
-   },
-   {
-    "id": "10562",
-    "n": "Hayden Springer",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 47.2,
-    "pw": 0.0278,
-    "pp": 0.0725,
-    "p10": 0.228
-   },
-   {
-    "id": "11333",
-    "n": "Greyson Sigg",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 49.2,
-    "pw": 0.0265,
-    "pp": 0.083,
-    "p10": 0.2532
-   },
-   {
-    "id": "11383",
-    "n": "Max McGreevy",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 50.5,
-    "pw": 0.0245,
-    "pp": 0.0808,
-    "p10": 0.2525
-   },
-   {
-    "id": "4699329",
-    "n": "Jesper Svensson",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 40.8,
-    "pw": 0.0192,
-    "pp": 0.0587,
-    "p10": 0.1872
-   },
-   {
-    "id": "4361934",
-    "n": "John VanDerLaan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 33.9,
-    "pw": 0.019,
-    "pp": 0.048,
-    "p10": 0.1513
-   },
-   {
-    "id": "5724",
-    "n": "Chan Kim",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 31.7,
-    "pw": 0.0185,
-    "pp": 0.046,
-    "p10": 0.1505
-   },
-   {
-    "id": "10793",
-    "n": "Thomas Rosenmueller",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 30.6,
-    "pw": 0.0152,
-    "pp": 0.0448,
-    "p10": 0.1428
-   },
-   {
-    "id": "11385",
-    "n": "Rico Hoey",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 34.0,
-    "pw": 0.015,
-    "pp": 0.0435,
-    "p10": 0.148
-   },
-   {
-    "id": "5076011",
-    "n": "Adrien Dumont de Chassart",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 37.7,
-    "pw": 0.0145,
-    "pp": 0.0517,
-    "p10": 0.175
-   },
-   {
-    "id": "2283",
-    "n": "Brice Garnett",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 31.2,
-    "pw": 0.0143,
-    "pp": 0.0445,
-    "p10": 0.1473
-   },
-   {
-    "id": "10933",
-    "n": "Trevor Cone",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 29.4,
-    "pw": 0.0132,
-    "pp": 0.0387,
-    "p10": 0.1342
-   },
-   {
-    "id": "1626",
-    "n": "Bronson Burgoon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 24.8,
-    "pw": 0.0128,
-    "pp": 0.0348,
-    "p10": 0.1215
-   },
-   {
-    "id": "9600",
-    "n": "Paul Peterson",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 24.8,
-    "pw": 0.0127,
-    "pp": 0.036,
-    "p10": 0.1253
-   },
-   {
-    "id": "5075548",
-    "n": "Kensei Hirata",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 23.4,
-    "pw": 0.0122,
-    "pp": 0.0367,
-    "p10": 0.112
-   },
-   {
-    "id": "4408315",
-    "n": "Vince Whaley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 24.0,
-    "pw": 0.012,
-    "pp": 0.0322,
-    "p10": 0.1167
-   },
-   {
-    "id": "3980",
-    "n": "Patton Kizzire",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 20.2,
-    "pw": 0.0118,
-    "pp": 0.0312,
-    "p10": 0.1058
-   },
-   {
-    "id": "4618114",
-    "n": "Chandler Blanchet",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 23.9,
-    "pw": 0.0117,
-    "pp": 0.0357,
-    "p10": 0.1183
-   },
-   {
-    "id": "5215039",
-    "n": "Luke Clanton",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 25.1,
-    "pw": 0.0102,
-    "pp": 0.0348,
-    "p10": 0.1175
-   },
-   {
-    "id": "4832045",
-    "n": "Cameron Tankersley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 7.8,
-    "pw": 0.0102,
-    "pp": 0.0243,
-    "p10": 0.0662
-   },
-   {
-    "id": "4691933",
-    "n": "John Pak",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 27.4,
-    "pw": 0.01,
-    "pp": 0.0315,
-    "p10": 0.1217
-   },
-   {
-    "id": "5075652",
-    "n": "A.J. Ewart",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 23.1,
-    "pw": 0.0095,
-    "pp": 0.0307,
-    "p10": 0.1075
-   },
-   {
-    "id": "5136186",
-    "n": "Nick Gabrelcik",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 11.9,
-    "pw": 0.0093,
-    "pp": 0.0253,
-    "p10": 0.0772
-   },
-   {
-    "id": "5203535",
-    "n": "Jackson Van Paris",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 16.8,
-    "pw": 0.0092,
-    "pp": 0.0283,
-    "p10": 0.0957
-   },
-   {
-    "id": "4267",
-    "n": "S.Y. Noh",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 19.1,
-    "pw": 0.0087,
-    "pp": 0.0298,
-    "p10": 0.0953
-   },
-   {
-    "id": "9569",
-    "n": "Tyler Duncan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 14.5,
-    "pw": 0.0085,
-    "pp": 0.0238,
-    "p10": 0.0817
-   },
-   {
-    "id": "4423323",
-    "n": "Dylan Wu",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 17.2,
-    "pw": 0.0083,
-    "pp": 0.0253,
-    "p10": 0.0913
-   },
-   {
-    "id": "10596",
-    "n": "Matthieu Pavon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 18.9,
-    "pw": 0.008,
-    "pp": 0.0292,
-    "p10": 0.0995
-   },
-   {
-    "id": "11387",
-    "n": "Hank Lebioda",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 11.7,
-    "pw": 0.0078,
-    "pp": 0.0233,
-    "p10": 0.0772
-   },
-   {
-    "id": "4638",
-    "n": "Ben Martin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 10.4,
-    "pw": 0.0078,
-    "pp": 0.0213,
-    "p10": 0.0757
-   },
-   {
-    "id": "4633",
-    "n": "Tyson Alexander",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 4.5,
-    "pw": 0.0077,
-    "pp": 0.0217,
-    "p10": 0.0645
-   },
-   {
-    "id": "4358083",
-    "n": "Patrick Fishburn",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 10.3,
-    "pw": 0.0077,
-    "pp": 0.0207,
-    "p10": 0.0747
-   },
-   {
-    "id": "9144",
-    "n": "Justin Lower",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 15.0,
-    "pw": 0.0073,
-    "pp": 0.0253,
-    "p10": 0.0862
-   },
-   {
-    "id": "5139663",
-    "n": "Gordon Sargent",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 12.5,
-    "pw": 0.0073,
-    "pp": 0.0242,
-    "p10": 0.0768
-   },
-   {
-    "id": "5113338",
-    "n": "Davis Chatfield",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 6.7,
-    "pw": 0.0073,
-    "pp": 0.0228,
-    "p10": 0.0668
-   },
-   {
-    "id": "9127",
-    "n": "Adam Svensson",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 5.9,
-    "pw": 0.0073,
-    "pp": 0.0207,
-    "p10": 0.066
-   },
-   {
-    "id": "4408319",
-    "n": "Danny Walker",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 6.0,
-    "pw": 0.0073,
-    "pp": 0.0205,
-    "p10": 0.0672
-   },
-   {
-    "id": "4708134",
-    "n": "Quade Cummins",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 16.3,
-    "pw": 0.0072,
-    "pp": 0.0215,
-    "p10": 0.0897
-   },
-   {
-    "id": "5070143",
-    "n": "Christiaan Maas",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 8.7,
-    "pw": 0.007,
-    "pp": 0.02,
-    "p10": 0.0667
-   },
-   {
-    "id": "5215038",
-    "n": "Jackson Buchanan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 9.7,
-    "pw": 0.0067,
-    "pp": 0.0217,
-    "p10": 0.0765
-   },
-   {
-    "id": "4426186",
-    "n": "Patrick Flavin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 11.3,
-    "pw": 0.0067,
-    "pp": 0.0217,
-    "p10": 0.075
-   },
-   {
-    "id": "10195",
-    "n": "Julian Suri",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 9.4,
-    "pw": 0.0065,
-    "pp": 0.0203,
-    "p10": 0.069
-   },
-   {
-    "id": "5289820",
-    "n": "Sebastian Moss",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 5.1,
-    "pw": 0.0065,
-    "pp": 0.019,
-    "p10": 0.065
-   },
-   {
-    "id": "4426180",
-    "n": "Michael Feagles",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 5.7,
-    "pw": 0.0065,
-    "pp": 0.0178,
-    "p10": 0.0657
-   },
-   {
-    "id": "10058",
-    "n": "Davis Riley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 9.1,
-    "pw": 0.0062,
-    "pp": 0.0198,
-    "p10": 0.072
-   },
-   {
-    "id": "5692",
-    "n": "Peter Malnati",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 2.9,
-    "pw": 0.0062,
-    "pp": 0.0172,
-    "p10": 0.0575
-   },
-   {
-    "id": "5145590",
-    "n": "Yusaku Hosono",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -0.9,
-    "pw": 0.0062,
-    "pp": 0.015,
-    "p10": 0.0475
-   },
-   {
-    "id": "4565482",
-    "n": "Will Gordon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 9.9,
-    "pw": 0.006,
-    "pp": 0.0207,
-    "p10": 0.0723
-   },
-   {
-    "id": "10588",
-    "n": "Jeremy Paul",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 4.7,
-    "pw": 0.006,
-    "pp": 0.0207,
-    "p10": 0.0662
-   },
-   {
-    "id": "5147936",
-    "n": "Chad Sewell",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 2.3,
-    "pw": 0.006,
-    "pp": 0.0188,
-    "p10": 0.0593
-   },
-   {
-    "id": "4870467",
-    "n": "Chris Korte",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 3.9,
-    "pw": 0.006,
-    "pp": 0.0177,
-    "p10": 0.0603
-   },
-   {
-    "id": "5218150",
-    "n": "John Marshall Butler",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 4.1,
-    "pw": 0.0058,
-    "pp": 0.0193,
-    "p10": 0.0667
-   },
-   {
-    "id": "10996",
-    "n": "Will Cannon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 5.1,
-    "pw": 0.0058,
-    "pp": 0.0192,
-    "p10": 0.062
-   },
-   {
-    "id": "5258822",
-    "n": "Owen Stamper",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -2.4,
-    "pw": 0.0058,
-    "pp": 0.0168,
-    "p10": 0.0552
-   },
-   {
-    "id": "5132256",
-    "n": "Ben Carr",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -3.9,
-    "pw": 0.0057,
-    "pp": 0.014,
-    "p10": 0.0447
-   },
-   {
-    "id": "4935264",
-    "n": "Mitchell Meissner",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 8.2,
-    "pw": 0.0053,
-    "pp": 0.0168,
-    "p10": 0.0707
-   },
-   {
-    "id": "4364735",
-    "n": "Joey Savoie",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -1.4,
-    "pw": 0.0053,
-    "pp": 0.0163,
-    "p10": 0.0573
-   },
-   {
-    "id": "5007595",
-    "n": "Kevin Velo",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 1.1,
-    "pw": 0.0053,
-    "pp": 0.0163,
-    "p10": 0.0568
-   },
-   {
-    "id": "10047",
-    "n": "Cole Hammer",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -2.8,
-    "pw": 0.0053,
-    "pp": 0.016,
-    "p10": 0.0472
-   },
-   {
-    "id": "7158",
-    "n": "Zack Fischer",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -1.6,
-    "pw": 0.0053,
-    "pp": 0.0133,
-    "p10": 0.0513
-   },
-   {
-    "id": "5369407",
-    "n": "Justin Biwer",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0053,
-    "pp": 0.0123,
-    "p10": 0.0387
-   },
-   {
-    "id": "5154188",
-    "n": "Caleb VanArragon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -8.4,
-    "pw": 0.0052,
-    "pp": 0.0132,
-    "p10": 0.0382
-   },
-   {
-    "id": "4408318",
-    "n": "Jeffrey Kang",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -4.4,
-    "pw": 0.0052,
-    "pp": 0.0132,
-    "p10": 0.0467
-   },
-   {
-    "id": "5548",
-    "n": "Adam Hadwin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 5.9,
-    "pw": 0.005,
-    "pp": 0.0198,
-    "p10": 0.0637
-   },
-   {
-    "id": "4904295",
-    "n": "Jay Card III",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -6.7,
-    "pw": 0.005,
-    "pp": 0.0128,
-    "p10": 0.0437
-   },
-   {
-    "id": "11096",
-    "n": "Mason Andersen",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 2.5,
-    "pw": 0.0048,
-    "pp": 0.0158,
-    "p10": 0.0563
-   },
-   {
-    "id": "5482071",
-    "n": "William Love",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0048,
-    "pp": 0.0137,
-    "p10": 0.0423
-   },
-   {
-    "id": "5482074",
-    "n": "Alejandro Alonso",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0048,
-    "pp": 0.0132,
-    "p10": 0.0427
-   },
-   {
-    "id": "4683800",
-    "n": "James Nicholas",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -3.4,
-    "pw": 0.0048,
-    "pp": 0.0125,
-    "p10": 0.0447
-   },
-   {
-    "id": "3683",
-    "n": "Rafael Campos",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 4.1,
-    "pw": 0.0047,
-    "pp": 0.0185,
-    "p10": 0.0628
-   },
-   {
-    "id": "5291810",
-    "n": "Drew Goodman",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0047,
-    "pp": 0.0142,
-    "p10": 0.0423
-   },
-   {
-    "id": "10863",
-    "n": "Cam Davis",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -4.7,
-    "pw": 0.0047,
-    "pp": 0.0137,
-    "p10": 0.0473
-   },
-   {
-    "id": "5317179",
-    "n": "Charlie Crockett",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -11.2,
-    "pw": 0.0047,
-    "pp": 0.0113,
-    "p10": 0.0368
-   },
-   {
-    "id": "11342",
-    "n": "Harrison Endycott",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 1.6,
-    "pw": 0.0045,
-    "pp": 0.0163,
-    "p10": 0.0568
-   },
-   {
-    "id": "4594413",
-    "n": "Jinichiro Kozuma",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 0.7,
-    "pw": 0.0045,
-    "pp": 0.0153,
-    "p10": 0.0562
-   },
-   {
-    "id": "5296630",
-    "n": "Carson Bacha",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -6.2,
-    "pw": 0.0045,
-    "pp": 0.0142,
-    "p10": 0.0422
-   },
-   {
-    "id": "5216650",
-    "n": "Jake Holbrook",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0045,
-    "pp": 0.014,
-    "p10": 0.039
-   },
-   {
-    "id": "5482076",
-    "n": "Ethan Tseng",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0045,
-    "pp": 0.0115,
-    "p10": 0.0393
-   },
-   {
-    "id": "11105",
-    "n": "Kyle Westmoreland",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -11.7,
-    "pw": 0.0045,
-    "pp": 0.0115,
-    "p10": 0.0385
-   },
-   {
-    "id": "5404309",
-    "n": "Daniel Svärd",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0045,
-    "pp": 0.0113,
-    "p10": 0.0372
-   },
-   {
-    "id": "5482072",
-    "n": "Mesa Falleur",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0045,
-    "pp": 0.0113,
-    "p10": 0.0388
-   },
-   {
-    "id": "5326067",
-    "n": "Jake Peacock",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -17.9,
-    "pw": 0.0045,
-    "pp": 0.0105,
-    "p10": 0.034
-   },
-   {
-    "id": "3793",
-    "n": "Kevin Tway",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -13.1,
-    "pw": 0.0045,
-    "pp": 0.01,
-    "p10": 0.037
-   },
-   {
-    "id": "4047",
-    "n": "Ryo Ishikawa",
-    "eq": "-",
-    "grid": null,
-    "fuerza": 2.1,
-    "pw": 0.0043,
-    "pp": 0.0162,
-    "p10": 0.0578
-   },
-   {
-    "id": "5234018",
-    "n": "Thomas Ponder",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0043,
-    "pp": 0.0125,
-    "p10": 0.0422
-   },
-   {
-    "id": "5960",
-    "n": "Bryan Bigley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0043,
-    "pp": 0.0115,
-    "p10": 0.0373
-   },
-   {
-    "id": "5482075",
-    "n": "Jackson Chandler",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0043,
-    "pp": 0.011,
-    "p10": 0.0387
-   },
-   {
-    "id": "5174454",
-    "n": "Ford Clegg",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -5.0,
-    "pw": 0.0042,
-    "pp": 0.0145,
-    "p10": 0.0485
-   },
-   {
-    "id": "7156",
-    "n": "Jorge Fernández Valdés",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -7.1,
-    "pw": 0.0042,
-    "pp": 0.0128,
-    "p10": 0.0385
-   },
-   {
-    "id": "5310546",
-    "n": "Brett Roberts",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0042,
-    "pp": 0.0125,
-    "p10": 0.0388
-   },
-   {
-    "id": "4643749",
-    "n": "Daniel Wetterich",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -9.8,
-    "pw": 0.0042,
-    "pp": 0.0122,
-    "p10": 0.038
-   },
-   {
-    "id": "4683965",
-    "n": "Travis Trace",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -11.7,
-    "pw": 0.0042,
-    "pp": 0.0113,
-    "p10": 0.0338
-   },
-   {
-    "id": "5076005",
-    "n": "Andrew Beckler",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -8.3,
-    "pw": 0.0042,
-    "pp": 0.0112,
-    "p10": 0.042
-   },
-   {
-    "id": "5350271",
-    "n": "Seungtaek Oh",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0042,
-    "pp": 0.011,
-    "p10": 0.0397
-   },
-   {
-    "id": "5291812",
-    "n": "Charlie Nikitas",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0042,
-    "pp": 0.0097,
-    "p10": 0.0393
-   },
-   {
-    "id": "5277550",
-    "n": "Robbie Higgins",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -18.1,
-    "pw": 0.0042,
-    "pp": 0.0088,
-    "p10": 0.03
-   },
-   {
-    "id": "4570136",
-    "n": "Nicolo Galletti",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -7.8,
-    "pw": 0.004,
-    "pp": 0.0128,
-    "p10": 0.0397
-   },
-   {
-    "id": "9951",
-    "n": "Carl Yuan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -6.8,
-    "pw": 0.004,
-    "pp": 0.0127,
-    "p10": 0.0448
-   },
-   {
-    "id": "5075306",
-    "n": "Trent Phillips",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -6.2,
-    "pw": 0.004,
-    "pp": 0.0125,
-    "p10": 0.0377
-   },
-   {
-    "id": "4918119",
-    "n": "Étienne Papineau",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -8.6,
-    "pw": 0.004,
-    "pp": 0.0118,
-    "p10": 0.0447
-   },
-   {
-    "id": "6090",
-    "n": "Roger Sloan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.4,
-    "pw": 0.004,
-    "pp": 0.0103,
-    "p10": 0.0352
-   },
-   {
-    "id": "5196948",
-    "n": "Felipe Alvarez",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.004,
-    "pp": 0.0103,
-    "p10": 0.0383
-   },
-   {
-    "id": "5362051",
-    "n": "Luke Potter",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0038,
-    "pp": 0.0132,
-    "p10": 0.0408
-   },
-   {
-    "id": "5144000",
-    "n": "Ryan Cole",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -14.8,
-    "pw": 0.0038,
-    "pp": 0.0108,
-    "p10": 0.0357
-   },
-   {
-    "id": "4700155",
-    "n": "Sanghun Shin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -13.9,
-    "pw": 0.0038,
-    "pp": 0.0105,
-    "p10": 0.0365
-   },
-   {
-    "id": "4701571",
-    "n": "Abel Gallegos",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -14.7,
-    "pw": 0.0038,
-    "pp": 0.0093,
-    "p10": 0.0343
-   },
-   {
-    "id": "5902",
-    "n": "Joseph Bramlett",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -7.8,
-    "pw": 0.0037,
-    "pp": 0.0123,
-    "p10": 0.044
-   },
-   {
-    "id": "5113382",
-    "n": "Brendon Jelley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -9.8,
-    "pw": 0.0037,
-    "pp": 0.012,
-    "p10": 0.0393
-   },
-   {
-    "id": "5289813",
-    "n": "Bryan Lee",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -12.1,
-    "pw": 0.0037,
-    "pp": 0.0113,
-    "p10": 0.0392
-   },
-   {
-    "id": "4410612",
-    "n": "Takumi Kanaya",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -13.1,
-    "pw": 0.0037,
-    "pp": 0.01,
-    "p10": 0.035
-   },
-   {
-    "id": "6734",
-    "n": "Sanghee Lee",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -16.6,
-    "pw": 0.0037,
-    "pp": 0.009,
-    "p10": 0.0337
-   },
-   {
-    "id": "5482070",
-    "n": "Ethan Evans",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0035,
-    "pp": 0.0122,
-    "p10": 0.0413
-   },
-   {
-    "id": "5294238",
-    "n": "Anthony Delisanti",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0035,
-    "pp": 0.0118,
-    "p10": 0.0405
-   },
-   {
-    "id": "5362052",
-    "n": "Jase Summy",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0035,
-    "pp": 0.0118,
-    "p10": 0.0378
-   },
-   {
-    "id": "4375973",
-    "n": "Tim Widing",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -14.4,
-    "pw": 0.0035,
-    "pp": 0.0112,
-    "p10": 0.0345
-   },
-   {
-    "id": "5154191",
-    "n": "Derek Hitchner",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.3,
-    "pw": 0.0035,
-    "pp": 0.011,
-    "p10": 0.0362
-   },
-   {
-    "id": "5223194",
-    "n": "Jack Lundin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0035,
-    "pp": 0.0098,
-    "p10": 0.0367
-   },
-   {
-    "id": "5344444",
-    "n": "Alex Price",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0035,
-    "pp": 0.0087,
-    "p10": 0.0358
-   },
-   {
-    "id": "5482073",
-    "n": "Ian Simon",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0033,
-    "pp": 0.011,
-    "p10": 0.0375
-   },
-   {
-    "id": "5289828",
-    "n": "Frankie Harris",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -16.2,
-    "pw": 0.0033,
-    "pp": 0.0107,
-    "p10": 0.0328
-   },
-   {
-    "id": "5482077",
-    "n": "Paul Chang",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0033,
-    "pp": 0.0105,
-    "p10": 0.0358
-   },
-   {
-    "id": "5109769",
-    "n": "Yuta Sugiura",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -13.5,
-    "pw": 0.0033,
-    "pp": 0.0103,
-    "p10": 0.033
-   },
-   {
-    "id": "11214",
-    "n": "Drew Nesbitt",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -21.0,
-    "pw": 0.0033,
-    "pp": 0.008,
-    "p10": 0.0277
-   },
-   {
-    "id": "4358081",
-    "n": "Alejandro Tosti",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -4.7,
-    "pw": 0.0032,
-    "pp": 0.0123,
-    "p10": 0.045
-   },
-   {
-    "id": "10411",
-    "n": "Esteban Jaramillo",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -10.0,
-    "pw": 0.0032,
-    "pp": 0.0108,
-    "p10": 0.0342
-   },
-   {
-    "id": "5270693",
-    "n": "Patrick Sheehan",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -13.8,
-    "pw": 0.0032,
-    "pp": 0.0097,
-    "p10": 0.0337
-   },
-   {
-    "id": "5125010",
-    "n": "Joey Vrzich",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -11.3,
-    "pw": 0.0032,
-    "pp": 0.009,
-    "p10": 0.034
-   },
-   {
-    "id": "5573",
-    "n": "Henrik Norlander",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -18.6,
-    "pw": 0.0032,
-    "pp": 0.0087,
-    "p10": 0.0302
-   },
-   {
-    "id": "4375977",
-    "n": "Pontus Nyholm",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -22.9,
-    "pw": 0.0032,
-    "pp": 0.0068,
-    "p10": 0.0242
-   },
-   {
-    "id": "5878",
-    "n": "Tommy Cocha",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -12.4,
-    "pw": 0.003,
-    "pp": 0.0098,
-    "p10": 0.0347
-   },
-   {
-    "id": "5221288",
-    "n": "Barend Botha",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -16.6,
-    "pw": 0.003,
-    "pp": 0.009,
-    "p10": 0.03
-   },
-   {
-    "id": "769",
-    "n": "Chez Reavie",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -12.1,
-    "pw": 0.0028,
-    "pp": 0.0093,
-    "p10": 0.034
-   },
-   {
-    "id": "5078202",
-    "n": "Nathan Petronzio",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -30.6,
-    "pw": 0.0028,
-    "pp": 0.0062,
-    "p10": 0.02
-   },
-   {
-    "id": "4904292",
-    "n": "Brandon Hoelzer",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -5.7,
-    "pw": 0.0027,
-    "pp": 0.0142,
-    "p10": 0.0463
-   },
-   {
-    "id": "5196947",
-    "n": "Brandon Berry",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -7.4,
-    "pw": 0.0027,
-    "pp": 0.0115,
-    "p10": 0.0455
-   },
-   {
-    "id": "5044433",
-    "n": "Santiago de la Fuente",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -16.7,
-    "pw": 0.0027,
-    "pp": 0.009,
-    "p10": 0.0303
-   },
-   {
-    "id": "5364557",
-    "n": "Ryan Voois",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -6.0,
-    "pw": 0.0025,
-    "pp": 0.012,
-    "p10": 0.0412
-   },
-   {
-    "id": "5268628",
-    "n": "Matthew Watkins",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -9.6,
-    "pw": 0.0025,
-    "pp": 0.0105,
-    "p10": 0.0347
-   },
-   {
-    "id": "4372851",
-    "n": "Taylor Montgomery",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -15.6,
-    "pw": 0.0025,
-    "pp": 0.0095,
-    "p10": 0.0338
-   },
-   {
-    "id": "5351630",
-    "n": "William Sides",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -14.8,
-    "pw": 0.0025,
-    "pp": 0.008,
-    "p10": 0.0298
-   },
-   {
-    "id": "9531",
-    "n": "Robby Shelton",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -24.4,
-    "pw": 0.0025,
-    "pp": 0.0055,
-    "p10": 0.0217
-   },
-   {
-    "id": "10577",
-    "n": "Aaron Wise",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -26.6,
-    "pw": 0.0025,
-    "pp": 0.0053,
-    "p10": 0.0228
-   },
-   {
-    "id": "4339409",
-    "n": "Noah Goodwin",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -18.8,
-    "pw": 0.0023,
-    "pp": 0.0092,
-    "p10": 0.0322
-   },
-   {
-    "id": "5007905",
-    "n": "Logan McAllister",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -16.1,
-    "pw": 0.0023,
-    "pp": 0.0077,
-    "p10": 0.0317
-   },
-   {
-    "id": "5191436",
-    "n": "Mark Goetz",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -12.9,
-    "pw": 0.0023,
-    "pp": 0.0077,
-    "p10": 0.0337
-   },
-   {
-    "id": "10138",
-    "n": "Corey Pereira",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -22.2,
-    "pw": 0.0023,
-    "pp": 0.0075,
-    "p10": 0.0235
-   },
-   {
-    "id": "5454888",
-    "n": "Seonghyeon An",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -22.8,
-    "pw": 0.0022,
-    "pp": 0.008,
-    "p10": 0.0255
-   },
-   {
-    "id": "4844",
-    "n": "Harry Higgs",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -27.5,
-    "pw": 0.0022,
-    "pp": 0.0075,
-    "p10": 0.0225
-   },
-   {
-    "id": "5293234",
-    "n": "Filip Jakubcik",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -24.6,
-    "pw": 0.0022,
-    "pp": 0.0068,
-    "p10": 0.0258
-   },
-   {
-    "id": "5215041",
-    "n": "Wells Williams",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -21.6,
-    "pw": 0.0022,
-    "pp": 0.0065,
-    "p10": 0.0267
-   },
-   {
-    "id": "5027435",
-    "n": "Blaine Hale Jr.",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -21.1,
-    "pw": 0.0022,
-    "pp": 0.0062,
-    "p10": 0.0278
-   },
-   {
-    "id": "5293151",
-    "n": "Sangha Park",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -12.2,
-    "pw": 0.002,
-    "pp": 0.009,
-    "p10": 0.0368
-   },
-   {
-    "id": "6066",
-    "n": "Luke Guthrie",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -20.4,
-    "pw": 0.002,
-    "pp": 0.0065,
-    "p10": 0.0298
-   },
-   {
-    "id": "10990",
-    "n": "Jimmy Stanger",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -45.5,
-    "pw": 0.002,
-    "pp": 0.004,
-    "p10": 0.0122
-   },
-   {
-    "id": "5327842",
-    "n": "Quentin Debove",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -15.6,
-    "pw": 0.0018,
-    "pp": 0.0087,
-    "p10": 0.031
-   },
-   {
-    "id": "10469",
-    "n": "Frankie Capan III",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -26.8,
-    "pw": 0.0017,
-    "pp": 0.006,
-    "p10": 0.0193
-   },
-   {
-    "id": "7083",
-    "n": "K.H. Lee",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -40.7,
-    "pw": 0.0015,
-    "pp": 0.0042,
-    "p10": 0.013
-   },
-   {
-    "id": "4697379",
-    "n": "Parker Coody",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -35.7,
-    "pw": 0.0015,
-    "pp": 0.004,
-    "p10": 0.0152
-   },
-   {
-    "id": "16",
-    "n": "Aaron Baddeley",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -44.4,
-    "pw": 0.0012,
-    "pp": 0.0043,
-    "p10": 0.011
-   },
-   {
-    "id": "6015",
-    "n": "Adam Long",
-    "eq": "-",
-    "grid": null,
-    "fuerza": -47.9,
-    "pw": 0.001,
-    "pp": 0.003,
-    "p10": 0.0118
-   }
-  ]
- },
+ "actualizado": "2026-12-18 01:47 UTC",
+ "proximo": null,
  "descargando": false,
  "abandono": 0.0001,
  "motor": {
@@ -1633,14 +12,14 @@
   "t_grid": 30.0,
   "c_grid": 0.0,
   "prueba_previa": {
-   "carreras": 94,
-   "favorito_gana": 0.1383,
-   "logloss": 4.1141,
-   "podio": 0.1454,
+   "carreras": 95,
+   "favorito_gana": 0.1368,
+   "logloss": 4.1143,
+   "podio": 0.1439,
    "pole_gana": null
   },
   "prueba_parrilla": null,
-  "azar_logloss": 4.7683,
+  "azar_logloss": 4.7722,
   "temporadas_prueba": [
    2025,
    2026
@@ -1648,124 +27,970 @@
  },
  "fuerzas": [
   {
-   "n": "Scottie Scheffler",
+   "n": "Greyson Sigg",
    "eq": "-",
-   "piloto": 171.3,
-   "total": 171.3
+   "piloto": 59.0,
+   "total": 59.0
   },
   {
-   "n": "Jacob Bridgeman",
+   "n": "Max McGreevy",
    "eq": "-",
-   "piloto": 117.6,
-   "total": 117.6
+   "piloto": 54.1,
+   "total": 54.1
   },
   {
-   "n": "Xander Schauffele",
+   "n": "Adrien Dumont de Chassart",
    "eq": "-",
-   "piloto": 114.5,
-   "total": 114.5
+   "piloto": 50.1,
+   "total": 50.1
   },
   {
-   "n": "Sam Burns",
+   "n": "Rico Hoey",
    "eq": "-",
-   "piloto": 112.3,
-   "total": 112.3
+   "piloto": 47.3,
+   "total": 47.3
   },
   {
-   "n": "Ryan Gerard",
+   "n": "Hayden Springer",
    "eq": "-",
-   "piloto": 108.4,
-   "total": 108.4
+   "piloto": 46.3,
+   "total": 46.3
   },
   {
-   "n": "Si Woo Kim",
+   "n": "John VanDerLaan",
    "eq": "-",
-   "piloto": 107.5,
-   "total": 107.5
+   "piloto": 41.2,
+   "total": 41.2
   },
   {
-   "n": "Michael Brennan",
+   "n": "Thomas Rosenmueller",
    "eq": "-",
-   "piloto": 101.9,
-   "total": 101.9
+   "piloto": 40.7,
+   "total": 40.7
   },
   {
-   "n": "Cameron Young",
+   "n": "John Pak",
    "eq": "-",
-   "piloto": 100.8,
-   "total": 100.8
+   "piloto": 40.4,
+   "total": 40.4
   },
   {
-   "n": "Matt Fitzpatrick",
+   "n": "A.J. Ewart",
    "eq": "-",
-   "piloto": 91.0,
-   "total": 91.0
+   "piloto": 36.3,
+   "total": 36.3
   },
   {
-   "n": "Chris Gotterup",
+   "n": "Chandler Blanchet",
    "eq": "-",
-   "piloto": 90.4,
-   "total": 90.4
+   "piloto": 36.2,
+   "total": 36.2
   },
   {
-   "n": "Tom Kim",
+   "n": "Bronson Burgoon",
    "eq": "-",
-   "piloto": 87.0,
-   "total": 87.0
+   "piloto": 35.7,
+   "total": 35.7
   },
   {
-   "n": "Hideki Matsuyama",
+   "n": "Vince Whaley",
    "eq": "-",
-   "piloto": 81.7,
-   "total": 81.7
+   "piloto": 34.8,
+   "total": 34.8
   },
   {
-   "n": "J.J. Spaun",
+   "n": "Luke Clanton",
    "eq": "-",
-   "piloto": 73.0,
-   "total": 73.0
+   "piloto": 34.7,
+   "total": 34.7
   },
   {
-   "n": "Keegan Bradley",
+   "n": "Neal Shipley",
    "eq": "-",
-   "piloto": 69.2,
-   "total": 69.2
+   "piloto": 33.7,
+   "total": 33.7
   },
   {
-   "n": "Justin Thomas",
+   "n": "Chan Kim",
    "eq": "-",
-   "piloto": 63.1,
-   "total": 63.1
+   "piloto": 28.6,
+   "total": 28.6
   },
   {
-   "n": "Robert MacIntyre",
+   "n": "Trevor Cone",
    "eq": "-",
-   "piloto": 53.8,
-   "total": 53.8
+   "piloto": 27.7,
+   "total": 27.7
   },
   {
-   "n": "Akshay Bhatia",
+   "n": "Jesper Svensson",
    "eq": "-",
-   "piloto": 48.2,
-   "total": 48.2
+   "piloto": 27.7,
+   "total": 27.7
   },
   {
-   "n": "Rickie Fowler",
+   "n": "Jackson Van Paris",
    "eq": "-",
-   "piloto": 43.1,
-   "total": 43.1
+   "piloto": 26.7,
+   "total": 26.7
   },
   {
-   "n": "Sepp Straka",
+   "n": "Ben Martin",
    "eq": "-",
-   "piloto": 30.5,
-   "total": 30.5
+   "piloto": 24.5,
+   "total": 24.5
   },
   {
-   "n": "Tiger Woods",
+   "n": "Will Gordon",
    "eq": "-",
-   "piloto": -20.7,
-   "total": -20.7
+   "piloto": 24.4,
+   "total": 24.4
+  },
+  {
+   "n": "Chris Kirk",
+   "eq": "-",
+   "piloto": 24.3,
+   "total": 24.3
+  },
+  {
+   "n": "Nick Gabrelcik",
+   "eq": "-",
+   "piloto": 23.7,
+   "total": 23.7
+  },
+  {
+   "n": "Adam Svensson",
+   "eq": "-",
+   "piloto": 23.1,
+   "total": 23.1
+  },
+  {
+   "n": "Justin Lower",
+   "eq": "-",
+   "piloto": 23.0,
+   "total": 23.0
+  },
+  {
+   "n": "Danny Walker",
+   "eq": "-",
+   "piloto": 22.2,
+   "total": 22.2
+  },
+  {
+   "n": "Paul Peterson",
+   "eq": "-",
+   "piloto": 21.2,
+   "total": 21.2
+  },
+  {
+   "n": "Davis Riley",
+   "eq": "-",
+   "piloto": 20.2,
+   "total": 20.2
+  },
+  {
+   "n": "Dylan Wu",
+   "eq": "-",
+   "piloto": 19.5,
+   "total": 19.5
+  },
+  {
+   "n": "Adam Hadwin",
+   "eq": "-",
+   "piloto": 19.4,
+   "total": 19.4
+  },
+  {
+   "n": "Kensei Hirata",
+   "eq": "-",
+   "piloto": 18.0,
+   "total": 18.0
+  },
+  {
+   "n": "Brice Garnett",
+   "eq": "-",
+   "piloto": 15.7,
+   "total": 15.7
+  },
+  {
+   "n": "Hank Lebioda",
+   "eq": "-",
+   "piloto": 15.5,
+   "total": 15.5
+  },
+  {
+   "n": "John Marshall Butler",
+   "eq": "-",
+   "piloto": 14.7,
+   "total": 14.7
+  },
+  {
+   "n": "Patrick Flavin",
+   "eq": "-",
+   "piloto": 14.2,
+   "total": 14.2
+  },
+  {
+   "n": "Cole Hammer",
+   "eq": "-",
+   "piloto": 12.6,
+   "total": 12.6
+  },
+  {
+   "n": "Jeremy Paul",
+   "eq": "-",
+   "piloto": 12.4,
+   "total": 12.4
+  },
+  {
+   "n": "Matthew Watkins",
+   "eq": "-",
+   "piloto": 11.4,
+   "total": 11.4
+  },
+  {
+   "n": "Cameron Tankersley",
+   "eq": "-",
+   "piloto": 11.1,
+   "total": 11.1
+  },
+  {
+   "n": "Matthieu Pavon",
+   "eq": "-",
+   "piloto": 10.9,
+   "total": 10.9
+  },
+  {
+   "n": "Thomas Ponder",
+   "eq": "-",
+   "piloto": 10.8,
+   "total": 10.8
+  },
+  {
+   "n": "Patrick Fishburn",
+   "eq": "-",
+   "piloto": 10.7,
+   "total": 10.7
+  },
+  {
+   "n": "Ryo Ishikawa",
+   "eq": "-",
+   "piloto": 10.6,
+   "total": 10.6
+  },
+  {
+   "n": "Mitchell Meissner",
+   "eq": "-",
+   "piloto": 10.0,
+   "total": 10.0
+  },
+  {
+   "n": "Tyler Duncan",
+   "eq": "-",
+   "piloto": 9.9,
+   "total": 9.9
+  },
+  {
+   "n": "Julian Suri",
+   "eq": "-",
+   "piloto": 9.4,
+   "total": 9.4
+  },
+  {
+   "n": "Luke Potter",
+   "eq": "-",
+   "piloto": 9.1,
+   "total": 9.1
+  },
+  {
+   "n": "Joey Savoie",
+   "eq": "-",
+   "piloto": 8.7,
+   "total": 8.7
+  },
+  {
+   "n": "Harrison Endycott",
+   "eq": "-",
+   "piloto": 8.1,
+   "total": 8.1
+  },
+  {
+   "n": "Nicolo Galletti",
+   "eq": "-",
+   "piloto": 7.6,
+   "total": 7.6
+  },
+  {
+   "n": "Trent Phillips",
+   "eq": "-",
+   "piloto": 7.4,
+   "total": 7.4
+  },
+  {
+   "n": "Jinichiro Kozuma",
+   "eq": "-",
+   "piloto": 7.2,
+   "total": 7.2
+  },
+  {
+   "n": "Brandon Hoelzer",
+   "eq": "-",
+   "piloto": 6.5,
+   "total": 6.5
+  },
+  {
+   "n": "Sebastian Moss",
+   "eq": "-",
+   "piloto": 5.5,
+   "total": 5.5
+  },
+  {
+   "n": "Michael Feagles",
+   "eq": "-",
+   "piloto": 4.5,
+   "total": 4.5
+  },
+  {
+   "n": "Carl Yuan",
+   "eq": "-",
+   "piloto": 4.1,
+   "total": 4.1
+  },
+  {
+   "n": "Drew Goodman",
+   "eq": "-",
+   "piloto": 3.8,
+   "total": 3.8
+  },
+  {
+   "n": "Caleb VanArragon",
+   "eq": "-",
+   "piloto": 3.8,
+   "total": 3.8
+  },
+  {
+   "n": "Will Cannon",
+   "eq": "-",
+   "piloto": 3.5,
+   "total": 3.5
+  },
+  {
+   "n": "Yusaku Hosono",
+   "eq": "-",
+   "piloto": 3.4,
+   "total": 3.4
+  },
+  {
+   "n": "Ryan Voois",
+   "eq": "-",
+   "piloto": 3.3,
+   "total": 3.3
+  },
+  {
+   "n": "Patton Kizzire",
+   "eq": "-",
+   "piloto": 3.2,
+   "total": 3.2
+  },
+  {
+   "n": "Takumi Kanaya",
+   "eq": "-",
+   "piloto": 2.8,
+   "total": 2.8
+  },
+  {
+   "n": "Anthony Delisanti",
+   "eq": "-",
+   "piloto": 2.3,
+   "total": 2.3
+  },
+  {
+   "n": "Peter Malnati",
+   "eq": "-",
+   "piloto": 1.0,
+   "total": 1.0
+  },
+  {
+   "n": "Tim Widing",
+   "eq": "-",
+   "piloto": 0.5,
+   "total": 0.5
+  },
+  {
+   "n": "Bryan Lee",
+   "eq": "-",
+   "piloto": 0.4,
+   "total": 0.4
+  },
+  {
+   "n": "Noah Goodwin",
+   "eq": "-",
+   "piloto": -0.0,
+   "total": -0.0
+  },
+  {
+   "n": "Roger Sloan",
+   "eq": "-",
+   "piloto": -0.0,
+   "total": -0.0
+  },
+  {
+   "n": "Rafael Campos",
+   "eq": "-",
+   "piloto": -0.0,
+   "total": -0.0
+  },
+  {
+   "n": "Tyson Alexander",
+   "eq": "-",
+   "piloto": 0.0,
+   "total": 0.0
+  },
+  {
+   "n": "Daniel Svärd",
+   "eq": "-",
+   "piloto": -0.2,
+   "total": -0.2
+  },
+  {
+   "n": "Taylor Montgomery",
+   "eq": "-",
+   "piloto": -0.9,
+   "total": -0.9
+  },
+  {
+   "n": "Davis Chatfield",
+   "eq": "-",
+   "piloto": -1.5,
+   "total": -1.5
+  },
+  {
+   "n": "Christiaan Maas",
+   "eq": "-",
+   "piloto": -1.6,
+   "total": -1.6
+  },
+  {
+   "n": "Jackson Chandler",
+   "eq": "-",
+   "piloto": -1.7,
+   "total": -1.7
+  },
+  {
+   "n": "Filip Jakubcik",
+   "eq": "-",
+   "piloto": -2.0,
+   "total": -2.0
+  },
+  {
+   "n": "Kyle Westmoreland",
+   "eq": "-",
+   "piloto": -2.0,
+   "total": -2.0
+  },
+  {
+   "n": "Brett Roberts",
+   "eq": "-",
+   "piloto": -2.2,
+   "total": -2.2
+  },
+  {
+   "n": "Owen Stamper",
+   "eq": "-",
+   "piloto": -2.3,
+   "total": -2.3
+  },
+  {
+   "n": "Jackson Buchanan",
+   "eq": "-",
+   "piloto": -3.3,
+   "total": -3.3
+  },
+  {
+   "n": "Ian Simon",
+   "eq": "-",
+   "piloto": -3.4,
+   "total": -3.4
+  },
+  {
+   "n": "Frankie Harris",
+   "eq": "-",
+   "piloto": -3.7,
+   "total": -3.7
+  },
+  {
+   "n": "Kevin Velo",
+   "eq": "-",
+   "piloto": -3.8,
+   "total": -3.8
+  },
+  {
+   "n": "Travis Trace",
+   "eq": "-",
+   "piloto": -4.1,
+   "total": -4.1
+  },
+  {
+   "n": "Carson Bacha",
+   "eq": "-",
+   "piloto": -4.1,
+   "total": -4.1
+  },
+  {
+   "n": "S.Y. Noh",
+   "eq": "-",
+   "piloto": -4.4,
+   "total": -4.4
+  },
+  {
+   "n": "Quade Cummins",
+   "eq": "-",
+   "piloto": -5.0,
+   "total": -5.0
+  },
+  {
+   "n": "Justin Biwer",
+   "eq": "-",
+   "piloto": -5.4,
+   "total": -5.4
+  },
+  {
+   "n": "Chad Sewell",
+   "eq": "-",
+   "piloto": -5.5,
+   "total": -5.5
+  },
+  {
+   "n": "Daniel Wetterich",
+   "eq": "-",
+   "piloto": -5.8,
+   "total": -5.8
+  },
+  {
+   "n": "Logan McAllister",
+   "eq": "-",
+   "piloto": -5.9,
+   "total": -5.9
+  },
+  {
+   "n": "Andrew Beckler",
+   "eq": "-",
+   "piloto": -6.5,
+   "total": -6.5
+  },
+  {
+   "n": "Brendon Jelley",
+   "eq": "-",
+   "piloto": -7.3,
+   "total": -7.3
+  },
+  {
+   "n": "Jay Card III",
+   "eq": "-",
+   "piloto": -7.8,
+   "total": -7.8
+  },
+  {
+   "n": "Ryan Cole",
+   "eq": "-",
+   "piloto": -8.3,
+   "total": -8.3
+  },
+  {
+   "n": "Gordon Sargent",
+   "eq": "-",
+   "piloto": -8.5,
+   "total": -8.5
+  },
+  {
+   "n": "Charlie Crockett",
+   "eq": "-",
+   "piloto": -8.6,
+   "total": -8.6
+  },
+  {
+   "n": "Chris Korte",
+   "eq": "-",
+   "piloto": -8.8,
+   "total": -8.8
+  },
+  {
+   "n": "Quentin Debove",
+   "eq": "-",
+   "piloto": -9.5,
+   "total": -9.5
+  },
+  {
+   "n": "Sanghun Shin",
+   "eq": "-",
+   "piloto": -9.6,
+   "total": -9.6
+  },
+  {
+   "n": "Étienne Papineau",
+   "eq": "-",
+   "piloto": -9.9,
+   "total": -9.9
+  },
+  {
+   "n": "Joseph Bramlett",
+   "eq": "-",
+   "piloto": -10.2,
+   "total": -10.2
+  },
+  {
+   "n": "Charlie Nikitas",
+   "eq": "-",
+   "piloto": -10.7,
+   "total": -10.7
+  },
+  {
+   "n": "Ben Carr",
+   "eq": "-",
+   "piloto": -11.5,
+   "total": -11.5
+  },
+  {
+   "n": "Tommy Cocha",
+   "eq": "-",
+   "piloto": -11.7,
+   "total": -11.7
+  },
+  {
+   "n": "Jorge Fernández Valdés",
+   "eq": "-",
+   "piloto": -12.1,
+   "total": -12.1
+  },
+  {
+   "n": "Jase Summy",
+   "eq": "-",
+   "piloto": -12.2,
+   "total": -12.2
+  },
+  {
+   "n": "Brandon Berry",
+   "eq": "-",
+   "piloto": -12.6,
+   "total": -12.6
+  },
+  {
+   "n": "Alejandro Tosti",
+   "eq": "-",
+   "piloto": -12.7,
+   "total": -12.7
+  },
+  {
+   "n": "Harry Higgs",
+   "eq": "-",
+   "piloto": -13.1,
+   "total": -13.1
+  },
+  {
+   "n": "William Sides",
+   "eq": "-",
+   "piloto": -13.1,
+   "total": -13.1
+  },
+  {
+   "n": "Pontus Nyholm",
+   "eq": "-",
+   "piloto": -14.1,
+   "total": -14.1
+  },
+  {
+   "n": "Sangha Park",
+   "eq": "-",
+   "piloto": -14.7,
+   "total": -14.7
+  },
+  {
+   "n": "William Love",
+   "eq": "-",
+   "piloto": -16.2,
+   "total": -16.2
+  },
+  {
+   "n": "Mason Andersen",
+   "eq": "-",
+   "piloto": -16.3,
+   "total": -16.3
+  },
+  {
+   "n": "Henrik Norlander",
+   "eq": "-",
+   "piloto": -17.1,
+   "total": -17.1
+  },
+  {
+   "n": "Paul Chang",
+   "eq": "-",
+   "piloto": -17.9,
+   "total": -17.9
+  },
+  {
+   "n": "Zack Fischer",
+   "eq": "-",
+   "piloto": -17.9,
+   "total": -17.9
+  },
+  {
+   "n": "James Nicholas",
+   "eq": "-",
+   "piloto": -18.1,
+   "total": -18.1
+  },
+  {
+   "n": "Kevin Tway",
+   "eq": "-",
+   "piloto": -18.2,
+   "total": -18.2
+  },
+  {
+   "n": "Esteban Jaramillo",
+   "eq": "-",
+   "piloto": -18.2,
+   "total": -18.2
+  },
+  {
+   "n": "Jack Lundin",
+   "eq": "-",
+   "piloto": -18.4,
+   "total": -18.4
+  },
+  {
+   "n": "Joey Vrzich",
+   "eq": "-",
+   "piloto": -18.5,
+   "total": -18.5
+  },
+  {
+   "n": "Ford Clegg",
+   "eq": "-",
+   "piloto": -18.7,
+   "total": -18.7
+  },
+  {
+   "n": "Derek Hitchner",
+   "eq": "-",
+   "piloto": -18.9,
+   "total": -18.9
+  },
+  {
+   "n": "Ethan Tseng",
+   "eq": "-",
+   "piloto": -18.9,
+   "total": -18.9
+  },
+  {
+   "n": "Patrick Sheehan",
+   "eq": "-",
+   "piloto": -19.0,
+   "total": -19.0
+  },
+  {
+   "n": "Santiago de la Fuente",
+   "eq": "-",
+   "piloto": -19.6,
+   "total": -19.6
+  },
+  {
+   "n": "Jake Peacock",
+   "eq": "-",
+   "piloto": -19.9,
+   "total": -19.9
+  },
+  {
+   "n": "Seungtaek Oh",
+   "eq": "-",
+   "piloto": -20.2,
+   "total": -20.2
+  },
+  {
+   "n": "Jimmy Stanger",
+   "eq": "-",
+   "piloto": -20.5,
+   "total": -20.5
+  },
+  {
+   "n": "Alejandro Alonso",
+   "eq": "-",
+   "piloto": -20.9,
+   "total": -20.9
+  },
+  {
+   "n": "Luke Guthrie",
+   "eq": "-",
+   "piloto": -21.6,
+   "total": -21.6
+  },
+  {
+   "n": "Cam Davis",
+   "eq": "-",
+   "piloto": -21.7,
+   "total": -21.7
+  },
+  {
+   "n": "Mesa Falleur",
+   "eq": "-",
+   "piloto": -22.2,
+   "total": -22.2
+  },
+  {
+   "n": "Barend Botha",
+   "eq": "-",
+   "piloto": -22.5,
+   "total": -22.5
+  },
+  {
+   "n": "Jeffrey Kang",
+   "eq": "-",
+   "piloto": -22.7,
+   "total": -22.7
+  },
+  {
+   "n": "Jake Holbrook",
+   "eq": "-",
+   "piloto": -23.2,
+   "total": -23.2
+  },
+  {
+   "n": "Felipe Alvarez",
+   "eq": "-",
+   "piloto": -23.7,
+   "total": -23.7
+  },
+  {
+   "n": "Abel Gallegos",
+   "eq": "-",
+   "piloto": -24.2,
+   "total": -24.2
+  },
+  {
+   "n": "Alex Price",
+   "eq": "-",
+   "piloto": -24.2,
+   "total": -24.2
+  },
+  {
+   "n": "Seonghyeon An",
+   "eq": "-",
+   "piloto": -24.3,
+   "total": -24.3
+  },
+  {
+   "n": "Bryan Bigley",
+   "eq": "-",
+   "piloto": -25.2,
+   "total": -25.2
+  },
+  {
+   "n": "Ethan Evans",
+   "eq": "-",
+   "piloto": -25.4,
+   "total": -25.4
+  },
+  {
+   "n": "Yuta Sugiura",
+   "eq": "-",
+   "piloto": -25.7,
+   "total": -25.7
+  },
+  {
+   "n": "Robby Shelton",
+   "eq": "-",
+   "piloto": -26.8,
+   "total": -26.8
+  },
+  {
+   "n": "Robbie Higgins",
+   "eq": "-",
+   "piloto": -27.2,
+   "total": -27.2
+  },
+  {
+   "n": "Mark Goetz",
+   "eq": "-",
+   "piloto": -28.1,
+   "total": -28.1
+  },
+  {
+   "n": "Drew Nesbitt",
+   "eq": "-",
+   "piloto": -28.3,
+   "total": -28.3
+  },
+  {
+   "n": "Chez Reavie",
+   "eq": "-",
+   "piloto": -28.6,
+   "total": -28.6
+  },
+  {
+   "n": "Sanghee Lee",
+   "eq": "-",
+   "piloto": -29.3,
+   "total": -29.3
+  },
+  {
+   "n": "Corey Pereira",
+   "eq": "-",
+   "piloto": -29.5,
+   "total": -29.5
+  },
+  {
+   "n": "Blaine Hale Jr.",
+   "eq": "-",
+   "piloto": -33.4,
+   "total": -33.4
+  },
+  {
+   "n": "Wells Williams",
+   "eq": "-",
+   "piloto": -34.3,
+   "total": -34.3
+  },
+  {
+   "n": "K.H. Lee",
+   "eq": "-",
+   "piloto": -36.2,
+   "total": -36.2
+  },
+  {
+   "n": "Nathan Petronzio",
+   "eq": "-",
+   "piloto": -38.2,
+   "total": -38.2
+  },
+  {
+   "n": "Frankie Capan III",
+   "eq": "-",
+   "piloto": -41.8,
+   "total": -41.8
+  },
+  {
+   "n": "Aaron Wise",
+   "eq": "-",
+   "piloto": -41.9,
+   "total": -41.9
+  },
+  {
+   "n": "Parker Coody",
+   "eq": "-",
+   "piloto": -42.6,
+   "total": -42.6
+  },
+  {
+   "n": "Aaron Baddeley",
+   "eq": "-",
+   "piloto": -50.1,
+   "total": -50.1
+  },
+  {
+   "n": "Adam Long",
+   "eq": "-",
+   "piloto": -53.5,
+   "total": -53.5
   }
  ],
  "equipos": [
@@ -1775,12 +1000,34 @@
   }
  ],
  "directo": {
-  "carreras": 2,
+  "carreras": 3,
   "favorito_gana": 1,
-  "acierto": 0.5,
-  "podio": 0.1667
+  "acierto": 0.3333,
+  "podio": 0.1111
  },
  "recientes": [
+  {
+   "nombre": "PGA Tour Q-School presented by Korn Ferry",
+   "fecha": "2026-12-10T08:00:00Z",
+   "tipo": "previa",
+   "fav": {
+    "id": "5209442",
+    "n": "Neal Shipley",
+    "pw": 0.0415
+   },
+   "resultado": {
+    "ganador": "11385",
+    "ganador_n": "Rico Hoey",
+    "podio_n": [
+     "Rico Hoey",
+     "Adrien Dumont de Chassart",
+     "Matthew Watkins"
+    ],
+    "acierto": false,
+    "p_ganador": 0.015,
+    "podio_acertados": 0
+   }
+  },
   {
    "nombre": "Hero World Challenge",
    "fecha": "2026-12-03T08:00:00Z",
@@ -1828,6 +1075,12 @@
  ],
  "ultimas": [
   {
+   "nombre": "PGA Tour Q-School presented by Korn Ferry",
+   "fecha": "2026-12-10T08:00:00Z",
+   "ganador": "Rico Hoey",
+   "equipo": "-"
+  },
+  {
    "nombre": "Hero World Challenge",
    "fecha": "2026-12-03T08:00:00Z",
    "ganador": "Scottie Scheffler",
@@ -1867,12 +1120,6 @@
    "nombre": "Baycurrent Classic",
    "fecha": "2026-10-08T07:00:00Z",
    "ganador": "Michael Brennan",
-   "equipo": "-"
-  },
-  {
-   "nombre": "Bank of Utah Championship",
-   "fecha": "2026-10-01T07:00:00Z",
-   "ganador": "Austin Smotherman",
    "equipo": "-"
   }
  ],

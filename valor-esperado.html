@@ -2,11 +2,29 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab · Cómo funciona el valor esperado / How expected value works</title>
 <meta name="description" content="Cómo funciona el valor esperado en 3 pasos sencillos, sin promesas de ganancias. How expected value works in 3 simple steps, no promises of profit.">
 <link rel="canonical" href="https://sportevlab.com/valor-esperado.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/valor-esperado.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/valor-esperado.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/valor-esperado.html">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta name="theme-color" content="#0b0f17">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SportEVLab">
+<meta property="og:title" content="Cómo funciona el valor esperado · How expected value works | SportEVLab">
+<meta property="og:description" content="Probabilidad × cuota en 3 pasos, con nuestro historial real de aciertos y fallos. Probability × odds in 3 steps, with our real record of hits and misses.">
+<meta property="og:url" content="https://sportevlab.com/valor-esperado.html">
+<meta property="og:image" content="https://sportevlab.com/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Qué es el valor esperado en una apuesta?","acceptedAnswer":{"@type":"Answer","text":"Es multiplicar la probabilidad real de un resultado por la cuota decimal que paga la casa. Si sale más de 1,00, la cuota está por encima de lo justo; si sale menos, no hay valor."}},
+{"@type":"Question","name":"¿Valor significa que voy a ganar?","acceptedAnswer":{"@type":"Answer","text":"No. El valor solo se nota a la larga y en muchos partidos; cualquier partido concreto se puede perder. Por eso publicamos cada acierto y cada fallo, y no prometemos ganancias."}},
+{"@type":"Question","name":"¿De dónde salen vuestras probabilidades?","acceptedAnswer":{"@type":"Answer","text":"De nuestro propio modelo, hecho solo con resultados reales y probado en partidos ya jugados. Las cifras de la prueba están en esta página y en Estadísticas."}},
+{"@type":"Question","name":"¿Es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Los pronósticos más claros del día son gratis y con una cuenta gratis los ves todos en la web. Premium (5 € al mes) te envía todos los pronósticos a tu Telegram privado y a tu correo."}},
+{"@type":"Question","name":"¿Aceptáis apuestas?","acceptedAnswer":{"@type":"Answer","text":"No. SportEVLab no es una casa de apuestas: solo publicamos probabilidades. Si apuestas, hazlo de forma legal, responsable y solo si eres mayor de edad (21 años en la mayoría de EE. UU.)."}}]}</script>
 <style>
 :root{--bg:#0b0f17;--card:#121826;--line:#1f2937;--txt:#e5e7eb;--mut:#8b95a7;--acc:#22c55e;--blue:#38bdf8;--red:#ef4444;--amb:#f59e0b}
 *{box-sizing:border-box}
@@ -16,57 +34,161 @@ h1{font-size:28px;margin:6px 0}
 .lead{color:var(--mut);font-size:16px;margin:0 0 18px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
 .st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
-.st i{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#04130a;font-style:normal;font-weight:800;align-items:center;justify-content:center;margin-right:10px}
+.st i{display:inline-flex;flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#04130a;font-style:normal;font-weight:800;align-items:center;justify-content:center;margin-right:10px}
 .st h2{font-size:19px;margin:0 0 10px;display:flex;align-items:center}
 .st p{margin:0;color:var(--txt)}
 .ej{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:16px 22px;margin:18px 0}
+.cta{background:linear-gradient(135deg,#0f2a1a,#121826);border:1px solid #1f6f3f;border-radius:16px;padding:20px 22px;margin:22px 0}
+.cta h2{margin:0 0 6px;font-size:21px}
+.cta p{margin:0 0 14px;color:var(--mut)}
+.cta .btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:24px;padding:11px 20px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#04130a}
+.btn.pre{border-color:#a78bfa;color:#e9e3ff}
+.btn:hover{filter:brightness(1.1)}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0 4px}
+.pr div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.pr b{display:block;font-size:22px}
+.pr span{color:var(--mut);font-size:14px}
+.nota{color:var(--mut);font-size:14px;margin:6px 0 0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:8px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{margin:8px 0 0}
 .rg{background:#2a1a05;border:1px solid var(--amb);border-radius:14px;padding:14px 22px;margin:22px 0;color:#fde7b0;font-weight:600}
 .lk{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
 .lk a{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 18px;color:var(--txt);text-decoration:none;font-weight:600}
 .lk a:hover{border-color:var(--acc)}
+a{color:var(--blue)}
+:root[data-theme=light] .cta{background:linear-gradient(135deg,#e7f7ec,#ffffff);border-color:#86d3a1}
+:root[data-theme=light] .btn.pre{border-color:#7c3aed;color:#5b21b6}
+:root[data-theme=light] .btn.pri{color:#04130a}
+:root[data-theme=light] .rg{background:#fff7e6;color:#7a4b00}
+:root[data-theme=light] a{color:#0369a1}
+:root[data-theme=light] .btn{color:var(--txt)}
+:root[data-theme=light] .btn.pre{color:#5b21b6}
+:root[data-theme=light] .btn.pri{color:#04130a}
+footer{padding:10px clamp(14px,2.2vw,40px) 30px;color:var(--mut);font-size:14px}
 </style>
 </head>
 <body>
 <header id="top"></header>
 <main>
-  <h1 id="h1"></h1>
-  <p class="lead" id="lead"></p>
-  <div class="steps" id="steps"></div>
-  <div class="ej" id="ej"></div>
-  <div class="rg" id="rg"></div>
-  <div class="lk" id="lk"></div>
+  <h1 id="h1">Cómo funciona el valor esperado</h1>
+  <p class="lead" id="lead">Tres pasos sencillos. Son probabilidades, no promesas de ganancias.</p>
+  <div class="steps" id="steps">
+    <div class="st"><h2><i>1</i>Calculamos la probabilidad</h2><p>Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces.</p></div>
+    <div class="st"><h2><i>2</i>La comparamos con la cuota</h2><p>Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20.</p></div>
+    <div class="st"><h2><i>3</i>Valor no es acierto seguro</h2><p>Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo.</p></div>
+  </div>
+  <div class="ej" id="ej"><b>Ejemplo ilustrativo, no es una predicción real.</b> Si el resultado de multiplicar la probabilidad por la cuota es mayor que 1,00, la cuota está por encima de lo justo; si es menor que 1,00, no hay valor.</div>
+
+  <section class="cta" id="cta">
+    <h2 id="cta-h">Ponlo en práctica con los pronósticos de hoy</h2>
+    <p id="cta-p">Cada pronóstico lleva su probabilidad y la mejor cuota encontrada, para que hagas tú la cuenta. Gratis los más claros del día; con cuenta gratis, todos en la web; con Premium, todos en tu Telegram privado y tu correo.</p>
+    <div class="btns">
+      <a class="btn pri" id="b-hoy" href="pronosticos/">Ver los pronósticos de hoy</a>
+      <a class="btn" id="b-free" href="cuenta.html">Crear cuenta gratis</a>
+      <a class="btn pre" id="b-prem" href="premium.html">💎 Premium · 5 € al mes</a>
+    </div>
+  </section>
+
+  <section id="prueba">
+    <h2 id="pr-h">Lo que hemos medido (datos reales)</h2>
+    <div class="pr" id="pr"><div><span id="pr-load">Cargando las cifras de la prueba…</span></div></div>
+    <p class="nota" id="pr-n">Prueba del modelo de fútbol en partidos ya jugados. Todas las cifras, liga por liga, en <a href="estadisticas.html">Estadísticas</a>.</p>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2 id="faq-h">Preguntas frecuentes</h2>
+    <div id="faq-l">
+      <details><summary>¿Qué es el valor esperado en una apuesta?</summary><p>Es multiplicar la probabilidad real de un resultado por la cuota decimal que paga la casa. Si sale más de 1,00, la cuota está por encima de lo justo; si sale menos, no hay valor.</p></details>
+      <details><summary>¿Valor significa que voy a ganar?</summary><p>No. El valor solo se nota a la larga y en muchos partidos; cualquier partido concreto se puede perder. Por eso publicamos cada acierto y cada fallo, y no prometemos ganancias.</p></details>
+      <details><summary>¿De dónde salen vuestras probabilidades?</summary><p>De nuestro propio modelo, hecho solo con resultados reales y probado en partidos ya jugados. Las cifras de la prueba están en esta página y en Estadísticas.</p></details>
+      <details><summary>¿Es gratis?</summary><p>Sí. Los pronósticos más claros del día son gratis y con una cuenta gratis los ves todos en la web. Premium (5 € al mes) te envía todos los pronósticos a tu Telegram privado y a tu correo.</p></details>
+      <details><summary>¿Aceptáis apuestas?</summary><p>No. SportEVLab no es una casa de apuestas: solo publicamos probabilidades. Si apuestas, hazlo de forma legal, responsable y solo si eres mayor de edad (21 años en la mayoría de EE. UU.).</p></details>
+    </div>
+  </section>
+
+  <div class="rg" id="rg">🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.</div>
+  <div class="lk" id="lk"><a href="index.html">← Volver a la portada</a><a href="index.html#h-hist">Ver el historial real de aciertos y fallos</a><a href="aprender.html">Aprender</a></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">© SportEVLab · Community16 LLC · <a href="mailto:contacto@sportevlab.com">contacto@sportevlab.com</a> · <a href="legal.html">Aviso legal</a></footer>
 <script src="nav.js"></script>
 <script>
 var T={
  es:{h1:"Cómo funciona el valor esperado",lead:"Tres pasos sencillos. Son probabilidades, no promesas de ganancias.",
   st:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],
   ej:"<b>Ejemplo ilustrativo, no es una predicción real.</b> Si el resultado de multiplicar la probabilidad por la cuota es mayor que 1,00, la cuota está por encima de lo justo; si es menor que 1,00, no hay valor.",
-  rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.",
-  lk:[["index.html","← Volver a la portada"],["index.html#h-hist","Ver el historial real de aciertos y fallos"],["aprender.html","Aprender"]],foot:"© SportEVLab · Community16 LLC"},
+  ctah:"Ponlo en práctica con los pronósticos de hoy",
+  ctap:"Cada pronóstico lleva su probabilidad y la mejor cuota encontrada, para que hagas tú la cuenta. Gratis los más claros del día; con cuenta gratis, todos en la web; con Premium, todos en tu Telegram privado y tu correo.",
+  hoy:["pronosticos/","Ver los pronósticos de hoy"],free:"Crear cuenta gratis",prem:"💎 Premium · 5 € al mes",
+  prh:"Lo que hemos medido (datos reales)",load:"Cargando las cifras de la prueba…",
+  prn:'Prueba del modelo de fútbol en partidos ya jugados. Todas las cifras, liga por liga, en <a href="estadisticas.html">Estadísticas</a>.',
+  p_n:"partidos de prueba ya jugados",p_ac:"acierto del modelo",p_loc:"acierto de «siempre gana el local»",p_br:"error de probabilidad (Brier) del modelo; al azar sería %b (más bajo es mejor)",
+  p_v:"apuestas de valor simuladas · %g ganadas · resultado %r",p_vs:" (muestra pequeña, no concluyente)",
+  faqh:"Preguntas frecuentes",
+  faq:[["¿Qué es el valor esperado en una apuesta?","Es multiplicar la probabilidad real de un resultado por la cuota decimal que paga la casa. Si sale más de 1,00, la cuota está por encima de lo justo; si sale menos, no hay valor."],["¿Valor significa que voy a ganar?","No. El valor solo se nota a la larga y en muchos partidos; cualquier partido concreto se puede perder. Por eso publicamos cada acierto y cada fallo, y no prometemos ganancias."],["¿De dónde salen vuestras probabilidades?","De nuestro propio modelo, hecho solo con resultados reales y probado en partidos ya jugados. Las cifras de la prueba están en esta página y en Estadísticas."],["¿Es gratis?","Sí. Los pronósticos más claros del día son gratis y con una cuenta gratis los ves todos en la web. Premium (5 € al mes) te envía todos los pronósticos a tu Telegram privado y a tu correo."],["¿Aceptáis apuestas?","No. SportEVLab no es una casa de apuestas: solo publicamos probabilidades. Si apuestas, hazlo de forma legal, responsable y solo si eres mayor de edad (21 años en la mayoría de EE. UU.)."]],
+  rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad. ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER.",
+  lk:[["index.html","← Volver a la portada"],["index.html#h-hist","Ver el historial real de aciertos y fallos"],["aprender.html","Aprender"]],legal:"Aviso legal"},
  en:{h1:"How expected value works",lead:"Three simple steps. These are probabilities, not promises of profit.",
-  st:[["We estimate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a bookmaker pays that team at 2.00 (+100), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],
-  ej:"<b>Illustrative example, not a real prediction.</b> If probability multiplied by the odds is above 1.00, the price is better than fair; if it is below 1.00, there is no value.",
-  rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER.",
-  lk:[["index.html","← Back to the home page"],["index.html#h-hist","See our real record of hits and misses"],["aprender.html","Learn"]],foot:"© SportEVLab · Community16 LLC"}
+  st:[["We estimate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a sportsbook pays that team at +100 (decimal 2.00), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],
+  ej:"<b>Illustrative example, not a real prediction.</b> If probability multiplied by the decimal odds is above 1.00, the price is better than fair; if it is below 1.00, there is no value. Moneyline to decimal: +150 → 2.50, −200 → 1.50.",
+  ctah:"Put it into practice with today's picks",
+  ctap:"Every pick shows its win probability and the best odds found, so you can do the math yourself. The clearest picks of the day are free; with a free account you see all of them on the web; Premium sends every pick to your private Telegram and your inbox.",
+  hoy:["picks/","See today's picks"],free:"Create a free account",prem:"💎 Premium · €5 a month",
+  prh:"What we have measured (real data)",load:"Loading the test figures…",
+  prn:'Test of the football (soccer) model on games already played. Every figure, league by league, on <a href="estadisticas.html">Statistics</a>.',
+  p_n:"test games already played",p_ac:"model accuracy",p_loc:"accuracy of “the home team always wins”",p_br:"model probability error (Brier); random would be %b (lower is better)",
+  p_v:"simulated value bets · %g won · result %r",p_vs:" (small sample, not conclusive)",
+  faqh:"Frequently asked questions",
+  faq:[["What is expected value in sports betting?","It is the real probability of an outcome multiplied by the decimal odds the sportsbook pays. Above 1.00, the price is better than fair; below 1.00, there is no value."],["Does value mean I will win?","No. Value only shows over many games; any single game can be lost. That is why we publish every hit and every miss, and we promise no profits."],["Where do your probabilities come from?","From our own model, built only from real results and tested on games already played. The test figures are on this page and on Statistics."],["Is it free?","Yes. The clearest picks of the day are free, and with a free account you see all of them on the web. Premium (€5 a month) sends every pick to your private Telegram and your inbox."],["Do you take bets?","No. SportEVLab is not a sportsbook. We only publish probabilities. If you bet, do it legally, responsibly and only if you are of age (21+ in most US states)."]],
+  rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER · Spain: 900 200 225.",
+  lk:[["index.html","← Back to the home page"],["index.html#h-hist","See our real record of hits and misses"],["aprender.html","Learn"]],legal:"Legal notice"}
 };
-var lang="es";
+var lang="es", DATOS=null;
 try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}
 function setLang(l){ lang=l; try{localStorage.setItem("lang",l)}catch(e){} render(); }
+function $(i){ return document.getElementById(i); }
+function num(x,d){ var s=Number(x).toFixed(d==null?1:d); return lang==="es"?s.replace(".",","):s; }
+function pct(x){ return lang==="es"?num(100*x)+" %":num(100*x)+"%"; }
+function prueba(){
+  var t=T[lang], el=$("pr"); if(!DATOS){ el.innerHTML='<div><span>'+t.load+'</span></div>'; return; }
+  var b=DATOS.b&&DATOS.b.total, v=DATOS.v, h="";
+  if(b&&b.n){
+    h+='<div><b>'+Number(b.n).toLocaleString(lang==="es"?"es-ES":"en-US")+'</b><span>'+t.p_n+'</span></div>';
+    if(b.acierto!=null) h+='<div><b>'+pct(b.acierto)+'</b><span>'+t.p_ac+'</span></div>';
+    if(b.siempre_local!=null) h+='<div><b>'+pct(b.siempre_local)+'</b><span>'+t.p_loc+'</span></div>';
+    if(b.brier!=null&&b.brier_azar!=null) h+='<div><b>'+num(b.brier,3)+'</b><span>'+t.p_br.replace("%b",num(b.brier_azar,3))+'</span></div>';
+  }
+  if(v&&v.apuestas){
+    var r=(v.roi>0?"+":"")+(lang==="es"?num(100*v.roi,0)+" %":num(100*v.roi,0)+"%");
+    h+='<div><b>'+v.apuestas+'</b><span>'+t.p_v.replace("%g",v.ganadas).replace("%r",r)+(v.apuestas<100?t.p_vs:"")+'</span></div>';
+  }
+  el.innerHTML=h||'<div><span>'+t.load+'</span></div>';
+}
 function render(){
   var t=T[lang]; document.documentElement.lang=lang;
   if(window.navRender) navRender(lang,"valor-esperado");
   document.title="SportEVLab · "+t.h1;
-  document.getElementById("h1").textContent=t.h1;
-  document.getElementById("lead").textContent=t.lead;
-  document.getElementById("steps").innerHTML=t.st.map(function(x,i){ return '<div class="st"><h2><i>'+(i+1)+'</i>'+x[0]+'</h2><p>'+x[1]+'</p></div>'; }).join("");
-  document.getElementById("ej").innerHTML=t.ej;
-  document.getElementById("rg").textContent=t.rg;
-  document.getElementById("lk").innerHTML=t.lk.map(function(x){ return '<a href="'+x[0]+'">'+x[1]+'</a>'; }).join("");
-  document.getElementById("foot").textContent=t.foot;
+  $("h1").textContent=t.h1;
+  $("lead").textContent=t.lead;
+  $("steps").innerHTML=t.st.map(function(x,i){ return '<div class="st"><h2><i>'+(i+1)+'</i>'+x[0]+'</h2><p>'+x[1]+'</p></div>'; }).join("");
+  $("ej").innerHTML=t.ej;
+  $("cta-h").textContent=t.ctah; $("cta-p").textContent=t.ctap;
+  $("b-hoy").href=t.hoy[0]; $("b-hoy").textContent=t.hoy[1];
+  $("b-free").textContent=t.free; $("b-prem").textContent=t.prem;
+  $("pr-h").textContent=t.prh; $("pr-n").innerHTML=t.prn; prueba();
+  $("faq-h").textContent=t.faqh;
+  $("faq-l").innerHTML=t.faq.map(function(x){ return '<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>'; }).join("");
+  $("rg").textContent=t.rg;
+  $("lk").innerHTML=t.lk.map(function(x){ return '<a href="'+x[0]+'">'+x[1]+'</a>'; }).join("");
+  $("foot").innerHTML='© SportEVLab · Community16 LLC · <a href="mailto:contacto@sportevlab.com">contacto@sportevlab.com</a> · <a href="legal.html">'+t.legal+'</a>';
 }
 render();
+Promise.all([
+  fetch("data/backtest.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+  fetch("data/valor.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+]).then(function(a){ DATOS={b:a[0],v:a[1]}; prueba(); });
 </script>
 </body>
 </html>

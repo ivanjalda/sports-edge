@@ -35,7 +35,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:14p
 .right a{color:var(--blue);text-decoration:none;font-weight:600;font-size:14px}
 .lang button{background:var(--card);color:var(--mut);border:1px solid var(--line);padding:6px 12px;cursor:pointer;font-weight:600}
 .lang button.on{color:var(--bg);background:var(--acc);border-color:var(--acc)}
-main{max-width:1000px;margin:0 auto;padding:22px 20px}
+main{width:100%;max-width:none;margin:0 auto;padding:22px 20px;padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px)}
 h1{font-size:26px;margin:6px 0}
 .lead{color:var(--mut);font-size:14px;margin-bottom:6px}
 .sports{display:flex;gap:8px;overflow-x:auto;padding:10px 0 8px}
@@ -93,7 +93,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
   <div class="sports" id="sports"></div>
   <div id="m"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no son garantía de resultados · Statistical probabilities, not guarantees.</footer>
 
 <script src="nav.js"></script>
 <script>
@@ -136,7 +136,7 @@ es:{nodata:"Sin datos",l1:"← Predicciones",l2:"Guía",title:"Zona de estadíst
  l_tot:"Predicciones guardadas",l_res:"Resueltas",l_hit:"Acierto",l_brier:"Calibración (Brier)",l_roi:"ROI simulado de valor",l_bets:"apuestas",
  method:"Método: los parámetros del modelo se fijaron antes de ver estos datos. Las variantes se prueban en un laboratorio aparte, eligiendo con unos partidos y confirmando con otros, y solo entran en el motor si mejoran en los partidos de confirmación. Con pocos partidos hay mucho margen de error, por eso se muestra el intervalo de confianza.",
  empty:"Todavía no hay datos de backtest. Se generan al ejecutar el motor.",
- foot:"Solo para mayores de 18 años. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad."},
+ foot:"Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad."},
 en:{nodata:"No data",l1:"← Predictions",l2:"Guide",title:"Statistics",
  lead:"Here you can check whether the engine works. Everything is calculated from real results and updates by itself. Each sport has its own section.",
  soon:"Coming soon",soon1:"This sport will have its own statistics here once its engine runs on real, verifiable data.",
@@ -159,7 +159,7 @@ en:{nodata:"No data",l1:"← Predictions",l2:"Guide",title:"Statistics",
  l_tot:"Saved predictions",l_res:"Settled",l_hit:"Hit rate",l_brier:"Calibration (Brier)",l_roi:"Simulated value ROI",l_bets:"bets",
  method:"Method: the model's parameters were fixed before seeing this data. Variants are tested in a separate lab, choosing with some matches and confirming with others, and they only enter the engine if they improve on the confirmation matches. With few matches there is a wide margin of error, which is why the confidence interval is shown.",
  empty:"No backtest data yet. It is generated when the engine runs.",
- foot:"18+ only. Past results do not guarantee future results. Please gamble responsibly."}
+ foot:"18+ only (21+ in most US states). Gambling problem? Call or text 1-800-GAMBLER · Spain: 900 200 225. Past results do not guarantee future results. Please gamble responsibly."}
 };
 var lang="es", sport="futbol", sec="resumen", exLiga="all";
 try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")==0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}

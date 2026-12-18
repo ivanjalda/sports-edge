@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:18:57+00:00",
+ "actualizado": "2026-12-18T09:31:23+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -42,6 +42,9 @@
   "c16-publicar.yml": [
    "*/30 * * * *"
   ],
+  "c16-seo-diario.yml": [
+   "48 10 * * *"
+  ],
   "c16-viralidad.yml": [
    "40 6 * * *"
   ],
@@ -52,6 +55,12 @@
   "engine.yml": [
    "0 7 * * *",
    "30 22 * * *"
+  ],
+  "equipo-estadio.yml": [
+   "27 12 * * *"
+  ],
+  "fabrica-motores.yml": [
+   "11 3 * * *"
   ],
   "mantenimiento.yml": [
    "23 */2 * * *"
@@ -71,54 +80,68 @@
   "telegram.yml": []
  },
  "ejecuciones": {
-  "resultados.yml": {
+  "fabrica-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T14:12:46Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T08:35:55Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-08T07:57:46Z",
-   "fallos_recientes": 5
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T07:57:31Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T06:10:03Z",
+   "fecha": "2026-12-18T09:28:10Z",
    "fallos_recientes": 0
   },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T05:15:12Z",
+   "fecha": "2026-12-18T08:31:54Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T07:12:33Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T03:44:01Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T08:34:46Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T01:48:48Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T01:48:24Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T04:22:28Z",
+   "fecha": "2026-12-18T00:32:03Z",
+   "fallos_recientes": 0
+  },
+  "equipo-estadio.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:59:16Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:57:58Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T21:49:33Z",
+   "fecha": "2026-12-17T15:02:11Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:42:28Z",
    "fallos_recientes": 0
   }
  },
- "problemas": [
-  {
-   "gravedad": "alto",
-   "codigo": "fallo_revision.yml",
-   "texto": "La última ejecución de revision.yml falló"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "tiktok",

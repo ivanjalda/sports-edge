@@ -1,5 +1,5 @@
 /* Analitica propia con consentimiento (Community16). Sin datos personales, sin IP guardada, sin terceros de publicidad.
-   - Aviso de cookies ES/EN con Aceptar / Rechazar (igual de faciles). Si rechaza, no se mide nada.
+   - Aviso de cookies en el idioma de la pagina (ES o EN) con Aceptar / Rechazar (igual de faciles). Si rechaza, no se mide nada.
    - Si acepta: eventos anonimos de ESTA web: pagina, registro, clic_premium, pago, abandono, clic_origen.
    - Por defecto va EN SECO: no envia nada hasta que el dueno active window.C16_ANALITICA = { sink: "firestore" } (ver LEEME). */
 (function () {
@@ -7,10 +7,13 @@
   var CLAVE = "c16_cookies";
   var CFG = window.C16_ANALITICA || {};
   var es = /^es/i.test(document.documentElement.lang || navigator.language || "en");
-  var T = {
-    t: "Usamos una medición anónima de esta web (páginas vistas y clics) para mejorarla. Sin datos personales y sin publicidad de terceros. Tú decides. / We use anonymous measurement of this site (page views and clicks) to improve it. No personal data and no third-party advertising. You decide.",
-    si: "Aceptar / Accept", no: "Rechazar / Reject", ck: "Cookies"
+  // Textos del aviso en el idioma de la pagina (antes salian ES+EN a la vez y en el movil tapaban los botones).
+  var TX = {
+    es: { t: "Usamos una medición anónima de esta web (páginas vistas y clics) para mejorarla. Sin datos personales y sin publicidad de terceros. Tú decides.", si: "Aceptar", no: "Rechazar", ck: "Cookies" },
+    en: { t: "We use anonymous measurement of this site (page views and clicks) to improve it. No personal data and no third-party advertising. You decide.", si: "Accept", no: "Reject", ck: "Cookies" }
   };
+  function esPagina() { return /^es/i.test(document.documentElement.lang || navigator.language || "en"); }
+  var T = TX[es ? "es" : "en"];
   var ULT = {};
   function dia() { return new Date().toISOString().slice(0, 10); }
   function acepto() { try { return localStorage.getItem(CLAVE) === "si"; } catch (e) { return false; } }
@@ -42,6 +45,7 @@
   }
   function aviso() {
     quitarAviso();
+    es = esPagina(); T = TX[es ? "es" : "en"];
     var b = document.createElement("div");
     b.id = "c16-aviso"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", T.ck);
     b.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#111;color:#fff;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;font:14px/1.4 system-ui,sans-serif;box-shadow:0 -2px 12px rgba(0,0,0,.4)";
