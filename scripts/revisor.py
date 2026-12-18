@@ -93,6 +93,11 @@ def revisar_archivos():
         if f is None:
             continue
         horas = (AHORA - f).total_seconds() / 3600.0
+        # Fuera de temporada (carreras sin próxima prueba) el archivo no cambia: solo aviso.
+        if n.startswith("carreras_") and not d.get("proximo"):
+            if horas > 72:
+                aviso("%s lleva %d horas sin cambios (fuera de temporada)." % (n, horas))
+            continue
         if horas > 72:
             error("%s lleva %d horas sin actualizarse: el motor no esta funcionando." % (n, horas))
         elif horas > 30:
@@ -173,7 +178,8 @@ def revisar_historial(datos):
     archivos = [n for n in datos if n.endswith("_historial.json") or n == "historial.json"]
     total = sin_resultado = 0
     for nom in sorted(archivos):
-        lista = datos[nom].get("predicciones", [])
+        d = datos[nom]
+        lista = d if isinstance(d, list) else d.get("predicciones", [])
         ids = {}
         for p in lista:
             k = "%s|%s" % (p.get("id"), p.get("tipo", ""))

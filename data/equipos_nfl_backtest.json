@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-08 07:55 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-12-08T01:15:00Z",
+ "datos_hasta": "2026-12-15T01:15:00Z",
  "total": {
-  "n": 476,
-  "aciertos": 309,
-  "acierto": 0.6492,
+  "n": 491,
+  "aciertos": 320,
+  "acierto": 0.6517,
   "ic": [
-   0.6052,
-   0.6907
+   0.6086,
+   0.6925
   ],
-  "brier": 0.2185
+  "brier": 0.2171
  },
  "base_local": {
-  "n": 476,
-  "acierto": 0.5315
+  "n": 491,
+  "acierto": 0.5316
  },
  "base_balance": {
-  "n": 284,
-  "acierto": 0.7077,
-  "nuestro": 0.6796
+  "n": 297,
+  "acierto": 0.7071,
+  "nuestro": 0.6801
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 312,
-   "conf": 0.7344,
-   "acierto": 0.7019,
+   "n": 322,
+   "conf": 0.7349,
+   "acierto": 0.705,
    "ic": [
-    0.649,
-    0.75
+    0.653,
+    0.7521
    ]
   },
   {
    "min": 0.7,
-   "n": 188,
-   "conf": 0.7894,
-   "acierto": 0.766,
+   "n": 196,
+   "conf": 0.7888,
+   "acierto": 0.7755,
    "ic": [
-    0.7005,
-    0.8208
+    0.7121,
+    0.8283
    ]
   },
   {
    "min": 0.8,
-   "n": 79,
-   "conf": 0.8495,
-   "acierto": 0.8101,
+   "n": 81,
+   "conf": 0.8509,
+   "acierto": 0.8148,
    "ic": [
-    0.7101,
-    0.8814
+    0.7167,
+    0.8844
    ]
   }
  ],
@@ -58,36 +58,36 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 164,
-   "prometido": 0.5508,
-   "real": 0.5488
+   "n": 169,
+   "prometido": 0.5509,
+   "real": 0.5503
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 124,
-   "prometido": 0.651,
-   "real": 0.6048
+   "n": 126,
+   "prometido": 0.6509,
+   "real": 0.5952
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 109,
-   "prometido": 0.7459,
-   "real": 0.7339
+   "n": 115,
+   "prometido": 0.745,
+   "real": 0.7478
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 70,
-   "prometido": 0.8411,
-   "real": 0.7857
+   "n": 71,
+   "prometido": 0.8419,
+   "real": 0.7887
   },
   {
    "desde": 90,
    "hasta": 100,
-   "n": 9,
-   "prometido": 0.9143,
+   "n": 10,
+   "prometido": 0.9151,
    "real": 1.0
   }
  ],
@@ -103,26 +103,26 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 192,
-   "aciertos": 123,
-   "acierto": 0.6406,
+   "n": 207,
+   "aciertos": 134,
+   "acierto": 0.6473,
    "ic": [
-    0.5706,
-    0.7051
+    0.5801,
+    0.7092
    ],
-   "brier": 0.2146
+   "brier": 0.2115
   }
  },
  "fases": {
   "regular": {
-   "n": 463,
-   "aciertos": 300,
-   "acierto": 0.6479,
+   "n": 478,
+   "aciertos": 311,
+   "acierto": 0.6506,
    "ic": [
-    0.6034,
-    0.6901
+    0.6068,
+    0.692
    ],
-   "brier": 0.2195
+   "brier": 0.218
   },
   "playoff": {
    "n": 13,
@@ -137,27 +137,162 @@
  },
  "elige": {
   "local": {
-   "n": 272,
-   "aciertos": 179,
-   "acierto": 0.6581,
+   "n": 280,
+   "aciertos": 185,
+   "acierto": 0.6607,
    "ic": [
-    0.5999,
-    0.7119
+    0.6034,
+    0.7137
    ],
-   "brier": 0.2105
+   "brier": 0.2094
   },
   "visitante": {
-   "n": 204,
-   "aciertos": 130,
-   "acierto": 0.6373,
+   "n": 211,
+   "aciertos": 135,
+   "acierto": 0.6398,
    "ic": [
-    0.5693,
-    0.7001
+    0.5731,
+    0.7016
    ],
-   "brier": 0.2291
+   "brier": 0.2272
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-15T01:15:00Z",
+   "local": "Jacksonville Jaguars",
+   "visitante": "Pittsburgh Steelers",
+   "marcador": "27-9",
+   "fav": "Jacksonville Jaguars",
+   "pp": 0.5588,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-14T01:20:00Z",
+   "local": "Green Bay Packers",
+   "visitante": "Buffalo Bills",
+   "marcador": "37-40",
+   "fav": "Buffalo Bills",
+   "pp": 0.7007,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T21:25:00Z",
+   "local": "Seattle Seahawks",
+   "visitante": "New York Giants",
+   "marcador": "38-10",
+   "fav": "Seattle Seahawks",
+   "pp": 0.7493,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T21:25:00Z",
+   "local": "San Francisco 49ers",
+   "visitante": "Los Angeles Rams",
+   "marcador": "27-12",
+   "fav": "San Francisco 49ers",
+   "pp": 0.7135,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T21:05:00Z",
+   "local": "Las Vegas Raiders",
+   "visitante": "Los Angeles Chargers",
+   "marcador": "18-41",
+   "fav": "Las Vegas Raiders",
+   "pp": 0.6958,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Baltimore Ravens",
+   "visitante": "Tampa Bay Buccaneers",
+   "marcador": "32-33",
+   "fav": "Tampa Bay Buccaneers",
+   "pp": 0.5298,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Carolina Panthers",
+   "visitante": "New Orleans Saints",
+   "marcador": "52-35",
+   "fav": "Carolina Panthers",
+   "pp": 0.7062,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Washington Commanders",
+   "visitante": "Houston Texans",
+   "marcador": "22-19",
+   "fav": "Houston Texans",
+   "pp": 0.5909,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Philadelphia Eagles",
+   "visitante": "Indianapolis Colts",
+   "marcador": "0-27",
+   "fav": "Philadelphia Eagles",
+   "pp": 0.6016,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "New York Jets",
+   "visitante": "Denver Broncos",
+   "marcador": "22-24",
+   "fav": "Denver Broncos",
+   "pp": 0.796,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Miami Dolphins",
+   "visitante": "Chicago Bears",
+   "marcador": "23-29",
+   "fav": "Chicago Bears",
+   "pp": 0.9221,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Detroit Lions",
+   "visitante": "Tennessee Titans",
+   "marcador": "31-24",
+   "fav": "Detroit Lions",
+   "pp": 0.897,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Cleveland Browns",
+   "visitante": "Atlanta Falcons",
+   "marcador": "27-13",
+   "fav": "Cleveland Browns",
+   "pp": 0.7026,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-13T18:00:00Z",
+   "local": "Cincinnati Bengals",
+   "visitante": "Kansas City Chiefs",
+   "marcador": "30-20",
+   "fav": "Kansas City Chiefs",
+   "pp": 0.5513,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-11T01:15:00Z",
+   "local": "New England Patriots",
+   "visitante": "Minnesota Vikings",
+   "marcador": "9-10",
+   "fav": "Minnesota Vikings",
+   "pp": 0.5513,
+   "ok": true
+  },
   {
    "fecha": "2026-12-08T01:15:00Z",
    "local": "Seattle Seahawks",
@@ -247,141 +382,6 @@
    "fav": "Washington Commanders",
    "pp": 0.7609,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-06T18:00:00Z",
-   "local": "Cleveland Browns",
-   "visitante": "Cincinnati Bengals",
-   "marcador": "27-10",
-   "fav": "Cincinnati Bengals",
-   "pp": 0.7285,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-06T18:00:00Z",
-   "local": "Chicago Bears",
-   "visitante": "Jacksonville Jaguars",
-   "marcador": "27-9",
-   "fav": "Chicago Bears",
-   "pp": 0.6063,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-06T18:00:00Z",
-   "local": "Atlanta Falcons",
-   "visitante": "Detroit Lions",
-   "marcador": "12-20",
-   "fav": "Detroit Lions",
-   "pp": 0.7748,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-04T01:15:00Z",
-   "local": "Los Angeles Rams",
-   "visitante": "Kansas City Chiefs",
-   "marcador": "10-17",
-   "fav": "Los Angeles Rams",
-   "pp": 0.6163,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-01T01:15:00Z",
-   "local": "Tampa Bay Buccaneers",
-   "visitante": "Carolina Panthers",
-   "marcador": "20-38",
-   "fav": "Tampa Bay Buccaneers",
-   "pp": 0.5939,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-30T01:20:00Z",
-   "local": "Cleveland Browns",
-   "visitante": "Las Vegas Raiders",
-   "marcador": "13-16",
-   "fav": "Cleveland Browns",
-   "pp": 0.6542,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-29T21:25:00Z",
-   "local": "San Francisco 49ers",
-   "visitante": "Seattle Seahawks",
-   "marcador": "20-17",
-   "fav": "San Francisco 49ers",
-   "pp": 0.6128,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T21:25:00Z",
-   "local": "Arizona Cardinals",
-   "visitante": "Washington Commanders",
-   "marcador": "17-27",
-   "fav": "Washington Commanders",
-   "pp": 0.623,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T21:05:00Z",
-   "local": "Los Angeles Chargers",
-   "visitante": "New England Patriots",
-   "marcador": "10-35",
-   "fav": "New England Patriots",
-   "pp": 0.7225,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Houston Texans",
-   "visitante": "Baltimore Ravens",
-   "marcador": "26-23",
-   "fav": "Houston Texans",
-   "pp": 0.6992,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Jacksonville Jaguars",
-   "visitante": "Tennessee Titans",
-   "marcador": "37-20",
-   "fav": "Jacksonville Jaguars",
-   "pp": 0.9164,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Minnesota Vikings",
-   "visitante": "Atlanta Falcons",
-   "marcador": "28-14",
-   "fav": "Minnesota Vikings",
-   "pp": 0.7876,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Miami Dolphins",
-   "visitante": "New York Jets",
-   "marcador": "12-23",
-   "fav": "Miami Dolphins",
-   "pp": 0.528,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Indianapolis Colts",
-   "visitante": "New York Giants",
-   "marcador": "30-34",
-   "fav": "New York Giants",
-   "pp": 0.6848,
-   "ok": true
-  },
-  {
-   "fecha": "2026-11-29T18:00:00Z",
-   "local": "Cincinnati Bengals",
-   "visitante": "New Orleans Saints",
-   "marcador": "19-9",
-   "fav": "Cincinnati Bengals",
-   "pp": 0.8236,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.22,
+  "sd": 14.224,
   "motor": {
-   "n": 476,
-   "acierto": 0.6492,
-   "brier": 0.2185,
-   "logloss": 0.6256
+   "n": 491,
+   "acierto": 0.6517,
+   "brier": 0.2171,
+   "logloss": 0.6222
   },
   "elo_basico": {
-   "n": 476,
-   "acierto": 0.6408,
-   "brier": 0.2199,
-   "logloss": 0.6281
+   "n": 491,
+   "acierto": 0.6395,
+   "brier": 0.2186,
+   "logloss": 0.6251
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 476,
-   "acierto": 0.5315
+   "n": 491,
+   "acierto": 0.5316
   },
   "temporadas_prueba": [
    2025,

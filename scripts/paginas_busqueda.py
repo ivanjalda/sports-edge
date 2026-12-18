@@ -122,7 +122,31 @@ h2{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--blue)
 .lp-prem a{border-radius:12px;padding:13px 22px;font-weight:800;text-decoration:none;background:var(--gold);color:#1a1300}
 .lp-rg{color:var(--mut);font-size:13px;margin-top:20px}
 footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top:1px solid var(--line);margin-top:30px}
-@media(max-width:820px){main{padding:14px}.lp-hero{grid-template-columns:1fr;padding:22px}h1{font-size:28px}.lp-t th,.lp-t td{padding:10px;font-size:13.5px}}"""
+@media(max-width:820px){main{padding:14px}.lp-hero{grid-template-columns:1fr;padding:22px}h1{font-size:28px}.lp-t th,.lp-t td{padding:10px;font-size:13.5px}}
+@media(max-width:520px){.lp-t th,.lp-t td{padding:9px 7px;font-size:13px}.lp-h{white-space:normal;width:22%}.lp-t td{overflow-wrap:anywhere}}"""
+
+
+
+# Enlace al diario del dia (mas paginas vistas por visita y mas ocasiones de ver Premium)
+DIARIO = {"en": ("diario/en/", "📰 Today's daily report", "Top picks of the day, yesterday's results and our live accuracy on one page."),
+          "es": ("diario/", "📰 Diario de hoy", "Los favoritos del día, los resultados de ayer y nuestro acierto en directo en una página.")}
+
+
+# Pagina de temporada de la NFL (scripts/pagina_nfl_playoffs.py): enlazada desde la pagina NFL y los indices
+PLAYOFFS = {"en": ("picks/nfl-playoff-super-bowl-picks.html", "🏆 NFL playoff &amp; Super Bowl LXI picks",
+                   "Playoff schedule from Wild Card weekend (Jan 16-18) to Super Bowl LXI on Feb 14, 2027, with free picks."),
+            "es": ("pronosticos/pronosticos-playoffs-nfl-super-bowl.html", "🏆 Pronósticos playoffs NFL y Super Bowl LXI",
+                   "Calendario con hora de España, del Wild Card (16-18 de enero) a la Super Bowl LXI del 14 de febrero de 2027.")}
+
+
+def diario_tarjeta(lang):
+    u, b, t = DIARIO[lang]
+    return '<a href="%s"><b>%s</b><p>%s</p></a>' % (u, b, t)
+
+
+def diario_enlace(lang):
+    u, b, _ = DIARIO[lang]
+    return '<a href="%s">%s</a>' % (u, b)
 
 
 def url(lang, slug):
@@ -148,8 +172,8 @@ def pagina(lang, liga):
     if futbol:
         cfg["futbol"] = True
         cfg["ligas"] = futbol
-    otras = "".join('<a href="%s/%s.html">%s %s</a>' % (CARPETA[lang], (l[3] if lang == "en" else l[4]), l[7],
-                    escape((T["h1"] % (l[5] if lang == "en" else l[6])))) for l in LIGAS if l[0] != clave)
+    otras = ('<a href="%s">%s</a>' % PLAYOFFS[lang][:2] if clave == "nfl" else "") + "".join('<a href="%s/%s.html">%s %s</a>' % (CARPETA[lang], (l[3] if lang == "en" else l[4]), l[7],
+                    escape((T["h1"] % (l[5] if lang == "en" else l[6])))) for l in LIGAS if l[0] != clave) + diario_enlace(lang)
     h = """<!DOCTYPE html>
 <html lang="%(lang)s">
 <head>
@@ -183,7 +207,7 @@ def pagina(lang, liga):
 <div class="lp-cta"><a class="p" href="premium.html">%(premb)s</a><a class="f" href="cuenta.html">%(freeb)s</a><a class="f" href="%(dep)s">%(allb)s</a></div></section>
 <div id="lp-rec"></div>
 <h2>%(ic)s %(h1)s</h2>
-<div id="lp-picks"><p class="lp-none">%(carga)s</p></div>
+<div id="lp-picks"><p class="lp-none">%(carga)s</p></div>%(tzs)s
 <div class="lp-prem"><div><b>%(prem_h)s</b><p>%(prem)s</p></div><a href="premium.html">%(premb)s</a></div>
 <div id="lp-ult"></div>
 <h2>%(how_h)s</h2>
@@ -203,7 +227,7 @@ def pagina(lang, liga):
 """ % {"lang": lang, "olang": olang, "t": escape(titulo), "d": escape(desc), "u": url(lang, slug), "ou": url(olang, otro),
        "uen": url("en", sen), "ld": json.dumps(ld, ensure_ascii=False), "css": CSS, "ic": ic, "nen": escape(nen),
        "h1": escape(T["h1"] % nombre), "lead": escape(T["lead"] % nombre), "premb": T["premb"], "freeb": T["freeb"],
-       "dep": dep, "allb": escape(T["allb"] % nombre), "carga": T["carga"], "prem_h": T["prem_h"], "prem": T["prem"],
+       "dep": dep, "allb": escape(T["allb"] % nombre), "carga": T["carga"], "tzs": ('<p class="lp-tz" id="lp-tzs">Game times: Eastern Time (ET).</p>' if lang == "en" else ""), "prem_h": T["prem_h"], "prem": T["prem"],
        "how_h": escape(T["how_h"] % nombre), "how": "".join("<div><p>%s</p></div>" % escape(x) for x in T["how"]),
        "faq_h": T["faq_h"], "faq": "".join("<div><b>%s</b><p>%s</p></div>" % (escape(q), escape(a)) for q, a in faq),
        "otras": T["otras"], "otrasl": otras, "ourl": CARPETA[olang] + "/" + otro + ".html", "otra_lang": T["otra_lang"],
@@ -218,15 +242,15 @@ def pagina(lang, liga):
 def indice(lang):
     T = TXT[lang]
     olang = "es" if lang == "en" else "en"
-    tarjetas = "".join('<a href="%s/%s.html"><b>%s %s</b><p>%s</p></a>' % (
+    tarjetas = '<a href="%s"><b>%s</b><p>%s</p></a>' % PLAYOFFS[lang] + "".join('<a href="%s/%s.html"><b>%s %s</b><p>%s</p></a>' % (
         CARPETA[lang], l[3] if lang == "en" else l[4], l[7], escape(T["h1"] % (l[5] if lang == "en" else l[6])),
-        escape((T["desc"] % (l[5] if lang == "en" else l[6]))[:120] + "…")) for l in LIGAS)
+        escape((T["desc"] % (l[5] if lang == "en" else l[6]))[:120] + "…")) for l in LIGAS) + diario_tarjeta(lang)
     h = """<!DOCTYPE html>
 <html lang="%(lang)s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="/">
 <title>%(t)s</title><meta name="description" content="%(d)s"><link rel="canonical" href="%(u)s">
 <link rel="alternate" hreflang="%(lang)s" href="%(u)s"><link rel="alternate" hreflang="%(olang)s" href="%(ou)s">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><meta name="theme-color" content="#0b0f17">
-<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:image" content="https://sportevlab.com/img/og-image.jpg">
+<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:image" content="https://sportevlab.com/img/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>%(css)s</style></head><body><header id="top"></header><main>
 <section class="lp-hero"><div><span class="lp-tag">SportEVLab</span><h1>%(h1)s</h1><p class="lp-lead">%(d)s</p></div>
 <div class="lp-cta"><a class="p" href="premium.html">%(premb)s</a><a class="f" href="cuenta.html">%(freeb)s</a></div></section>

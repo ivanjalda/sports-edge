@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab · Estadísticas</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/estadisticas.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/estadisticas.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/estadisticas.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/estadisticas.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab · Estadísticas">
@@ -31,7 +35,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:14p
 .right a{color:var(--blue);text-decoration:none;font-weight:600;font-size:14px}
 .lang button{background:var(--card);color:var(--mut);border:1px solid var(--line);padding:6px 12px;cursor:pointer;font-weight:600}
 .lang button.on{color:var(--bg);background:var(--acc);border-color:var(--acc)}
-main{max-width:1000px;margin:0 auto;padding:22px 20px}
+main{width:100%;max-width:none;margin:0 auto;padding:22px 20px;padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px)}
 h1{font-size:26px;margin:6px 0}
 .lead{color:var(--mut);font-size:14px;margin-bottom:6px}
 .sports{display:flex;gap:8px;overflow-x:auto;padding:10px 0 8px}
@@ -90,7 +94,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
   <div id="m"></div>
   <div id="cal"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no son garantía de resultados · Statistical probabilities, not guarantees.</footer>
 
 <script src="nav.js"></script>
 <script>
@@ -133,7 +137,7 @@ es:{nodata:"Sin datos",l1:"← Predicciones",l2:"Guía",title:"Zona de estadíst
  l_tot:"Predicciones guardadas",l_res:"Resueltas",l_hit:"Acierto",l_brier:"Calibración (Brier)",l_roi:"ROI simulado de valor",l_bets:"apuestas",
  method:"Método: los parámetros del modelo se fijaron antes de ver estos datos. Las variantes se prueban en un laboratorio aparte, eligiendo con unos partidos y confirmando con otros, y solo entran en el motor si mejoran en los partidos de confirmación. Con pocos partidos hay mucho margen de error, por eso se muestra el intervalo de confianza.",
  empty:"Todavía no hay datos de backtest. Se generan al ejecutar el motor.",
- foot:"Solo para mayores de 18 años. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad.",
+ foot:"Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad.",
  c_h:"¿Aciertan nuestras probabilidades?",c_n:"Con todas las predicciones ya resueltas de todos los deportes, comparamos la probabilidad que dimos a nuestro favorito con las veces que de verdad acertó. Si somos honestos, las dos cifras son parecidas.",
  c_rng:"Probabilidad dada",c_n2:"Predicciones",c_prom:"Prometido (media)",c_real:"Acierto real",c_dif:"Diferencia",c_ok:"Honesto",c_dev:"Desviado",c_few:"Pocos datos",c_none:"Todavía no hay datos de calibración.",
  c_leg:"Desviado = al menos 30 predicciones y más de 8 puntos de diferencia entre lo prometido y lo real.",c_tot:"predicciones resueltas"},
@@ -159,7 +163,7 @@ en:{nodata:"No data",l1:"← Predictions",l2:"Guide",title:"Statistics",
  l_tot:"Saved predictions",l_res:"Settled",l_hit:"Hit rate",l_brier:"Calibration (Brier)",l_roi:"Simulated value ROI",l_bets:"bets",
  method:"Method: the model's parameters were fixed before seeing this data. Variants are tested in a separate lab, choosing with some matches and confirming with others, and they only enter the engine if they improve on the confirmation matches. With few matches there is a wide margin of error, which is why the confidence interval is shown.",
  empty:"No backtest data yet. It is generated when the engine runs.",
- foot:"18+ only. Past results do not guarantee future results. Please gamble responsibly.",
+ foot:"18+ only (21+ in most US states). Gambling problem? Call or text 1-800-GAMBLER · Spain: 900 200 225. Past results do not guarantee future results. Please gamble responsibly.",
  c_h:"Are our probabilities honest?",c_n:"Using every settled prediction from every sport, we compare the probability we gave our favourite with how often it really won. If we are honest, the two figures are close.",
  c_rng:"Probability given",c_n2:"Predictions",c_prom:"Promised (average)",c_real:"Real hit rate",c_dif:"Difference",c_ok:"Honest",c_dev:"Off target",c_few:"Not enough data",c_none:"No calibration data yet.",
  c_leg:"Off target = at least 30 predictions and more than 8 points between promised and real.",c_tot:"settled predictions"}

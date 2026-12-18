@@ -1,15 +1,200 @@
 {
- "actualizado": "2026-12-08 07:55 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "United Rugby Championship",
  "datos_hasta": "2026-12-05T19:45:00Z",
- "dias_desde_datos": 2,
+ "dias_desde_datos": 12,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": null,
- "predicciones": [],
+ "proximo": "2026-12-18T19:45:00Z",
+ "predicciones": [
+  {
+   "id": "604080",
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "Ulster",
+   "visitante": "Ospreys",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.7363,
+   "pv": 0.2637,
+   "elo_l": 1488,
+   "elo_v": 1423,
+   "bal_l": [
+    1,
+    3
+   ],
+   "bal_v": [
+    2,
+    4
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604081",
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "Munster",
+   "visitante": "Scarlets",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8702,
+   "pv": 0.1298,
+   "elo_l": 1521,
+   "elo_v": 1343,
+   "bal_l": [
+    2,
+    3
+   ],
+   "bal_v": [
+    1,
+    5
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604082",
+   "fecha": "2026-12-19T13:30:00Z",
+   "local": "Zebre",
+   "visitante": "Benetton Treviso",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.1855,
+   "pv": 0.8145,
+   "elo_l": 1223,
+   "elo_v": 1449,
+   "bal_l": [
+    0,
+    6
+   ],
+   "bal_v": [
+    1,
+    3
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604083",
+   "fecha": "2026-12-19T14:00:00Z",
+   "local": "Stormers",
+   "visitante": "Lions",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8407,
+   "pv": 0.1593,
+   "elo_l": 1611,
+   "elo_v": 1541,
+   "bal_l": [
+    4,
+    2
+   ],
+   "bal_v": [
+    3,
+    3
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604084",
+   "fecha": "2026-12-19T15:00:00Z",
+   "local": "Cardiff Blues",
+   "visitante": "Dragons",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8104,
+   "pv": 0.1896,
+   "elo_l": 1485,
+   "elo_v": 1331,
+   "bal_l": [
+    3,
+    3
+   ],
+   "bal_v": [
+    2,
+    3
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604085",
+   "fecha": "2026-12-19T16:30:00Z",
+   "local": "Sharks",
+   "visitante": "Bulls",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6284,
+   "pv": 0.3716,
+   "elo_l": 1636,
+   "elo_v": 1615,
+   "bal_l": [
+    5,
+    1
+   ],
+   "bal_v": [
+    4,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604086",
+   "fecha": "2026-12-19T17:30:00Z",
+   "local": "Leinster",
+   "visitante": "Glasgow Warriors",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.747,
+   "pv": 0.253,
+   "elo_l": 1711,
+   "elo_v": 1661,
+   "bal_l": [
+    4,
+    2
+   ],
+   "bal_v": [
+    4,
+    0
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "604087",
+   "fecha": "2026-12-19T19:45:00Z",
+   "local": "Connacht",
+   "visitante": "Edinburgh",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5451,
+   "pv": 0.4549,
+   "elo_l": 1524,
+   "elo_v": 1517,
+   "bal_l": [
+    3,
+    3
+   ],
+   "bal_v": [
+    5,
+    1
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "604078",
@@ -197,7 +382,7 @@
   }
  ],
  "directo": {
-  "total": 8,
+  "total": 16,
   "resueltas": 8,
   "aciertos": 5,
   "acierto": 0.625,

@@ -9,7 +9,7 @@
         last:"Latest results",hit:"✅ correct",miss:"❌ wrong",
         lock:"🔒 %n more picks today for Premium members",
         prem:"💎 Get every pick in your private Telegram and inbox",premb:"Go Premium",freeb:"Create a free account",
-        loading:"Loading today's picks…",when:"Updated",tz:"times in your local time zone"},
+        loading:"Loading today's picks…",when:"Updated",tz:"All game times in Eastern Time (ET)."},
     es:{pick:"Pronóstico",win:"de probabilidad",odds:"mejor cuota encontrada",home:"Local",away:"Visitante",draw:"Empate",
         none:"No hay partidos en los próximos 3 días. Esta página se actualiza sola cada pocas horas con los siguientes.",
         rec:"Acierto en directo en esta liga",recn:"pronósticos publicados antes del partido y ya resueltos",
@@ -22,7 +22,10 @@
   function us(d){ if(!d||d<=1) return ""; return d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1)); }
   function dec(d){ return L==="es"?d.toFixed(2).replace(".",","):d.toFixed(2); }
   function cuota(c){ if(!c||!c.c) return ""; return L==="en"?us(c.c)+" ("+esc(c.casa)+")":dec(c.c)+" · "+us(c.c)+" ("+esc(c.casa)+")"; }
-  function hora(f){ var d=new Date(f); return d.toLocaleString(L==="en"?"en-US":"es-ES",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}); }
+  var OPH={weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"};
+  function local(f){ return new Date(f).toLocaleString(L==="en"?"en-US":"es-ES",OPH); }
+  /* En ingles (publico de EE. UU.) la hora va en hora del Este (ET), como en ESPN o las casas de EE. UU.; la hora local queda al pasar el raton. */
+  function hora(f){ if(L!=="en") return local(f); try{ return new Date(f).toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"; }catch(e){ return local(f); } }
   function dentro(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
   function get(f){ return fetch("data/"+f+".json?v="+Math.floor(Date.now()/600000)).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }); }
 
@@ -65,7 +68,7 @@
       R.px.forEach(function(x,i){
         if(i>=vis+3) return;
         var lock=i>=vis;
-        h+='<tr'+(lock?' class="lp-lock"':'')+'><td class="lp-h">'+esc(hora(x.t))+'</td><td>'+esc(x.a)+' – '+esc(x.b)+'<br><small>'+esc(x.comp)+'</small></td>'
+        h+='<tr'+(lock?' class="lp-lock"':'')+'><td class="lp-h" title="'+esc(local(x.t))+'">'+esc(hora(x.t))+'</td><td>'+esc(x.a)+' – '+esc(x.b)+'<br><small>'+esc(x.comp)+'</small></td>'
           +'<td><b>'+esc(x.pick)+'</b>'+(x.c?'<br><small>'+TX.odds+': '+cuota(x.c)+'</small>':'')+'</td><td class="lp-p">'+pc(x.p)+'</td></tr>';
       });
       h+='</table>';
@@ -73,6 +76,7 @@
       h+='<p class="lp-tz">'+TX.tz+'</p>';
     }
     el.innerHTML=h;
+    var tzs=document.getElementById("lp-tzs"); if(tzs&&R.px.length) tzs.parentNode.removeChild(tzs);
     var r=document.getElementById("lp-rec");
     if(r) r.innerHTML=R.rec.n?'<div class="lp-k"><b>'+pc(R.rec.a/R.rec.n)+'</b><span>'+TX.rec+' · '+R.rec.n+' '+TX.recn+'</span></div>':"";
     var u=document.getElementById("lp-ult");
