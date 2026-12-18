@@ -4,7 +4,7 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 
 | # | Motor | Rol | Qué vigila | Frecuencia | Último estado |
 |---|---|---|---|---|---|
-| 1 | ancho_completo_diario | Ingeniería Web | Ancho completo (regla del dueno) en la seccion diario | semanal | aviso · 36 paginas con ancho fijo en px en diario (regla: ocupar todo el ancho) |
+| 1 | ancho_completo_diario | Ingeniería Web | Ancho completo (regla del dueno) en la seccion diario | semanal | aviso · 38 paginas con ancho fijo en px en diario (regla: ocupar todo el ancho) |
 | 2 | ancho_completo_picks | Ingeniería Web | Ancho completo (regla del dueno) en la seccion picks | semanal | pendiente ·  |
 | 3 | ancho_completo_pronosticos | Ingeniería Web | Ancho completo (regla del dueno) en la seccion pronosticos | semanal | pendiente ·  |
 | 4 | ancho_completo_raiz | Ingeniería Web | Ancho completo (regla del dueno) en la seccion (raíz) | semanal | pendiente ·  |
@@ -24,9 +24,9 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 18 | enlace_externo_seguro_pronosticos | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion pronosticos | semanal | pendiente ·  |
 | 19 | enlace_externo_seguro_raiz | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion (raíz) | semanal | pendiente ·  |
 | 20 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | pendiente ·  |
-| 21 | enlaces_rotos_diario | Ingeniería Web | Enlaces internos rotos en la sección diario | diaria | aviso · 566 enlaces internos rotos en diario |
-| 22 | enlaces_rotos_picks | Ingeniería Web | Enlaces internos rotos en la sección picks | diaria | aviso · 136 enlaces internos rotos en picks |
-| 23 | enlaces_rotos_pronosticos | Ingeniería Web | Enlaces internos rotos en la sección pronosticos | diaria | aviso · 136 enlaces internos rotos en pronosticos |
+| 21 | enlaces_rotos_diario | Ingeniería Web | Enlaces internos rotos en la sección diario | diaria | aviso · 600 enlaces internos rotos en diario |
+| 22 | enlaces_rotos_picks | Ingeniería Web | Enlaces internos rotos en la sección picks | diaria | aviso · 147 enlaces internos rotos en picks |
+| 23 | enlaces_rotos_pronosticos | Ingeniería Web | Enlaces internos rotos en la sección pronosticos | diaria | aviso · 147 enlaces internos rotos en pronosticos |
 | 24 | enlaces_rotos_raiz | Ingeniería Web | Enlaces internos rotos en la sección (raíz) | diaria | aviso · 15 enlaces internos rotos en (raíz) |
 | 25 | favicon | Ingeniería Web | Favicon declarado en todas las páginas | mensual | pendiente ·  |
 | 26 | feed_valido | Analista de Datos | Feeds RSS/Atom con XML válido | semanal | pendiente ·  |
@@ -80,7 +80,7 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 74 | open_graph_picks | Jefa de SEO | Open Graph para compartir en redes en la sección picks | semanal | pendiente ·  |
 | 75 | open_graph_pronosticos | Jefa de SEO | Open Graph para compartir en redes en la sección pronosticos | semanal | pendiente ·  |
 | 76 | open_graph_raiz | Jefa de SEO | Open Graph para compartir en redes en la sección (raíz) | semanal | pendiente ·  |
-| 77 | predicciones_frescas | Analista de Datos | El motor de predicción está activo y al día | diaria | ok · Motor de predicción activo (ajustado: 2026-12-11 11:43 UTC) |
+| 77 | predicciones_frescas | Analista de Datos | El motor de predicción está activo y al día | diaria | ok · Motor de predicción activo (ajustado: 2026-12-18 13:39 UTC) |
 | 78 | robots_sitemap | Cumplimiento y Transparencia | robots.txt presente y con el sitemap indicado | semanal | pendiente ·  |
 | 79 | seo_meta_diario | Jefa de SEO | Meta descripción en la sección diario | semanal | pendiente ·  |
 | 80 | seo_meta_picks | Jefa de SEO | Meta descripción en la sección picks | semanal | pendiente ·  |
@@ -90,7 +90,7 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 84 | seo_titulos_picks | Jefa de SEO | Títulos <title> mejorables en la sección picks | semanal | pendiente ·  |
 | 85 | seo_titulos_pronosticos | Jefa de SEO | Títulos <title> mejorables en la sección pronosticos | semanal | pendiente ·  |
 | 86 | seo_titulos_raiz | Jefa de SEO | Títulos <title> mejorables en la sección (raíz) | semanal | pendiente ·  |
-| 87 | sin_placeholder_diario | Jefa de SEO | Sin texto de relleno en la seccion diario | semanal | aviso · 17 paginas con texto de relleno o pendiente en diario |
+| 87 | sin_placeholder_diario | Jefa de SEO | Sin texto de relleno en la seccion diario | semanal | aviso · 18 paginas con texto de relleno o pendiente en diario |
 | 88 | sin_placeholder_picks | Jefa de SEO | Sin texto de relleno en la seccion picks | semanal | pendiente ·  |
 | 89 | sin_placeholder_pronosticos | Jefa de SEO | Sin texto de relleno en la seccion pronosticos | semanal | pendiente ·  |
 | 90 | sin_placeholder_raiz | Jefa de SEO | Sin texto de relleno en la seccion (raíz) | semanal | pendiente ·  |
