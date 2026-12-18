@@ -2,6 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/equipos.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/equipos.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/equipos.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -30,7 +34,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:14p
 .right a{color:var(--blue);text-decoration:none;font-weight:600;font-size:14px}
 .lang button{background:var(--card);color:var(--mut);border:1px solid var(--line);padding:6px 12px;cursor:pointer;font-weight:600}
 .lang button.on{color:var(--bg);background:var(--acc);border-color:var(--acc)}
-main{max-width:1000px;margin:0 auto;padding:22px 20px}
+main{width:100%;max-width:none;margin:0 auto;padding:22px 20px;padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px)}
 h1{font-size:26px;margin:6px 0}
 .lead{color:var(--mut);font-size:14px;margin-bottom:10px}
 .ligas{display:flex;gap:8px;margin:12px 0 4px;overflow-x:auto;padding-bottom:4px}
@@ -128,13 +132,13 @@ footer a{color:var(--blue)}
   <div class="lead" id="lead"></div>
   <div class="ligas" id="ligas"></div>
   <div class="tabs">
-    <button class="tb" id="t-pred" onclick="go('pred')"></button>
-    <button class="tb" id="t-stats" onclick="go('stats')"></button>
-    <button class="tb" id="t-rank" onclick="go('rank')"></button>
+    <button class="tb" id="t-pred" onclick="go('pred')">Pronósticos</button>
+    <button class="tb" id="t-stats" onclick="go('stats')">Estadísticas</button>
+    <button class="tb" id="t-rank" onclick="go('rank')">Clasificación</button>
   </div>
   <div id="m"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no son garantía de resultados · Statistical probabilities, not guarantees.</footer>
 
 <script src="nav.js"></script>
 <script>
@@ -211,7 +215,7 @@ es:{nodata:"Sin datos",all:"Todas",dep_baloncesto:"Baloncesto",dep_hockey:"Hocke
  h_rank:"Fuerza actual de los equipos",n_rank:"Rating Elo después del último partido. 1505 es la media de la liga; 100 puntos más equivalen a ganar cerca del 64 % de los partidos contra ese rival en campo neutral.",
  th_team:"Equipo",th_elo:"Rating",th_rec:"Balance temporada",
  method:"Método: Elo con ventaja de campo, ajuste por margen de victoria y regresión hacia la media al empezar cada temporada. Los parámetros se fijaron antes de ver los resultados (valores publicados por FiveThirtyEight) y no se han ajustado para mejorar las cifras. No se usan lesiones, descansos ni cuotas como entrada.",
- foot:"Solo para mayores de 18 años. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad. Resultados y calendario:",
+ foot:"Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER. Los resultados pasados no garantizan resultados futuros. Juega con responsabilidad. Resultados y calendario:",
  empty:"Todavía no hay datos. Se generan al ejecutar el motor."},
 en:{nodata:"No data",all:"All",dep_baloncesto:"Basketball",dep_hockey:"Hockey",dep_americano:"American football",dep_mma:"MMA",dep_beisbol:"Baseball",dep_voleibol:"Volleyball",dep_rugby:"Rugby",dep_esports:"Esports",
  lead_beisbol:"Win probability in MLB from our own engine: team strength (Elo), home advantage, rest and recent form, built on real results.",
@@ -258,7 +262,7 @@ en:{nodata:"No data",all:"All",dep_baloncesto:"Basketball",dep_hockey:"Hockey",d
  h_rank:"Current team strength",n_rank:"Elo rating after the latest game. 1505 is the league average; 100 points more means winning about 64% of games against that opponent on a neutral site.",
  th_team:"Team",th_elo:"Rating",th_rec:"Season record",
  method:"Method: Elo with home advantage, margin-of-victory adjustment and regression to the mean at the start of each season. Parameters were fixed before seeing the results (values published by FiveThirtyEight) and have not been tuned to improve the figures. Injuries, rest and odds are not used as inputs.",
- foot:"18+ only. Past results do not guarantee future results. Please gamble responsibly. Results and schedule:",
+ foot:"18+ only (21+ in most US states). Gambling problem? Call or text 1-800-GAMBLER · Spain: 900 200 225. Past results do not guarantee future results. Please gamble responsibly. Results and schedule:",
  empty:"No data yet. It is generated when the engine runs."}
 };
 var lang="es", tab="pred", dep="baloncesto", liga="todas";
@@ -313,7 +317,7 @@ function partido(p,conCuotas){
     +'<div class="v'+(!bL?' best':'')+'"><b>'+pc(p.pv)+'</b><small>'+odd(p.pv)+'</small></div>'
     +'<span class="pl2"><span class="tm">'+esc(p.visitante)+'</span>'+(vV?'<span class="vb">'+t("vbadge")+'</span>':'')+'<span class="sub">'+t("rec")+' '+bal(p.bal_v)+'</span></span></div>';
   if(c && c.mejor && c.mercado && c.ev){
-    o+='<div class="cq">'+t("bestodds")+': <b>'+dec(c.mejor.L.c,2)+'</b> ('+esc(c.mejor.L.casa)+') · <b>'+dec(c.mejor.V.c,2)+'</b> ('+esc(c.mejor.V.casa)+')<br>'
+    o+='<div class="cq">'+t("bestodds")+': <b>'+dec(c.mejor.L.c,2)+'</b> ('+esc((window.seCasa?seCasa(c.mejor.L.casa,lang):c.mejor.L.casa))+') · <b>'+dec(c.mejor.V.c,2)+'</b> ('+esc((window.seCasa?seCasa(c.mejor.V.casa,lang):c.mejor.V.casa))+')<br>'
       +t("market")+': '+pc(c.mercado.L)+' / '+pc(c.mercado.V)+' · '+t("edge")+': <b>'+(c.ev.L>=0?"+":"")+dec(c.ev.L*100,1)+'%</b> / <b>'+(c.ev.V>=0?"+":"")+dec(c.ev.V*100,1)+'%</b></div>';
   } else if(conCuotas!==false){ o+='<div class="cq">'+t("nocuota")+'</div>'; }
   return o+'</div>';

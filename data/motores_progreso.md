@@ -1,0 +1,12 @@
+# Progreso de la fábrica de motores — SportEVLab
+- 2026-12-16: +12 motores nuevos → total 12/200  (SportEVLab)
+- 2026-12-16: +12 motores nuevos → total 24/200  (SportEVLab)
+- 2026-12-16: +15 motores nuevos → total 39/200  (SportEVLab)
+- 2026-12-16: +15 motores nuevos → total 54/200  (SportEVLab)
+- 2026-12-16: +15 motores nuevos → total 69/200  (SportEVLab)
+- 2026-12-16: +15 motores nuevos → total 84/200  (SportEVLab)
+- 2026-12-16: +15 motores nuevos → total 99/200  (SportEVLab)
+- 2026-12-16: +7 motores nuevos → total 106/200  (SportEVLab)
+- 2026-12-16: +0 motores nuevos → total 106/200  (SportEVLab)
+- 2026-12-17: +0 motores nuevos → total 106/200  (SportEVLab)
+- 2026-12-18: +0 motores nuevos → total 106/200  (SportEVLab)

@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "9 paginas con ancho fijo en px en pronosticos (regla: ocupar todo el ancho)",
+ "acciones": [
+  "Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"
+ ],
+ "muestra": [
+  "pronosticos/index.html",
+  "pronosticos/pronosticos-baloncesto-universitario-ncaa.html",
+  "pronosticos/pronosticos-futbol-americano-universitario-ncaa.html",
+  "pronosticos/pronosticos-futbol-hoy.html",
+  "pronosticos/pronosticos-mlb-hoy.html",
+  "pronosticos/pronosticos-nba-hoy.html",
+  "pronosticos/pronosticos-nfl-hoy.html",
+  "pronosticos/pronosticos-nhl-hoy.html"
+ ],
+ "n": 9,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "ancho_completo_pronosticos",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · SportEVLab, Ingeniería Web"
+}

@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab Premium · Todos los pronósticos en Telegram y correo</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/premium.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/premium.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/premium.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/premium.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab Premium · Todos los pronósticos en Telegram y correo">
@@ -38,7 +42,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .btn.sec:hover{border-color:var(--acc)}
 .mini{color:var(--mut);font-size:13px;margin-top:10px}
 .precio{background:var(--card2);border:1px solid rgba(233,185,73,.35);border-radius:16px;padding:26px;text-align:center}
-.precio .p{font-size:56px;font-weight:900;color:#fff;line-height:1}
+.precio .p{font-size:56px;font-weight:900;color:var(--txt);line-height:1}
 .precio .p small{font-size:18px;color:var(--mut);font-weight:700}
 .precio ul{list-style:none;padding:0;margin:18px 0 0;text-align:left}
 .precio li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
@@ -79,7 +83,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
       <span class="tag">💎 SportEVLab Premium</span>
       <h1 id="h1"></h1>
       <p class="lead" id="lead"></p>
-      <div class="cta"><a class="btn pri" id="b1" href="cuenta.html#avisos"></a><a class="btn sec" id="b2" href="records.html"></a></div>
+      <div class="cta"><a class="btn pri" id="b1" href="cuenta.html#avisos">💎 Hazte Premium</a><a class="btn sec" id="b2" href="records.html">🏆 Ver nuestros resultados</a></div>
       <div class="mini" id="mini"></div>
       <div class="pronto hide" id="pronto"></div>
     </div>

@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab · En directo</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/directo.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/directo.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/directo.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/directo.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab · En directo">
@@ -244,7 +248,7 @@ function prediccion(e){
     if(m.over25!=null) ex.push(t("o25")+' '+pc(m.over25));
     if(m.btts!=null) ex.push(t("btts")+' '+pc(m.btts));
     var cq=CUOTAS[String(p.id)], mj=cq&&cq.mejor&&cq.mejor[c.k];
-    if(mj) ex.push(t("odds")+' '+dec(mj.c,2)+(mj.casa?' '+t("at")+' '+esc(mj.casa):''));
+    if(mj) ex.push(t("odds")+' '+dec(mj.c,2)+(mj.casa?' '+t("at")+' '+esc((window.seCasa?seCasa(mj.casa,lang):mj.casa)):''));
     else if(p.cuota_guardada&&p.cuota_guardada[c.k]) ex.push(t("odds")+' '+dec(p.cuota_guardada[c.k],2));
   } else {
     bar='<i class="s1" style="width:'+pc(c.o["1"])+'"></i><i class="s2" style="width:'+pc(c.o["2"])+'"></i>';
@@ -252,7 +256,7 @@ function prediccion(e){
     if(p.elo_l) ex.push(t("elo")+' '+p.elo_l+' – '+p.elo_v);
     if(p.bal_l&&(p.bal_l[0]+p.bal_l[1]+p.bal_v[0]+p.bal_v[1])>0) ex.push(t("rec")+' '+p.bal_l[0]+'-'+p.bal_l[1]+' / '+p.bal_v[0]+'-'+p.bal_v[1]);
     var kk=c.k==="1"?"L":"V", mj2=p.cuota&&p.cuota.mejor&&p.cuota.mejor[kk];
-    if(mj2) ex.push(t("odds")+' '+dec(mj2.c,2)+(mj2.casa?' '+t("at")+' '+esc(mj2.casa):''));
+    if(mj2) ex.push(t("odds")+' '+dec(mj2.c,2)+(mj2.casa?' '+t("at")+' '+esc((window.seCasa?seCasa(mj2.casa,lang):mj2.casa)):''));
   }
   return '<div class="pr"'+lab+'><div class="top"><b>'+esc(nom)+'</b><span class="n">'+pc(c.prob)+'</span></div>'
     +'<div class="pb">'+bar+'</div><div>'+leg+(tag?' &nbsp;'+tag:'')+'</div>'
