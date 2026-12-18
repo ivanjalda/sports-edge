@@ -23,7 +23,7 @@ jobs:
     env:
       SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Preparar
         run: pip install -q firebase-admin || true
       - name: Analitica y prevision semanal

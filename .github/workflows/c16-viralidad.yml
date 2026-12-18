@@ -23,7 +23,7 @@ jobs:
     env:
       SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Viralidad
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
