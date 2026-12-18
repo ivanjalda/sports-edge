@@ -1,165 +1,15 @@
 {
- "actualizado": "2026-12-17 14:03 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "Euroliga",
- "datos_hasta": "2026-12-16T19:30:00Z",
+ "datos_hasta": "2026-12-17T19:45:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
  },
  "con_cuotas": true,
- "proximo": "2026-12-17T18:00:00Z",
+ "proximo": "2026-12-18T17:30:00Z",
  "predicciones": [
-  {
-   "id": "E2026_171",
-   "fecha": "2026-12-17T18:00:00Z",
-   "local": "Hapoel IBI Tel Aviv",
-   "visitante": "Zalgiris Kaunas",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6511,
-   "pv": 0.3489,
-   "elo_l": 1521,
-   "elo_v": 1513,
-   "bal_l": [
-    8,
-    9
-   ],
-   "bal_v": [
-    9,
-    8
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_173",
-   "fecha": "2026-12-17T19:00:00Z",
-   "local": "Fenerbahce Tarfin Istanbul",
-   "visitante": "Maccabi Rapyd Tel Aviv",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.816,
-   "pv": 0.184,
-   "elo_l": 1565,
-   "elo_v": 1406,
-   "bal_l": [
-    12,
-    5
-   ],
-   "bal_v": [
-    4,
-    13
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_172",
-   "fecha": "2026-12-17T19:00:00Z",
-   "local": "LDLC ASVEL Villeurbanne",
-   "visitante": "Dubai Basketball",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3424,
-   "pv": 0.6576,
-   "elo_l": 1345,
-   "elo_v": 1559,
-   "bal_l": [
-    4,
-    13
-   ],
-   "bal_v": [
-    11,
-    6
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 3.9,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 1.33,
-      "casa": "1xBet"
-     }
-    },
-    "mercado": {
-     "L": 0.2689,
-     "V": 0.7311
-    },
-    "casas": 21,
-    "ev": {
-     "L": 0.3354,
-     "V": -0.1254
-    },
-    "valor": [],
-    "actualizado": "2026-12-17 14:03 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-16 02:54 UTC",
-    "valor": [],
-    "L": 2.57,
-    "V": 1.56
-   }
-  },
-  {
-   "id": "E2026_174",
-   "fecha": "2026-12-17T19:45:00Z",
-   "local": "Real Madrid",
-   "visitante": "Valencia Basket",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6599,
-   "pv": 0.3401,
-   "elo_l": 1615,
-   "elo_v": 1599,
-   "bal_l": [
-    9,
-    8
-   ],
-   "bal_v": [
-    12,
-    5
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.43,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 3.2,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.6876,
-     "V": 0.3124
-    },
-    "casas": 21,
-    "ev": {
-     "L": -0.0563,
-     "V": 0.0883
-    },
-    "valor": [],
-    "actualizado": "2026-12-17 14:03 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-16 02:54 UTC",
-    "valor": [],
-    "L": 1.46,
-    "V": 2.9
-   }
-  },
   {
    "id": "E2026_176",
    "fecha": "2026-12-18T17:30:00Z",
@@ -300,6 +150,156 @@
   }
  ],
  "recientes": [
+  {
+   "id": "E2026_174",
+   "fecha": "2026-12-17T19:45:00Z",
+   "local": "Real Madrid",
+   "visitante": "Valencia Basket",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6599,
+   "pv": 0.3401,
+   "elo_l": 1615,
+   "elo_v": 1599,
+   "bal_l": [
+    9,
+    8
+   ],
+   "bal_v": [
+    12,
+    5
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "L",
+   "marcador": "107-101",
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.43,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 3.2,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.6876,
+     "V": 0.3124
+    },
+    "casas": 21,
+    "ev": {
+     "L": -0.0563,
+     "V": 0.0883
+    },
+    "valor": [],
+    "actualizado": "2026-12-17 14:03 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-16 02:54 UTC",
+    "valor": [],
+    "L": 1.46,
+    "V": 2.9
+   }
+  },
+  {
+   "id": "E2026_173",
+   "fecha": "2026-12-17T19:00:00Z",
+   "local": "Fenerbahce Tarfin Istanbul",
+   "visitante": "Maccabi Rapyd Tel Aviv",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.816,
+   "pv": 0.184,
+   "elo_l": 1565,
+   "elo_v": 1406,
+   "bal_l": [
+    12,
+    5
+   ],
+   "bal_v": [
+    4,
+    13
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "L",
+   "marcador": "98-85"
+  },
+  {
+   "id": "E2026_172",
+   "fecha": "2026-12-17T19:00:00Z",
+   "local": "LDLC ASVEL Villeurbanne",
+   "visitante": "Dubai Basketball",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3424,
+   "pv": 0.6576,
+   "elo_l": 1345,
+   "elo_v": 1559,
+   "bal_l": [
+    4,
+    13
+   ],
+   "bal_v": [
+    11,
+    6
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "V",
+   "marcador": "85-101",
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 3.9,
+      "casa": "Betfair"
+     },
+     "V": {
+      "c": 1.33,
+      "casa": "1xBet"
+     }
+    },
+    "mercado": {
+     "L": 0.2689,
+     "V": 0.7311
+    },
+    "casas": 21,
+    "ev": {
+     "L": 0.3354,
+     "V": -0.1254
+    },
+    "valor": [],
+    "actualizado": "2026-12-17 14:03 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-16 02:54 UTC",
+    "valor": [],
+    "L": 2.57,
+    "V": 1.56
+   }
+  },
+  {
+   "id": "E2026_171",
+   "fecha": "2026-12-17T18:00:00Z",
+   "local": "Hapoel IBI Tel Aviv",
+   "visitante": "Zalgiris Kaunas",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6511,
+   "pv": 0.3489,
+   "elo_l": 1521,
+   "elo_v": 1513,
+   "bal_l": [
+    8,
+    9
+   ],
+   "bal_v": [
+    9,
+    8
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "V",
+   "marcador": "109-110"
+  },
   {
    "id": "E2026_168",
    "fecha": "2026-12-16T19:30:00Z",
@@ -783,139 +783,18 @@
    "creada": "2026-12-09 07:06 UTC",
    "resultado": "V",
    "marcador": "104-117"
-  },
-  {
-   "id": "E2026_153",
-   "fecha": "2026-12-10T19:30:00Z",
-   "local": "Armani Olimpia Milan",
-   "visitante": "FC Bayern Munich",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7023,
-   "pv": 0.2977,
-   "elo_l": 1478,
-   "elo_v": 1429,
-   "bal_l": [
-    5,
-    10
-   ],
-   "bal_v": [
-    4,
-    11
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "L",
-   "marcador": "81-66"
-  },
-  {
-   "id": "E2026_151",
-   "fecha": "2026-12-10T18:45:00Z",
-   "local": "Hapoel IBI Tel Aviv",
-   "visitante": "LDLC ASVEL Villeurbanne",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8208,
-   "pv": 0.1792,
-   "elo_l": 1521,
-   "elo_v": 1357,
-   "bal_l": [
-    7,
-    8
-   ],
-   "bal_v": [
-    4,
-    11
-   ],
-   "creada": "2026-12-08 19:25 UTC",
-   "resultado": "L",
-   "marcador": "110-81",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 4.6,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 1.26,
-      "casa": "1xBet"
-     }
-    },
-    "mercado": {
-     "L": 0.7763,
-     "V": 0.2237
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.0342,
-     "V": -0.1757
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 03:00 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-08 19:25 UTC",
-    "valor": [],
-    "L": 1.24,
-    "V": 4.9
-   }
-  },
-  {
-   "id": "E2026_152",
-   "fecha": "2026-12-10T18:00:00Z",
-   "local": "Zalgiris Kaunas",
-   "visitante": "Kosner Baskonia Vitoria-Gasteiz",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7857,
-   "pv": 0.2143,
-   "elo_l": 1522,
-   "elo_v": 1397,
-   "bal_l": [
-    8,
-    7
-   ],
-   "bal_v": [
-    3,
-    12
-   ],
-   "creada": "2026-12-08 19:25 UTC",
-   "resultado": "V",
-   "marcador": "93-107"
-  },
-  {
-   "id": "E2026_155",
-   "fecha": "2026-12-10T17:45:00Z",
-   "local": "Fenerbahce Tarfin Istanbul",
-   "visitante": "Anadolu Efes Istanbul",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.725,
-   "pv": 0.275,
-   "elo_l": 1554,
-   "elo_v": 1486,
-   "bal_l": [
-    10,
-    5
-   ],
-   "bal_v": [
-    6,
-    9
-   ],
-   "creada": "2026-12-08 19:25 UTC",
-   "resultado": "L",
-   "marcador": "86-79"
   }
  ],
  "directo": {
   "total": 80,
-  "resueltas": 70,
-  "aciertos": 41,
-  "acierto": 0.5857,
+  "resueltas": 74,
+  "aciertos": 44,
+  "acierto": 0.5946,
   "ic": [
-   0.4688,
-   0.6937
+   0.4808,
+   0.6991
   ],
-  "brier": 0.2383,
+  "brier": 0.2348,
   "apuestas": 1,
   "ganadas": 1,
   "roi": 1.96
@@ -929,15 +808,15 @@
   },
   {
    "equipo": "Real Madrid",
-   "elo": 1615,
-   "g": 9,
+   "elo": 1619,
+   "g": 10,
    "p": 8
   },
   {
    "equipo": "Valencia Basket",
-   "elo": 1599,
+   "elo": 1595,
    "g": 12,
-   "p": 5
+   "p": 6
   },
   {
    "equipo": "Panathinaikos AKTOR Athens",
@@ -946,22 +825,22 @@
    "p": 5
   },
   {
-   "equipo": "Fenerbahce Beko Istanbul",
-   "elo": 1567,
-   "g": 0,
-   "p": 0
-  },
-  {
    "equipo": "Fenerbahce Tarfin Istanbul",
-   "elo": 1565,
-   "g": 12,
+   "elo": 1568,
+   "g": 13,
    "p": 5
   },
   {
    "equipo": "Dubai Basketball",
-   "elo": 1559,
-   "g": 11,
+   "elo": 1568,
+   "g": 12,
    "p": 6
+  },
+  {
+   "equipo": "Fenerbahce Beko Istanbul",
+   "elo": 1567,
+   "g": 0,
+   "p": 0
   },
   {
    "equipo": "Crvena Zvezda Meridianbet Belgrade",
@@ -982,28 +861,28 @@
    "p": 7
   },
   {
-   "equipo": "Hapoel IBI Tel Aviv",
-   "elo": 1521,
-   "g": 8,
-   "p": 9
-  },
-  {
    "equipo": "FC Barcelona",
    "elo": 1520,
    "g": 8,
    "p": 9
   },
   {
+   "equipo": "Zalgiris Kaunas",
+   "elo": 1519,
+   "g": 10,
+   "p": 8
+  },
+  {
+   "equipo": "Hapoel IBI Tel Aviv",
+   "elo": 1516,
+   "g": 8,
+   "p": 10
+  },
+  {
    "equipo": "Partizan Mozzart Bet Belgrade",
    "elo": 1515,
    "g": 10,
    "p": 7
-  },
-  {
-   "equipo": "Zalgiris Kaunas",
-   "elo": 1513,
-   "g": 9,
-   "p": 8
   },
   {
    "equipo": "Cazoo Baskonia Vitoria-Gasteiz",
@@ -1079,9 +958,9 @@
   },
   {
    "equipo": "Maccabi Rapyd Tel Aviv",
-   "elo": 1406,
+   "elo": 1402,
    "g": 4,
-   "p": 13
+   "p": 14
   },
   {
    "equipo": "ALBA Berlin",
@@ -1091,9 +970,9 @@
   },
   {
    "equipo": "LDLC ASVEL Villeurbanne",
-   "elo": 1345,
+   "elo": 1337,
    "g": 4,
-   "p": 13
+   "p": 14
   }
  ]
 }

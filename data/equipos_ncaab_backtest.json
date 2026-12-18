@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-17 14:03 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-12-17T03:30:00Z",
+ "datos_hasta": "2026-12-18T00:00:00Z",
  "total": {
-  "n": 7882,
-  "aciertos": 5737,
+  "n": 7884,
+  "aciertos": 5739,
   "acierto": 0.7279,
   "ic": [
-   0.7179,
+   0.718,
    0.7376
   ],
   "brier": 0.1777
  },
  "base_local": {
-  "n": 7882,
-  "acierto": 0.6621
+  "n": 7884,
+  "acierto": 0.6622
  },
  "base_balance": {
-  "n": 5523,
-  "acierto": 0.6687,
-  "nuestro": 0.7072
+  "n": 5525,
+  "acierto": 0.6688,
+  "nuestro": 0.7073
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 6237,
+   "n": 6239,
    "conf": 0.7883,
    "acierto": 0.777,
    "ic": [
-    0.7665,
-    0.7871
+    0.7666,
+    0.7872
    ]
   },
   {
    "min": 0.7,
-   "n": 4550,
+   "n": 4552,
    "conf": 0.8395,
    "acierto": 0.8273,
    "ic": [
-    0.816,
+    0.8161,
     0.838
    ]
   },
   {
    "min": 0.8,
-   "n": 2897,
+   "n": 2899,
    "conf": 0.8902,
-   "acierto": 0.8902,
+   "acierto": 0.8903,
    "ic": [
-    0.8783,
-    0.9011
+    0.8784,
+    0.9012
    ]
   }
  ],
@@ -79,16 +79,16 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 1654,
+   "n": 1655,
    "prometido": 0.8502,
-   "real": 0.8434
+   "real": 0.8435
   },
   {
    "desde": 90,
    "hasta": 100,
-   "n": 1243,
+   "n": 1244,
    "prometido": 0.9435,
-   "real": 0.9525
+   "real": 0.9526
   }
  ],
  "temporadas": {
@@ -103,24 +103,24 @@
    "brier": 0.1826
   },
   "2027": {
-   "n": 2030,
-   "aciertos": 1516,
-   "acierto": 0.7468,
+   "n": 2032,
+   "aciertos": 1518,
+   "acierto": 0.747,
    "ic": [
-    0.7274,
-    0.7652
+    0.7277,
+    0.7655
    ],
-   "brier": 0.1635
+   "brier": 0.1633
   }
  },
  "fases": {
   "regular": {
-   "n": 7777,
-   "aciertos": 5670,
+   "n": 7779,
+   "aciertos": 5672,
    "acierto": 0.7291,
    "ic": [
-    0.7191,
-    0.7388
+    0.7192,
+    0.7389
    ],
    "brier": 0.1773
   },
@@ -137,8 +137,8 @@
  },
  "elige": {
   "local": {
-   "n": 6052,
-   "aciertos": 4563,
+   "n": 6054,
+   "aciertos": 4565,
    "acierto": 0.754,
    "ic": [
     0.743,
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-18T00:00:00Z",
+   "local": "Nebraska Cornhuskers",
+   "visitante": "Mount St. Mary's Mountaineers",
+   "marcador": "105-47",
+   "fav": "Nebraska Cornhuskers",
+   "pp": 0.9759,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-17T23:00:00Z",
+   "local": "Murray State Racers",
+   "visitante": "Illinois State Redbirds",
+   "marcador": "95-69",
+   "fav": "Murray State Racers",
+   "pp": 0.8049,
+   "ok": true
+  },
   {
    "fecha": "2026-12-17T03:30:00Z",
    "local": "Oregon Ducks",
@@ -209,7 +227,7 @@
    "visitante": "Utah Valley Wolverines",
    "marcador": "87-53",
    "fav": "Boise State Broncos",
-   "pp": 0.8024,
+   "pp": 0.8023,
    "ok": true
   },
   {
@@ -227,7 +245,7 @@
    "visitante": "San Francisco Dons",
    "marcador": "52-64",
    "fav": "Texas State Bobcats",
-   "pp": 0.8358,
+   "pp": 0.8357,
    "ok": false
   },
   {
@@ -299,7 +317,7 @@
    "visitante": "Lipscomb Bisons",
    "marcador": "97-81",
    "fav": "Western Kentucky Hilltoppers",
-   "pp": 0.8445,
+   "pp": 0.8444,
    "ok": true
   },
   {
@@ -308,7 +326,7 @@
    "visitante": "South Carolina State Bulldogs",
    "marcador": "74-63",
    "fav": "Chattanooga Mocs",
-   "pp": 0.8721,
+   "pp": 0.872,
    "ok": true
   },
   {
@@ -344,7 +362,7 @@
    "visitante": "Canisius Golden Griffins",
    "marcador": "104-47",
    "fav": "Syracuse Orange",
-   "pp": 0.9687,
+   "pp": 0.9686,
    "ok": true
   },
   {
@@ -364,24 +382,6 @@
    "fav": "Miami (OH) RedHawks",
    "pp": 0.6495,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-17T00:00:00Z",
-   "local": "St. Bonaventure Bonnies",
-   "visitante": "UAlbany Great Danes",
-   "marcador": "77-60",
-   "fav": "St. Bonaventure Bonnies",
-   "pp": 0.9408,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-17T00:00:00Z",
-   "local": "North Florida Ospreys",
-   "visitante": "Charleston Southern Buccaneers",
-   "marcador": "91-86",
-   "fav": "Charleston Southern Buccaneers",
-   "pp": 0.504,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 16.209,
+  "sd": 16.213,
   "motor": {
-   "n": 7882,
+   "n": 7884,
    "acierto": 0.7279,
    "brier": 0.1777,
-   "logloss": 0.5265
+   "logloss": 0.5264
   },
   "elo_basico": {
-   "n": 7882,
+   "n": 7884,
    "acierto": 0.7166,
    "brier": 0.1853,
-   "logloss": 0.5498
+   "logloss": 0.5497
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 7882,
-   "acierto": 0.6621
+   "n": 7884,
+   "acierto": 0.6622
   },
   "temporadas_prueba": [
    2026,

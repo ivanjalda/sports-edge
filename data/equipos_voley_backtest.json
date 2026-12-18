@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17 14:03 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "NCAA",
  "desde": "20250822",
- "datos_hasta": "2026-12-13T20:30:00Z",
+ "datos_hasta": "2026-12-17T23:30:00Z",
  "total": {
-  "n": 10101,
-  "aciertos": 7443,
+  "n": 10102,
+  "aciertos": 7444,
   "acierto": 0.7369,
   "ic": [
    0.7282,
@@ -14,13 +14,13 @@
   "brier": 0.1738
  },
  "base_local": {
-  "n": 10101,
+  "n": 10102,
   "acierto": 0.5766
  },
  "base_balance": {
-  "n": 7955,
+  "n": 7956,
   "acierto": 0.6996,
-  "nuestro": 0.7542
+  "nuestro": 0.7543
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 2614,
-   "prometido": 0.5503,
-   "real": 0.5513
+   "n": 2615,
+   "prometido": 0.5502,
+   "real": 0.5514
   },
   {
    "desde": 60,
@@ -103,12 +103,12 @@
    "brier": 0.1766
   },
   "2026": {
-   "n": 5025,
-   "aciertos": 3721,
+   "n": 5026,
+   "aciertos": 3722,
    "acierto": 0.7405,
    "ic": [
-    0.7282,
-    0.7524
+    0.7283,
+    0.7525
    ],
    "brier": 0.171
   }
@@ -125,20 +125,20 @@
    "brier": 0.1739
   },
   "playoff": {
-   "n": 60,
-   "aciertos": 46,
-   "acierto": 0.7667,
+   "n": 61,
+   "aciertos": 47,
+   "acierto": 0.7705,
    "ic": [
-    0.6456,
-    0.8556
+    0.6509,
+    0.8581
    ],
-   "brier": 0.1543
+   "brier": 0.1554
   }
  },
  "elige": {
   "local": {
-   "n": 6192,
-   "aciertos": 4679,
+   "n": 6193,
+   "aciertos": 4680,
    "acierto": 0.7557,
    "ic": [
     0.7448,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-17T23:30:00Z",
+   "local": "Louisville Cardinals",
+   "visitante": "Penn State Nittany Lions",
+   "marcador": "3-0",
+   "fav": "Louisville Cardinals",
+   "pp": 0.533,
+   "ok": true
+  },
   {
    "fecha": "2026-12-13T20:30:00Z",
    "local": "Nebraska Cornhuskers",
@@ -373,15 +382,6 @@
    "fav": "Arizona State Sun Devils",
    "pp": 0.8614,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-05T01:00:00Z",
-   "local": "Vanderbilt Commodores",
-   "visitante": "Belmont Bruins",
-   "marcador": "3-0",
-   "fav": "Vanderbilt Commodores",
-   "pp": 0.8057,
-   "ok": true
   }
  ],
  "motor": {
@@ -396,13 +396,13 @@
   },
   "sd": 2.363,
   "motor": {
-   "n": 10101,
+   "n": 10102,
    "acierto": 0.7369,
    "brier": 0.1738,
    "logloss": 0.52
   },
   "elo_basico": {
-   "n": 10101,
+   "n": 10102,
    "acierto": 0.7312,
    "brier": 0.188,
    "logloss": 0.5591
@@ -415,7 +415,7 @@
    "descanso": false
   },
   "local": {
-   "n": 10101,
+   "n": 10102,
    "acierto": 0.5766
   },
   "temporadas_prueba": [

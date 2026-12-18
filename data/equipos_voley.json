@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-17 14:03 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-13T20:30:00Z",
- "dias_desde_datos": 3,
+ "datos_hasta": "2026-12-17T23:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-17T23:30:00Z",
+ "proximo": "2026-12-18T02:00:00Z",
  "predicciones": [
-  {
-   "id": "401933361",
-   "fecha": "2026-12-17T23:30:00Z",
-   "local": "Louisville Cardinals",
-   "visitante": "Penn State Nittany Lions",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.533,
-   "pv": 0.467,
-   "elo_l": 1971,
-   "elo_v": 1926,
-   "bal_l": [
-    32,
-    4
-   ],
-   "bal_v": [
-    27,
-    6
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401933360",
    "fecha": "2026-12-18T02:00:00Z",
@@ -58,6 +35,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401933361",
+   "fecha": "2026-12-17T23:30:00Z",
+   "local": "Louisville Cardinals",
+   "visitante": "Penn State Nittany Lions",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.533,
+   "pv": 0.467,
+   "elo_l": 1971,
+   "elo_v": 1926,
+   "bal_l": [
+    32,
+    4
+   ],
+   "bal_v": [
+    27,
+    6
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "L",
+   "marcador": "3-0"
+  },
   {
    "id": "401933359",
    "fecha": "2026-12-13T20:30:00Z",
@@ -494,41 +494,18 @@
    "creada": "2026-12-05 03:49 UTC",
    "resultado": "L",
    "marcador": "3-0"
-  },
-  {
-   "id": "401933333",
-   "fecha": "2026-12-05T02:00:00Z",
-   "local": "Oregon Ducks",
-   "visitante": "Missouri Tigers",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.6858,
-   "pv": 0.3142,
-   "elo_l": 1827,
-   "elo_v": 1760,
-   "bal_l": [
-    24,
-    5
-   ],
-   "bal_v": [
-    19,
-    11
-   ],
-   "creada": "2026-12-04 11:17 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
   }
  ],
  "directo": {
   "total": 612,
-  "resueltas": 607,
-  "aciertos": 476,
-  "acierto": 0.7842,
+  "resueltas": 608,
+  "aciertos": 477,
+  "acierto": 0.7845,
   "ic": [
-   0.7497,
-   0.8151
+   0.7501,
+   0.8154
   ],
-  "brier": 0.1487,
+  "brier": 0.1488,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -548,8 +525,8 @@
   },
   {
    "equipo": "Louisville Cardinals",
-   "elo": 1971,
-   "g": 32,
+   "elo": 1990,
+   "g": 33,
    "p": 4
   },
   {
@@ -571,16 +548,16 @@
    "p": 5
   },
   {
-   "equipo": "Penn State Nittany Lions",
-   "elo": 1926,
-   "g": 27,
-   "p": 6
-  },
-  {
    "equipo": "SMU Mustangs",
    "elo": 1924,
    "g": 28,
    "p": 6
+  },
+  {
+   "equipo": "Penn State Nittany Lions",
+   "elo": 1908,
+   "g": 27,
+   "p": 7
   },
   {
    "equipo": "BYU Cougars",

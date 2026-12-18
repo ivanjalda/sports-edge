@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 14:03 UTC",
+ "actualizado": "2026-12-18 01:45 UTC",
  "liga": "NBA",
  "datos_hasta": "2026-12-17T02:47:00Z",
  "dias_desde_datos": 0,
@@ -8,7 +8,7 @@
   "url": "https://www.espn.com"
  },
  "con_cuotas": true,
- "proximo": "2026-12-18T00:00:00Z",
+ "proximo": "2026-12-18T02:00:00Z",
  "predicciones": [
   {
    "id": "401910130",
@@ -439,6 +439,75 @@
     15
    ],
    "creada": "2026-12-17 02:47 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910145",
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Charlotte Hornets",
+   "visitante": "Portland Trail Blazers",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4689,
+   "pv": 0.5311,
+   "elo_l": 1476,
+   "elo_v": 1529,
+   "bal_l": [
+    8,
+    17
+   ],
+   "bal_v": [
+    15,
+    11
+   ],
+   "creada": "2026-12-18 01:45 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910146",
+   "fecha": "2026-12-20T00:00:00Z",
+   "local": "Atlanta Hawks",
+   "visitante": "Orlando Magic",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6104,
+   "pv": 0.3896,
+   "elo_l": 1553,
+   "elo_v": 1531,
+   "bal_l": [
+    15,
+    10
+   ],
+   "bal_v": [
+    13,
+    12
+   ],
+   "creada": "2026-12-18 01:45 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401910147",
+   "fecha": "2026-12-20T01:00:00Z",
+   "local": "Dallas Mavericks",
+   "visitante": "Chicago Bulls",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.674,
+   "pv": 0.326,
+   "elo_l": 1489,
+   "elo_v": 1428,
+   "bal_l": [
+    15,
+    10
+   ],
+   "bal_v": [
+    11,
+    15
+   ],
+   "creada": "2026-12-18 01:45 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -1341,7 +1410,7 @@
   }
  ],
  "directo": {
-  "total": 251,
+  "total": 254,
   "resueltas": 236,
   "aciertos": 146,
   "acierto": 0.6186,
