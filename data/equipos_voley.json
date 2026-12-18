@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-18 01:45 UTC",
+ "actualizado": "2026-12-18 13:45 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-17T23:30:00Z",
+ "datos_hasta": "2026-12-18T02:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-18T02:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-20T20:30:00Z",
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401933360",
    "fecha": "2026-12-18T02:00:00Z",
@@ -30,11 +31,9 @@
     8
    ],
    "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "3-1"
+  },
   {
    "id": "401933361",
    "fecha": "2026-12-17T23:30:00Z",
@@ -471,39 +470,16 @@
    "creada": "2026-12-05 03:49 UTC",
    "resultado": "L",
    "marcador": "3-0"
-  },
-  {
-   "id": "401933347",
-   "fecha": "2026-12-05T23:00:00Z",
-   "local": "Purdue Boilermakers",
-   "visitante": "Eastern Kentucky Colonels",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.5579,
-   "pv": 0.4421,
-   "elo_l": 1836,
-   "elo_v": 1793,
-   "bal_l": [
-    21,
-    9
-   ],
-   "bal_v": [
-    29,
-    2
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
   }
  ],
  "directo": {
   "total": 612,
-  "resueltas": 608,
-  "aciertos": 477,
-  "acierto": 0.7845,
+  "resueltas": 609,
+  "aciertos": 478,
+  "acierto": 0.7849,
   "ic": [
-   0.7501,
-   0.8154
+   0.7505,
+   0.8157
   ],
   "brier": 0.1488,
   "apuestas": 0,
@@ -519,8 +495,8 @@
   },
   {
    "equipo": "Pittsburgh Panthers",
-   "elo": 2035,
-   "g": 33,
+   "elo": 2048,
+   "g": 34,
    "p": 1
   },
   {
@@ -531,9 +507,9 @@
   },
   {
    "equipo": "Wisconsin Badgers",
-   "elo": 1950,
+   "elo": 1937,
    "g": 26,
-   "p": 8
+   "p": 9
   },
   {
    "equipo": "Kentucky Wildcats",
