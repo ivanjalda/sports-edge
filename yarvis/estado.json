@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T19:44:06+00:00",
+ "actualizado": "2026-12-18T00:31:57+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -80,14 +80,34 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T23:58:41Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T22:19:00Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T21:30:15Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-17T21:45:26Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:44:13Z",
+   "fallos_recientes": 0
+  },
   "equipo-estadio.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T17:59:16Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:58:47Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
@@ -95,24 +115,9 @@
    "fecha": "2026-12-17T16:57:58Z",
    "fallos_recientes": 0
   },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:56:36Z",
-   "fallos_recientes": 0
-  },
   "revision.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T16:54:25Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:44:53Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-17T16:17:56Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
@@ -128,11 +133,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T13:42:28Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:58:36Z",
    "fallos_recientes": 0
   },
   "fabrica-motores.yml": {
