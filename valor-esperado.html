@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SportEVLab · Cómo funciona el valor esperado / How expected value works</title>
-<meta name="description" content="Cómo funciona el valor esperado en 3 pasos sencillos, sin promesas de ganancias. How expected value works in 3 simple steps, no promises of profit.">
+<title>Valor esperado en apuestas: qué es y cómo se calcula · Expected value explained | SportEVLab</title>
+<meta name="description" content="Qué es el valor esperado y cómo calcularlo con una multiplicación: probabilidad × cuota, con calculadora gratis y nuestro historial real. What expected value is and how to work it out: probability × odds, free calculator and our real record. No promises of profit.">
 <link rel="canonical" href="https://sportevlab.com/valor-esperado.html">
 <link rel="alternate" hreflang="es" href="https://sportevlab.com/valor-esperado.html?lang=es">
 <link rel="alternate" hreflang="en" href="https://sportevlab.com/valor-esperado.html?lang=en">
@@ -67,20 +67,54 @@ a{color:var(--blue)}
 :root[data-theme=light] .btn{color:var(--txt)}
 :root[data-theme=light] .btn.pre{color:#5b21b6}
 :root[data-theme=light] .btn.pri{color:#04130a}
+.hero{background:linear-gradient(135deg,#0f2a1a,#121826);border:1px solid #1f6f3f;border-radius:16px;padding:22px clamp(16px,2.2vw,32px);margin:6px 0 18px}
+.hero h1{font-size:clamp(24px,4vw,38px);line-height:1.2;margin:0 0 8px}
+.hero .lead{color:var(--txt);font-size:clamp(16px,1.6vw,19px);margin:0 0 14px}
+.hero .btns{display:flex;gap:10px;flex-wrap:wrap}
+.hero .nota{margin-top:12px}
+.form{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;padding:16px 22px;margin:18px 0;font-size:clamp(18px,2.4vw,26px);font-weight:800}
+.form small{flex-basis:100%;font-size:14px;font-weight:400;color:var(--mut)}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:18px 0}
+.calc h2{margin:0 0 6px;font-size:20px}
+.calc .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
+.calc label{display:block;font-size:14px;color:var(--mut)}
+.calc input{width:100%;max-width:100%;margin-top:4px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:18px}
+.calc output{display:block;font-weight:700;font-size:17px;overflow-wrap:anywhere}
+main,main *{overflow-wrap:anywhere}
+html,body{max-width:100%;overflow-x:hidden}
+@media(max-width:480px){.btn{width:100%;text-align:center}.hero .btns,.cta .btns{flex-direction:column}}
 footer{padding:10px clamp(14px,2.2vw,40px) 30px;color:var(--mut);font-size:14px}
 </style>
 </head>
 <body>
 <header id="top"></header>
 <main>
-  <h1 id="h1">Cómo funciona el valor esperado</h1>
-  <p class="lead" id="lead">Tres pasos sencillos. Son probabilidades, no promesas de ganancias.</p>
+  <section class="hero">
+    <h1 id="h1">Valor esperado: cómo saber si una cuota está bien pagada</h1>
+    <p class="lead" id="lead">Es una sola multiplicación: probabilidad × cuota. Te la explicamos en 3 pasos, sin tecnicismos, y en SportEVLab te damos cada día la probabilidad calculada con resultados reales. Son probabilidades, no promesas de ganancias.</p>
+    <div class="btns">
+      <a class="btn pri" id="h-free" href="cuenta.html">Crear cuenta gratis</a>
+      <a class="btn" id="h-hoy" href="pronosticos/">Ver los pronósticos de hoy</a>
+    </div>
+    <p class="nota" id="h-n">Gratis: los pronósticos más claros del día. Con cuenta gratis ves todos en la web.</p>
+  </section>
+  <div class="form" id="form">Valor = probabilidad × cuota <small>Más de 1,00: la cuota está por encima de lo justo. Menos de 1,00: no hay valor.</small></div>
   <div class="steps" id="steps">
     <div class="st"><h2><i>1</i>Calculamos la probabilidad</h2><p>Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces.</p></div>
     <div class="st"><h2><i>2</i>La comparamos con la cuota</h2><p>Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20.</p></div>
     <div class="st"><h2><i>3</i>Valor no es acierto seguro</h2><p>Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo.</p></div>
   </div>
   <div class="ej" id="ej"><b>Ejemplo ilustrativo, no es una predicción real.</b> Si el resultado de multiplicar la probabilidad por la cuota es mayor que 1,00, la cuota está por encima de lo justo; si es menor que 1,00, no hay valor.</div>
+
+  <section class="calc" id="calc">
+    <h2 id="c-h">Pruébalo tú: calculadora de valor</h2>
+    <p class="nota" id="c-p">Escribe una probabilidad y una cuota decimal (ejemplo ilustrativo, no es una predicción).</p>
+    <div class="row">
+      <label><span id="c-l1">Probabilidad (%)</span><input id="c-p1" type="number" inputmode="decimal" min="1" max="99" step="0.1" value="60"></label>
+      <label><span id="c-l2">Cuota decimal</span><input id="c-o1" type="number" inputmode="decimal" min="1.01" step="0.01" value="2.00"></label>
+      <label><span id="c-l3">Resultado</span><output id="c-r" aria-live="polite"></output></label>
+    </div>
+  </section>
 
   <section class="cta" id="cta">
     <h2 id="cta-h">Ponlo en práctica con los pronósticos de hoy</h2>
@@ -116,7 +150,7 @@ footer{padding:10px clamp(14px,2.2vw,40px) 30px;color:var(--mut);font-size:14px}
 <script src="nav.js"></script>
 <script>
 var T={
- es:{h1:"Cómo funciona el valor esperado",lead:"Tres pasos sencillos. Son probabilidades, no promesas de ganancias.",
+ es:{h1:"Valor esperado: cómo saber si una cuota está bien pagada",lead:"Es una sola multiplicación: probabilidad × cuota. Te la explicamos en 3 pasos, sin tecnicismos, y en SportEVLab te damos cada día la probabilidad calculada con resultados reales. Son probabilidades, no promesas de ganancias.",title:"Valor esperado en apuestas: qué es y cómo se calcula | SportEVLab",desc:"Qué es el valor esperado y cómo calcularlo con una multiplicación: probabilidad × cuota, con calculadora gratis y nuestro historial real. Sin promesas de ganancias.",hfree:"Crear cuenta gratis",hn:"Gratis: los pronósticos más claros del día. Con cuenta gratis ves todos en la web.",form:"Valor = probabilidad × cuota",forms:"Más de 1,00: la cuota está por encima de lo justo. Menos de 1,00: no hay valor.",ch:"Pruébalo tú: calculadora de valor",cp:"Escribe una probabilidad y una cuota decimal (ejemplo ilustrativo, no es una predicción).",cl1:"Probabilidad (%)",cl2:"Cuota decimal",cl3:"Resultado",cmas:"Valor %v: la cuota está por encima de lo justo (si tu probabilidad es correcta).",cmenos:"Valor %v: no hay valor con esa probabilidad.",cmal:"Escribe una probabilidad entre 1 y 99 y una cuota mayor que 1.",
   st:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],
   ej:"<b>Ejemplo ilustrativo, no es una predicción real.</b> Si el resultado de multiplicar la probabilidad por la cuota es mayor que 1,00, la cuota está por encima de lo justo; si es menor que 1,00, no hay valor.",
   ctah:"Ponlo en práctica con los pronósticos de hoy",
@@ -130,7 +164,7 @@ var T={
   faq:[["¿Qué es el valor esperado en una apuesta?","Es multiplicar la probabilidad real de un resultado por la cuota decimal que paga la casa. Si sale más de 1,00, la cuota está por encima de lo justo; si sale menos, no hay valor."],["¿Valor significa que voy a ganar?","No. El valor solo se nota a la larga y en muchos partidos; cualquier partido concreto se puede perder. Por eso publicamos cada acierto y cada fallo, y no prometemos ganancias."],["¿De dónde salen vuestras probabilidades?","De nuestro propio modelo, hecho solo con resultados reales y probado en partidos ya jugados. Las cifras de la prueba están en esta página y en Estadísticas."],["¿Es gratis?","Sí. Los pronósticos más claros del día son gratis y con una cuenta gratis los ves todos en la web. Premium (5 € al mes) te envía todos los pronósticos a tu Telegram privado y a tu correo."],["¿Aceptáis apuestas?","No. SportEVLab no es una casa de apuestas: solo publicamos probabilidades. Si apuestas, hazlo de forma legal, responsable y solo si eres mayor de edad (21 años en la mayoría de EE. UU.)."]],
   rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad. ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER.",
   lk:[["index.html","← Volver a la portada"],["index.html#h-hist","Ver el historial real de aciertos y fallos"],["aprender.html","Aprender"]],legal:"Aviso legal"},
- en:{h1:"How expected value works",lead:"Three simple steps. These are probabilities, not promises of profit.",
+ en:{h1:"Expected value: how to tell if the odds are well priced",lead:"It is one multiplication: probability × odds. We explain it in 3 plain steps, and every day SportEVLab gives you a probability built from real results. These are probabilities, not promises of profit.",title:"Expected value in sports betting: what it is and how to calculate it | SportEVLab",desc:"What expected value is and how to work it out with one multiplication: probability × odds, with a free calculator and our real record. No promises of profit.",hfree:"Create a free account",hn:"Free: the clearest picks of the day. With a free account you see all of them on the web.",form:"Value = probability × odds",forms:"Above 1.00: the price is better than fair. Below 1.00: there is no value.",ch:"Try it yourself: value calculator",cp:"Enter a probability and decimal odds (illustrative example, not a prediction).",cl1:"Probability (%)",cl2:"Decimal odds",cl3:"Result",cmas:"Value %v: the price is better than fair (if your probability is right).",cmenos:"Value %v: no value at that probability.",cmal:"Enter a probability between 1 and 99 and odds above 1.",
   st:[["We estimate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a sportsbook pays that team at +100 (decimal 2.00), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],
   ej:"<b>Illustrative example, not a real prediction.</b> If probability multiplied by the decimal odds is above 1.00, the price is better than fair; if it is below 1.00, there is no value. Moneyline to decimal: +150 → 2.50, −200 → 1.50.",
   ctah:"Put it into practice with today's picks",
@@ -166,12 +200,25 @@ function prueba(){
   }
   el.innerHTML=h||'<div><span>'+t.load+'</span></div>';
 }
+function calc(){
+  var t=T[lang], p=parseFloat($("c-p1").value), o=parseFloat($("c-o1").value), r=$("c-r");
+  if(!(p>=1&&p<=99&&o>1)){ r.textContent=t.cmal; return; }
+  var v=p/100*o, s=num(v,2);
+  r.textContent=(v>1?t.cmas:t.cmenos).replace("%v",s);
+  r.style.color=v>1?"var(--acc)":"var(--amb)";
+}
+["c-p1","c-o1"].forEach(function(i){ $(i).addEventListener("input",calc); });
 function render(){
   var t=T[lang]; document.documentElement.lang=lang;
   if(window.navRender) navRender(lang,"valor-esperado");
-  document.title="SportEVLab · "+t.h1;
+  document.title=t.title;
+  var md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute("content",t.desc);
+  var og=document.querySelector('meta[property="og:title"]'); if(og) og.setAttribute("content",t.title);
   $("h1").textContent=t.h1;
   $("lead").textContent=t.lead;
+  $("h-free").textContent=t.hfree; $("h-hoy").href=t.hoy[0]; $("h-hoy").textContent=t.hoy[1]; $("h-n").textContent=t.hn;
+  $("form").innerHTML=t.form+' <small>'+t.forms+'</small>';
+  $("c-h").textContent=t.ch; $("c-p").textContent=t.cp; $("c-l1").textContent=t.cl1; $("c-l2").textContent=t.cl2; $("c-l3").textContent=t.cl3; calc();
   $("steps").innerHTML=t.st.map(function(x,i){ return '<div class="st"><h2><i>'+(i+1)+'</i>'+x[0]+'</h2><p>'+x[1]+'</p></div>'; }).join("");
   $("ej").innerHTML=t.ej;
   $("cta-h").textContent=t.ctah; $("cta-p").textContent=t.ctap;
