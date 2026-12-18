@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""MEJORA QUE APRENDE DE LA COMPETENCIA (semanal, solo fuentes publicas).
+"""MEJORA QUE APRENDE DE LA COMPETENCIA (diaria, solo fuentes publicas).
 Lee SOLO la portada publica de los competidores que figuran en data/c16_config.json ("competidores"), respetando su robots.txt,
 con un User-Agent claro y una sola peticion por sitio. Extrae titulos, descripcion y encabezados (lo que cualquiera ve) y los compara
 con los de nuestra portada: guarda en data/competencia.json los temas que ELLOS destacan y nosotros no. No copia textos ni imagenes.
@@ -50,6 +50,39 @@ def comparar(propio, ajenos):
     return [w for n, w in falta[:15]]
 
 
+# Mejora que se aplica sola y sin riesgo: si la competencia destaca hoy una liga que nosotros cubrimos,
+# esa pagina de busqueda sube al primer puesto de «Lo mas buscado hoy» en las paginas indice (picks/ y pronosticos/).
+# Solo se reordenan enlaces a paginas que ya existen: no se escribe texto nuevo ni se copia nada ajeno.
+LIGAS = [
+    ("nfl", ("nfl", "football", "super", "bowl", "week"), "nfl-picks-today", "pronosticos-nfl-hoy"),
+    ("nba", ("nba", "basketball"), "nba-picks-today", "pronosticos-nba-hoy"),
+    ("ncaab", ("college", "ncaa", "ncaab", "march", "madness"), "college-basketball-picks-today",
+     "pronosticos-baloncesto-universitario-ncaa"),
+    ("ncaaf", ("cfb", "ncaaf", "bowl", "playoff"), "college-football-picks-today", "pronosticos-futbol-americano-universitario-ncaa"),
+    ("nhl", ("nhl", "hockey"), "nhl-picks-today", "pronosticos-nhl-hoy"),
+    ("mlb", ("mlb", "baseball"), "mlb-picks-today", "pronosticos-mlb-hoy"),
+    ("ufc", ("ufc", "mma", "fight", "fights"), "ufc-picks", "pronosticos-ufc"),
+    ("soccer", ("soccer", "premier", "league", "liga", "champions", "football", "mls"), "soccer-picks-today", "pronosticos-futbol-hoy"),
+]
+
+
+def aplicar(ajenos):
+    """Puntua cada liga por las veces que la competencia la destaca hoy y guarda el orden en data/destacados.json."""
+    texto = " ".join(" ".join([a["titulo"], a["desc"]] + a["encabezados"]) for a in ajenos).lower()
+    pal = re.findall(r"[a-z]{3,}", texto)
+    puntos = []
+    for clave, claves, en, es in LIGAS:
+        n = sum(pal.count(k) for k in claves)
+        puntos.append((n, clave, en, es))
+    puntos.sort(key=lambda x: -x[0])
+    destacados = [{"liga": c, "en": "picks/%s.html" % en, "es": "pronosticos/%s.html" % es, "menciones": n}
+                  for n, c, en, es in puntos if n > 0][:4]
+    sal = {"fecha": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "destacados": destacados,
+           "nota": "Orden de «Lo mas buscado hoy» segun lo que destaca la competencia en sus portadas publicas."}
+    json.dump(sal, open(os.path.join(RAIZ, "data", "destacados.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return destacados
+
+
 def main():
     cfg = json.load(open(os.path.join(RAIZ, "data", "c16_config.json"), encoding="utf-8"))
     html = open(os.path.join(RAIZ, "index.html"), encoding="utf-8", errors="ignore").read()
@@ -69,6 +102,9 @@ def main():
     sal = {"fecha": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "fuentes": estado, "temas_que_ellos_destacan_y_nosotros_no": comparar(propio, ajenos) if ajenos else [],
            "nota": "Ideas para revisar; no se copia contenido ajeno."}
     os.makedirs(os.path.join(RAIZ, "data"), exist_ok=True)
+    if ajenos:
+        sal["mejora_aplicada"] = [d["liga"] for d in aplicar(ajenos)]
+        print("Competencia: mejora aplicada (orden de lo mas buscado hoy):", sal["mejora_aplicada"])
     json.dump(sal, open(os.path.join(RAIZ, "data", "competencia.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("Competencia:", estado)
 
