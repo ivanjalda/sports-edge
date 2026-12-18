@@ -132,6 +132,13 @@ DIARIO = {"en": ("diario/en/", "📰 Today's daily report", "Top picks of the da
           "es": ("diario/", "📰 Diario de hoy", "Los favoritos del día, los resultados de ayer y nuestro acierto en directo en una página.")}
 
 
+# Pagina de temporada de la NFL (scripts/pagina_nfl_playoffs.py): enlazada desde la pagina NFL y los indices
+PLAYOFFS = {"en": ("picks/nfl-playoff-super-bowl-picks.html", "🏆 NFL playoff &amp; Super Bowl LXI picks",
+                   "Playoff schedule from Wild Card weekend (Jan 16-18) to Super Bowl LXI on Feb 14, 2027, with free picks."),
+            "es": ("pronosticos/pronosticos-playoffs-nfl-super-bowl.html", "🏆 Pronósticos playoffs NFL y Super Bowl LXI",
+                   "Calendario con hora de España, del Wild Card (16-18 de enero) a la Super Bowl LXI del 14 de febrero de 2027.")}
+
+
 def diario_tarjeta(lang):
     u, b, t = DIARIO[lang]
     return '<a href="%s"><b>%s</b><p>%s</p></a>' % (u, b, t)
@@ -165,7 +172,7 @@ def pagina(lang, liga):
     if futbol:
         cfg["futbol"] = True
         cfg["ligas"] = futbol
-    otras = "".join('<a href="%s/%s.html">%s %s</a>' % (CARPETA[lang], (l[3] if lang == "en" else l[4]), l[7],
+    otras = ('<a href="%s">%s</a>' % PLAYOFFS[lang][:2] if clave == "nfl" else "") + "".join('<a href="%s/%s.html">%s %s</a>' % (CARPETA[lang], (l[3] if lang == "en" else l[4]), l[7],
                     escape((T["h1"] % (l[5] if lang == "en" else l[6])))) for l in LIGAS if l[0] != clave) + diario_enlace(lang)
     h = """<!DOCTYPE html>
 <html lang="%(lang)s">
@@ -235,7 +242,7 @@ def pagina(lang, liga):
 def indice(lang):
     T = TXT[lang]
     olang = "es" if lang == "en" else "en"
-    tarjetas = "".join('<a href="%s/%s.html"><b>%s %s</b><p>%s</p></a>' % (
+    tarjetas = '<a href="%s"><b>%s</b><p>%s</p></a>' % PLAYOFFS[lang] + "".join('<a href="%s/%s.html"><b>%s %s</b><p>%s</p></a>' % (
         CARPETA[lang], l[3] if lang == "en" else l[4], l[7], escape(T["h1"] % (l[5] if lang == "en" else l[6])),
         escape((T["desc"] % (l[5] if lang == "en" else l[6]))[:120] + "…")) for l in LIGAS) + diario_tarjeta(lang)
     h = """<!DOCTYPE html>
