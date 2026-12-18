@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab · Motor</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/carreras.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/carreras.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/carreras.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/carreras.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab · Motor">
@@ -83,14 +87,14 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
   <div class="lead" id="lead"></div>
   <div class="ligas" id="ligas"></div>
   <div class="tabs">
-    <button class="tb" id="t-pred" onclick="go('pred')"></button>
-    <button class="tb" id="t-stats" onclick="go('stats')"></button>
-    <button class="tb" id="t-rank" onclick="go('rank')"></button>
-    <button class="tb" id="t-hist" onclick="go('hist')"></button>
+    <button class="tb" id="t-pred" onclick="go('pred')">Pronósticos</button>
+    <button class="tb" id="t-stats" onclick="go('stats')">Estadísticas</button>
+    <button class="tb" id="t-rank" onclick="go('rank')">Clasificación</button>
+    <button class="tb" id="t-hist" onclick="go('hist')">Historial</button>
   </div>
   <div id="m"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no son garantía de resultados · Statistical probabilities, not guarantees.</footer>
 <script src="nav.js"></script>
 <script>
 var TODAS=[{id:"f1",g:"motor",ic:"🏎️",es:"Fórmula 1",en:"Formula 1"},{id:"motogp",g:"motor",ic:"🏍️",es:"MotoGP",en:"MotoGP"},{id:"nascar",g:"motor",ic:"🏁",es:"NASCAR",en:"NASCAR"},
@@ -128,7 +132,7 @@ es:{h1:"🏁 Motor",lead:"Probabilidad de victoria, podio y puntos de cada pilot
  rk:"Fuerza actual",rk_n:"Índice del motor: fuerza del piloto más la de su equipo. Solo sirve para comparar entre ellos.",team:"Equipo",total:"Fuerza total",only:"Solo piloto",
  teams:"Fuerza de los equipos",h_rec:"Nuestras predicciones y lo que pasó",h_last:"Últimos ganadores",our:"Nuestro favorito",won:"Ganó",gave:"le dábamos",
  hit:"✓ acertado",miss:"✗ fallado",h_none:"Todavía no hay carreras resueltas.",src:"Datos",
- foot:"Solo para mayores de 18 años. Las probabilidades son estimaciones estadísticas y no garantizan resultados. Juega con responsabilidad."},
+ foot:"Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). ¿Problemas con el juego? España: 900 200 225 · EE. UU.: 1-800-GAMBLER. Las probabilidades son estimaciones estadísticas y no garantizan resultados. Juega con responsabilidad."},
 en:{h1:"🏁 Motorsport",lead:"Win, podium and points probability for every driver from our own engine: driver and car/bike strength, starting position and retirements, built only on real results and tested on races the engine had not seen.",
  t_pred:"Next race",t_stats:"Statistics",t_rank:"Driver strength",t_hist:"History",
  race:"Race",quali:"Qualifying",pre:"Before qualifying: it will update with the starting grid",grid:"With the starting grid",
@@ -143,7 +147,7 @@ en:{h1:"🏁 Motorsport",lead:"Win, podium and points probability for every driv
  rk:"Current strength",rk_n:"Engine index: driver strength plus their team's. Only meaningful to compare them.",team:"Team",total:"Total strength",only:"Driver only",
  teams:"Team strength",h_rec:"Our predictions and what happened",h_last:"Latest winners",our:"Our favourite",won:"Won",gave:"we gave",
  hit:"✓ correct",miss:"✗ wrong",h_none:"No races resolved yet.",src:"Data",
- foot:"18+ only. Probabilities are statistical estimates and do not guarantee results. Please gamble responsibly."}
+ foot:"18+ only (21+ in most US states). Gambling problem? Call or text 1-800-GAMBLER · Spain: 900 200 225. Probabilities are statistical estimates and do not guarantee results. Please gamble responsibly."}
 };
 var lang="es", serie=SERIES[0].id, tab="pred", D={};
 try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")==0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}

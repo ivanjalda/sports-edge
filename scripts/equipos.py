@@ -847,7 +847,7 @@ def procesar(clave, cfg, ahora, stamp, restantes):
     # Partidos que nunca tuvieron resultado oficial (aplazados, suspendidos...): tras 7 dias se marcan
     # como "sin resultado" y no cuentan ni como acierto ni como fallo.
     for p in lista:
-        if p.get("resultado") is None and not p.get("anulado") and parse_iso(p["fecha"]) < ahora - timedelta(days=7):
+        if p.get("resultado") is None and not p.get("anulado") and parse_iso(p["fecha"]) < ahora - timedelta(days=5):
             p["anulado"] = True
         elif p.get("resultado") is not None and p.get("anulado"):
             p.pop("anulado", None)   # si al final llego el resultado oficial, cuenta normal

@@ -1,0 +1,963 @@
+{
+ "marca": "SportEVLab",
+ "generado": "2026-12-18T09:28:01.064287+00:00",
+ "total": 106,
+ "tope": 200,
+ "motores": [
+  {
+   "id": "ancho_completo_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "calibracion_motor",
+   "rol": "Analista de Datos",
+   "desc": "Métricas de calibración del motor presentes",
+   "fuente": "data/motor_futbol.json",
+   "freq": "semanal",
+   "modulo": "m_calibracion_motor",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "datos_frescos",
+   "rol": "Analista de Datos",
+   "desc": "Datos que llevan demasiado tiempo sin actualizarse",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_frescos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "datos_validos",
+   "rol": "Analista de Datos",
+   "desc": "Archivos de datos con JSON válido",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_validos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_externos_https",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces que usan http:// en vez de https://",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlaces_externos_https",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "favicon",
+   "rol": "Ingeniería Web",
+   "desc": "Favicon declarado en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_favicon",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "feed_valido",
+   "rol": "Analista de Datos",
+   "desc": "Feeds RSS/Atom con XML válido",
+   "fuente": "feeds RSS/XML",
+   "freq": "semanal",
+   "modulo": "m_feed_valido",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "lang_html",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Atributo lang en <html> de todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_lang_html",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_diario",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_picks",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_pronosticos",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_duplicadas",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones repetidas en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_duplicadas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "predicciones_frescas",
+   "rol": "Analista de Datos",
+   "desc": "El motor de predicción está activo y al día",
+   "fuente": "data/motor_futbol.json",
+   "freq": "diaria",
+   "modulo": "m_predicciones_frescas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "robots_sitemap",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "robots.txt presente y con el sitemap indicado",
+   "fuente": "robots.txt",
+   "freq": "semanal",
+   "modulo": "m_robots_sitemap",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_cobertura",
+   "rol": "Jefa de SEO",
+   "desc": "Páginas públicas que faltan en el sitemap",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_cobertura",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_huerfanos",
+   "rol": "Jefa de SEO",
+   "desc": "URLs del sitemap que ya no tienen página",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_huerfanos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_diario",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_picks",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_pronosticos",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_raiz",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_duplicados",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos repetidos en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_duplicados",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_diario",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion diario",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_diario",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_picks",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion picks",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_picks",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_pronosticos",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion pronosticos",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_pronosticos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "viewport",
+   "rol": "Ingeniería Web",
+   "desc": "Meta viewport para móvil en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_viewport",
+   "creado": "2026-12-16"
+  }
+ ],
+ "ultima_pasada": "2026-12-18"
+}

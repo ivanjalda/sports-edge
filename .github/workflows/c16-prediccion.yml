@@ -1,0 +1,45 @@
+name: C16 prevision semanal
+
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Prueba en seco (no guarda, no envia, no publica)"
+        default: "true"
+  schedule:
+    - cron: "20 8 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: c16-pred-sports-edge
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SECO: ${{ github.event.inputs.seco == 'true' && '--seco' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin || true
+      - name: Analitica y prevision semanal
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: python3 scripts/c16_prediccion.py $SECO
+      - name: Guardar lo nuevo
+        if: ${{ github.event.inputs.seco != 'true' }}
+        run: |
+          git config user.name "community16-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data publicaciones 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "C16 prevision semanal"
+            git pull --rebase -q || true
+            git push -q
+          fi

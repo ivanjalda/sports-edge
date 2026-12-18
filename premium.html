@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SportEVLab Premium · Todos los pronósticos en Telegram y correo</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/premium.html">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/premium.html?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/premium.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/premium.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab Premium · Todos los pronósticos en Telegram y correo">
@@ -38,7 +42,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .btn.sec:hover{border-color:var(--acc)}
 .mini{color:var(--mut);font-size:13px;margin-top:10px}
 .precio{background:var(--card2);border:1px solid rgba(233,185,73,.35);border-radius:16px;padding:26px;text-align:center}
-.precio .p{font-size:56px;font-weight:900;color:#fff;line-height:1}
+.precio .p{font-size:56px;font-weight:900;color:var(--txt);line-height:1}
 .precio .p small{font-size:18px;color:var(--mut);font-weight:700}
 .precio ul{list-style:none;padding:0;margin:18px 0 0;text-align:left}
 .precio li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
@@ -79,7 +83,7 @@ footer{color:var(--mut);font-size:12px;padding:24px;text-align:center;border-top
       <span class="tag">💎 SportEVLab Premium</span>
       <h1 id="h1"></h1>
       <p class="lead" id="lead"></p>
-      <div class="cta"><a class="btn pri" id="b1" href="cuenta.html#avisos"></a><a class="btn sec" id="b2" href="records.html"></a></div>
+      <div class="cta"><a class="btn pri" id="b1" href="cuenta.html#avisos">💎 Hazte Premium</a><a class="btn sec" id="b2" href="records.html">🏆 Ver nuestros resultados</a></div>
       <div class="mini" id="mini"></div>
       <div class="pronto hide" id="pronto"></div>
     </div>
@@ -120,7 +124,7 @@ es:{h1:'Todos los pronósticos del día, <em>sin perderte ninguno</em>',
  pasos:[["Crea tu cuenta","Gratis, con Google o con tu correo."],["Elige Premium","En «Mi cuenta → Mis avisos». Pagas con tarjeta en la página segura de Stripe."],["Recibe tu enlace","Al momento aparece tu enlace personal al canal privado de Telegram."],["Activa el correo","Elige idioma y recibe cada mañana el análisis completo."]],
  hfaq:"Preguntas frecuentes",
  faq:[["¿Me garantizáis ganar dinero?","No. Damos probabilidades calculadas con resultados reales, no garantías. Por eso publicamos todos nuestros aciertos y fallos en la web."],["¿Puedo cancelar cuando quiera?","Sí, desde «Mi cuenta» en dos clics. No se te vuelve a cobrar y sigues teniendo Premium hasta el final del mes pagado."],["¿Qué aparece en mi banco?","El cargo sale como COMMUNITY16, la empresa propietaria de SportEVLab."],["¿Sois una casa de apuestas?","No. No aceptamos apuestas ni tocamos tu dinero de juego: solo damos información estadística."]],
- aviso:"🔞 Solo para mayores de 18 años. Probabilidades estadísticas, no garantías. Juega con responsabilidad. Condiciones completas en ", leg:"Legal → Suscripción Premium", foot:"🔞 Solo para mayores de 18 años. Juega con responsabilidad."},
+ aviso:"🔞 Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). ¿Problemas con el juego? EE. UU.: 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas, no garantías. Juega con responsabilidad. Condiciones completas en ", leg:"Legal → Suscripción Premium", foot:"🔞 Solo para mayores de 18 años. Juega con responsabilidad."},
 en:{h1:'Every prediction of the day, <em>never miss one</em>',
  lead:"Every morning, every game our engine analyses across 12 sports, straight to your Telegram and your inbox. Live results every 30 minutes and a balance every night. Calculated only from real results, with every hit and miss published.",
  b1:"💎 Go Premium", b1n:"📝 Create a free account", b2:"🏆 See our results", mini:"Cancel any time in two clicks. Secure payment with Stripe.",
@@ -134,7 +138,7 @@ en:{h1:'Every prediction of the day, <em>never miss one</em>',
  pasos:[["Create your account","Free, with Google or your email."],["Choose Premium","In “My account → My alerts”. Pay by card on Stripe's secure page."],["Get your link","Your personal link to the private Telegram channel appears instantly."],["Turn on the email","Choose your language and get the full analysis every morning."]],
  hfaq:"FAQ",
  faq:[["Do you guarantee I'll win money?","No. We give probabilities calculated from real results, not guarantees. That's why we publish all our hits and misses on the website."],["Can I cancel any time?","Yes, from “My account” in two clicks. You won't be charged again and you keep Premium until the end of the paid month."],["What shows on my bank statement?","The charge appears as COMMUNITY16, the company that owns SportEVLab."],["Are you a bookmaker?","No. We don't take bets or touch your gambling money: we only provide statistical information."]],
- aviso:"🔞 18+ only. Statistical probabilities, not guarantees. Please gamble responsibly. Full terms in ", leg:"Legal → Premium subscription", foot:"🔞 18+ only. Please gamble responsibly."}};
+ aviso:"🔞 18+ only (21+ in most US states). Gambling problem? Call or text 1-800-GAMBLER. Statistical probabilities, not guarantees. Please gamble responsibly. Full terms in ", leg:"Legal → Premium subscription", foot:"🔞 18+ only. Please gamble responsibly."}};
 var lang="es";
 try{ lang=localStorage.getItem("lang")||((navigator.language.indexOf("es")==0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"); }catch(e){}
 function setLang(l){ lang=l; try{localStorage.setItem("lang",l)}catch(e){} render(); }
@@ -145,7 +149,7 @@ function render(){
   var dentro=false; try{ dentro=localStorage.getItem("se_user")!==null; }catch(e){}
   var abierto=CFG.activo&&CFG.enlace_pago;
   $("h1").innerHTML=t.h1; $("lead").textContent=t.lead;
-  $("b1").textContent=abierto?(dentro?t.b1:t.b1n):t.b1n; $("b1").href=abierto&&dentro?"cuenta.html#avisos":"cuenta.html";
+  $("b1").textContent=abierto?t.b1:t.b1n; $("b1").href=abierto?(dentro?"cuenta.html#avisos":"cuenta.html?premium=1#avisos"):"cuenta.html";
   $("b2").textContent=t.b2; $("mini").textContent=abierto?t.mini:"";
   $("pronto").textContent=t.pronto; $("pronto").className="pronto"+(abierto?" hide":"");
   $("precio").innerHTML=(lang==="es"?CFG.precio:CFG.precio_en)+'<small>'+t.mes+'</small>';

@@ -1,3 +1,13 @@
+/* Casa de apuestas que se enseña: en la web en inglés (EE. UU.) solo se nombran casas con licencia en EE. UU.;
+   las demás cuotas son de casas europeas y se dicen así, para no mandar a nadie de EE. UU. a una casa sin licencia allí */
+(function(){
+  var US=/^(draftkings|fanduel|betmgm|caesars|betrivers|espn ?bet|fanatics|hard ?rock|betparx|bally ?bet)/i;
+  window.seCasa=function(casa,lang){
+    if(!casa) return "";
+    if(lang!=="en"||US.test(String(casa).trim())) return casa;
+    return "a European sportsbook";
+  };
+})();
 /* SportEVLab - piezas comunes a todas las paginas:
    cabecera con menu, modo dia/noche, ancho de pagina y columnas laterales de noticias.
    Cada pagina pone <header id="top"></header>, carga este archivo y llama a navRender(lang, "seccion")
@@ -17,12 +27,12 @@
     es:{home:"Inicio",futbol:"Fútbol",tenis:"Tenis",baloncesto:"Baloncesto",hockey:"Hockey",americano:"Fútbol americano",mma:"MMA",beisbol:"Béisbol",voleibol:"Voleibol",rugby:"Rugby",esports:"Esports",motor:"Motor",golf:"Golf",directo:"En directo",stats:"Estadísticas",diario:"Diario",guia:"Guía",aprender:"Aprender",records:"Récords",entrar:"Entrar",micuenta:"Mi cuenta",dd:["🏠 Mi espacio","⭐ Mis favoritos","🔔 Mis avisos","⚙️ Ajustes","🚪 Cerrar sesión"],
         tk_live:"EN DIRECTO",tk_pick:"Pronóstico",tk_today:"Hoy llevamos %a de %n acertados",tk_wait:"Cargando marcadores y pronósticos…",
         ow_t:"Nuestras otras webs",ow_eq:"Análisis de acciones de bolsa y su valor intrínseco.",ow_nx:"Análisis y señales de trading en tiempo real.",ow_daz:"Ropa deportiva de calidad, marca registrada en EE. UU.",ow_val:"Academia de inversión: libros, guías y cursos.",ow_dzm:"Ropa y complementos de lujo a precio de saldo.",leg:["Privacidad","Cookies","Aviso legal","Juego responsable"],ow_go:"Visitar →",
-        resp:"Solo para mayores de 18 años · Las probabilidades son estimaciones estadísticas, no garantías · Juega con responsabilidad",
+        resp:"Solo para mayores de 18 años (21 en la mayoría de EE. UU.) · Las probabilidades son estimaciones estadísticas, no garantías · Juega con responsabilidad",
         news:"Noticias",newsof:"Noticias de",more:"Más noticias",ago_h:"hace %d h",ago_m:"hace %d min",tema:"Modo día / noche",picks:"⭐ Nuestros pronósticos",pick:"Pronóstico",odds:"Mejor cuota",at:"en",nopicks:"No hay pronósticos para las próximas horas.",allpicks:"Ver todos en Inicio →",today:"hoy",tomorrow:"mañana",draw:"Empate"},
     en:{home:"Home",futbol:"Football",tenis:"Tennis",baloncesto:"Basketball",hockey:"Hockey",americano:"American football",mma:"MMA",beisbol:"Baseball",voleibol:"Volleyball",rugby:"Rugby",esports:"Esports",motor:"Motorsport",golf:"Golf",directo:"Live",stats:"Statistics",diario:"Daily",guia:"Guide",aprender:"Learn",records:"Records",entrar:"Log in",micuenta:"My account",dd:["🏠 My space","⭐ My favourites","🔔 My alerts","⚙️ Settings","🚪 Log out"],
         tk_live:"LIVE",tk_pick:"Pick",tk_today:"Today: %a of %n correct",tk_wait:"Loading scores and picks…",
         ow_t:"Our other websites",ow_eq:"Stock analysis and intrinsic value.",ow_nx:"Real-time trading analysis and signals.",ow_daz:"Quality sportswear, US registered brand.",ow_val:"Investing academy: books, guides and courses.",ow_dzm:"Luxury clothing and accessories at outlet prices.",leg:["Privacy","Cookies","Legal notice","Responsible gambling"],ow_go:"Visit →",
-        resp:"18+ only · Probabilities are statistical estimates, not guarantees · Please gamble responsibly",
+        resp:"18+ only (21+ in most US states) · 1-800-GAMBLER · Probabilities are statistical estimates, not guarantees · Please gamble responsibly",
         news:"News",newsof:"News:",more:"More news",ago_h:"%dh ago",ago_m:"%d min ago",tema:"Light / dark mode",picks:"⭐ Our top picks",pick:"Pick",odds:"Best odds",at:"at",nopicks:"No picks for the next hours.",allpicks:"See all on Home →",today:"today",tomorrow:"tomorrow",draw:"Draw"}
   };
   var ITEMS=[
@@ -33,7 +43,9 @@
   var css=
     /* Modo dia: misma familia de colores que Equity Intelligence (gris claro, dorado y verde) */
     ":root[data-theme=light]{--bg:#f3f4f6;--card:#ffffff;--card2:#f7f7f5;--line:#e2e4e8;--txt:#1f2328;--mut:#5c6370;"+
-      "--acc:#1e7a4c;--blue:#8a6a00;--red:#c0392b;--amb:#a15c00}"+
+      "--acc:#1e7a4c;--blue:#8a6a00;--red:#c0392b;--amb:#a15c00;--gold:#8a6a00}"+
+    /* Modo dia: el dorado claro (#e9b949) no se lee sobre blanco; Premium y su precio en dorado oscuro */
+    ":root[data-theme=light] #top .se-prem{color:#8a6a00!important}:root[data-theme=light] .oferta .tg{color:#8a6a00}"+
     ":root[data-theme=light] body{background:var(--bg);color:var(--txt)}"+
     ":root[data-theme=light] #top{background:#ffffff}"+
     ":root[data-theme=light] #top .se-logo{color:#111827}"+
@@ -236,7 +248,7 @@
         +'<div class="se-pm">'+esc(x.a)+(x.b?' – '+esc(x.b):'')+'</div>'
         +'<div class="se-pp"><span>'+t.pick+': <strong>'+esc(nom)+'</strong></span><b>'+Math.round(x.prob*100)+'%</b></div>'
         +'<div class="se-pbar"><i style="width:'+Math.round(x.prob*100)+'%"></i></div>'
-        +(x.c?'<div class="se-pc">'+t.odds+' '+String(x.c.toFixed(2)).replace(".",ultimo.lang==="es"?",":".")+(x.casa?' '+t.at+' '+esc(x.casa):'')+'</div>':'')+'</a>';
+        +(x.c?'<div class="se-pc">'+t.odds+' '+String(x.c.toFixed(2)).replace(".",ultimo.lang==="es"?",":".")+(x.casa?' '+t.at+' '+esc(window.seCasa(x.casa,ultimo.lang)):'')+'</div>':'')+'</a>';
     }).join("")+'<a class="se-pk" style="border-left-color:var(--blue);text-align:center;font-weight:700;font-size:13px" href="index.html">'+t.allpicks+'</a>';
   }
 
@@ -249,15 +261,39 @@
   /* ---------- cabecera ---------- */
   (function(){ try{ if(!document.querySelector("link[rel=icon]")){ var l=document.createElement("link"); l.rel="icon"; l.type="image/svg+xml"; l.href="img/icono.svg"; document.head.appendChild(l); } }catch(e){} })();
   document.addEventListener("click",function(){ var d=document.querySelector("#top .se-dd.abierto"); if(d) d.classList.remove("abierto"); });
+  /* Pestaña, descripción y vista al compartir en el idioma del visitante (páginas que no lo hacían solas) */
+  var META_EN={
+    "premium":["SportEVLab Premium · Every prediction on Telegram and email","SportEVLab Premium: every prediction of the day across 12 sports on Telegram, live results and a daily email. Calculated from real results."],
+    "stats":["SportEVLab · Statistics","SportEVLab's public track record: how many predictions we get right in each sport, compared with the sportsbooks and with a simple rule."],
+    "cuenta":["SportEVLab · My account","Your SportEVLab space: your favourite sports and teams, your predictions and your email and Telegram alerts, in English or Spanish."],
+    "guia":["SportEVLab · Guide","SportEVLab guide: how to read our predictions, probabilities and odds, step by step."],
+    "futbol":["SportEVLab · Football","Football predictions for the top leagues: probabilities for 1X2, double chance, over 2.5 goals and both teams to score, with the best odds and our real track record."],
+    "tenis":["SportEVLab · Tennis","ATP and WTA tennis predictions: each match's win probability by surface and form, with real odds and statistics."],
+    "legal":["SportEVLab · Legal","Privacy policy, cookie policy, legal notice and responsible gambling at SportEVLab (Community16 LLC)."],
+    "motor":["SportEVLab · Motorsport","Formula 1, MotoGP, NASCAR and golf predictions: each driver's and player's chances of winning, a podium and the top 10, from our own engine tested on real races."],
+    "golf":["SportEVLab · Golf","Formula 1, MotoGP, NASCAR and golf predictions: each driver's and player's chances of winning, a podium and the top 10, from our own engine tested on real races."]
+  };
+  var META_ES=null;
+  function metaIdioma(lang,activo){
+    try{
+      var k=activo; if(/carreras\.html$/.test(location.pathname)) k=(activo==="golf"?"golf":"motor");
+      var en=META_EN[k]; if(!en) return;
+      var d=document.querySelector('meta[name="description"]'), ot=document.querySelector('meta[property="og:title"]'), od=document.querySelector('meta[property="og:description"]');
+      if(!META_ES) META_ES=[document.title,d?d.content:"",ot?ot.content:"",od?od.content:""];
+      var v=lang==="en"?[en[0],en[1],en[0],en[1]]:META_ES;
+      document.title=v[0]; if(d) d.content=v[1]; if(ot) ot.content=v[2]; if(od&&v[3]) od.content=v[3];
+    }catch(e){}
+  }
   window.navRender=function(lang,activo){
     ultimo={lang:lang,act:activo};
+    metaIdioma(lang,activo);
     var el=document.getElementById("top"); if(!el) return;
     var t=TX[lang]||TX.es, n="";
     for(var i=0;i<ITEMS.length;i++){ var it=ITEMS[i];
       n+='<a href="'+it[1]+'"'+(it[0]===activo?' class="on"':'')+'>'+it[2]+' '+t[it[0]]+'</a>'; }
     el.innerHTML='<div class="se-row"><a class="se-logo" href="index.html"><img src="img/icono.svg" alt="" width="34" height="34"><i style="font-style:normal">Sport<span>EV</span><b>Lab</b></i></a>'
       +'<div class="se-r"><a class="se-btn se-prem'+(activo==="premium"?' on':'')+'" href="premium.html">💎 Premium</a>'
-      +'<a class="se-btn'+(activo==="diario"?' on':'')+'" href="diario/">📰 '+t.diario+'</a>'
+      +'<a class="se-btn'+(activo==="diario"?' on':'')+'" href="'+(lang==="en"?"diario/en/":"diario/")+'">📰 '+t.diario+'</a>'
       +'<a class="se-btn'+(activo==="aprender"?' on':'')+'" href="aprender.html">🎓 '+t.aprender+'</a>'
       +'<a class="se-btn'+(activo==="records"?' on':'')+'" href="records.html">🏆 '+t.records+'</a>'
       +(function(){ var u=null; try{u=localStorage.getItem("se_user");}catch(e){}
@@ -332,8 +368,10 @@
         +'<span class="tx"><b>'+w[3]+'</b><span>'+t[w[4]]+'</span><i>'+t.ow_go+'</i></span></a>'; }).join("")+'</div></div>'
       +'<div class="dots" id="se-ow-d">'+ORDEN_WEBS.map(function(w,i){ return '<button aria-label="'+(i+1)+'" onclick="seOwIr('+i+')"></button>'; }).join("")+'</div>'
       +'<div class="se-resp">🔞 '+t.resp+'</div>'
-      +'<div class="se-leg">'+t.leg.map(function(x,i){ return '<a href="legal.html#'+["privacidad","cookies","aviso","juego"][i]+'">'+x+'</a>'; }).join(" · ")
+      +'<div class="se-leg">'+t.leg.map(function(x,i){ return '<a href="'+["legal.html#privacidad","cookies.html","legal.html#aviso","legal.html#juego"][i]+'">'+x+'</a>'; }).join(" · ")
       +'<span>© '+new Date().getFullYear()+' SportEVLab · Community16 LLC</span></div>';
+    // La fila fija «Privacidad / Privacy · Aviso legal / Terms…» (para buscadores) ya sale traducida aqui: se oculta para no repetirla en dos idiomas.
+    try{ Array.prototype.forEach.call(document.querySelectorAll("body > p.note"),function(p){ if(p.querySelector('a[href="legal.html#privacidad"]')) p.style.display="none"; }); }catch(e){}
     if(ex){ ex.innerHTML=html; }
     else {
       var d=document.createElement("section"); d.className="se-ow"; d.id="se-ow"; d.innerHTML=html;
@@ -398,7 +436,7 @@
    récords se ven siempre completos (nuestro historial es publico). */
 (function(){
   function dentro(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
-  function idioma(){ try{ return localStorage.getItem("lang")==="en"?"en":"es"; }catch(e){ return "es"; } }
+  function idioma(){ try{ var g=localStorage.getItem("lang"); if(g==="en"||g==="es") return g; return (navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"; }catch(e){ return "es"; } }
   var TXT={es:{t:"🔒 Crea tu cuenta gratis para ver todos los pronósticos",s:"Sin cuenta ves solo los primeros. Con tu cuenta gratis ves todos, eliges tus favoritos y recibes los avisos que quieras.",b:"Crear cuenta gratis",e:"Ya tengo cuenta",
                 v:"🔒 El valor detectado es solo para usuarios registrados"},
            en:{t:"🔒 Create your free account to see every prediction",s:"Without an account you only see the first ones. With your free account you see them all, pick your favourites and get the alerts you want.",b:"Create free account",e:"I already have an account",
@@ -466,7 +504,7 @@
    (asistente.sportevlab.com) con Gemini, usando solo los datos reales de la web. */
 (function(){
   var URL_ASIST="https://sportevlab-asistente.community16jalda.workers.dev/chat";
-  function L(){ try{ return localStorage.getItem("lang")==="en"?"en":"es"; }catch(e){ return "es"; } }
+  function L(){ try{ var g=localStorage.getItem("lang"); if(g==="en"||g==="es") return g; return (navigator.language.indexOf("es")===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))?"es":"en"; }catch(e){ return "es"; } }
   var TX={es:{tit:"Asistente SportEVLab",sub:"Pregúntame por nuestros pronósticos",ph:"Escribe tu pregunta…",env:"Enviar",
               hola:"👋 ¡Hola! Pregúntame por los pronósticos de hoy, cómo nos fue ayer o cualquier duda de la web.",
               sug:["¿Qué partidos de fútbol hay hoy?","¿Cuál es el pronóstico más claro de hoy?","¿Cómo nos fue ayer?","¿Qué es el valor esperado?"],

@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script id="se-lang-url">(function(){try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="es"){localStorage.setItem("lang",q);document.documentElement.lang=q;document.addEventListener("DOMContentLoaded",function(){var c=document.querySelector('link[rel="canonical"]');if(c){c.href=c.href.split("?")[0]+"?lang="+q;}});}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>SportEVLab · Pronósticos deportivos con datos reales</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,6 +11,9 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0f17">
 <link rel="canonical" href="https://sportevlab.com/">
+<link rel="alternate" hreflang="es" href="https://sportevlab.com/?lang=es">
+<link rel="alternate" hreflang="en" href="https://sportevlab.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sportevlab.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SportEVLab">
 <meta property="og:title" content="SportEVLab · Pronósticos deportivos con datos reales">
@@ -22,7 +26,7 @@
 <meta name="twitter:title" content="SportEVLab · Pronósticos deportivos con datos reales">
 <meta name="twitter:description" content="Pronósticos deportivos diarios calculados con resultados reales: fútbol, tenis, baloncesto, NFL, NHL, béisbol, MMA, voleibol, rugby, Fórmula 1, MotoGP y golf. Con cuotas, resultados en directo e historial público de aciertos.">
 <meta name="twitter:image" content="https://sportevlab.com/img/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"SportEVLab","alternateName":"SportEVLab · Pronósticos deportivos","url":"https://sportevlab.com/","inLanguage":["es","en"]},{"@type":"Organization","name":"SportEVLab","url":"https://sportevlab.com/","logo":"https://sportevlab.com/img/favicon-512.png","email":"contacto@sportevlab.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"sameAs":["https://t.me/sportevlab","https://t.me/sportevlab_en"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"SportEVLab","alternateName":"SportEVLab · Pronósticos deportivos","url":"https://sportevlab.com/","inLanguage":["es","en"]},{"@type":"Organization","name":"SportEVLab","url":"https://sportevlab.com/","logo":"https://sportevlab.com/img/favicon-512.png","email":"contacto@sportevlab.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"sameAs":["https://t.me/sportevlab","https://t.me/sportevlab_en","https://www.instagram.com/sportevlab/","https://www.facebook.com/profile.php?id=61597202183637"]},{"@type":"Product","name":"SportEVLab Premium","description":"Every sports prediction of the day (12 sports) in your private Telegram and inbox, live results and a public record of every hit and miss.","brand":{"@type":"Brand","name":"SportEVLab"},"image":"https://sportevlab.com/img/og-image.jpg","url":"https://sportevlab.com/premium.html","offers":{"@type":"Offer","price":"5.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://sportevlab.com/premium.html"}}]}</script>
 <meta name="description" content="Pronósticos deportivos diarios calculados con resultados reales: fútbol, tenis, baloncesto, NFL, NHL, béisbol, MMA, voleibol, rugby, Fórmula 1, MotoGP y golf. Con cuotas, resultados en directo e historial público de aciertos.">
 <style>
 :root{--bg:#0b0f17;--card:#121826;--card2:#0f1522;--line:#1f2937;--txt:#e5e7eb;--mut:#8b95a7;--acc:#22c55e;--blue:#38bdf8;--red:#ef4444;--amb:#f59e0b}
@@ -103,6 +107,39 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
  .it .mt .mb{display:block}
 }
 @media(min-width:901px){ .it .mt .mb{display:none} }
+.oferta{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:center;margin:14px 0 6px;padding:20px 24px;border-radius:16px;border:1px solid rgba(233,185,73,.45);background:radial-gradient(900px 300px at 0% 0%,rgba(34,197,94,.14),transparent 60%),radial-gradient(700px 300px at 100% 100%,rgba(233,185,73,.14),transparent 60%),var(--card)}
+.oferta .tg{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#e9b949;margin-bottom:4px}
+.oferta h3{margin:0 0 6px;font-size:20px;line-height:1.25}
+.oferta ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:14px}
+.oferta .bt{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.oferta .cp{display:block;text-align:center;padding:14px 18px;border-radius:12px;background:#e9b949;color:#1a1300;font-weight:900;font-size:17px;text-decoration:none}
+.oferta .cp:hover{filter:brightness(1.07)}
+.oferta .cf{display:block;text-align:center;padding:11px 18px;border-radius:12px;border:1px solid var(--line);color:var(--txt);font-weight:700;text-decoration:none}
+.oferta .cf:hover{border-color:var(--acc)}
+.oferta .mn{font-size:12px;color:var(--mut);text-align:center}
+.redes{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.redes a{color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+.redes a:hover{color:var(--txt);border-color:var(--acc)}
+.hist{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.hist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--txt);text-decoration:none}
+.hist a:hover{border-color:var(--acc)} .hist b{font-size:22px;display:block} .hist span{color:var(--mut);font-size:12.5px}
+.hist .tot{border-color:rgba(34,197,94,.5)}
+.ev{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ev div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.ev b{display:block;font-size:15px;margin-bottom:6px} .ev b i{font-style:normal;display:inline-block;width:26px;height:26px;border-radius:50%;background:rgba(34,197,94,.15);color:var(--acc);text-align:center;line-height:26px;margin-right:8px}
+.ev p{margin:0;color:var(--mut);font-size:14px} .ev .rg{grid-column:1/-1;background:transparent;border:0;padding:2px 2px;color:var(--mut);font-size:12.5px}
+@media(max-width:860px){ .ev{grid-template-columns:1fr} }
+.fil{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.fil button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:20px;padding:6px 14px;font-size:13.5px;cursor:pointer}
+.fil button.on{border-color:var(--acc);background:rgba(34,197,94,.14);color:var(--acc);font-weight:700}
+
+.ph{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin:4px 0 14px;padding:18px 22px;border-radius:16px;border:1px solid rgba(34,197,94,.5);background:radial-gradient(700px 240px at 0% 0%,rgba(34,197,94,.14),transparent 60%),var(--card);text-decoration:none;color:var(--txt)}
+.ph .tg{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--acc)}
+.ph .ic{font-size:34px}.ph h3{margin:2px 0 4px;font-size:19px}.ph p{margin:0;color:var(--mut);font-size:14px}
+.ph .pr{text-align:right}.ph .pr b{font-size:34px;color:var(--acc);display:block;line-height:1}.ph .pr small{color:var(--mut)}
+@media(max-width:720px){ .ph{grid-template-columns:1fr}.ph .pr{text-align:left} }
+
+@media(max-width:860px){ .oferta{grid-template-columns:1fr} }
 @media(max-width:720px){ main{padding:12px 8px} .hero h1{font-size:22px} }
 /* Franja en directo */
 .lvs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:4px 0 14px;width:100%}
@@ -123,7 +160,14 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
 .lvc .p strong{color:var(--txt)}
 .lvc .ok{color:var(--acc);font-weight:700} .lvc .ko{color:var(--red);font-weight:700} .lvc .go{color:var(--amb);font-weight:700}
 .lvs .nada{font-size:12px;color:var(--mut)}
+.pdep{margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.pdep b{display:block;font-size:14px;margin-bottom:8px}
+.pdep nav{display:flex;flex-wrap:wrap;gap:8px}
+.pdep a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:20px;background:var(--card2);color:var(--txt);text-decoration:none;font-size:13.5px;font-weight:600}
+.pdep a:hover{border-color:var(--acc)}
+.pdep a.all{border-color:var(--acc);color:var(--acc)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es SportEVLab?", "acceptedAnswer": {"@type": "Answer", "text": "Una web de pronósticos deportivos calculados con modelos propios a partir de resultados reales, en 12 deportes, con el historial público de cada acierto y cada fallo."}}, {"@type": "Question", "name": "¿Los pronósticos son gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: en la web se ven gratis. Premium (5 € al mes) envía todos los pronósticos del día a tu Telegram privado y a tu correo, con resultados en directo."}}, {"@type": "Question", "name": "¿Cuánto aciertan?", "acceptedAnswer": {"@type": "Answer", "text": "El acierto en directo de cada deporte está en la portada y en Estadísticas, con todas las predicciones ya resueltas. Acertar el favorito no es lo mismo que ganar dinero apostando: no prometemos ganancias."}}, {"@type": "Question", "name": "Is SportEVLab available in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The whole site works in English and Spanish, with US odds and dedicated pages such as NFL, NBA and college basketball picks today. 21+ in most US states."}}]}</script>
 </head>
 <body>
 <header id="top"></header>
@@ -131,12 +175,35 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
   <section class="hero">
     <h1 id="h1"></h1>
     <p id="sub"></p>
+    <div class="oferta" id="oferta">
+      <div>
+        <span class="tg">💎 SportEVLab Premium</span>
+        <h3 id="of-h">Todos los pronósticos del día en tu Telegram privado y en tu correo</h3>
+        <ul id="of-l"><li>Todos los partidos de 12 deportes, no solo los 3 gratis</li><li>Tu Telegram personal con los pronósticos de tus deportes</li><li>Resultados en directo y balance de cada noche</li><li>Historial público: cada acierto y cada fallo, sin promesas de ganancias</li></ul>
+      </div>
+      <div class="bt">
+        <a class="cp" id="of-b" href="https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J">Hazte Premium · 5 €/mes</a>
+        <a class="cf" id="of-f" href="cuenta.html">Crear cuenta gratis</a>
+        <div class="mn" id="of-n">Pago seguro con Stripe · cancelas cuando quieras · solo +18</div>
+      </div>
+    </div>
+    <div class="redes" id="redes"><a href="https://www.instagram.com/sportevlab/" target="_blank" rel="noopener">📸 Instagram</a><a href="https://www.facebook.com/profile.php?id=61597202183637" target="_blank" rel="noopener">👍 Facebook</a><a href="https://t.me/sportevlab" target="_blank" rel="noopener">📲 Telegram</a><a href="diario/" id="redes-diario">📰 Diario</a></div>
   </section>
+  <!-- c16-por-deporte -->
+  <section class="pdep" id="pdep-en" lang="en"><b>🏟️ Free picks today by sport</b><nav aria-label="Picks by sport"><a class="all" href="picks/">All picks today</a><a href="diario/en/">📰 Daily report</a><a href="picks/nba-picks-today.html">NBA</a><a href="picks/nfl-picks-today.html">NFL</a><a href="picks/college-basketball-picks-today.html">College basketball</a><a href="picks/college-football-picks-today.html">College football</a><a href="picks/nhl-picks-today.html">NHL</a><a href="picks/mlb-picks-today.html">MLB</a><a href="picks/soccer-picks-today.html">Soccer</a><a href="picks/ufc-picks.html">UFC</a></nav></section>
+  <section class="pdep" id="pdep-es" lang="es"><b>🏟️ Pronósticos gratis de hoy por deporte</b><nav aria-label="Pronósticos por deporte"><a class="all" href="pronosticos/">Todos los pronósticos de hoy</a><a href="diario/">📰 Diario de hoy</a><a href="pronosticos/pronosticos-futbol-hoy.html">Fútbol</a><a href="pronosticos/pronosticos-nba-hoy.html">NBA</a><a href="pronosticos/pronosticos-nfl-hoy.html">NFL</a><a href="pronosticos/pronosticos-baloncesto-universitario-ncaa.html">Baloncesto NCAA</a><a href="pronosticos/pronosticos-futbol-americano-universitario-ncaa.html">Fútbol americano NCAA</a><a href="pronosticos/pronosticos-nhl-hoy.html">NHL</a><a href="pronosticos/pronosticos-mlb-hoy.html">MLB</a><a href="pronosticos/pronosticos-ufc.html">UFC</a></nav></section>
+  <!-- /c16-por-deporte -->
   <div class="lvs" id="lvs" style="display:none"></div>
   <div class="kpis" id="kpis"></div>
+  <h2 id="h-hist">Nuestro historial real: aciertos y fallos</h2><div class="note" id="n-hist"></div>
+  <div class="hist" id="hist"></div>
+  <h2 id="h-ev">Cómo funciona el valor esperado</h2>
+  <div class="ev" id="ev"></div>
   <div class="clocks" id="clocks"></div>
 
   <h2 id="h-top"></h2><div class="note" id="n-top"></div>
+  <div id="pick-hoy"></div>
+  <div class="fil" id="fil"></div>
   <div id="top-list"></div>
 
   <h2 id="h-val"></h2><div class="note" id="n-val"></div>
@@ -152,7 +219,8 @@ footer{color:var(--mut);font-size:12px;padding:20px 12px;text-align:center;borde
   <h2 id="h-how"></h2>
   <div class="how" id="how"></div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">🔞 Solo +18 (21+ en la mayoría de EE. UU.) · 18+ only (21+ in most US states). Juega con responsabilidad · Gambling problem? Call or text 1-800-GAMBLER · España: 900 200 225. Probabilidades estadísticas: no es asesoramiento financiero ni de apuestas · Not financial or betting advice.</footer>
+<p class="note" style="text-align:center;margin:0 0 18px"><a href="legal.html#privacidad">Privacidad / Privacy</a> · <a href="cookies.html">Cookies</a> · <a href="legal.html#aviso">Aviso legal / Terms</a> · <a href="legal.html#juego">Juego responsable / Responsible gambling</a></p>
 <script src="nav.js"></script>
 <script>
 var T={
@@ -174,7 +242,13 @@ es:{h1:'Predicciones deportivas con <span>datos reales</span>',
  h_news:"Noticias de deportes",n_news:"Titulares de los principales medios deportivos, actualizados automáticamente cada día. Pulsa para leer la noticia completa en la web del medio.",
  nonews:"Todavía no hay noticias. Se cargan con la próxima actualización del motor.",
  n_all:"Todas",n_futbol:"Fútbol",n_tenis:"Tenis",n_baloncesto:"Baloncesto",n_hockey:"Hockey",n_general:"Otros deportes",more:"Ver más noticias",ago_h:"hace %d h",ago_m:"hace %d min",
- foot:"Solo para mayores de 18 años. Las probabilidades son estimaciones estadísticas y no garantizan resultados. Juega con responsabilidad."},
+ of_h:"Todos los pronósticos del día en tu Telegram privado y en tu correo",of_l:["Todos los partidos de 12 deportes, no solo los 3 gratis","Tu Telegram personal con los pronósticos de tus deportes","Resultados en directo y balance de cada noche","Historial público: cada acierto y cada fallo, sin promesas de ganancias"],
+ of_b:"Hazte Premium · %s/mes",of_f:"Crear cuenta gratis",of_f2:"Mi cuenta y mis avisos",of_n:"Pago seguro con Stripe · cancelas cuando quieras · solo +18 (21+ en la mayoría de EE. UU.)",
+ f_all:"Todos",ph_t:"🎁 Pronóstico gratis de hoy",meta_t:"SportEVLab · Pronósticos deportivos con datos reales",ph_r:"Nuestro modelo le da un %p de probabilidad%c. Es el más claro de los próximos partidos.",ph_c:"; la mejor cuota (%q en %h) supone un %i",ph_v:"Ver el análisis →",
+ h_ev:"Cómo funciona el valor esperado",ev:[["Calculamos la probabilidad","Nuestro modelo, hecho solo con resultados reales, dice por ejemplo que un equipo gana el 60 % de las veces."],["La comparamos con la cuota","Si una casa paga ese equipo a 2,00 (+100), la cuota supone solo un 50 %. Esa diferencia es el valor: 0,60 × 2,00 = 1,20."],["Valor no es acierto seguro","Un valor de 1,20 significa que, a la larga y en muchos partidos, la cuota estaría por encima de lo justo. Ese partido concreto se puede perder: por eso publicamos cada fallo."]],ev_rg:"🔞 Solo +18 (21+ en la mayoría de EE. UU.). Son probabilidades, no promesas de ganancias. Juega con responsabilidad.",
+ h_hist:"Nuestro historial real: aciertos y fallos",n_hist:"Predicciones publicadas antes de cada partido y ya resueltas. No se borra ni se cambia ninguna. Acertar el favorito no significa ganar dinero apostando: no prometemos ganancias.",
+ hist_tot:"en total",hist_res:"resueltas",hist_ver:"Ver cada acierto y cada fallo →",
+ foot:"Solo para mayores de 18 años (21 en la mayoría de estados de EE. UU.). Juega con responsabilidad. ¿Problemas con el juego? EE. UU.: 1-800-GAMBLER · España: 900 200 225. No es asesoramiento financiero ni de apuestas. Las probabilidades son estimaciones estadísticas y no garantizan resultados. Juega con responsabilidad."},
 en:{h1:'Sports predictions built on <span>real data</span>',
  sub:"We calculate the probability of every outcome with our own models fed only with real results, compare it with the bookmakers' odds and publish every hit and every miss. Nothing is deleted or edited.",
  k_comp:"competitions analysed",k_bt:"games used to test the model",k_next:"games with an upcoming prediction",k_upd:"last update",
@@ -193,7 +267,13 @@ en:{h1:'Sports predictions built on <span>real data</span>',
  h_news:"Sports news",n_news:"Headlines from leading sports media, updated automatically every day. Tap to read the full story on the publisher's site.",
  nonews:"No news yet. It loads with the next engine update.",
  n_all:"All",n_futbol:"Football",n_tenis:"Tennis",n_baloncesto:"Basketball",n_hockey:"Hockey",n_general:"Other sports",more:"More news",ago_h:"%dh ago",ago_m:"%d min ago",
- foot:"18+ only. Probabilities are statistical estimates and do not guarantee results. Please gamble responsibly."}
+ of_h:"Every prediction of the day in your private Telegram and your inbox",of_l:["Every game across 12 sports, not just the 3 free picks","Your personal Telegram with the picks for your sports","Live results and a nightly balance","Public record: every hit and every miss, no profit promises"],
+ of_b:"Go Premium · %s/month",of_f:"Create a free account",of_f2:"My account and alerts",of_n:"Secure payment with Stripe · cancel any time · 21+ in most US states (18+ where permitted)",
+ f_all:"All",ph_t:"🎁 Today's free pick",meta_t:"SportEVLab · Sports predictions built on real data",meta_d:"Daily sports predictions calculated from real results: NFL, NBA, NHL, MLB, college sports, soccer, tennis, MMA and more. With odds, live scores and a public record of every hit and miss.",ph_r:"Our model gives it a win probability of %p%c. It is the clearest of the upcoming games.",ph_c:"; the best price (%q at %h) implies %i",ph_v:"See the analysis →",
+ h_ev:"How expected value works",ev:[["We calculate the probability","Our model, built only from real results, says for example that a team wins 60% of the time."],["We compare it with the odds","If a sportsbook pays that team at +100 (2.00), the odds imply only 50%. That gap is the value: 0.60 × 2.00 = 1.20."],["Value is not a sure win","A value of 1.20 means that, over many games, the price is better than fair. This specific game can still be lost: that is why we publish every miss."]],ev_rg:"🔞 21+ in most US states (18+ where permitted). These are probabilities, not profit promises. Gambling problem? Call or text 1-800-GAMBLER.",
+ h_hist:"Our real track record: hits and misses",n_hist:"Predictions published before each game and already settled. None is ever deleted or edited. Picking the favourite does not mean making money betting: we promise no profits.",
+ hist_tot:"overall",hist_res:"settled",hist_ver:"See every hit and every miss →",
+ foot:"18+ only (21+ in most US states). Please gamble responsibly. Gambling problem? Call or text 1-800-GAMBLER. Not financial or betting advice. Probabilities are statistical estimates and do not guarantee results. Please gamble responsibly."}
 };
 var DEP={
  futbol:{es:"Fútbol",en:"Football",ic:"⚽",url:"futbol.html",cm_es:"Premier · LaLiga · Serie A · Bundesliga · Ligue 1 · Portugal · Países Bajos · Championship · Brasil · Argentina · MLS",cm_en:"Premier · LaLiga · Serie A · Bundesliga · Ligue 1 · Portugal · Netherlands · Championship · Brazil · Argentina · MLS",n:11},
@@ -209,6 +289,7 @@ var DEP={
  esports:{es:"Esports",en:"Esports",ic:"🎮",url:"equipos.html?dep=esports",cm_es:"League of Legends (LCK · LPL · LEC · LCS · Mundial…)",cm_en:"League of Legends (LCK · LPL · LEC · LCS · Worlds…)",n:1,ligas:["lol"]},
  rugby:{es:"Rugby",en:"Rugby",ic:"🏉",url:"equipos.html?dep=rugby",cm_es:"Seis Naciones · Premiership · Top 14 · URC · Champions Cup · Super Rugby",cm_en:"Six Nations · Premiership · Top 14 · URC · Champions Cup · Super Rugby",n:6,ligas:["rug_6n","rug_prem","rug_top14","rug_urc","rug_cc","rug_super"]}
 };
+function ligaTxt(c){ return lang==="en"?({"Euroliga":"EuroLeague","Seis Naciones":"Six Nations"}[c]||c):c; }
 var NOMBRE_LIGA={nba:"NBA",euroliga:"Euroliga",eurocup:"Eurocup",ncaab:"NCAA",wnba:"WNBA",nhl:"NHL",ncaah:"NCAA",nfl:"NFL",ncaaf:"NCAA",ufc:"UFC",mlb:"MLB",voley:"NCAA",rug_6n:"Seis Naciones",rug_prem:"Premiership",rug_top14:"Top 14",rug_urc:"URC",rug_cc:"Champions Cup",rug_super:"Super Rugby",lol:"League of Legends"};
 var SOON=[{ic:"🥊",es:"Boxeo",en:"Boxing"},{ic:"🚴",es:"Ciclismo",en:"Cycling"},{ic:"🤾",es:"Balonmano",en:"Handball"},{ic:"🏓",es:"Tenis de mesa",en:"Table tennis"},{ic:"🏸",es:"Bádminton",en:"Badminton"},{ic:"🎾",es:"Pádel",en:"Padel"},{ic:"🎱",es:"Snooker",en:"Snooker"},{ic:"⚽",es:"Fútbol sala",en:"Futsal"},{ic:"🏇",es:"Caballos",en:"Horse racing"},{ic:"🐕",es:"Galgos",en:"Greyhounds"}];
 var CLOCKS=[
@@ -274,11 +355,11 @@ function fila(x,valorMode){
   var pick=x.pick, prob=x.prob, cu=x.cuota, casa=x.casa;
   if(valorMode&&x.vk&&x.vk.length&&x.c&&x.c.mejor){ var k=x.vk[0]; pick=x.nm[k]; prob=x.pr[k]; cu=x.c.mejor[k]&&x.c.mejor[k].c; casa=x.c.mejor[k]&&x.c.mejor[k].casa; }
   var lab=valorMode?t("vpick"):t("pick");
-  var cuo=cu?(t("best")+" "+dec(cu,2)+(casa?" "+t("at")+" "+esc(casa):"")):"";
+  var cuo=cu?(t("best")+" "+dec(cu,2)+(casa?" "+t("at")+" "+esc((window.seCasa?seCasa(casa,lang):casa)):"")):"";
   return '<a class="it" href="'+esc(x.url)+'"><span class="ic">'+DEP[x.dep].ic+'</span>'
-    +'<span class="tm">'+esc(fwhen(x.fecha))+'<br>'+esc(x.comp||"")+'</span>'
+    +'<span class="tm">'+esc(fwhen(x.fecha))+'<br>'+esc(ligaTxt(x.comp||""))+'</span>'
     +'<span class="mt">'+esc(x.a)+(x.b?' – '+esc(x.b):'')+(x.valor?'<span class="vb">'+t("vb")+'</span>':'')
-    +'<small class="mb">'+esc(fwhen(x.fecha))+' · '+esc(x.comp||"")+' · '+lab+': '+esc(pick)+(cuo?' · '+cuo:'')+'</small></span>'
+    +'<small class="mb">'+esc(fwhen(x.fecha))+' · '+esc(ligaTxt(x.comp||""))+' · '+lab+': '+esc(pick)+(cuo?' · '+cuo:'')+'</small></span>'
     +'<span class="pk">'+lab+': <b>'+esc(pick)+'</b>'+(cuo?'<small>'+cuo+'</small>':'')+'</span>'
     +'<span class="pb"><b>'+pc(prob)+'</b><small>'+(cu?dec(cu,2):'&nbsp;')+'</small></span></a>';
 }
@@ -314,13 +395,20 @@ function tickClocks(){
 }
 
 function render(){
+  try{ var pe=document.getElementById("pdep-en"),ps=document.getElementById("pdep-es"); if(pe&&ps){ pe.style.display=lang==="en"?"":"none"; ps.style.display=lang==="en"?"none":""; } }catch(e){}
+  try{ var rd=document.getElementById("redes-diario"); if(rd){ rd.href=lang==="en"?"diario/en/":"diario/"; rd.textContent=lang==="en"?"📰 Daily":"📰 Diario"; } }catch(e){}
   document.documentElement.lang=lang;
+  /* titulo y descripcion en el idioma de la pagina (el HTML trae los de espanol) */
+  if(!T.es.meta_d){ var md0=document.querySelector('meta[name="description"]'); T.es.meta_d=md0?md0.getAttribute("content"):""; }
+  document.title=t("meta_t");
+  var md=document.querySelector('meta[name="description"]'); if(md&&t("meta_d")) md.setAttribute("content",t("meta_d"));
   if(window.pintarFranja) pintarFranja();
   if(window.navRender) navRender(lang,"home");
   document.getElementById("h1").innerHTML=t("h1");
   ["sub","h-top","n-top","h-val","n-val","h-sp","n-sp","h-soon","n-soon","h-how"].forEach(function(id){
     document.getElementById(id).textContent=t(id.replace("-","_")); });
   document.getElementById("foot").textContent=t("foot");
+  try{ pintarOferta(); pintarHist(); pintarEV(); }catch(e){ console.log(e); }
   var deps=["futbol","tenis","baloncesto","hockey","americano","mma","beisbol","voleibol","rugby","motor","golf"], R={}, totN=0, totUp=0, comp=0;
   deps.forEach(function(d){ R[d]=resumenDep(d); totN+=R[d].n||0; totUp+=R[d].up||0; comp+=DEP[d].n; });
   var upd=(D.f_stats&&D.f_stats.actualizado)||(D.t&&D.t.actualizado)||"";
@@ -330,10 +418,27 @@ function render(){
     +'<div class="kpi"><b>'+totUp+'</b><span>'+t("k_next")+'</span></div>'
     +'<div class="kpi"><b style="font-size:14px;padding:4px 0">'+esc(upd||t("nodata"))+'</b><span>'+t("k_upd")+'</span></div>';
   tickClocks();
-  var px=proximos();
+  var pxAll=proximos(), FIL=""; try{ FIL=localStorage.getItem("se_fil")||""; }catch(e){}
+  var depsHoy=[]; pxAll.forEach(function(x){ if(depsHoy.indexOf(x.dep)<0) depsHoy.push(x.dep); });
+  if(FIL&&depsHoy.indexOf(FIL)<0) FIL="";
+  document.getElementById("fil").innerHTML=depsHoy.length>1?'<button class="'+(FIL?'':'on')+'" onclick="filtrar(\'\')">'+t("f_all")+'</button>'+depsHoy.map(function(d){
+      return '<button class="'+(FIL===d?'on':'')+'" onclick="filtrar(\''+d+'\')">'+DEP[d].ic+' '+esc(DEP[d][lang])+'</button>'; }).join(""):"";
+  var px=FIL?pxAll.filter(function(x){ return x.dep===FIL; }):pxAll;
   var cnt={}, top=[];
-  px.slice().sort(function(a,b){ return b.prob-a.prob; }).forEach(function(x){ cnt[x.dep]=(cnt[x.dep]||0)+1; if(cnt[x.dep]<=3) top.push(x); });
+  px.slice().sort(function(a,b){ return b.prob-a.prob; }).forEach(function(x){ cnt[x.dep]=(cnt[x.dep]||0)+1; if(cnt[x.dep]<=(FIL?12:3)) top.push(x); });
   top=top.slice(0,12);
+  /* Pronostico gratis de hoy: el mas claro, con su razon en 2 lineas (patron «Best Bets» de la competencia, sin prometer nada) */
+  /* se prefiere uno con cuota publicada y probabilidad creible (hasta 90 %): un 99 % sin cuota no ayuda a decidir */
+  var conC=pxAll.filter(function(x){ return x.cuota&&x.prob<=0.9; }).sort(function(a,b){ return b.prob-a.prob; });
+  var ph=conC[0]||top[0], el=document.getElementById("pick-hoy");
+  if(ph&&el){
+    var usq=function(d){ return d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1)); };
+    var cq=ph.cuota?t("ph_c").replace("%q",lang==="en"?usq(ph.cuota):dec(ph.cuota,2)).replace("%h",esc((window.seCasa?seCasa(ph.casa,lang):ph.casa)||"")).replace("%i",pc(1/ph.cuota)):"";
+    el.innerHTML='<a class="ph" href="'+esc(ph.url)+'"><span class="ic">'+DEP[ph.dep].ic+'</span><div><span class="tg">'+t("ph_t")+'</span>'
+      +'<h3>'+esc(ph.pick)+' <small style="color:var(--mut);font-weight:500">· '+esc(ph.a)+(ph.b?' – '+esc(ph.b):'')+'</small></h3>'
+      +'<p>'+t("ph_r").replace("%p",pc(ph.prob)).replace("%c",cq)+' '+esc(fwhen(ph.fecha))+' · '+esc(ligaTxt(ph.comp||""))+'</p></div>'
+      +'<div class="pr"><b>'+pc(ph.prob)+'</b><small>'+t("ph_v")+'</small></div></a>';
+  } else if(el){ el.innerHTML=""; }
   document.getElementById("top-list").innerHTML= top.length ? '<div class="list">'+top.map(function(x){return fila(x,false);}).join("")+'</div>' : '<div class="empty">'+t("notop")+'</div>';
   var val=px.filter(function(x){ return x.valor; }).sort(function(a,b){ return a.fecha<b.fecha?-1:1; }).slice(0,10);
   document.getElementById("val-list").innerHTML= val.length ? '<div class="list">'+val.map(function(x){return fila(x,true);}).join("")+'</div>' : '<div class="empty">'+t("noval")+'</div>';
@@ -379,6 +484,44 @@ var cargas=[load("predicciones.json","f_pred"),load("estadisticas.json","f_stats
 render();
 Promise.all(cargas).then(render);
 setInterval(tickClocks,30000);
+
+/* Oferta Premium y historial real (datos de data/premium.json y data/panel.json) */
+var PREM=PREM||null, PANEL=PANEL||null;
+function dentroCuenta(){ try{ return localStorage.getItem("se_user")!==null; }catch(e){ return false; } }
+function pintarOferta(){
+  if(!PREM) PREM={precio:"5 €",precio_en:"€5",enlace_pago:"https://buy.stripe.com/bJebJ2fzC5isgH4fT01gY3J"};
+  var dentro=dentroCuenta();
+  document.getElementById("of-h").textContent=t("of_h");
+  document.getElementById("of-l").innerHTML=t("of_l").map(function(x){ return "<li>"+x+"</li>"; }).join("");
+  var b=document.getElementById("of-b");
+  b.textContent=t("of_b").replace("%s",lang==="es"?PREM.precio:PREM.precio_en);
+  /* con cuenta se paga desde Mi cuenta: asi el pago queda unido a la cuenta y al Telegram personal */
+  b.href=dentro?"cuenta.html#avisos":(PREM.pago_directo?PREM.enlace_pago+"?locale="+(lang==="es"?"es":"en"):"cuenta.html?premium=1#avisos");
+  var f=document.getElementById("of-f"); f.textContent=dentro?t("of_f2"):t("of_f"); f.href=dentro?"cuenta.html#avisos":"cuenta.html";
+  document.getElementById("of-n").textContent=t("of_n");
+}
+/* Filtro por deporte de los favoritos y apuestas de valor (mejora n.3 de competencia) */
+function filtrar(d){ try{ localStorage.setItem("se_fil",d); }catch(e){} render(); }
+function pintarEV(){
+  document.getElementById("h-ev").textContent=t("h_ev");
+  document.getElementById("ev").innerHTML=t("ev").map(function(x,i){ return '<div><b><i>'+(i+1)+'</i>'+x[0]+'</b><p>'+x[1]+'</p></div>'; }).join("")+'<div class="rg">'+t("ev_rg")+'</div><p><a href="valor-esperado.html">'+(lang==="es"?"Ver la explicación completa →":"Read the full explanation →")+'</a></p>';
+}
+function pintarHist(){
+  document.getElementById("h-hist").textContent=t("h_hist");
+  document.getElementById("n-hist").textContent=t("n_hist");
+  var el=document.getElementById("hist"); if(!PANEL){ el.innerHTML=""; return; }
+  var m=(PANEL.motores||[]).filter(function(x){ return x.directo&&x.directo.resueltas>=20&&x.directo.acierto!=null&&x.dep!=="motor"&&x.dep!=="golf"; });
+  var por={}; m.forEach(function(x){ var d=por[x.dep]||(por[x.dep]={n:0,a:0}); d.n+=x.directo.resueltas; d.a+=x.directo.resueltas*x.directo.acierto; });
+  var tn=0, ta=0, deps=Object.keys(por).sort(function(a,b){ return por[b].n-por[a].n; });
+  deps.forEach(function(d){ tn+=por[d].n; ta+=por[d].a; });
+  function pc(x){ return (x*100).toFixed(1).replace(".",lang==="es"?",":".")+" %"; }
+  var h=tn?'<a class="tot" href="estadisticas.html"><b>'+pc(ta/tn)+'</b><span>'+tn.toLocaleString(loc())+' '+t("hist_res")+' · '+t("hist_tot")+'</span></a>':"";
+  deps.forEach(function(d){ var x=DEP[d]||{}; h+='<a href="'+(x.url||"estadisticas.html")+'"><b>'+pc(por[d].a/por[d].n)+'</b><span>'+(x.ic||"")+" "+(x[lang]||d)+' · '+por[d].n.toLocaleString(loc())+' '+t("hist_res")+'</span></a>'; });
+  h+='<a href="estadisticas.html"><b>📊</b><span>'+t("hist_ver")+'</span></a>';
+  el.innerHTML=h;
+}
+fetch("data/premium.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ if(d&&d.enlace_pago){ PREM=d; pintarOferta(); } }).catch(function(){});
+fetch("data/panel.json?v="+Date.now()).then(function(r){ return r.json(); }).then(function(d){ PANEL=d; pintarHist(); }).catch(function(){});
 </script>
 <script>
 /* Franja "en directo" de Inicio: marcadores reales de ESPN y nuestro pronostico publicado antes del partido */
@@ -459,19 +602,21 @@ setInterval(tickClocks,30000);
   cargar(); setInterval(cargar,60000);
 })();
 </script>
-<footer style="width:100%;color:var(--mut);font-size:12px;line-height:1.6;padding:24px 12px;text-align:center;border-top:1px solid var(--line);margin-top:30px;background:var(--card);">
-  <div style="width:100%;max-width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px;align-items:center;">
-    <div style="color:var(--txt);font-weight:600;font-size:12px;">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;">
-      <a href="mailto:community16jalda@gmail.com" style="color:var(--blue);text-decoration:none;font-weight:500;">community16jalda@gmail.com</a>
+<footer style="width:100%;color:var(--mut);font-size:13px;line-height:1.6;padding:28px 16px;text-align:center;border-top:1px solid var(--line);margin-top:30px;background:var(--card);box-sizing:border-box;">
+  <div style="width:100%;max-width:100%;margin:0 auto;display:flex;flex-direction:column;gap:12px;align-items:center;">
+    <div style="color:var(--txt);font-weight:600;font-size:13px;width:100%;word-break:break-word;">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;width:100%;">
+      <a href="mailto:contacto@sportevlab.com" style="color:var(--blue);text-decoration:none;font-weight:500;">contacto@sportevlab.com</a>
       <span style="color:var(--line);">·</span>
       <a href="tel:+15054375675" style="color:var(--blue);text-decoration:none;font-weight:500;">+1 505 437 5675</a>
     </div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:4px;">
-      <a href="aviso-legal.html" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Aviso Legal</a>
-      <a href="privacidad.html" style="display:inline-block;color:var(--txt);font-weight:700;font-size:12px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;text-decoration:none;transition:border-color .15s;">Privacidad</a>
-    </div>
+    <nav aria-label="Enlaces legales" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;width:100%;margin-top:6px;">
+      <a href="legal.html#aviso" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:700;font-size:13px;transition:border-color .2s ease;cursor:pointer;">Aviso Legal</a>
+      <a href="privacidad.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:700;font-size:13px;transition:border-color .2s ease;cursor:pointer;">Privacidad</a>
+    </nav>
   </div>
 </footer>
+<script src="analitica.js" defer></script>
+<!-- c16-seo-map --><nav aria-label="Mapa del sitio" style="width:100%;text-align:center;padding:14px 8px;font-size:13px"><a href="/mapa-web.html">Mapa del sitio · Site map</a></nav><!-- /c16-seo-map -->
 </body>
 </html>
