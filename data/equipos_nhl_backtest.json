@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-18 13:45 UTC",
+ "actualizado": "2026-12-19 01:36 UTC",
  "liga": "NHL",
  "desde": "20251007",
- "datos_hasta": "2026-12-18T02:00:00Z",
+ "datos_hasta": "2026-12-18T18:00:00Z",
  "total": {
-  "n": 1944,
+  "n": 1945,
   "aciertos": 1068,
-  "acierto": 0.5494,
+  "acierto": 0.5491,
   "ic": [
-   0.5272,
-   0.5714
+   0.5269,
+   0.5711
   ],
-  "brier": 0.2464
+  "brier": 0.2465
  },
  "base_local": {
-  "n": 1944,
-  "acierto": 0.5195
+  "n": 1945,
+  "acierto": 0.5193
  },
  "base_balance": {
-  "n": 1709,
-  "acierto": 0.5547,
-  "nuestro": 0.5471
+  "n": 1710,
+  "acierto": 0.5544,
+  "nuestro": 0.5468
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 763,
+   "n": 764,
    "conf": 0.6514,
-   "acierto": 0.6081,
+   "acierto": 0.6073,
    "ic": [
-    0.573,
-    0.6421
+    0.5722,
+    0.6413
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 672,
+   "n": 673,
    "prometido": 0.6406,
-   "real": 0.5952
+   "real": 0.5944
   },
   {
    "desde": 70,
@@ -103,26 +103,26 @@
    "brier": 0.2492
   },
   "2027": {
-   "n": 550,
+   "n": 551,
    "aciertos": 320,
-   "acierto": 0.5818,
+   "acierto": 0.5808,
    "ic": [
-    0.5402,
-    0.6223
+    0.5391,
+    0.6213
    ],
-   "brier": 0.2392
+   "brier": 0.2396
   }
  },
  "fases": {
   "regular": {
-   "n": 1862,
+   "n": 1863,
    "aciertos": 1025,
-   "acierto": 0.5505,
+   "acierto": 0.5502,
    "ic": [
-    0.5278,
-    0.573
+    0.5275,
+    0.5727
    ],
-   "brier": 0.2463
+   "brier": 0.2464
   },
   "playoff": {
    "n": 82,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 1616,
+   "n": 1617,
    "aciertos": 875,
-   "acierto": 0.5415,
+   "acierto": 0.5411,
    "ic": [
-    0.5171,
-    0.5656
+    0.5168,
+    0.5653
    ],
-   "brier": 0.2477
+   "brier": 0.2478
   },
   "visitante": {
    "n": 328,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-18T18:00:00Z",
+   "local": "Ottawa Senators",
+   "visitante": "Chicago Blackhawks",
+   "marcador": "1-5",
+   "fav": "Ottawa Senators",
+   "pp": 0.6721,
+   "ok": false
+  },
   {
    "fecha": "2026-12-18T02:00:00Z",
    "local": "Utah Mammoth",
@@ -373,15 +382,6 @@
    "fav": "San Jose Sharks",
    "pp": 0.6789,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-15T02:00:00Z",
-   "local": "Colorado Avalanche",
-   "visitante": "Utah Mammoth",
-   "marcador": "2-3",
-   "fav": "Colorado Avalanche",
-   "pp": 0.6648,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 2.611,
+  "sd": 2.612,
   "motor": {
-   "n": 1944,
-   "acierto": 0.5494,
-   "brier": 0.2464,
-   "logloss": 0.6859
+   "n": 1945,
+   "acierto": 0.5491,
+   "brier": 0.2465,
+   "logloss": 0.6861
   },
   "elo_basico": {
-   "n": 1944,
-   "acierto": 0.5499,
-   "brier": 0.2469,
-   "logloss": 0.6869
+   "n": 1945,
+   "acierto": 0.5496,
+   "brier": 0.247,
+   "logloss": 0.6872
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1944,
-   "acierto": 0.5195
+   "n": 1945,
+   "acierto": 0.5193
   },
   "temporadas_prueba": [
    2026,

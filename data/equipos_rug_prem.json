@@ -1,38 +1,15 @@
 {
- "actualizado": "2026-12-18 13:45 UTC",
+ "actualizado": "2026-12-19 01:36 UTC",
  "liga": "Premiership",
- "datos_hasta": "2026-12-05T17:30:00Z",
- "dias_desde_datos": 12,
+ "datos_hasta": "2026-12-18T19:45:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-18T19:45:00Z",
+ "proximo": "2026-12-19T15:00:00Z",
  "predicciones": [
-  {
-   "id": "604644",
-   "fecha": "2026-12-18T19:45:00Z",
-   "local": "Newcastle Falcons",
-   "visitante": "Bath Rugby",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.2462,
-   "pv": 0.7538,
-   "elo_l": 1298,
-   "elo_v": 1560,
-   "bal_l": [
-    1,
-    5
-   ],
-   "bal_v": [
-    3,
-    3
-   ],
-   "creada": "2026-12-15 03:19 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604645",
    "fecha": "2026-12-19T15:00:00Z",
@@ -127,6 +104,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "604644",
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "Newcastle Falcons",
+   "visitante": "Bath Rugby",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2462,
+   "pv": 0.7538,
+   "elo_l": 1298,
+   "elo_v": 1560,
+   "bal_l": [
+    1,
+    5
+   ],
+   "bal_v": [
+    3,
+    3
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": "V",
+   "marcador": "17-77"
+  },
   {
    "id": "604643",
    "fecha": "2026-12-06T15:00:00Z",
@@ -245,14 +245,14 @@
  ],
  "directo": {
   "total": 10,
-  "resueltas": 5,
-  "aciertos": 3,
-  "acierto": 0.6,
+  "resueltas": 6,
+  "aciertos": 4,
+  "acierto": 0.6667,
   "ic": [
-   0.2307,
-   0.8824
+   0.3,
+   0.9032
   ],
-  "brier": 0.165,
+  "brier": 0.1476,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -271,16 +271,16 @@
    "p": 3
   },
   {
+   "equipo": "Bath Rugby",
+   "elo": 1572,
+   "g": 4,
+   "p": 3
+  },
+  {
    "equipo": "Bristol Rugby",
    "elo": 1561,
    "g": 4,
    "p": 2
-  },
-  {
-   "equipo": "Bath Rugby",
-   "elo": 1560,
-   "g": 3,
-   "p": 3
   },
   {
    "equipo": "Saracens",
@@ -320,9 +320,9 @@
   },
   {
    "equipo": "Newcastle Falcons",
-   "elo": 1298,
+   "elo": 1285,
    "g": 1,
-   "p": 5
+   "p": 6
   }
  ]
 }

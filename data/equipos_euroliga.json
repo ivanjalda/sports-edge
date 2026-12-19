@@ -1,83 +1,38 @@
 {
- "actualizado": "2026-12-18 13:45 UTC",
+ "actualizado": "2026-12-19 01:36 UTC",
  "liga": "Euroliga",
- "datos_hasta": "2026-12-17T19:45:00Z",
+ "datos_hasta": "2026-12-18T19:45:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
  },
  "con_cuotas": true,
- "proximo": "2026-12-18T17:30:00Z",
- "predicciones": [
+ "proximo": "2026-12-22T17:00:00Z",
+ "predicciones": [],
+ "recientes": [
   {
-   "id": "E2026_176",
-   "fecha": "2026-12-18T17:30:00Z",
-   "local": "Anadolu Efes Istanbul",
-   "visitante": "Armani Olimpia Milan",
+   "id": "E2026_178",
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "FC Barcelona",
+   "visitante": "Virtus Bologna",
    "neutral": false,
    "playoff": false,
-   "pl": 0.6488,
-   "pv": 0.3512,
-   "elo_l": 1492,
-   "elo_v": 1485,
+   "pl": 0.7182,
+   "pv": 0.2818,
+   "elo_l": 1520,
+   "elo_v": 1457,
    "bal_l": [
-    7,
-    10
+    8,
+    9
    ],
    "bal_v": [
-    6,
-    10
-   ],
-   "creada": "2026-12-16 17:53 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_180",
-   "fecha": "2026-12-18T18:30:00Z",
-   "local": "Olympiacos Piraeus",
-   "visitante": "Partizan Mozzart Bet Belgrade",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.836,
-   "pv": 0.164,
-   "elo_l": 1698,
-   "elo_v": 1515,
-   "bal_l": [
-    13,
-    4
-   ],
-   "bal_v": [
-    10,
-    7
+    8,
+    9
    ],
    "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "E2026_179",
-   "fecha": "2026-12-18T19:00:00Z",
-   "local": "FC Bayern Munich",
-   "visitante": "Panathinaikos AKTOR Athens",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4104,
-   "pv": 0.5896,
-   "elo_l": 1431,
-   "elo_v": 1594,
-   "bal_l": [
-    5,
-    12
-   ],
-   "bal_v": [
-    12,
-    5
-   ],
-   "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "V",
+   "marcador": "97-106"
   },
   {
    "id": "E2026_177",
@@ -99,8 +54,8 @@
     7
    ],
    "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "100-83"
   },
   {
    "id": "E2026_175",
@@ -122,34 +77,78 @@
     11
    ],
    "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
+   "resultado": "L",
+   "marcador": "113-73"
   },
   {
-   "id": "E2026_178",
-   "fecha": "2026-12-18T19:45:00Z",
-   "local": "FC Barcelona",
-   "visitante": "Virtus Bologna",
+   "id": "E2026_179",
+   "fecha": "2026-12-18T19:00:00Z",
+   "local": "FC Bayern Munich",
+   "visitante": "Panathinaikos AKTOR Athens",
    "neutral": false,
    "playoff": false,
-   "pl": 0.7182,
-   "pv": 0.2818,
-   "elo_l": 1520,
-   "elo_v": 1457,
+   "pl": 0.4104,
+   "pv": 0.5896,
+   "elo_l": 1431,
+   "elo_v": 1594,
    "bal_l": [
-    8,
-    9
+    5,
+    12
    ],
    "bal_v": [
-    8,
-    9
+    12,
+    5
    ],
    "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "V",
+   "marcador": "70-85"
+  },
+  {
+   "id": "E2026_180",
+   "fecha": "2026-12-18T18:30:00Z",
+   "local": "Olympiacos Piraeus",
+   "visitante": "Partizan Mozzart Bet Belgrade",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.836,
+   "pv": 0.164,
+   "elo_l": 1698,
+   "elo_v": 1515,
+   "bal_l": [
+    13,
+    4
+   ],
+   "bal_v": [
+    10,
+    7
+   ],
+   "creada": "2026-12-17 02:47 UTC",
+   "resultado": "L",
+   "marcador": "80-71"
+  },
+  {
+   "id": "E2026_176",
+   "fecha": "2026-12-18T17:30:00Z",
+   "local": "Anadolu Efes Istanbul",
+   "visitante": "Armani Olimpia Milan",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6488,
+   "pv": 0.3512,
+   "elo_l": 1492,
+   "elo_v": 1485,
+   "bal_l": [
+    7,
+    10
+   ],
+   "bal_v": [
+    6,
+    10
+   ],
+   "creada": "2026-12-16 17:53 UTC",
+   "resultado": "V",
+   "marcador": "72-77"
+  },
   {
    "id": "E2026_174",
    "fecha": "2026-12-17T19:45:00Z",
@@ -587,214 +586,18 @@
    "creada": "2026-12-13 22:41 UTC",
    "resultado": "V",
    "marcador": "77-93"
-  },
-  {
-   "id": "E2026_159",
-   "fecha": "2026-12-11T19:45:00Z",
-   "local": "Partizan Mozzart Bet Belgrade",
-   "visitante": "FC Barcelona",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6199,
-   "pv": 0.3801,
-   "elo_l": 1519,
-   "elo_v": 1534,
-   "bal_l": [
-    9,
-    6
-   ],
-   "bal_v": [
-    8,
-    7
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": "L",
-   "marcador": "83-76"
-  },
-  {
-   "id": "E2026_158",
-   "fecha": "2026-12-11T19:30:00Z",
-   "local": "Virtus Bologna",
-   "visitante": "Maccabi Rapyd Tel Aviv",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.661,
-   "pv": 0.339,
-   "elo_l": 1445,
-   "elo_v": 1429,
-   "bal_l": [
-    6,
-    9
-   ],
-   "bal_v": [
-    4,
-    11
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": "L",
-   "marcador": "100-87",
-   "cuota": {
-    "mejor": {
-     "V": {
-      "c": 2.7,
-      "casa": "Betfair"
-     },
-     "L": {
-      "c": 1.55,
-      "casa": "1xBet"
-     }
-    },
-    "mercado": {
-     "L": 0.6177,
-     "V": 0.3823
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.0246,
-     "V": -0.0847
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 23:51 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-09 22:09 UTC",
-    "valor": [],
-    "L": 1.62,
-    "V": 2.43
-   }
-  },
-  {
-   "id": "E2026_160",
-   "fecha": "2026-12-11T19:15:00Z",
-   "local": "Panathinaikos AKTOR Athens",
-   "visitante": "Olympiacos Piraeus",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5091,
-   "pv": 0.4909,
-   "elo_l": 1605,
-   "elo_v": 1699,
-   "bal_l": [
-    11,
-    4
-   ],
-   "bal_v": [
-    12,
-    3
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": "L",
-   "marcador": "83-76"
-  },
-  {
-   "id": "E2026_156",
-   "fecha": "2026-12-11T16:00:00Z",
-   "local": "Dubai Basketball",
-   "visitante": "Besiktas Fuzul Istanbul",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7538,
-   "pv": 0.2462,
-   "elo_l": 1560,
-   "elo_v": 1466,
-   "bal_l": [
-    10,
-    5
-   ],
-   "bal_v": [
-    6,
-    9
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": "L",
-   "marcador": "103-82"
-  },
-  {
-   "id": "E2026_154",
-   "fecha": "2026-12-10T19:45:00Z",
-   "local": "Paris Basketball",
-   "visitante": "Real Madrid",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5013,
-   "pv": 0.4987,
-   "elo_l": 1532,
-   "elo_v": 1631,
-   "bal_l": [
-    9,
-    6
-   ],
-   "bal_v": [
-    9,
-    6
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "L",
-   "marcador": "80-75",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 2.2,
-      "casa": "1xBet"
-     },
-     "V": {
-      "c": 1.81,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.4452,
-     "V": 0.5548
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.1029,
-     "V": -0.0974
-    },
-    "valor": [],
-    "actualizado": "2026-12-10 03:00 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-09 22:09 UTC",
-    "valor": [],
-    "L": 2.2,
-    "V": 1.81
-   }
-  },
-  {
-   "id": "E2026_157",
-   "fecha": "2026-12-10T19:30:00Z",
-   "local": "Valencia Basket",
-   "visitante": "Crvena Zvezda Meridianbet Belgrade",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7577,
-   "pv": 0.2423,
-   "elo_l": 1613,
-   "elo_v": 1515,
-   "bal_l": [
-    11,
-    4
-   ],
-   "bal_v": [
-    8,
-    7
-   ],
-   "creada": "2026-12-09 07:06 UTC",
-   "resultado": "V",
-   "marcador": "104-117"
   }
  ],
  "directo": {
   "total": 80,
-  "resueltas": 74,
-  "aciertos": 44,
-  "acierto": 0.5946,
+  "resueltas": 80,
+  "aciertos": 47,
+  "acierto": 0.5875,
   "ic": [
-   0.4808,
-   0.6991
+   0.478,
+   0.6889
   ],
-  "brier": 0.2348,
+  "brier": 0.2351,
   "apuestas": 1,
   "ganadas": 1,
   "roi": 1.96
@@ -802,8 +605,8 @@
  "ranking": [
   {
    "equipo": "Olympiacos Piraeus",
-   "elo": 1698,
-   "g": 13,
+   "elo": 1700,
+   "g": 14,
    "p": 4
   },
   {
@@ -813,16 +616,16 @@
    "p": 8
   },
   {
+   "equipo": "Panathinaikos AKTOR Athens",
+   "elo": 1604,
+   "g": 13,
+   "p": 5
+  },
+  {
    "equipo": "Valencia Basket",
    "elo": 1595,
    "g": 12,
    "p": 6
-  },
-  {
-   "equipo": "Panathinaikos AKTOR Athens",
-   "elo": 1594,
-   "g": 12,
-   "p": 5
   },
   {
    "equipo": "Fenerbahce Tarfin Istanbul",
@@ -837,16 +640,16 @@
    "p": 6
   },
   {
+   "equipo": "Crvena Zvezda Meridianbet Belgrade",
+   "elo": 1567,
+   "g": 11,
+   "p": 7
+  },
+  {
    "equipo": "Fenerbahce Beko Istanbul",
    "elo": 1567,
    "g": 0,
    "p": 0
-  },
-  {
-   "equipo": "Crvena Zvezda Meridianbet Belgrade",
-   "elo": 1557,
-   "g": 10,
-   "p": 7
   },
   {
    "equipo": "AS Monaco",
@@ -855,20 +658,14 @@
    "p": 0
   },
   {
-   "equipo": "Paris Basketball",
-   "elo": 1532,
-   "g": 10,
-   "p": 7
-  },
-  {
-   "equipo": "FC Barcelona",
-   "elo": 1520,
-   "g": 8,
-   "p": 9
-  },
-  {
    "equipo": "Zalgiris Kaunas",
    "elo": 1519,
+   "g": 10,
+   "p": 8
+  },
+  {
+   "equipo": "Paris Basketball",
+   "elo": 1517,
    "g": 10,
    "p": 8
   },
@@ -880,9 +677,9 @@
   },
   {
    "equipo": "Partizan Mozzart Bet Belgrade",
-   "elo": 1515,
+   "elo": 1512,
    "g": 10,
-   "p": 7
+   "p": 8
   },
   {
    "equipo": "Cazoo Baskonia Vitoria-Gasteiz",
@@ -892,14 +689,14 @@
   },
   {
    "equipo": "Armani Olimpia Milan",
-   "elo": 1496,
-   "g": 7,
+   "elo": 1506,
+   "g": 8,
    "p": 10
   },
   {
-   "equipo": "Anadolu Efes Istanbul",
-   "elo": 1492,
-   "g": 7,
+   "equipo": "FC Barcelona",
+   "elo": 1504,
+   "g": 8,
    "p": 10
   },
   {
@@ -915,6 +712,12 @@
    "p": 0
   },
   {
+   "equipo": "Anadolu Efes Istanbul",
+   "elo": 1482,
+   "g": 7,
+   "p": 11
+  },
+  {
    "equipo": "EA7 Emporio Armani Milan",
    "elo": 1479,
    "g": 0,
@@ -928,8 +731,8 @@
   },
   {
    "equipo": "Virtus Bologna",
-   "elo": 1457,
-   "g": 8,
+   "elo": 1473,
+   "g": 9,
    "p": 9
   },
   {
@@ -939,22 +742,22 @@
    "p": 0
   },
   {
-   "equipo": "Besiktas Fuzul Istanbul",
-   "elo": 1448,
+   "equipo": "Kosner Baskonia Vitoria-Gasteiz",
+   "elo": 1444,
    "g": 6,
-   "p": 11
+   "p": 12
+  },
+  {
+   "equipo": "Besiktas Fuzul Istanbul",
+   "elo": 1437,
+   "g": 6,
+   "p": 12
   },
   {
    "equipo": "FC Bayern Munich",
-   "elo": 1431,
+   "elo": 1420,
    "g": 5,
-   "p": 12
-  },
-  {
-   "equipo": "Kosner Baskonia Vitoria-Gasteiz",
-   "elo": 1429,
-   "g": 5,
-   "p": 12
+   "p": 13
   },
   {
    "equipo": "Maccabi Rapyd Tel Aviv",

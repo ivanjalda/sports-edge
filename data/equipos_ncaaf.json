@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-18 13:45 UTC",
+ "actualizado": "2026-12-19 01:36 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-17T00:30:00Z",
- "dias_desde_datos": 1,
+ "datos_hasta": "2026-12-18T19:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-18T16:00:00Z",
+ "proximo": "2026-12-19T17:00:00Z",
  "predicciones": [
-  {
-   "id": "401874405",
-   "fecha": "2026-12-18T16:00:00Z",
-   "local": "Florida Atlantic Owls",
-   "visitante": "UConn Huskies",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.6071,
-   "pv": 0.3929,
-   "elo_l": 1587,
-   "elo_v": 1573,
-   "bal_l": [
-    7,
-    4
-   ],
-   "bal_v": [
-    6,
-    5
-   ],
-   "creada": "2026-12-15 03:19 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401874406",
-   "fecha": "2026-12-18T19:30:00Z",
-   "local": "Alabama Crimson Tide",
-   "visitante": "Cincinnati Bearcats",
-   "neutral": true,
-   "playoff": true,
-   "pl": 0.8749,
-   "pv": 0.1251,
-   "elo_l": 1732,
-   "elo_v": 1496,
-   "bal_l": [
-    8,
-    3
-   ],
-   "bal_v": [
-    5,
-    6
-   ],
-   "creada": "2026-12-15 03:19 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874295",
    "fecha": "2026-12-19T01:00:00Z",
@@ -193,9 +147,124 @@
    "creada": "2026-12-18 01:45 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401874409",
+   "fecha": "2026-12-22T18:30:00Z",
+   "local": "Miami (OH) RedHawks",
+   "visitante": "Delaware Blue Hens",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.6618,
+   "pv": 0.3382,
+   "elo_l": 1556,
+   "elo_v": 1472,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    5,
+    6
+   ],
+   "creada": "2026-12-19 01:36 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874410",
+   "fecha": "2026-12-22T22:00:00Z",
+   "local": "Georgia Southern Eagles",
+   "visitante": "Toledo Rockets",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.6612,
+   "pv": 0.3388,
+   "elo_l": 1693,
+   "elo_v": 1633,
+   "bal_l": [
+    8,
+    4
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-19 01:36 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874411",
+   "fecha": "2026-12-23T01:30:00Z",
+   "local": "Washington Huskies",
+   "visitante": "Arizona State Sun Devils",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.76,
+   "pv": 0.24,
+   "elo_l": 1704,
+   "elo_v": 1531,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    5,
+    6
+   ],
+   "creada": "2026-12-19 01:36 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401874406",
+   "fecha": "2026-12-18T19:30:00Z",
+   "local": "Alabama Crimson Tide",
+   "visitante": "Cincinnati Bearcats",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.8749,
+   "pv": 0.1251,
+   "elo_l": 1732,
+   "elo_v": 1496,
+   "bal_l": [
+    8,
+    3
+   ],
+   "bal_v": [
+    5,
+    6
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": "L",
+   "marcador": "37-27"
+  },
+  {
+   "id": "401874405",
+   "fecha": "2026-12-18T16:00:00Z",
+   "local": "Florida Atlantic Owls",
+   "visitante": "UConn Huskies",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6071,
+   "pv": 0.3929,
+   "elo_l": 1587,
+   "elo_v": 1573,
+   "bal_l": [
+    7,
+    4
+   ],
+   "bal_v": [
+    6,
+    5
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": "V",
+   "marcador": "17-42"
+  },
   {
    "id": "401932016",
    "fecha": "2026-12-17T00:30:00Z",
@@ -609,64 +678,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "L",
    "marcador": "37-31"
-  },
-  {
-   "id": "401856873",
-   "fecha": "2026-11-29T02:00:00Z",
-   "local": "Arizona Wildcats",
-   "visitante": "Arizona State Sun Devils",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8085,
-   "pv": 0.1915,
-   "elo_l": 1694,
-   "elo_v": 1549,
-   "bal_l": [
-    7,
-    3
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "42-21"
-  },
-  {
-   "id": "401864548",
-   "fecha": "2026-11-29T02:00:00Z",
-   "local": "UNLV Rebels",
-   "visitante": "Nevada Wolf Pack",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.755,
-   "pv": 0.245,
-   "elo_l": 1593,
-   "elo_v": 1464,
-   "bal_l": [
-    7,
-    4
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "34-14"
   }
  ],
  "directo": {
-  "total": 217,
-  "resueltas": 209,
-  "aciertos": 153,
-  "acierto": 0.7321,
+  "total": 220,
+  "resueltas": 211,
+  "aciertos": 154,
+  "acierto": 0.7299,
   "ic": [
-   0.6682,
-   0.7875
+   0.6662,
+   0.7853
   ],
-  "brier": 0.1871,
+  "brier": 0.1872,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -751,16 +774,16 @@
    "p": 4
   },
   {
+   "equipo": "Alabama Crimson Tide",
+   "elo": 1745,
+   "g": 9,
+   "p": 3
+  },
+  {
    "equipo": "Oregon Ducks",
    "elo": 1743,
    "g": 8,
    "p": 4
-  },
-  {
-   "equipo": "Alabama Crimson Tide",
-   "elo": 1732,
-   "g": 8,
-   "p": 3
   },
   {
    "equipo": "Boise State Broncos",
@@ -853,6 +876,12 @@
    "p": 2
   },
   {
+   "equipo": "UConn Huskies",
+   "elo": 1631,
+   "g": 7,
+   "p": 5
+  },
+  {
    "equipo": "Jacksonville State Gamecocks",
    "elo": 1627,
    "g": 9,
@@ -937,12 +966,6 @@
    "p": 5
   },
   {
-   "equipo": "Florida Atlantic Owls",
-   "elo": 1587,
-   "g": 7,
-   "p": 4
-  },
-  {
    "equipo": "SMU Mustangs",
    "elo": 1585,
    "g": 6,
@@ -965,12 +988,6 @@
    "elo": 1576,
    "g": 8,
    "p": 4
-  },
-  {
-   "equipo": "UConn Huskies",
-   "elo": 1573,
-   "g": 6,
-   "p": 5
   },
   {
    "equipo": "Western Michigan Broncos",
@@ -1099,6 +1116,12 @@
    "p": 6
   },
   {
+   "equipo": "Florida Atlantic Owls",
+   "elo": 1529,
+   "g": 7,
+   "p": 5
+  },
+  {
    "equipo": "South Florida Bulls",
    "elo": 1524,
    "g": 6,
@@ -1123,12 +1146,6 @@
    "p": 0
   },
   {
-   "equipo": "Cincinnati Bearcats",
-   "elo": 1496,
-   "g": 5,
-   "p": 6
-  },
-  {
    "equipo": "East Carolina Pirates",
    "elo": 1494,
    "g": 6,
@@ -1139,6 +1156,12 @@
    "elo": 1491,
    "g": 0,
    "p": 1
+  },
+  {
+   "equipo": "Cincinnati Bearcats",
+   "elo": 1483,
+   "g": 5,
+   "p": 7
   },
   {
    "equipo": "Texas A&M Aggies",

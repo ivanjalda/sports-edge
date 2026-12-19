@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-18 13:45 UTC",
+ "actualizado": "2026-12-19 01:36 UTC",
  "liga": "United Rugby Championship",
  "desde": "20250926",
- "datos_hasta": "2026-12-05T19:45:00Z",
+ "datos_hasta": "2026-12-18T19:45:00Z",
  "total": {
-  "n": 188,
-  "aciertos": 131,
-  "acierto": 0.6968,
+  "n": 190,
+  "aciertos": 133,
+  "acierto": 0.7,
   "ic": [
-   0.6277,
-   0.758
+   0.6314,
+   0.7607
   ],
-  "brier": 0.1824
+  "brier": 0.181
  },
  "base_local": {
-  "n": 188,
-  "acierto": 0.6809
+  "n": 190,
+  "acierto": 0.6842
  },
  "base_balance": {
-  "n": 97,
-  "acierto": 0.5979,
-  "nuestro": 0.6598
+  "n": 98,
+  "acierto": 0.602,
+  "nuestro": 0.6633
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 143,
-   "conf": 0.778,
-   "acierto": 0.7552,
+   "n": 145,
+   "conf": 0.7783,
+   "acierto": 0.7586,
    "ic": [
-    0.6787,
-    0.8184
+    0.6829,
+    0.821
    ]
   },
   {
    "min": 0.7,
-   "n": 104,
-   "conf": 0.8275,
-   "acierto": 0.8558,
+   "n": 106,
+   "conf": 0.827,
+   "acierto": 0.8585,
    "ic": [
-    0.7756,
-    0.9106
+    0.7796,
+    0.9123
    ]
   },
   {
    "min": 0.8,
-   "n": 62,
-   "conf": 0.8776,
-   "acierto": 0.9032,
+   "n": 63,
+   "conf": 0.8774,
+   "acierto": 0.9048,
    "ic": [
-    0.8045,
-    0.9549
+    0.8074,
+    0.9556
    ]
   }
  ],
@@ -72,16 +72,16 @@
   {
    "desde": 70,
    "hasta": 80,
-   "n": 42,
-   "prometido": 0.7536,
-   "real": 0.7857
+   "n": 43,
+   "prometido": 0.7532,
+   "real": 0.7907
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 40,
-   "prometido": 0.8475,
-   "real": 0.875
+   "n": 41,
+   "prometido": 0.848,
+   "real": 0.878
   },
   {
    "desde": 90,
@@ -103,38 +103,38 @@
    "brier": 0.1809
   },
   "2027": {
-   "n": 44,
-   "aciertos": 29,
-   "acierto": 0.6591,
+   "n": 46,
+   "aciertos": 31,
+   "acierto": 0.6739,
    "ic": [
-    0.5114,
-    0.7812
+    0.5297,
+    0.7913
    ],
-   "brier": 0.1875
+   "brier": 0.1812
   }
  },
  "fases": {
   "regular": {
-   "n": 188,
-   "aciertos": 131,
-   "acierto": 0.6968,
+   "n": 190,
+   "aciertos": 133,
+   "acierto": 0.7,
    "ic": [
-    0.6277,
-    0.758
+    0.6314,
+    0.7607
    ],
-   "brier": 0.1824
+   "brier": 0.181
   }
  },
  "elige": {
   "local": {
-   "n": 131,
-   "aciertos": 101,
-   "acierto": 0.771,
+   "n": 133,
+   "aciertos": 103,
+   "acierto": 0.7744,
    "ic": [
-    0.6919,
-    0.8346
+    0.6963,
+    0.8372
    ],
-   "brier": 0.1492
+   "brier": 0.1476
   },
   "visitante": {
    "n": 57,
@@ -149,12 +149,30 @@
  },
  "ejemplos": [
   {
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "Munster",
+   "visitante": "Scarlets",
+   "marcador": "10-0",
+   "fav": "Munster",
+   "pp": 0.8702,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-18T19:45:00Z",
+   "local": "Ulster",
+   "visitante": "Ospreys",
+   "marcador": "50-14",
+   "fav": "Ulster",
+   "pp": 0.7363,
+   "ok": true
+  },
+  {
    "fecha": "2026-12-05T19:45:00Z",
    "local": "Zebre",
    "visitante": "Munster",
    "marcador": "5-26",
    "fav": "Munster",
-   "pp": 0.8252,
+   "pp": 0.8251,
    "ok": true
   },
   {
@@ -190,7 +208,7 @@
    "visitante": "Bulls",
    "marcador": "39-30",
    "fav": "Bulls",
-   "pp": 0.712,
+   "pp": 0.7119,
    "ok": false
   },
   {
@@ -217,7 +235,7 @@
    "visitante": "Cardiff Blues",
    "marcador": "0-26",
    "fav": "Ospreys",
-   "pp": 0.6932,
+   "pp": 0.6931,
    "ok": false
   },
   {
@@ -253,7 +271,7 @@
    "visitante": "Scarlets",
    "marcador": "54-26",
    "fav": "Bulls",
-   "pp": 0.9511,
+   "pp": 0.951,
    "ok": true
   },
   {
@@ -325,7 +343,7 @@
    "visitante": "Ulster",
    "marcador": "34-26",
    "fav": "Bulls",
-   "pp": 0.9189,
+   "pp": 0.9188,
    "ok": true
   },
   {
@@ -334,7 +352,7 @@
    "visitante": "Lions",
    "marcador": "31-10",
    "fav": "Edinburgh",
-   "pp": 0.7606,
+   "pp": 0.7605,
    "ok": true
   },
   {
@@ -354,24 +372,6 @@
    "fav": "Cardiff Blues",
    "pp": 0.6183,
    "ok": false
-  },
-  {
-   "fecha": "2026-10-10T18:45:00Z",
-   "local": "Leinster",
-   "visitante": "Cardiff Blues",
-   "marcador": "29-5",
-   "fav": "Leinster",
-   "pp": 0.7089,
-   "ok": true
-  },
-  {
-   "fecha": "2026-10-10T16:30:00Z",
-   "local": "Scarlets",
-   "visitante": "Benetton Treviso",
-   "marcador": "27-26",
-   "fav": "Benetton Treviso",
-   "pp": 0.515,
-   "ok": false
   }
  ],
  "motor": {
@@ -384,18 +384,18 @@
    "c_micro": 0.0,
    "c_sede": 30.0
   },
-  "sd": 17.449,
+  "sd": 17.46,
   "motor": {
-   "n": 188,
-   "acierto": 0.6968,
-   "brier": 0.1824,
-   "logloss": 0.5373
+   "n": 190,
+   "acierto": 0.7,
+   "brier": 0.181,
+   "logloss": 0.534
   },
   "elo_basico": {
-   "n": 188,
-   "acierto": 0.6809,
-   "brier": 0.1866,
-   "logloss": 0.5518
+   "n": 190,
+   "acierto": 0.6842,
+   "brier": 0.1855,
+   "logloss": 0.5493
   },
   "escalas": {
    "temporada": true,
@@ -405,8 +405,8 @@
    "descanso": false
   },
   "local": {
-   "n": 188,
-   "acierto": 0.6809
+   "n": 190,
+   "acierto": 0.6842
   },
   "temporadas_prueba": [
    2026,
