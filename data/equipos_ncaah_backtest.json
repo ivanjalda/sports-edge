@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-19 01:36 UTC",
+ "actualizado": "2026-12-19 13:02 UTC",
  "liga": "NCAA",
  "desde": "20251003",
- "datos_hasta": "2026-12-15T23:30:00Z",
+ "datos_hasta": "2026-12-19T01:07:00Z",
  "total": {
-  "n": 1548,
-  "aciertos": 1013,
-  "acierto": 0.6544,
+  "n": 1549,
+  "aciertos": 1014,
+  "acierto": 0.6546,
   "ic": [
-   0.6303,
-   0.6777
+   0.6306,
+   0.6779
   ],
   "brier": 0.2204
  },
  "base_local": {
-  "n": 1548,
-  "acierto": 0.5614
+  "n": 1549,
+  "acierto": 0.5617
  },
  "base_balance": {
-  "n": 1150,
-  "acierto": 0.6165,
-  "nuestro": 0.6687
+  "n": 1151,
+  "acierto": 0.6169,
+  "nuestro": 0.669
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1006,
+   "n": 1007,
    "conf": 0.7132,
-   "acierto": 0.6998,
+   "acierto": 0.7001,
    "ic": [
-    0.6708,
-    0.7273
+    0.6711,
+    0.7276
    ]
   },
   {
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 499,
+   "n": 500,
    "prometido": 0.6474,
-   "real": 0.6633
+   "real": 0.664
   },
   {
    "desde": 70,
@@ -103,26 +103,26 @@
    "brier": 0.2172
   },
   "2027": {
-   "n": 501,
-   "aciertos": 322,
-   "acierto": 0.6427,
+   "n": 502,
+   "aciertos": 323,
+   "acierto": 0.6434,
    "ic": [
-    0.5998,
-    0.6834
+    0.6006,
+    0.6841
    ],
-   "brier": 0.2273
+   "brier": 0.2271
   }
  },
  "fases": {
   "regular": {
-   "n": 1533,
-   "aciertos": 1002,
-   "acierto": 0.6536,
+   "n": 1534,
+   "aciertos": 1003,
+   "acierto": 0.6538,
    "ic": [
-    0.6294,
-    0.677
+    0.6297,
+    0.6772
    ],
-   "brier": 0.2204
+   "brier": 0.2203
   },
   "playoff": {
    "n": 15,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 958,
-   "aciertos": 646,
-   "acierto": 0.6743,
+   "n": 959,
+   "aciertos": 647,
+   "acierto": 0.6747,
    "ic": [
-    0.644,
-    0.7032
+    0.6444,
+    0.7036
    ],
-   "brier": 0.2121
+   "brier": 0.212
   },
   "visitante": {
    "n": 590,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-19T01:07:00Z",
+   "local": "Augustana (SD) Vikings",
+   "visitante": "Alaska Bulldogs",
+   "marcador": "2-1",
+   "fav": "Augustana (SD) Vikings",
+   "pp": 0.6428,
+   "ok": true
+  },
   {
    "fecha": "2026-12-15T23:30:00Z",
    "local": "Dartmouth Big Green",
@@ -173,7 +182,7 @@
    "visitante": "New Hampshire Wildcats",
    "marcador": "6-3",
    "fav": "Dartmouth Big Green",
-   "pp": 0.8381,
+   "pp": 0.8382,
    "ok": true
   },
   {
@@ -373,15 +382,6 @@
    "fav": "Colorado College Tigers",
    "pp": 0.6033,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-12T01:07:00Z",
-   "local": "Bemidji State Beavers",
-   "visitante": "Michigan Tech Huskies",
-   "marcador": "3-1",
-   "fav": "Michigan Tech Huskies",
-   "pp": 0.7101,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 2.883,
+  "sd": 2.882,
   "motor": {
-   "n": 1548,
-   "acierto": 0.6544,
+   "n": 1549,
+   "acierto": 0.6546,
    "brier": 0.2204,
-   "logloss": 0.6313
+   "logloss": 0.6312
   },
   "elo_basico": {
-   "n": 1548,
-   "acierto": 0.6389,
-   "brier": 0.2253,
-   "logloss": 0.6417
+   "n": 1549,
+   "acierto": 0.6391,
+   "brier": 0.2252,
+   "logloss": 0.6416
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 1548,
-   "acierto": 0.5614
+   "n": 1549,
+   "acierto": 0.5617
   },
   "temporadas_prueba": [
    2026,

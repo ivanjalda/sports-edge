@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19 01:36 UTC",
+ "actualizado": "2026-12-19 13:02 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-15T23:30:00Z",
- "dias_desde_datos": 3,
+ "datos_hasta": "2026-12-19T01:07:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-19T21:00:00Z",
  "predicciones": [
-  {
-   "id": "401904533",
-   "fecha": "2026-12-19T01:07:00Z",
-   "local": "Augustana (SD) Vikings",
-   "visitante": "Alaska Bulldogs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6428,
-   "pv": 0.3572,
-   "elo_l": 1536,
-   "elo_v": 1488,
-   "bal_l": [
-    13,
-    2
-   ],
-   "bal_v": [
-    8,
-    10
-   ],
-   "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904751",
    "fecha": "2026-12-19T21:00:00Z",
@@ -104,6 +81,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401904533",
+   "fecha": "2026-12-19T01:07:00Z",
+   "local": "Augustana (SD) Vikings",
+   "visitante": "Alaska Bulldogs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6428,
+   "pv": 0.3572,
+   "elo_l": 1536,
+   "elo_v": 1488,
+   "bal_l": [
+    13,
+    2
+   ],
+   "bal_v": [
+    8,
+    10
+   ],
+   "creada": "2026-12-17 02:47 UTC",
+   "resultado": "L",
+   "marcador": "2-1"
+  },
   {
    "id": "401904566",
    "fecha": "2026-12-17T01:00:00Z",
@@ -540,41 +540,18 @@
    "creada": "2026-12-10 23:51 UTC",
    "resultado": "L",
    "marcador": "4-0"
-  },
-  {
-   "id": "401912376",
-   "fecha": "2026-12-12T22:00:00Z",
-   "local": "Vermont Catamounts",
-   "visitante": "St. Lawrence Saints",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6741,
-   "pv": 0.3259,
-   "elo_l": 1475,
-   "elo_v": 1418,
-   "bal_l": [
-    8,
-    6
-   ],
-   "bal_v": [
-    4,
-    6
-   ],
-   "creada": "2026-12-10 23:51 UTC",
-   "resultado": "V",
-   "marcador": "2-4"
   }
  ],
  "directo": {
   "total": 261,
-  "resueltas": 257,
-  "aciertos": 146,
-  "acierto": 0.5681,
+  "resueltas": 258,
+  "aciertos": 147,
+  "acierto": 0.5698,
   "ic": [
-   0.507,
-   0.6272
+   0.5088,
+   0.6287
   ],
-  "brier": 0.2205,
+  "brier": 0.2201,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -689,16 +666,16 @@
    "p": 8
   },
   {
+   "equipo": "Augustana (SD) Vikings",
+   "elo": 1538,
+   "g": 14,
+   "p": 2
+  },
+  {
    "equipo": "Northeastern Huskies",
    "elo": 1537,
    "g": 9,
    "p": 6
-  },
-  {
-   "equipo": "Augustana (SD) Vikings",
-   "elo": 1536,
-   "g": 13,
-   "p": 2
   },
   {
    "equipo": "Maine Black Bears",
@@ -834,9 +811,9 @@
   },
   {
    "equipo": "Alaska Bulldogs",
-   "elo": 1488,
+   "elo": 1485,
    "g": 8,
-   "p": 10
+   "p": 11
   },
   {
    "equipo": "Robert Morris Colonials",

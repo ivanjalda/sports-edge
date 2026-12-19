@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19 01:36 UTC",
+ "actualizado": "2026-12-19 13:02 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-18T19:30:00Z",
+ "datos_hasta": "2026-12-19T01:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-19T17:00:00Z",
  "predicciones": [
-  {
-   "id": "401874295",
-   "fecha": "2026-12-19T01:00:00Z",
-   "local": "BYU Cougars",
-   "visitante": "Indiana Hoosiers",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.453,
-   "pv": 0.547,
-   "elo_l": 1747,
-   "elo_v": 1854,
-   "bal_l": [
-    9,
-    2
-   ],
-   "bal_v": [
-    10,
-    2
-   ],
-   "creada": "2026-12-15 03:19 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874296",
    "fecha": "2026-12-19T17:00:00Z",
@@ -219,6 +196,29 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401874295",
+   "fecha": "2026-12-19T01:00:00Z",
+   "local": "BYU Cougars",
+   "visitante": "Indiana Hoosiers",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.453,
+   "pv": 0.547,
+   "elo_l": 1747,
+   "elo_v": 1854,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-15 03:19 UTC",
+   "resultado": "L",
+   "marcador": "31-21"
+  },
   {
    "id": "401874406",
    "fecha": "2026-12-18T19:30:00Z",
@@ -655,41 +655,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "L",
    "marcador": "30-27"
-  },
-  {
-   "id": "401860928",
-   "fecha": "2026-11-29T02:30:00Z",
-   "local": "Utah State Aggies",
-   "visitante": "Texas State Bobcats",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.2548,
-   "pv": 0.7452,
-   "elo_l": 1429,
-   "elo_v": 1623,
-   "bal_l": [
-    4,
-    7
-   ],
-   "bal_v": [
-    6,
-    4
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "37-31"
   }
  ],
  "directo": {
   "total": 220,
-  "resueltas": 211,
+  "resueltas": 212,
   "aciertos": 154,
-  "acierto": 0.7299,
+  "acierto": 0.7264,
   "ic": [
-   0.6662,
-   0.7853
+   0.6628,
+   0.782
   ],
-  "brier": 0.1872,
+  "brier": 0.1877,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -708,12 +685,6 @@
    "p": 0
   },
   {
-   "equipo": "Indiana Hoosiers",
-   "elo": 1854,
-   "g": 10,
-   "p": 2
-  },
-  {
    "equipo": "Notre Dame Fighting Irish",
    "elo": 1848,
    "g": 11,
@@ -724,6 +695,12 @@
    "elo": 1816,
    "g": 10,
    "p": 2
+  },
+  {
+   "equipo": "Indiana Hoosiers",
+   "elo": 1816,
+   "g": 10,
+   "p": 3
   },
   {
    "equipo": "Wake Forest Demon Deacons",
@@ -744,6 +721,12 @@
    "p": 2
   },
   {
+   "equipo": "BYU Cougars",
+   "elo": 1785,
+   "g": 10,
+   "p": 2
+  },
+  {
    "equipo": "Texas Longhorns",
    "elo": 1778,
    "g": 10,
@@ -760,12 +743,6 @@
    "elo": 1753,
    "g": 9,
    "p": 3
-  },
-  {
-   "equipo": "BYU Cougars",
-   "elo": 1747,
-   "g": 9,
-   "p": 2
   },
   {
    "equipo": "Ohio State Buckeyes",

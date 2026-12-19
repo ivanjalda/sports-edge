@@ -31675,8 +31675,8 @@
    "local": "Vancouver Whitecaps",
    "visitante": "New England Revolution",
    "creada": "2026-12-13T09:45:08Z",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "1",
+   "marcador": "1-0",
    "p_local": 0.6204,
    "p_empate": 0.2223,
    "p_visitante": 0.1573,
@@ -33765,7 +33765,203 @@
      }
     ]
    }
+  },
+  {
+   "id": 560702,
+   "liga": "Premier League",
+   "fecha": "2026-12-26T12:30:00Z",
+   "local": "Aston Villa FC",
+   "visitante": "Leeds United FC",
+   "creada": "2026-12-19T12:57:44Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4641,
+   "p_empate": 0.2732,
+   "p_visitante": 0.2627,
+   "xg_local": 1.59,
+   "xg_visitante": 1.14,
+   "n_partidos": 91,
+   "mercados": {
+    "over15": 0.7682,
+    "over25": 0.5131,
+    "over35": 0.292,
+    "btts": 0.5533,
+    "marcador": "1-1",
+    "p_marcador": 0.1302,
+    "ht_local": 0.3541,
+    "ht_empate": 0.4154,
+    "ht_visitante": 0.2304,
+    "ht_gol": 0.7002
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Nicolas Jackson",
+      "g": 9,
+      "p": 0.4114
+     },
+     {
+      "n": "Alysson",
+      "g": 6,
+      "p": 0.2977
+     },
+     {
+      "n": "Johan Manzambi",
+      "g": 3,
+      "p": 0.1619
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Dominic Calvert-Lewin",
+      "g": 7,
+      "p": 0.343
+     },
+     {
+      "n": "Noah Okafor",
+      "g": 4,
+      "p": 0.2134
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-19 13:02 UTC",
+    "valor": [],
+    "1": 2.4,
+    "X": 3.65,
+    "2": 3.2
+   }
+  },
+  {
+   "id": 562025,
+   "liga": "Championship",
+   "fecha": "2026-12-26T12:30:00Z",
+   "local": "Bolton Wanderers FC",
+   "visitante": "Burnley FC",
+   "creada": "2026-12-19T12:57:44Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3963,
+   "p_empate": 0.2579,
+   "p_visitante": 0.3458,
+   "xg_local": 1.63,
+   "xg_visitante": 1.51,
+   "n_partidos": 21,
+   "mercados": {
+    "over15": 0.831,
+    "over25": 0.6066,
+    "over35": 0.3833,
+    "btts": 0.6365,
+    "marcador": "1-1",
+    "p_marcador": 0.1174,
+    "ht_local": 0.328,
+    "ht_empate": 0.376,
+    "ht_visitante": 0.296,
+    "ht_gol": 0.7637
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Sam Dalby",
+      "g": 7,
+      "p": 0.2999
+     },
+     {
+      "n": "Ruben Rodrigues",
+      "g": 5,
+      "p": 0.2248
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Largie Ramazani",
+      "g": 5,
+      "p": 0.2439
+     },
+     {
+      "n": "Zeki Amdouni",
+      "g": 4,
+      "p": 0.2004
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-19 13:02 UTC",
+    "valor": [],
+    "1": 2.7,
+    "X": 3.7,
+    "2": 2.55
+   }
+  },
+  {
+   "id": 562026,
+   "liga": "Championship",
+   "fecha": "2026-12-26T12:30:00Z",
+   "local": "Sheffield United FC",
+   "visitante": "Middlesbrough FC",
+   "creada": "2026-12-19T12:57:44Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.3718,
+   "p_empate": 0.2813,
+   "p_visitante": 0.3469,
+   "xg_local": 1.39,
+   "xg_visitante": 1.33,
+   "n_partidos": 159,
+   "mercados": {
+    "over15": 0.7672,
+    "over25": 0.5114,
+    "over35": 0.2904,
+    "btts": 0.5646,
+    "marcador": "1-1",
+    "p_marcador": 0.134,
+    "ht_local": 0.303,
+    "ht_empate": 0.4095,
+    "ht_visitante": 0.2875,
+    "ht_gol": 0.7139
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Patrick Bamford",
+      "g": 7,
+      "p": 0.2554
+     },
+     {
+      "n": "Sydie Peck",
+      "g": 6,
+      "p": 0.2233
+     },
+     {
+      "n": "Ben Brereton",
+      "g": 4,
+      "p": 0.1551
+     }
+    ],
+    "visitante": [
+     {
+      "n": "William Lankshear",
+      "g": 16,
+      "p": 0.4126
+     },
+     {
+      "n": "Amario Cozier-Duberry",
+      "g": 4,
+      "p": 0.1245
+     }
+    ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-19 13:02 UTC",
+    "valor": [],
+    "1": 3.6,
+    "X": 3.7,
+    "2": 2.07
+   }
   }
  ],
- "actualizado": "2026-12-19 01:31 UTC"
+ "actualizado": "2026-12-19 12:57 UTC"
 }

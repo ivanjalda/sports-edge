@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-19 01:36 UTC",
+ "actualizado": "2026-12-19 13:02 UTC",
  "total": {
-  "n": 1163,
-  "aciertos": 589,
-  "acierto": 0.5064,
+  "n": 1162,
+  "aciertos": 588,
+  "acierto": 0.506,
   "ic": [
-   0.4777,
-   0.5351
+   0.4773,
+   0.5347
   ],
-  "brier": 0.613,
+  "brier": 0.6132,
   "brier_azar": 0.6667,
-  "siempre_local": 0.4549,
-  "over25": 0.5563,
-  "btts": 0.5477
+  "siempre_local": 0.4544,
+  "over25": 0.5559,
+  "btts": 0.5473
  },
  "ligas": {
   "Premier League": {
@@ -114,18 +114,18 @@
    "btts": 0.6082
   },
   "Championship": {
-   "n": 193,
-   "aciertos": 93,
-   "acierto": 0.4819,
+   "n": 192,
+   "aciertos": 92,
+   "acierto": 0.4792,
    "ic": [
-    0.4124,
-    0.552
+    0.4096,
+    0.5495
    ],
-   "brier": 0.6354,
+   "brier": 0.6366,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4404,
-   "over25": 0.513,
-   "btts": 0.5389
+   "siempre_local": 0.4375,
+   "over25": 0.5104,
+   "btts": 0.5365
   },
   "Brasileirão": {
    "n": 327,
@@ -145,12 +145,12 @@
  "tramos": [
   {
    "min": 0.45,
-   "n": 772,
-   "conf": 0.5792,
-   "acierto": 0.5427,
+   "n": 771,
+   "conf": 0.5794,
+   "acierto": 0.5422,
    "ic": [
-    0.5075,
-    0.5776
+    0.5069,
+    0.577
    ]
   },
   {
@@ -192,9 +192,9 @@
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1346,
+   "n": 1344,
    "prometido": 0.2478,
-   "real": 0.2481
+   "real": 0.2485
   },
   {
    "desde": 30,
@@ -206,9 +206,9 @@
   {
    "desde": 40,
    "hasta": 50,
-   "n": 428,
-   "prometido": 0.4495,
-   "real": 0.4673
+   "n": 427,
+   "prometido": 0.4494,
+   "real": 0.466
   },
   {
    "desde": 50,
@@ -247,16 +247,6 @@
   }
  ],
  "ejemplos": [
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-18T20:00:00Z",
-   "local": "West Bromwich Albion FC",
-   "visitante": "Sheffield United FC",
-   "marcador": "2-0",
-   "pick": "1",
-   "pp": 0.4743,
-   "res": "1"
-  },
   {
    "liga": "Serie A",
    "fecha": "2026-12-18T19:45:00Z",
@@ -496,6 +486,16 @@
    "pick": "2",
    "pp": 0.4992,
    "res": "X"
+  },
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-13T15:30:00Z",
+   "local": "Casa Pia AC",
+   "visitante": "CD Nacional",
+   "marcador": "0-1",
+   "pick": "2",
+   "pp": 0.4343,
+   "res": "2"
   }
  ]
 }

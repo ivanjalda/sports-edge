@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-19 01:36 UTC",
+ "actualizado": "2026-12-19 13:02 UTC",
  "liga": "NCAA",
  "desde": "20250823",
- "datos_hasta": "2026-12-18T19:30:00Z",
+ "datos_hasta": "2026-12-19T01:00:00Z",
  "total": {
-  "n": 1656,
+  "n": 1657,
   "aciertos": 1184,
-  "acierto": 0.715,
+  "acierto": 0.7145,
   "ic": [
-   0.6928,
-   0.7362
+   0.6923,
+   0.7358
   ],
-  "brier": 0.1874
+  "brier": 0.1875
  },
  "base_local": {
-  "n": 1656,
-  "acierto": 0.6087
+  "n": 1657,
+  "acierto": 0.6089
  },
  "base_balance": {
-  "n": 807,
-  "acierto": 0.6741,
-  "nuestro": 0.7038
+  "n": 808,
+  "acierto": 0.6733,
+  "nuestro": 0.703
  },
  "tramos": [
   {
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 385,
+   "n": 386,
    "prometido": 0.5496,
-   "real": 0.5506
+   "real": 0.5492
   },
   {
    "desde": 60,
@@ -103,14 +103,14 @@
    "brier": 0.1823
   },
   "2026": {
-   "n": 807,
+   "n": 808,
    "aciertos": 574,
-   "acierto": 0.7113,
+   "acierto": 0.7104,
    "ic": [
-    0.6791,
-    0.7415
+    0.6782,
+    0.7406
    ],
-   "brier": 0.1928
+   "brier": 0.193
   }
  },
  "fases": {
@@ -125,14 +125,14 @@
    "brier": 0.1864
   },
   "playoff": {
-   "n": 51,
+   "n": 52,
    "aciertos": 29,
-   "acierto": 0.5686,
+   "acierto": 0.5577,
    "ic": [
-    0.4327,
-    0.695
+    0.4234,
+    0.6841
    ],
-   "brier": 0.2211
+   "brier": 0.2226
   }
  },
  "elige": {
@@ -147,17 +147,26 @@
    "brier": 0.1735
   },
   "visitante": {
-   "n": 586,
+   "n": 587,
    "aciertos": 381,
-   "acierto": 0.6502,
+   "acierto": 0.6491,
    "ic": [
-    0.6107,
-    0.6877
+    0.6096,
+    0.6866
    ],
-   "brier": 0.2129
+   "brier": 0.2131
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-19T01:00:00Z",
+   "local": "BYU Cougars",
+   "visitante": "Indiana Hoosiers",
+   "marcador": "31-21",
+   "fav": "Indiana Hoosiers",
+   "pp": 0.547,
+   "ok": false
+  },
   {
    "fecha": "2026-12-18T19:30:00Z",
    "local": "Alabama Crimson Tide",
@@ -373,15 +382,6 @@
    "fav": "Oregon Ducks",
    "pp": 0.8268,
    "ok": false
-  },
-  {
-   "fecha": "2026-11-29T00:30:00Z",
-   "local": "Alabama Crimson Tide",
-   "visitante": "Auburn Tigers",
-   "marcador": "23-30",
-   "fav": "Alabama Crimson Tide",
-   "pp": 0.8848,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 30.0,
    "c_sede": 0.0
   },
-  "sd": 20.606,
+  "sd": 20.603,
   "motor": {
-   "n": 1656,
-   "acierto": 0.715,
-   "brier": 0.1874,
-   "logloss": 0.5557
+   "n": 1657,
+   "acierto": 0.7145,
+   "brier": 0.1875,
+   "logloss": 0.5558
   },
   "elo_basico": {
-   "n": 1656,
-   "acierto": 0.7083,
-   "brier": 0.1927,
-   "logloss": 0.5694
+   "n": 1657,
+   "acierto": 0.7079,
+   "brier": 0.1928,
+   "logloss": 0.5695
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 1656,
-   "acierto": 0.6087
+   "n": 1657,
+   "acierto": 0.6089
   },
   "temporadas_prueba": [
    2025,
