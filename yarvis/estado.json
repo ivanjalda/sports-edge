@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T05:07:10+00:00",
+ "actualizado": "2026-12-19T11:59:31+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -82,12 +82,32 @@
  "ejecuciones": {
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T03:27:38Z",
+   "fecha": "2026-12-19T09:30:32Z",
+   "fallos_recientes": 0
+  },
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T09:04:54Z",
    "fallos_recientes": 0
   },
   "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T02:40:09Z",
+   "fecha": "2026-12-19T08:39:10Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T08:12:50Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-19T11:48:19Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T05:07:17Z",
    "fallos_recientes": 0
   },
   "revision.yml": {
@@ -98,21 +118,6 @@
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T01:38:55Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T01:27:33Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-19T00:57:23Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:57:02Z",
    "fallos_recientes": 0
   },
   "equipo-estadio.yml": {
@@ -133,11 +138,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:16:09Z",
-   "fallos_recientes": 0
-  },
-  "fabrica-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T09:28:10Z",
    "fallos_recientes": 0
   }
  },
