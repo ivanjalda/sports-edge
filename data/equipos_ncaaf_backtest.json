@@ -1,42 +1,42 @@
 {
- "actualizado": "2026-12-19 13:02 UTC",
+ "actualizado": "2026-12-20 01:25 UTC",
  "liga": "NCAA",
  "desde": "20250823",
- "datos_hasta": "2026-12-19T01:00:00Z",
+ "datos_hasta": "2026-12-19T20:30:00Z",
  "total": {
-  "n": 1657,
-  "aciertos": 1184,
-  "acierto": 0.7145,
+  "n": 1659,
+  "aciertos": 1185,
+  "acierto": 0.7143,
   "ic": [
-   0.6923,
-   0.7358
+   0.6921,
+   0.7355
   ],
   "brier": 0.1875
  },
  "base_local": {
-  "n": 1657,
-  "acierto": 0.6089
+  "n": 1659,
+  "acierto": 0.6088
  },
  "base_balance": {
-  "n": 808,
-  "acierto": 0.6733,
-  "nuestro": 0.703
+  "n": 810,
+  "acierto": 0.6728,
+  "nuestro": 0.7025
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 1271,
-   "conf": 0.776,
-   "acierto": 0.7648,
+   "n": 1272,
+   "conf": 0.7759,
+   "acierto": 0.7649,
    "ic": [
-    0.7407,
-    0.7873
+    0.7409,
+    0.7874
    ]
   },
   {
    "min": 0.7,
    "n": 898,
-   "conf": 0.8285,
+   "conf": 0.8286,
    "acierto": 0.8185,
    "ic": [
     0.7919,
@@ -58,16 +58,16 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 386,
+   "n": 387,
    "prometido": 0.5496,
-   "real": 0.5492
+   "real": 0.5478
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 373,
+   "n": 374,
    "prometido": 0.6496,
-   "real": 0.6354
+   "real": 0.6364
   },
   {
    "desde": 70,
@@ -103,12 +103,12 @@
    "brier": 0.1823
   },
   "2026": {
-   "n": 808,
-   "aciertos": 574,
-   "acierto": 0.7104,
+   "n": 810,
+   "aciertos": 575,
+   "acierto": 0.7099,
    "ic": [
-    0.6782,
-    0.7406
+    0.6777,
+    0.7401
    ],
    "brier": 0.193
   }
@@ -125,24 +125,24 @@
    "brier": 0.1864
   },
   "playoff": {
-   "n": 52,
-   "aciertos": 29,
-   "acierto": 0.5577,
+   "n": 54,
+   "aciertos": 30,
+   "acierto": 0.5556,
    "ic": [
-    0.4234,
-    0.6841
+    0.4238,
+    0.68
    ],
-   "brier": 0.2226
+   "brier": 0.222
   }
  },
  "elige": {
   "local": {
-   "n": 1070,
-   "aciertos": 803,
-   "acierto": 0.7505,
+   "n": 1072,
+   "aciertos": 804,
+   "acierto": 0.75,
    "ic": [
-    0.7237,
-    0.7755
+    0.7232,
+    0.775
    ],
    "brier": 0.1735
   },
@@ -158,6 +158,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-19T20:30:00Z",
+   "local": "Texas Longhorns",
+   "visitante": "Boise State Broncos",
+   "marcador": "44-18",
+   "fav": "Texas Longhorns",
+   "pp": 0.6481,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-19T17:00:00Z",
+   "local": "Tennessee Volunteers",
+   "visitante": "Iowa Hawkeyes",
+   "marcador": "24-25",
+   "fav": "Tennessee Volunteers",
+   "pp": 0.5363,
+   "ok": false
+  },
   {
    "fecha": "2026-12-19T01:00:00Z",
    "local": "BYU Cougars",
@@ -308,7 +326,7 @@
    "visitante": "Jacksonville State Gamecocks",
    "marcador": "17-20",
    "fav": "Liberty Flames",
-   "pp": 0.778,
+   "pp": 0.7781,
    "ok": false
   },
   {
@@ -364,24 +382,6 @@
    "fav": "Arizona Wildcats",
    "pp": 0.8086,
    "ok": true
-  },
-  {
-   "fecha": "2026-11-29T00:30:00Z",
-   "local": "California Golden Bears",
-   "visitante": "Pittsburgh Panthers",
-   "marcador": "41-17",
-   "fav": "Pittsburgh Panthers",
-   "pp": 0.715,
-   "ok": false
-  },
-  {
-   "fecha": "2026-11-29T00:30:00Z",
-   "local": "Oregon Ducks",
-   "visitante": "Washington Huskies",
-   "marcador": "27-33",
-   "fav": "Oregon Ducks",
-   "pp": 0.8268,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 30.0,
    "c_sede": 0.0
   },
-  "sd": 20.603,
+  "sd": 20.6,
   "motor": {
-   "n": 1657,
-   "acierto": 0.7145,
+   "n": 1659,
+   "acierto": 0.7143,
    "brier": 0.1875,
-   "logloss": 0.5558
+   "logloss": 0.5559
   },
   "elo_basico": {
-   "n": 1657,
-   "acierto": 0.7079,
+   "n": 1659,
+   "acierto": 0.7077,
    "brier": 0.1928,
-   "logloss": 0.5695
+   "logloss": 0.5696
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 1657,
-   "acierto": 0.6089
+   "n": 1659,
+   "acierto": 0.6088
   },
   "temporadas_prueba": [
    2025,

@@ -1,84 +1,15 @@
 {
- "actualizado": "2026-12-19 13:02 UTC",
+ "actualizado": "2026-12-20 01:25 UTC",
  "liga": "Premiership",
- "datos_hasta": "2026-12-18T19:45:00Z",
+ "datos_hasta": "2026-12-19T15:05:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-19T15:00:00Z",
+ "proximo": "2026-12-20T15:00:00Z",
  "predicciones": [
-  {
-   "id": "604645",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Gloucester Rugby",
-   "visitante": "Saracens",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6117,
-   "pv": 0.3883,
-   "elo_l": 1498,
-   "elo_v": 1552,
-   "bal_l": [
-    4,
-    2
-   ],
-   "bal_v": [
-    4,
-    2
-   ],
-   "creada": "2026-12-15 16:16 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604646",
-   "fecha": "2026-12-19T15:05:00Z",
-   "local": "Leicester Tigers",
-   "visitante": "Sale Sharks",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.842,
-   "pv": 0.158,
-   "elo_l": 1612,
-   "elo_v": 1447,
-   "bal_l": [
-    5,
-    1
-   ],
-   "bal_v": [
-    2,
-    3
-   ],
-   "creada": "2026-12-15 16:16 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "604647",
-   "fecha": "2026-12-19T17:30:00Z",
-   "local": "Northampton Saints",
-   "visitante": "Exeter Chiefs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.8001,
-   "pv": 0.1999,
-   "elo_l": 1588,
-   "elo_v": 1476,
-   "bal_l": [
-    3,
-    3
-   ],
-   "bal_v": [
-    1,
-    4
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "604648",
    "fecha": "2026-12-20T15:00:00Z",
@@ -104,6 +35,75 @@
   }
  ],
  "recientes": [
+  {
+   "id": "604647",
+   "fecha": "2026-12-19T17:30:00Z",
+   "local": "Northampton Saints",
+   "visitante": "Exeter Chiefs",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.8001,
+   "pv": 0.1999,
+   "elo_l": 1588,
+   "elo_v": 1476,
+   "bal_l": [
+    3,
+    3
+   ],
+   "bal_v": [
+    1,
+    4
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "E",
+   "marcador": "19-19"
+  },
+  {
+   "id": "604646",
+   "fecha": "2026-12-19T15:05:00Z",
+   "local": "Leicester Tigers",
+   "visitante": "Sale Sharks",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.842,
+   "pv": 0.158,
+   "elo_l": 1612,
+   "elo_v": 1447,
+   "bal_l": [
+    5,
+    1
+   ],
+   "bal_v": [
+    2,
+    3
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": "V",
+   "marcador": "24-31"
+  },
+  {
+   "id": "604645",
+   "fecha": "2026-12-19T15:00:00Z",
+   "local": "Gloucester Rugby",
+   "visitante": "Saracens",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6117,
+   "pv": 0.3883,
+   "elo_l": 1498,
+   "elo_v": 1552,
+   "bal_l": [
+    4,
+    2
+   ],
+   "bal_v": [
+    4,
+    2
+   ],
+   "creada": "2026-12-15 16:16 UTC",
+   "resultado": "V",
+   "marcador": "24-37"
+  },
   {
    "id": "604644",
    "fecha": "2026-12-18T19:45:00Z",
@@ -245,30 +245,36 @@
  ],
  "directo": {
   "total": 10,
-  "resueltas": 6,
+  "resueltas": 9,
   "aciertos": 4,
-  "acierto": 0.6667,
+  "acierto": 0.4444,
   "ic": [
-   0.3,
-   0.9032
+   0.1888,
+   0.7334
   ],
-  "brier": 0.1476,
+  "brier": 0.2287,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
  },
  "ranking": [
   {
-   "equipo": "Leicester Tigers",
-   "elo": 1612,
-   "g": 5,
-   "p": 1
-  },
-  {
    "equipo": "Northampton Saints",
    "elo": 1588,
    "g": 3,
    "p": 3
+  },
+  {
+   "equipo": "Leicester Tigers",
+   "elo": 1584,
+   "g": 5,
+   "p": 2
+  },
+  {
+   "equipo": "Saracens",
+   "elo": 1572,
+   "g": 5,
+   "p": 2
   },
   {
    "equipo": "Bath Rugby",
@@ -283,12 +289,6 @@
    "p": 2
   },
   {
-   "equipo": "Saracens",
-   "elo": 1552,
-   "g": 4,
-   "p": 2
-  },
-  {
    "equipo": "London Irish",
    "elo": 1518,
    "g": 0,
@@ -296,9 +296,9 @@
   },
   {
    "equipo": "Gloucester Rugby",
-   "elo": 1498,
+   "elo": 1479,
    "g": 4,
-   "p": 2
+   "p": 3
   },
   {
    "equipo": "Exeter Chiefs",
@@ -308,8 +308,8 @@
   },
   {
    "equipo": "Sale Sharks",
-   "elo": 1447,
-   "g": 2,
+   "elo": 1474,
+   "g": 3,
    "p": 3
   },
   {

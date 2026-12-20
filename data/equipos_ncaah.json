@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-19 13:02 UTC",
+ "actualizado": "2026-12-20 01:25 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-19T01:07:00Z",
+ "datos_hasta": "2026-12-19T21:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-19T21:00:00Z",
+ "proximo": null,
  "predicciones": [
-  {
-   "id": "401904751",
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "Maine Black Bears",
-   "visitante": "Army Black Knights",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5385,
-   "pv": 0.4615,
-   "elo_l": 1535,
-   "elo_v": 1508,
-   "bal_l": [
-    7,
-    10
-   ],
-   "bal_v": [
-    11,
-    5
-   ],
-   "creada": "2026-12-18 01:45 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401905125",
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "Vermont Catamounts",
-   "visitante": "Dartmouth Big Green",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.2369,
-   "pv": 0.7631,
-   "elo_l": 1474,
-   "elo_v": 1605,
-   "bal_l": [
-    9,
-    7
-   ],
-   "bal_v": [
-    11,
-    1
-   ],
-   "creada": "2026-12-18 01:45 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401904534",
    "fecha": "2026-12-20T00:07:00Z",
@@ -81,6 +35,52 @@
   }
  ],
  "recientes": [
+  {
+   "id": "401904751",
+   "fecha": "2026-12-19T21:00:00Z",
+   "local": "Maine Black Bears",
+   "visitante": "Army Black Knights",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5385,
+   "pv": 0.4615,
+   "elo_l": 1535,
+   "elo_v": 1508,
+   "bal_l": [
+    7,
+    10
+   ],
+   "bal_v": [
+    11,
+    5
+   ],
+   "creada": "2026-12-18 01:45 UTC",
+   "resultado": "E",
+   "marcador": "4-4"
+  },
+  {
+   "id": "401905125",
+   "fecha": "2026-12-19T21:00:00Z",
+   "local": "Vermont Catamounts",
+   "visitante": "Dartmouth Big Green",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2369,
+   "pv": 0.7631,
+   "elo_l": 1474,
+   "elo_v": 1605,
+   "bal_l": [
+    9,
+    7
+   ],
+   "bal_v": [
+    11,
+    1
+   ],
+   "creada": "2026-12-18 01:45 UTC",
+   "resultado": "V",
+   "marcador": "2-4"
+  },
   {
    "id": "401904533",
    "fecha": "2026-12-19T01:07:00Z",
@@ -494,64 +494,18 @@
    "creada": "2026-12-10 23:51 UTC",
    "resultado": "L",
    "marcador": "7-5"
-  },
-  {
-   "id": "401904468",
-   "fecha": "2026-12-12T22:05:00Z",
-   "local": "RIT Tigers",
-   "visitante": "Niagara Purple Eagles",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4611,
-   "pv": 0.5389,
-   "elo_l": 1449,
-   "elo_v": 1474,
-   "bal_l": [
-    4,
-    11
-   ],
-   "bal_v": [
-    10,
-    7
-   ],
-   "creada": "2026-12-10 23:51 UTC",
-   "resultado": "L",
-   "marcador": "5-2"
-  },
-  {
-   "id": "401912363",
-   "fecha": "2026-12-12T22:00:00Z",
-   "local": "Penn State Nittany Lions",
-   "visitante": "Army Black Knights",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.387,
-   "pv": 0.613,
-   "elo_l": 1495,
-   "elo_v": 1519,
-   "bal_l": [
-    2,
-    11
-   ],
-   "bal_v": [
-    11,
-    3
-   ],
-   "creada": "2026-12-10 23:51 UTC",
-   "resultado": "L",
-   "marcador": "4-0"
   }
  ],
  "directo": {
   "total": 261,
-  "resueltas": 258,
-  "aciertos": 147,
-  "acierto": 0.5698,
+  "resueltas": 260,
+  "aciertos": 148,
+  "acierto": 0.5692,
   "ic": [
-   0.5088,
-   0.6287
+   0.5085,
+   0.628
   ],
-  "brier": 0.2201,
+  "brier": 0.2187,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -583,8 +537,8 @@
   },
   {
    "equipo": "Dartmouth Big Green",
-   "elo": 1605,
-   "g": 11,
+   "elo": 1609,
+   "g": 12,
    "p": 1
   },
   {
@@ -829,9 +783,9 @@
   },
   {
    "equipo": "Vermont Catamounts",
-   "elo": 1474,
+   "elo": 1470,
    "g": 9,
-   "p": 7
+   "p": 8
   },
   {
    "equipo": "St. Cloud State Huskies",

@@ -1,61 +1,15 @@
 {
- "actualizado": "2026-12-19 13:02 UTC",
+ "actualizado": "2026-12-20 01:25 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-19T01:00:00Z",
+ "datos_hasta": "2026-12-19T20:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-19T17:00:00Z",
+ "proximo": "2026-12-21T16:00:00Z",
  "predicciones": [
-  {
-   "id": "401874296",
-   "fecha": "2026-12-19T17:00:00Z",
-   "local": "Tennessee Volunteers",
-   "visitante": "Iowa Hawkeyes",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.5363,
-   "pv": 0.4637,
-   "elo_l": 1770,
-   "elo_v": 1795,
-   "bal_l": [
-    9,
-    2
-   ],
-   "bal_v": [
-    10,
-    2
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
-  {
-   "id": "401874297",
-   "fecha": "2026-12-19T20:30:00Z",
-   "local": "Texas Longhorns",
-   "visitante": "Boise State Broncos",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.6481,
-   "pv": 0.3519,
-   "elo_l": 1778,
-   "elo_v": 1726,
-   "bal_l": [
-    10,
-    3
-   ],
-   "bal_v": [
-    11,
-    2
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874298",
    "fecha": "2026-12-20T00:30:00Z",
@@ -193,9 +147,124 @@
    "creada": "2026-12-19 01:36 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401874412",
+   "fecha": "2026-12-23T19:00:00Z",
+   "local": "Jacksonville State Gamecocks",
+   "visitante": "Louisiana Ragin' Cajuns",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.5783,
+   "pv": 0.4217,
+   "elo_l": 1627,
+   "elo_v": 1561,
+   "bal_l": [
+    9,
+    3
+   ],
+   "bal_v": [
+    8,
+    3
+   ],
+   "creada": "2026-12-20 01:25 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874413",
+   "fecha": "2026-12-23T22:30:00Z",
+   "local": "Air Force Falcons",
+   "visitante": "UTSA Roadrunners",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.4025,
+   "pv": 0.5975,
+   "elo_l": 1571,
+   "elo_v": 1669,
+   "bal_l": [
+    9,
+    3
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-20 01:25 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401915245",
+   "fecha": "2026-12-24T00:30:00Z",
+   "local": "Oregon State Beavers",
+   "visitante": "Stanford Cardinal",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.604,
+   "pv": 0.396,
+   "elo_l": 1535,
+   "elo_v": 1536,
+   "bal_l": [
+    6,
+    5
+   ],
+   "bal_v": [
+    6,
+    5
+   ],
+   "creada": "2026-12-20 01:25 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401874297",
+   "fecha": "2026-12-19T20:30:00Z",
+   "local": "Texas Longhorns",
+   "visitante": "Boise State Broncos",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6481,
+   "pv": 0.3519,
+   "elo_l": 1778,
+   "elo_v": 1726,
+   "bal_l": [
+    10,
+    3
+   ],
+   "bal_v": [
+    11,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "L",
+   "marcador": "44-18"
+  },
+  {
+   "id": "401874296",
+   "fecha": "2026-12-19T17:00:00Z",
+   "local": "Tennessee Volunteers",
+   "visitante": "Iowa Hawkeyes",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.5363,
+   "pv": 0.4637,
+   "elo_l": 1770,
+   "elo_v": 1795,
+   "bal_l": [
+    9,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "V",
+   "marcador": "24-25"
+  },
   {
    "id": "401874295",
    "fecha": "2026-12-19T01:00:00Z",
@@ -609,64 +678,18 @@
    "creada": "2026-11-25 05:04 UTC",
    "resultado": "L",
    "marcador": "16-13"
-  },
-  {
-   "id": "401860927",
-   "fecha": "2026-11-29T03:00:00Z",
-   "local": "Fresno State Bulldogs",
-   "visitante": "Oregon State Beavers",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7376,
-   "pv": 0.2624,
-   "elo_l": 1557,
-   "elo_v": 1462,
-   "bal_l": [
-    6,
-    5
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "V",
-   "marcador": "10-38"
-  },
-  {
-   "id": "401856874",
-   "fecha": "2026-11-29T02:30:00Z",
-   "local": "Houston Cougars",
-   "visitante": "Baylor Bears",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.6821,
-   "pv": 0.3179,
-   "elo_l": 1622,
-   "elo_v": 1562,
-   "bal_l": [
-    7,
-    3
-   ],
-   "bal_v": [
-    5,
-    5
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "30-27"
   }
  ],
  "directo": {
-  "total": 220,
-  "resueltas": 212,
-  "aciertos": 154,
-  "acierto": 0.7264,
+  "total": 223,
+  "resueltas": 214,
+  "aciertos": 155,
+  "acierto": 0.7243,
   "ic": [
-   0.6628,
-   0.782
+   0.6609,
+   0.7798
   ],
-  "brier": 0.1877,
+  "brier": 0.1879,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -709,9 +732,15 @@
    "p": 1
   },
   {
+   "equipo": "Texas Longhorns",
+   "elo": 1807,
+   "g": 11,
+   "p": 3
+  },
+  {
    "equipo": "Iowa Hawkeyes",
-   "elo": 1795,
-   "g": 10,
+   "elo": 1806,
+   "g": 11,
    "p": 2
   },
   {
@@ -727,16 +756,10 @@
    "p": 2
   },
   {
-   "equipo": "Texas Longhorns",
-   "elo": 1778,
-   "g": 10,
-   "p": 3
-  },
-  {
    "equipo": "Tennessee Volunteers",
-   "elo": 1770,
+   "elo": 1759,
    "g": 9,
-   "p": 2
+   "p": 3
   },
   {
    "equipo": "USC Trojans",
@@ -763,12 +786,6 @@
    "p": 4
   },
   {
-   "equipo": "Boise State Broncos",
-   "elo": 1726,
-   "g": 11,
-   "p": 2
-  },
-  {
    "equipo": "Arizona Wildcats",
    "elo": 1712,
    "g": 8,
@@ -785,6 +802,12 @@
    "elo": 1704,
    "g": 7,
    "p": 4
+  },
+  {
+   "equipo": "Boise State Broncos",
+   "elo": 1697,
+   "g": 11,
+   "p": 3
   },
   {
    "equipo": "Georgia Southern Eagles",

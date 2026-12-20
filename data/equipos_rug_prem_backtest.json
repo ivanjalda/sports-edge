@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-19 13:02 UTC",
+ "actualizado": "2026-12-20 01:25 UTC",
  "liga": "Premiership",
  "desde": "20250925",
- "datos_hasta": "2026-12-18T19:45:00Z",
+ "datos_hasta": "2026-12-19T15:05:00Z",
  "total": {
-  "n": 122,
+  "n": 124,
   "aciertos": 84,
-  "acierto": 0.6885,
+  "acierto": 0.6774,
   "ic": [
-   0.6017,
-   0.7639
+   0.5909,
+   0.7533
   ],
-  "brier": 0.1968
+  "brier": 0.2024
  },
  "base_local": {
-  "n": 122,
-  "acierto": 0.6475
+  "n": 124,
+  "acierto": 0.6371
  },
  "base_balance": {
-  "n": 66,
-  "acierto": 0.697,
-  "nuestro": 0.6667
+  "n": 67,
+  "acierto": 0.6866,
+  "nuestro": 0.6567
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 85,
-   "conf": 0.7588,
-   "acierto": 0.7294,
+   "n": 87,
+   "conf": 0.758,
+   "acierto": 0.7126,
    "ic": [
-    0.6266,
-    0.8124
+    0.6102,
+    0.7971
    ]
   },
   {
    "min": 0.7,
-   "n": 52,
-   "conf": 0.8248,
-   "acierto": 0.8269,
+   "n": 53,
+   "conf": 0.8252,
+   "acierto": 0.8113,
    "ic": [
-    0.7027,
-    0.9062
+    0.6864,
+    0.8941
    ]
   },
   {
    "min": 0.8,
-   "n": 31,
-   "conf": 0.8752,
-   "acierto": 0.871,
+   "n": 32,
+   "conf": 0.8741,
+   "acierto": 0.8438,
    "ic": [
-    0.7115,
-    0.9487
+    0.6825,
+    0.9314
    ]
   }
  ],
@@ -65,9 +65,9 @@
   {
    "desde": 60,
    "hasta": 70,
-   "n": 33,
-   "prometido": 0.6547,
-   "real": 0.5758
+   "n": 34,
+   "prometido": 0.6534,
+   "real": 0.5588
   },
   {
    "desde": 70,
@@ -79,15 +79,15 @@
   {
    "desde": 80,
    "hasta": 90,
-   "n": 21,
-   "prometido": 0.8463,
-   "real": 0.8095
+   "n": 22,
+   "prometido": 0.8462,
+   "real": 0.7727
   },
   {
    "desde": 90,
    "hasta": 100,
    "n": 10,
-   "prometido": 0.9356,
+   "prometido": 0.9357,
    "real": 1.0
   }
  ],
@@ -103,38 +103,38 @@
    "brier": 0.1907
   },
   "2027": {
-   "n": 30,
+   "n": 32,
    "aciertos": 20,
-   "acierto": 0.6667,
+   "acierto": 0.625,
    "ic": [
-    0.4878,
-    0.8077
+    0.4525,
+    0.7707
    ],
-   "brier": 0.2156
+   "brier": 0.236
   }
  },
  "fases": {
   "regular": {
-   "n": 122,
+   "n": 124,
    "aciertos": 84,
-   "acierto": 0.6885,
+   "acierto": 0.6774,
    "ic": [
-    0.6017,
-    0.7639
+    0.5909,
+    0.7533
    ],
-   "brier": 0.1968
+   "brier": 0.2024
   }
  },
  "elige": {
   "local": {
-   "n": 87,
+   "n": 89,
    "aciertos": 64,
-   "acierto": 0.7356,
+   "acierto": 0.7191,
    "ic": [
-    0.6344,
-    0.8169
+    0.6182,
+    0.8019
    ],
-   "brier": 0.1825
+   "brier": 0.1906
   },
   "visitante": {
    "n": 35,
@@ -148,6 +148,24 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-19T15:05:00Z",
+   "local": "Leicester Tigers",
+   "visitante": "Sale Sharks",
+   "marcador": "24-31",
+   "fav": "Leicester Tigers",
+   "pp": 0.8417,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-19T15:00:00Z",
+   "local": "Gloucester Rugby",
+   "visitante": "Saracens",
+   "marcador": "24-37",
+   "fav": "Gloucester Rugby",
+   "pp": 0.6111,
+   "ok": false
+  },
   {
    "fecha": "2026-12-18T19:45:00Z",
    "local": "Newcastle Falcons",
@@ -217,7 +235,7 @@
    "visitante": "Newcastle Falcons",
    "marcador": "39-31",
    "fav": "Saracens",
-   "pp": 0.8806,
+   "pp": 0.8807,
    "ok": true
   },
   {
@@ -226,7 +244,7 @@
    "visitante": "Harlequins",
    "marcador": "28-31",
    "fav": "Exeter Chiefs",
-   "pp": 0.7106,
+   "pp": 0.7107,
    "ok": false
   },
   {
@@ -244,7 +262,7 @@
    "visitante": "Saracens",
    "marcador": "33-15",
    "fav": "Saracens",
-   "pp": 0.6952,
+   "pp": 0.6953,
    "ok": false
   },
   {
@@ -262,7 +280,7 @@
    "visitante": "Northampton Saints",
    "marcador": "28-7",
    "fav": "Leicester Tigers",
-   "pp": 0.5345,
+   "pp": 0.5344,
    "ok": true
   },
   {
@@ -280,7 +298,7 @@
    "visitante": "Bath Rugby",
    "marcador": "23-5",
    "fav": "Gloucester Rugby",
-   "pp": 0.547,
+   "pp": 0.5471,
    "ok": true
   },
   {
@@ -325,7 +343,7 @@
    "visitante": "Gloucester Rugby",
    "marcador": "38-31",
    "fav": "Leicester Tigers",
-   "pp": 0.5953,
+   "pp": 0.5952,
    "ok": true
   },
   {
@@ -343,7 +361,7 @@
    "visitante": "Leicester Tigers",
    "marcador": "19-24",
    "fav": "Leicester Tigers",
-   "pp": 0.8185,
+   "pp": 0.8186,
    "ok": true
   },
   {
@@ -353,24 +371,6 @@
    "marcador": "48-0",
    "fav": "Gloucester Rugby",
    "pp": 0.7954,
-   "ok": true
-  },
-  {
-   "fecha": "2026-10-03T14:05:00Z",
-   "local": "Bristol Rugby",
-   "visitante": "Northampton Saints",
-   "marcador": "41-26",
-   "fav": "Northampton Saints",
-   "pp": 0.5607,
-   "ok": false
-  },
-  {
-   "fecha": "2026-10-02T18:45:00Z",
-   "local": "Bath Rugby",
-   "visitante": "Exeter Chiefs",
-   "marcador": "40-34",
-   "fav": "Bath Rugby",
-   "pp": 0.853,
    "ok": true
   }
  ],
@@ -384,18 +384,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 20.256,
+  "sd": 20.241,
   "motor": {
-   "n": 122,
-   "acierto": 0.6885,
-   "brier": 0.1968,
-   "logloss": 0.5711
+   "n": 124,
+   "acierto": 0.6774,
+   "brier": 0.2024,
+   "logloss": 0.5844
   },
   "elo_basico": {
-   "n": 122,
-   "acierto": 0.7049,
-   "brier": 0.1989,
-   "logloss": 0.5777
+   "n": 124,
+   "acierto": 0.6935,
+   "brier": 0.2036,
+   "logloss": 0.589
   },
   "escalas": {
    "temporada": true,
@@ -405,8 +405,8 @@
    "descanso": false
   },
   "local": {
-   "n": 122,
-   "acierto": 0.6475
+   "n": 124,
+   "acierto": 0.6371
   },
   "temporadas_prueba": [
    2026,
