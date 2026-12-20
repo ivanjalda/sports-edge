@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T21:14:37+00:00",
+ "actualizado": "2026-12-20T04:55:40+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -80,19 +80,39 @@
   "telegram.yml": []
  },
  "ejecuciones": {
-  "mantenimiento.yml": {
+  "revision.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T19:54:27Z",
+   "fecha": "2026-12-20T01:28:07Z",
    "fallos_recientes": 0
   },
   "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T19:18:30Z",
+   "fecha": "2026-12-20T01:26:47Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T01:27:46Z",
    "fallos_recientes": 0
   },
   "c16-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T19:11:30Z",
+   "fecha": "2026-12-20T01:12:23Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-20T04:08:12Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T23:14:11Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T21:14:44Z",
    "fallos_recientes": 0
   },
   "equipo-estadio.yml": {
@@ -100,34 +120,14 @@
    "fecha": "2026-12-19T17:13:43Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T17:00:30Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T15:37:18Z",
    "fallos_recientes": 0
   },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T15:35:55Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-19T17:15:52Z",
-   "fallos_recientes": 0
-  },
   "mejora.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T14:05:27Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T13:04:51Z",
    "fallos_recientes": 0
   },
   "c16-viralidad.yml": {
