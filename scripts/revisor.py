@@ -287,6 +287,23 @@ def revisar_motores(datos):
     ok("pruebas de los motores revisadas")
 
 
+# ------------------------------------------------------------------ 9. enlaces internos rotos
+def revisar_enlaces():
+    """Usa el motor de enlaces (scripts/enlaces.py): cada enlace roto es un AVISO."""
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+        import enlaces
+        inf = enlaces.main()
+    except Exception as ex:
+        aviso("No se pudieron comprobar los enlaces internos (%s)." % ex)
+        return
+    for r in inf.get("rotos", [])[:30]:
+        aviso("Enlace roto: %s apunta a %s, que no existe." % (r["pagina"], r["enlace"]))
+    if len(inf.get("rotos", [])) > 30:
+        aviso("Hay %d enlaces rotos mas (lista completa en data/enlaces.json)." % (len(inf["rotos"]) - 30))
+    ok("%d enlaces internos comprobados en %d paginas (%d rotos)" % (inf["enlaces"], inf["paginas"], len(inf["rotos"])))
+
+
 def main():
     print("Revision automatica de SportEVLab · %s" % AHORA.strftime("%Y-%m-%d %H:%M UTC"))
     datos = revisar_archivos()
@@ -295,6 +312,7 @@ def main():
     revisar_telegram(datos)
     revisar_web()
     revisar_motores(datos)
+    revisar_enlaces()
     estado = "error" if errores else ("aviso" if avisos else "ok")
     informe = {"fecha": AHORA.strftime("%Y-%m-%d %H:%M UTC"), "estado": estado,
                "errores": errores, "avisos": avisos, "bien": bien}
