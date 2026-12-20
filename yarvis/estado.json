@@ -3,7 +3,7 @@
  "repo": "sports-edge",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-20T04:55:40+00:00",
+ "actualizado": "2026-12-20T12:09:28+00:00",
  "dominio": "sportevlab.com",
  "web": {
   "responde": true,
@@ -80,39 +80,44 @@
   "telegram.yml": []
  },
  "ejecuciones": {
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T09:15:40Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T07:06:12Z",
+   "fallos_recientes": 0
+  },
+  "c16-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T06:41:20Z",
+   "fallos_recientes": 0
+  },
+  "resultados.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-20T09:34:22Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T05:24:23Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T04:55:46Z",
+   "fallos_recientes": 0
+  },
   "revision.yml": {
    "resultado": "success",
    "fecha": "2026-12-20T01:28:07Z",
    "fallos_recientes": 0
   },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T01:26:47Z",
-   "fallos_recientes": 0
-  },
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-20T01:27:46Z",
-   "fallos_recientes": 0
-  },
-  "c16-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T01:12:23Z",
-   "fallos_recientes": 0
-  },
-  "resultados.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-20T04:08:12Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T23:14:11Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T21:14:44Z",
    "fallos_recientes": 0
   },
   "equipo-estadio.yml": {
@@ -133,11 +138,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T12:42:17Z",
-   "fallos_recientes": 0
-  },
-  "fabrica-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T09:04:54Z",
    "fallos_recientes": 0
   }
  },
