@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-20 01:25 UTC",
+ "actualizado": "2026-12-20 13:08 UTC",
  "liga": "NCAA",
  "desde": "20251103",
- "datos_hasta": "2026-12-19T23:00:00Z",
+ "datos_hasta": "2026-12-20T03:00:00Z",
  "total": {
-  "n": 8002,
-  "aciertos": 5824,
-  "acierto": 0.7278,
+  "n": 8018,
+  "aciertos": 5837,
+  "acierto": 0.728,
   "ic": [
-   0.718,
-   0.7375
+   0.7181,
+   0.7376
   ],
-  "brier": 0.1775
+  "brier": 0.1774
  },
  "base_local": {
-  "n": 8002,
-  "acierto": 0.662
+  "n": 8018,
+  "acierto": 0.6619
  },
  "base_balance": {
-  "n": 5635,
-  "acierto": 0.6719,
-  "nuestro": 0.7079
+  "n": 5650,
+  "acierto": 0.6722,
+  "nuestro": 0.7081
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 6331,
-   "conf": 0.7886,
-   "acierto": 0.7767,
+   "n": 6345,
+   "conf": 0.7885,
+   "acierto": 0.777,
    "ic": [
-    0.7662,
-    0.7867
+    0.7666,
+    0.7871
    ]
   },
   {
    "min": 0.7,
-   "n": 4623,
-   "conf": 0.8397,
-   "acierto": 0.8276,
+   "n": 4634,
+   "conf": 0.8395,
+   "acierto": 0.8278,
    "ic": [
-    0.8164,
-    0.8382
+    0.8167,
+    0.8384
    ]
   },
   {
    "min": 0.8,
-   "n": 2946,
+   "n": 2949,
    "conf": 0.8905,
-   "acierto": 0.891,
+   "acierto": 0.8911,
    "ic": [
-    0.8793,
-    0.9018
+    0.8794,
+    0.9019
    ]
   }
  ],
@@ -58,35 +58,35 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 1671,
+   "n": 1673,
    "prometido": 0.5492,
-   "real": 0.5428
+   "real": 0.5421
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 1708,
-   "prometido": 0.6503,
-   "real": 0.6388
+   "n": 1711,
+   "prometido": 0.6502,
+   "real": 0.6394
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 1677,
+   "n": 1685,
    "prometido": 0.7504,
-   "real": 0.7162
+   "real": 0.7169
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 1675,
+   "n": 1677,
    "prometido": 0.8502,
-   "real": 0.8442
+   "real": 0.8444
   },
   {
    "desde": 90,
    "hasta": 100,
-   "n": 1271,
+   "n": 1272,
    "prometido": 0.9436,
    "real": 0.9528
   }
@@ -103,26 +103,26 @@
    "brier": 0.1826
   },
   "2027": {
-   "n": 2150,
-   "aciertos": 1604,
-   "acierto": 0.746,
+   "n": 2166,
+   "aciertos": 1617,
+   "acierto": 0.7465,
    "ic": [
-    0.7272,
-    0.764
+    0.7278,
+    0.7644
    ],
-   "brier": 0.1636
+   "brier": 0.1634
   }
  },
  "fases": {
   "regular": {
-   "n": 7897,
-   "aciertos": 5757,
-   "acierto": 0.729,
+   "n": 7913,
+   "aciertos": 5770,
+   "acierto": 0.7292,
    "ic": [
-    0.7191,
-    0.7387
+    0.7193,
+    0.7389
    ],
-   "brier": 0.1772
+   "brier": 0.1771
   },
   "playoff": {
    "n": 105,
@@ -137,27 +137,171 @@
  },
  "elige": {
   "local": {
-   "n": 6151,
-   "aciertos": 4635,
-   "acierto": 0.7535,
+   "n": 6162,
+   "aciertos": 4644,
+   "acierto": 0.7537,
    "ic": [
-    0.7426,
-    0.7641
+    0.7427,
+    0.7642
    ],
-   "brier": 0.1653
+   "brier": 0.1652
   },
   "visitante": {
-   "n": 1851,
-   "aciertos": 1189,
-   "acierto": 0.6424,
+   "n": 1856,
+   "aciertos": 1193,
+   "acierto": 0.6428,
    "ic": [
-    0.6202,
-    0.6639
+    0.6207,
+    0.6643
    ],
-   "brier": 0.2182
+   "brier": 0.218
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-20T03:00:00Z",
+   "local": "Washington Huskies",
+   "visitante": "Baylor Bears",
+   "marcador": "70-79",
+   "fav": "Baylor Bears",
+   "pp": 0.7084,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T03:00:00Z",
+   "local": "Cal State Northridge Matadors",
+   "visitante": "La Sierra Golden Eagles",
+   "marcador": "123-65",
+   "fav": "Cal State Northridge Matadors",
+   "pp": 0.9325,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T03:00:00Z",
+   "local": "San Diego State Aztecs",
+   "visitante": "BYU Cougars",
+   "marcador": "70-69",
+   "fav": "BYU Cougars",
+   "pp": 0.5629,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-20T02:00:00Z",
+   "local": "Loyola Marymount Lions",
+   "visitante": "Cal State Bakersfield Roadrunners",
+   "marcador": "59-73",
+   "fav": "Loyola Marymount Lions",
+   "pp": 0.7943,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-20T02:00:00Z",
+   "local": "Cincinnati Bearcats",
+   "visitante": "Clemson Tigers",
+   "marcador": "63-50",
+   "fav": "Cincinnati Bearcats",
+   "pp": 0.7447,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T02:00:00Z",
+   "local": "Tulsa Golden Hurricane",
+   "visitante": "Utah State Aggies",
+   "marcador": "69-80",
+   "fav": "Utah State Aggies",
+   "pp": 0.8024,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T01:30:00Z",
+   "local": "St. John's Red Storm",
+   "visitante": "DePaul Blue Demons",
+   "marcador": "72-61",
+   "fav": "St. John's Red Storm",
+   "pp": 0.8802,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T01:00:00Z",
+   "local": "Portland Pilots",
+   "visitante": "Wyoming Cowboys",
+   "marcador": "59-63",
+   "fav": "Wyoming Cowboys",
+   "pp": 0.707,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T01:00:00Z",
+   "local": "Oral Roberts Golden Eagles",
+   "visitante": "Central Arkansas Bears",
+   "marcador": "93-96",
+   "fav": "Central Arkansas Bears",
+   "pp": 0.6662,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T01:00:00Z",
+   "local": "Creighton Bluejays",
+   "visitante": "Villanova Wildcats",
+   "marcador": "86-77",
+   "fav": "Creighton Bluejays",
+   "pp": 0.6508,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T00:30:00Z",
+   "local": "Seattle U Redhawks",
+   "visitante": "Washington State Cougars",
+   "marcador": "78-48",
+   "fav": "Seattle U Redhawks",
+   "pp": 0.7767,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-20T00:00:00Z",
+   "local": "Utah Utes",
+   "visitante": "Sam Houston Bearkats",
+   "marcador": "68-79",
+   "fav": "Utah Utes",
+   "pp": 0.5112,
+   "ok": false
+  },
+  {
+   "fecha": "2026-12-20T00:00:00Z",
+   "local": "Ole Miss Rebels",
+   "visitante": "NC State Wolfpack",
+   "marcador": "84-66",
+   "fav": "Ole Miss Rebels",
+   "pp": 0.603,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-19T23:30:00Z",
+   "local": "Marquette Golden Eagles",
+   "visitante": "Xavier Musketeers",
+   "marcador": "75-53",
+   "fav": "Marquette Golden Eagles",
+   "pp": 0.7848,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-19T23:30:00Z",
+   "local": "Arizona Wildcats",
+   "visitante": "Arkansas Razorbacks",
+   "marcador": "81-72",
+   "fav": "Arizona Wildcats",
+   "pp": 0.7037,
+   "ok": true
+  },
+  {
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "George Washington Revolutionaries",
+   "visitante": "San Francisco Dons",
+   "marcador": "79-75",
+   "fav": "George Washington Revolutionaries",
+   "pp": 0.7143,
+   "ok": true
+  },
   {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Liberty Flames",
@@ -238,150 +382,6 @@
    "fav": "Lipscomb Bisons",
    "pp": 0.6231,
    "ok": false
-  },
-  {
-   "fecha": "2026-12-19T22:00:00Z",
-   "local": "Incarnate Word Cardinals",
-   "visitante": "Nicholls Colonels",
-   "marcador": "62-64",
-   "fav": "Incarnate Word Cardinals",
-   "pp": 0.6456,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-19T22:00:00Z",
-   "local": "Michigan State Spartans",
-   "visitante": "Gonzaga Bulldogs",
-   "marcador": "76-74",
-   "fav": "Michigan State Spartans",
-   "pp": 0.6004,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Troy Trojans",
-   "visitante": "Coastal Carolina Chanticleers",
-   "marcador": "71-86",
-   "fav": "Troy Trojans",
-   "pp": 0.5561,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Fresno State Bulldogs",
-   "visitante": "Sacramento State Hornets",
-   "marcador": "68-88",
-   "fav": "Fresno State Bulldogs",
-   "pp": 0.8501,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "UCF Knights",
-   "visitante": "Virginia Tech Hokies",
-   "marcador": "68-69",
-   "fav": "Virginia Tech Hokies",
-   "pp": 0.5654,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Tennessee State Tigers",
-   "visitante": "Alabama A&M Bulldogs",
-   "marcador": "81-63",
-   "fav": "Tennessee State Tigers",
-   "pp": 0.9244,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "UNC Asheville Bulldogs",
-   "visitante": "Morehead State Eagles",
-   "marcador": "63-93",
-   "fav": "UNC Asheville Bulldogs",
-   "pp": 0.6882,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Houston Christian Huskies",
-   "visitante": "LSU New Orleans Privateers",
-   "marcador": "91-67",
-   "fav": "Houston Christian Huskies",
-   "pp": 0.7932,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Texas A&M-Corpus Christi Islanders",
-   "visitante": "Lamar Cardinals",
-   "marcador": "82-74",
-   "fav": "Texas A&M-Corpus Christi Islanders",
-   "pp": 0.7521,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "Northwestern State Demons",
-   "visitante": "McNeese Cowboys",
-   "marcador": "70-73",
-   "fav": "McNeese Cowboys",
-   "pp": 0.731,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "USC Trojans",
-   "visitante": "Jacksonville Dolphins",
-   "marcador": "97-52",
-   "fav": "USC Trojans",
-   "pp": 0.9543,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:30:00Z",
-   "local": "UCLA Bruins",
-   "visitante": "Quinnipiac Bobcats",
-   "marcador": "114-46",
-   "fav": "UCLA Bruins",
-   "pp": 0.9558,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "East Tennessee State Buccaneers",
-   "visitante": "UNC Greensboro Spartans",
-   "marcador": "73-67",
-   "fav": "East Tennessee State Buccaneers",
-   "pp": 0.8811,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "Furman Paladins",
-   "visitante": "Western Carolina Catamounts",
-   "marcador": "78-60",
-   "fav": "Furman Paladins",
-   "pp": 0.897,
-   "ok": true
-  },
-  {
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "Louisiana Tech Bulldogs",
-   "visitante": "App State Mountaineers",
-   "marcador": "47-51",
-   "fav": "Louisiana Tech Bulldogs",
-   "pp": 0.5505,
-   "ok": false
-  },
-  {
-   "fecha": "2026-12-19T21:00:00Z",
-   "local": "Louisiana Ragin' Cajuns",
-   "visitante": "Marshall Thundering Herd",
-   "marcador": "75-69",
-   "fav": "Marshall Thundering Herd",
-   "pp": 0.6601,
-   "ok": false
   }
  ],
  "motor": {
@@ -394,16 +394,16 @@
    "c_micro": 15.0,
    "c_sede": 15.0
   },
-  "sd": 16.253,
+  "sd": 16.254,
   "motor": {
-   "n": 8002,
-   "acierto": 0.7278,
-   "brier": 0.1775,
-   "logloss": 0.5258
+   "n": 8018,
+   "acierto": 0.728,
+   "brier": 0.1774,
+   "logloss": 0.5256
   },
   "elo_basico": {
-   "n": 8002,
-   "acierto": 0.7164,
+   "n": 8018,
+   "acierto": 0.7168,
    "brier": 0.1853,
    "logloss": 0.5496
   },
@@ -415,8 +415,8 @@
    "descanso": true
   },
   "local": {
-   "n": 8002,
-   "acierto": 0.662
+   "n": 8018,
+   "acierto": 0.6619
   },
   "temporadas_prueba": [
    2026,

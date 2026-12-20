@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20 01:25 UTC",
+ "actualizado": "2026-12-20 13:08 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-19T21:00:00Z",
+ "datos_hasta": "2026-12-20T00:07:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -9,7 +9,8 @@
  },
  "con_cuotas": false,
  "proximo": null,
- "predicciones": [
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401904534",
    "fecha": "2026-12-20T00:07:00Z",
@@ -30,11 +31,9 @@
     10
    ],
    "creada": "2026-12-18 01:45 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "5-3"
+  },
   {
    "id": "401904751",
    "fecha": "2026-12-19T21:00:00Z",
@@ -471,41 +470,18 @@
    "creada": "2026-12-10 23:51 UTC",
    "resultado": "L",
    "marcador": "4-2"
-  },
-  {
-   "id": "401904721",
-   "fecha": "2026-12-12T23:00:00Z",
-   "local": "Boston University Terriers",
-   "visitante": "Northeastern Huskies",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5431,
-   "pv": 0.4569,
-   "elo_l": 1553,
-   "elo_v": 1535,
-   "bal_l": [
-    9,
-    8
-   ],
-   "bal_v": [
-    8,
-    5
-   ],
-   "creada": "2026-12-10 23:51 UTC",
-   "resultado": "L",
-   "marcador": "7-5"
   }
  ],
  "directo": {
   "total": 261,
-  "resueltas": 260,
-  "aciertos": 148,
-  "acierto": 0.5692,
+  "resueltas": 261,
+  "aciertos": 149,
+  "acierto": 0.5709,
   "ic": [
-   0.5085,
-   0.628
+   0.5102,
+   0.6295
   ],
-  "brier": 0.2187,
+  "brier": 0.2183,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -608,6 +584,12 @@
    "p": 0
   },
   {
+   "equipo": "Augustana (SD) Vikings",
+   "elo": 1542,
+   "g": 15,
+   "p": 2
+  },
+  {
    "equipo": "Michigan Tech Huskies",
    "elo": 1540,
    "g": 11,
@@ -618,12 +600,6 @@
    "elo": 1540,
    "g": 11,
    "p": 8
-  },
-  {
-   "equipo": "Augustana (SD) Vikings",
-   "elo": 1538,
-   "g": 14,
-   "p": 2
   },
   {
    "equipo": "Northeastern Huskies",
@@ -764,16 +740,16 @@
    "p": 0
   },
   {
-   "equipo": "Alaska Bulldogs",
-   "elo": 1485,
-   "g": 8,
-   "p": 11
-  },
-  {
    "equipo": "Robert Morris Colonials",
    "elo": 1483,
    "g": 8,
    "p": 9
+  },
+  {
+   "equipo": "Alaska Bulldogs",
+   "elo": 1481,
+   "g": 8,
+   "p": 12
   },
   {
    "equipo": "Notre Dame Fighting Irish",

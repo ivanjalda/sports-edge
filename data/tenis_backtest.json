@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 01:24 UTC",
+ "actualizado": "2026-12-20 13:07 UTC",
  "desde": 20250101,
  "datos_hasta": 20261129,
  "dias_desde_datos": 21,
@@ -16,48 +16,48 @@
   }
  },
  "total": {
-  "n": 9302,
-  "aciertos": 5954,
-  "acierto": 0.6401,
+  "n": 9301,
+  "aciertos": 5952,
+  "acierto": 0.6399,
   "ic": [
-   0.6303,
-   0.6498
+   0.6301,
+   0.6496
   ],
   "brier": 0.2195,
   "brier_azar": 0.25,
-  "n_ranking": 9288,
-  "acierto_mismo_grupo": 0.6402,
-  "mejor_ranking": 0.633
+  "n_ranking": 9287,
+  "acierto_mismo_grupo": 0.64,
+  "mejor_ranking": 0.6329
  },
  "tramos": [
   {
    "min": 0.6,
-   "n": 6480,
-   "conf": 0.7385,
-   "acierto": 0.6929,
+   "n": 6481,
+   "conf": 0.7384,
+   "acierto": 0.6928,
    "ic": [
-    0.6816,
-    0.704
+    0.6815,
+    0.7039
    ]
   },
   {
    "min": 0.7,
-   "n": 3827,
+   "n": 3825,
    "conf": 0.8009,
-   "acierto": 0.7523,
+   "acierto": 0.7522,
    "ic": [
-    0.7384,
-    0.7657
+    0.7382,
+    0.7656
    ]
   },
   {
    "min": 0.8,
-   "n": 1697,
-   "conf": 0.867,
-   "acierto": 0.8161,
+   "n": 1696,
+   "conf": 0.8669,
+   "acierto": 0.816,
    "ic": [
-    0.797,
-    0.8339
+    0.7969,
+    0.8338
    ]
   }
  ],
@@ -65,30 +65,30 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 2822,
-   "prometido": 0.5494,
-   "real": 0.5188
+   "n": 2820,
+   "prometido": 0.5493,
+   "real": 0.5184
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 2653,
+   "n": 2656,
    "prometido": 0.6486,
-   "real": 0.6072
+   "real": 0.6073
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 2130,
+   "n": 2129,
    "prometido": 0.7482,
-   "real": 0.7014
+   "real": 0.7013
   },
   {
    "desde": 80,
    "hasta": 90,
-   "n": 1260,
+   "n": 1259,
    "prometido": 0.8443,
-   "real": 0.7905
+   "real": 0.7903
   },
   {
    "desde": 90,
@@ -101,31 +101,31 @@
  "superficies": {
   "Hard": {
    "n": 5807,
-   "aciertos": 3746,
-   "acierto": 0.6451,
+   "aciertos": 3745,
+   "acierto": 0.6449,
    "ic": [
-    0.6327,
-    0.6573
+    0.6325,
+    0.6571
    ],
    "brier": 0.2187,
    "brier_azar": 0.25,
    "n_ranking": 5797,
-   "acierto_mismo_grupo": 0.6452,
+   "acierto_mismo_grupo": 0.645,
    "mejor_ranking": 0.6276
   },
   "Clay": {
-   "n": 2403,
-   "aciertos": 1534,
-   "acierto": 0.6384,
+   "n": 2402,
+   "aciertos": 1533,
+   "acierto": 0.6382,
    "ic": [
-    0.619,
-    0.6573
+    0.6188,
+    0.6572
    ],
-   "brier": 0.2192,
+   "brier": 0.2193,
    "brier_azar": 0.25,
-   "n_ranking": 2399,
-   "acierto_mismo_grupo": 0.6386,
-   "mejor_ranking": 0.6469
+   "n_ranking": 2398,
+   "acierto_mismo_grupo": 0.6384,
+   "mejor_ranking": 0.6468
   },
   "Grass": {
    "n": 1092,
@@ -144,18 +144,18 @@
  },
  "circuitos": {
   "ATP": {
-   "n": 4877,
-   "aciertos": 3103,
-   "acierto": 0.6363,
+   "n": 4876,
+   "aciertos": 3101,
+   "acierto": 0.636,
    "ic": [
-    0.6226,
-    0.6496
+    0.6224,
+    0.6494
    ],
-   "brier": 0.2211,
+   "brier": 0.2212,
    "brier_azar": 0.25,
-   "n_ranking": 4875,
-   "acierto_mismo_grupo": 0.6361,
-   "mejor_ranking": 0.6353
+   "n_ranking": 4874,
+   "acierto_mismo_grupo": 0.6358,
+   "mejor_ranking": 0.6352
   },
   "WTA": {
    "n": 4425,
@@ -230,7 +230,7 @@
    "perdedor": "Flavio Cobolli",
    "marcador": "6-2 1-6 6-3",
    "fav": "Jiri Lehecka",
-   "pp": 0.7057,
+   "pp": 0.7058,
    "ok": true
   },
   {
@@ -242,7 +242,7 @@
    "perdedor": "Jakub Mensik",
    "marcador": "6-3 6-4",
    "fav": "Lorenzo Musetti",
-   "pp": 0.5967,
+   "pp": 0.5968,
    "ok": true
   },
   {
@@ -254,7 +254,7 @@
    "perdedor": "Jurij Rodionov",
    "marcador": "2-6 6-0 6-1",
    "fav": "Rafael Jodar",
-   "pp": 0.7775,
+   "pp": 0.7776,
    "ok": true
   },
   {
@@ -266,7 +266,7 @@
    "perdedor": "Arthur Fery",
    "marcador": "6-3 6-2",
    "fav": "Alexander Zverev",
-   "pp": 0.8686,
+   "pp": 0.8685,
    "ok": true
   },
   {
@@ -278,7 +278,7 @@
    "perdedor": "Jan-Lennard Struff",
    "marcador": "6-3 3-6 6-2",
    "fav": "Jan-Lennard Struff",
-   "pp": 0.5487,
+   "pp": 0.5488,
    "ok": false
   },
   {
@@ -314,7 +314,7 @@
    "perdedor": "Felix Auger-Aliassime",
    "marcador": "7-6(4) 6-2",
    "fav": "Felix Auger-Aliassime",
-   "pp": 0.5066,
+   "pp": 0.5065,
    "ok": false
   },
   {
@@ -482,15 +482,15 @@
    "c_forma": 0.0
   },
   "motor": {
-   "n": 9302,
-   "acierto": 0.6401,
+   "n": 9301,
+   "acierto": 0.6399,
    "brier": 0.2195,
    "logloss": 0.6291
   },
   "elo_basico": {
-   "n": 9302,
-   "acierto": 0.6419,
-   "brier": 0.2196,
+   "n": 9301,
+   "acierto": 0.6418,
+   "brier": 0.2197,
    "logloss": 0.6294
   }
  }

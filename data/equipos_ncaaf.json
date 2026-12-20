@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20 01:25 UTC",
+ "actualizado": "2026-12-20 13:08 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-19T20:30:00Z",
+ "datos_hasta": "2026-12-20T00:30:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,29 +10,6 @@
  "con_cuotas": false,
  "proximo": "2026-12-21T16:00:00Z",
  "predicciones": [
-  {
-   "id": "401874298",
-   "fecha": "2026-12-20T00:30:00Z",
-   "local": "Miami Hurricanes",
-   "visitante": "Texas Tech Red Raiders",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.6506,
-   "pv": 0.3494,
-   "elo_l": 1816,
-   "elo_v": 1786,
-   "bal_l": [
-    10,
-    2
-   ],
-   "bal_v": [
-    10,
-    2
-   ],
-   "creada": "2026-12-16 02:54 UTC",
-   "resultado": null,
-   "marcador": null
-  },
   {
    "id": "401874407",
    "fecha": "2026-12-21T16:00:00Z",
@@ -216,9 +193,55 @@
    "creada": "2026-12-20 01:25 UTC",
    "resultado": null,
    "marcador": null
+  },
+  {
+   "id": "401874414",
+   "fecha": "2026-12-24T02:00:00Z",
+   "local": "New Mexico Lobos",
+   "visitante": "Liberty Flames",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.5584,
+   "pv": 0.4416,
+   "elo_l": 1712,
+   "elo_v": 1648,
+   "bal_l": [
+    10,
+    2
+   ],
+   "bal_v": [
+    11,
+    2
+   ],
+   "creada": "2026-12-20 13:08 UTC",
+   "resultado": null,
+   "marcador": null
   }
  ],
  "recientes": [
+  {
+   "id": "401874298",
+   "fecha": "2026-12-20T00:30:00Z",
+   "local": "Miami Hurricanes",
+   "visitante": "Texas Tech Red Raiders",
+   "neutral": false,
+   "playoff": true,
+   "pl": 0.6506,
+   "pv": 0.3494,
+   "elo_l": 1816,
+   "elo_v": 1786,
+   "bal_l": [
+    10,
+    2
+   ],
+   "bal_v": [
+    10,
+    2
+   ],
+   "creada": "2026-12-16 02:54 UTC",
+   "resultado": "L",
+   "marcador": "35-33"
+  },
   {
    "id": "401874297",
    "fecha": "2026-12-19T20:30:00Z",
@@ -655,41 +678,18 @@
    "creada": "2026-12-01 11:13 UTC",
    "resultado": "V",
    "marcador": "17-20"
-  },
-  {
-   "id": "401864547",
-   "fecha": "2026-11-29T04:00:00Z",
-   "local": "Hawai'i Rainbow Warriors",
-   "visitante": "Sacramento State Hornets",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.7791,
-   "pv": 0.2209,
-   "elo_l": 1382,
-   "elo_v": 1273,
-   "bal_l": [
-    3,
-    8
-   ],
-   "bal_v": [
-    1,
-    9
-   ],
-   "creada": "2026-11-25 05:04 UTC",
-   "resultado": "L",
-   "marcador": "16-13"
   }
  ],
  "directo": {
-  "total": 223,
-  "resueltas": 214,
-  "aciertos": 155,
-  "acierto": 0.7243,
+  "total": 224,
+  "resueltas": 215,
+  "aciertos": 156,
+  "acierto": 0.7256,
   "ic": [
-   0.6609,
-   0.7798
+   0.6624,
+   0.7809
   ],
-  "brier": 0.1879,
+  "brier": 0.1876,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -715,8 +715,8 @@
   },
   {
    "equipo": "Miami Hurricanes",
-   "elo": 1816,
-   "g": 10,
+   "elo": 1827,
+   "g": 11,
    "p": 2
   },
   {
@@ -744,16 +744,16 @@
    "p": 2
   },
   {
-   "equipo": "Texas Tech Red Raiders",
-   "elo": 1786,
-   "g": 10,
-   "p": 2
-  },
-  {
    "equipo": "BYU Cougars",
    "elo": 1785,
    "g": 10,
    "p": 2
+  },
+  {
+   "equipo": "Texas Tech Red Raiders",
+   "elo": 1775,
+   "g": 10,
+   "p": 3
   },
   {
    "equipo": "Tennessee Volunteers",

@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-20 01:25 UTC",
+ "actualizado": "2026-12-20 13:08 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-12-19T22:00:00Z",
+ "datos_hasta": "2026-12-20T01:20:00Z",
  "total": {
-  "n": 493,
-  "aciertos": 322,
-  "acierto": 0.6531,
+  "n": 494,
+  "aciertos": 323,
+  "acierto": 0.6538,
   "ic": [
-   0.6101,
-   0.6938
+   0.6109,
+   0.6945
   ],
   "brier": 0.2162
  },
  "base_local": {
-  "n": 493,
-  "acierto": 0.5294
+  "n": 494,
+  "acierto": 0.5304
  },
  "base_balance": {
   "n": 299,
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 169,
+   "n": 170,
    "prometido": 0.5509,
-   "real": 0.5503
+   "real": 0.5529
   },
   {
    "desde": 60,
@@ -103,24 +103,24 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 209,
-   "aciertos": 136,
-   "acierto": 0.6507,
+   "n": 210,
+   "aciertos": 137,
+   "acierto": 0.6524,
    "ic": [
-    0.5839,
-    0.7121
+    0.5858,
+    0.7135
    ],
    "brier": 0.2096
   }
  },
  "fases": {
   "regular": {
-   "n": 480,
-   "aciertos": 313,
-   "acierto": 0.6521,
+   "n": 481,
+   "aciertos": 314,
+   "acierto": 0.6528,
    "ic": [
-    0.6084,
-    0.6933
+    0.6092,
+    0.694
    ],
    "brier": 0.2172
   },
@@ -137,12 +137,12 @@
  },
  "elige": {
   "local": {
-   "n": 280,
-   "aciertos": 185,
-   "acierto": 0.6607,
+   "n": 281,
+   "aciertos": 186,
+   "acierto": 0.6619,
    "ic": [
-    0.6034,
-    0.7137
+    0.6048,
+    0.7147
    ],
    "brier": 0.2094
   },
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-20T01:20:00Z",
+   "local": "Buffalo Bills",
+   "visitante": "Chicago Bears",
+   "marcador": "34-28",
+   "fav": "Buffalo Bills",
+   "pp": 0.5501,
+   "ok": true
+  },
   {
    "fecha": "2026-12-19T22:00:00Z",
    "local": "Philadelphia Eagles",
@@ -373,15 +382,6 @@
    "fav": "Tampa Bay Buccaneers",
    "pp": 0.7066,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-06T18:00:00Z",
-   "local": "New York Giants",
-   "visitante": "San Francisco 49ers",
-   "marcador": "23-33",
-   "fav": "San Francisco 49ers",
-   "pp": 0.7372,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.218,
+  "sd": 14.212,
   "motor": {
-   "n": 493,
-   "acierto": 0.6531,
+   "n": 494,
+   "acierto": 0.6538,
    "brier": 0.2162,
-   "logloss": 0.6202
+   "logloss": 0.6201
   },
   "elo_basico": {
-   "n": 493,
-   "acierto": 0.641,
-   "brier": 0.2179,
-   "logloss": 0.6234
+   "n": 494,
+   "acierto": 0.6417,
+   "brier": 0.2177,
+   "logloss": 0.6231
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 493,
-   "acierto": 0.5294
+   "n": 494,
+   "acierto": 0.5304
   },
   "temporadas_prueba": [
    2025,
