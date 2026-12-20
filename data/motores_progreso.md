@@ -11,3 +11,4 @@
 - 2026-12-17: +0 motores nuevos → total 106/200  (SportEVLab)
 - 2026-12-18: +0 motores nuevos → total 106/200  (SportEVLab)
 - 2026-12-19: +0 motores nuevos → total 106/200  (SportEVLab)
+- 2026-12-20: +0 motores nuevos → total 106/200  (SportEVLab)

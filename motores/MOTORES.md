@@ -7,36 +7,36 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 1 | ancho_completo_diario | Ingeniería Web | Ancho completo (regla del dueno) en la seccion diario | semanal | pendiente ·  |
 | 2 | ancho_completo_picks | Ingeniería Web | Ancho completo (regla del dueno) en la seccion picks | semanal | pendiente ·  |
 | 3 | ancho_completo_pronosticos | Ingeniería Web | Ancho completo (regla del dueno) en la seccion pronosticos | semanal | pendiente ·  |
-| 4 | ancho_completo_raiz | Ingeniería Web | Ancho completo (regla del dueno) en la seccion (raíz) | semanal | aviso · 13 paginas con ancho fijo en px en (raíz) (regla: ocupar todo el ancho) |
+| 4 | ancho_completo_raiz | Ingeniería Web | Ancho completo (regla del dueno) en la seccion (raíz) | semanal | pendiente ·  |
 | 5 | calibracion_motor | Analista de Datos | Métricas de calibración del motor presentes | semanal | pendiente ·  |
 | 6 | canonical_absoluto_diario | Jefa de SEO | Canonical absoluto (https) en la seccion diario | semanal | pendiente ·  |
 | 7 | canonical_absoluto_picks | Jefa de SEO | Canonical absoluto (https) en la seccion picks | semanal | pendiente ·  |
 | 8 | canonical_absoluto_pronosticos | Jefa de SEO | Canonical absoluto (https) en la seccion pronosticos | semanal | pendiente ·  |
 | 9 | canonical_absoluto_raiz | Jefa de SEO | Canonical absoluto (https) en la seccion (raíz) | semanal | pendiente ·  |
 | 10 | canonical_diario | Jefa de SEO | Enlace canónico en la sección diario | semanal | pendiente ·  |
-| 11 | canonical_picks | Jefa de SEO | Enlace canónico en la sección picks | semanal | ok · Canónico presente en picks |
+| 11 | canonical_picks | Jefa de SEO | Enlace canónico en la sección picks | semanal | pendiente ·  |
 | 12 | canonical_pronosticos | Jefa de SEO | Enlace canónico en la sección pronosticos | semanal | pendiente ·  |
 | 13 | canonical_raiz | Jefa de SEO | Enlace canónico en la sección (raíz) | semanal | pendiente ·  |
 | 14 | datos_frescos | Analista de Datos | Datos que llevan demasiado tiempo sin actualizarse | diaria | aviso · 2 archivos de datos llevan más de 10 días parados |
 | 15 | datos_validos | Analista de Datos | Archivos de datos con JSON válido | diaria | ok · Todos los data/*.json son JSON válido |
 | 16 | enlace_externo_seguro_diario | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion diario | semanal | pendiente ·  |
 | 17 | enlace_externo_seguro_picks | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion picks | semanal | pendiente ·  |
-| 18 | enlace_externo_seguro_pronosticos | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion pronosticos | semanal | pendiente ·  |
+| 18 | enlace_externo_seguro_pronosticos | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion pronosticos | semanal | ok · Enlaces externos seguros en pronosticos |
 | 19 | enlace_externo_seguro_raiz | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion (raíz) | semanal | pendiente ·  |
-| 20 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | pendiente ·  |
+| 20 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | ok · Ningún enlace usa http:// inseguro |
 | 21 | enlaces_rotos_diario | Ingeniería Web | Enlaces internos rotos en la sección diario | diaria | aviso · 634 enlaces internos rotos en diario |
 | 22 | enlaces_rotos_picks | Ingeniería Web | Enlaces internos rotos en la sección picks | diaria | aviso · 147 enlaces internos rotos en picks |
 | 23 | enlaces_rotos_pronosticos | Ingeniería Web | Enlaces internos rotos en la sección pronosticos | diaria | aviso · 147 enlaces internos rotos en pronosticos |
 | 24 | enlaces_rotos_raiz | Ingeniería Web | Enlaces internos rotos en la sección (raíz) | diaria | aviso · 15 enlaces internos rotos en (raíz) |
 | 25 | favicon | Ingeniería Web | Favicon declarado en todas las páginas | mensual | pendiente ·  |
 | 26 | feed_valido | Analista de Datos | Feeds RSS/Atom con XML válido | semanal | pendiente ·  |
-| 27 | h1_unico_diario | Jefa de SEO | Un H1 único por página en la sección diario | semanal | pendiente ·  |
+| 27 | h1_unico_diario | Jefa de SEO | Un H1 único por página en la sección diario | semanal | ok · Un H1 por página en diario |
 | 28 | h1_unico_picks | Jefa de SEO | Un H1 único por página en la sección picks | semanal | pendiente ·  |
-| 29 | h1_unico_pronosticos | Jefa de SEO | Un H1 único por página en la sección pronosticos | semanal | ok · Un H1 por página en pronosticos |
-| 30 | h1_unico_raiz | Jefa de SEO | Un H1 único por página en la sección (raíz) | semanal | aviso · 2 páginas sin un H1 único en (raíz) |
+| 29 | h1_unico_pronosticos | Jefa de SEO | Un H1 único por página en la sección pronosticos | semanal | pendiente ·  |
+| 30 | h1_unico_raiz | Jefa de SEO | Un H1 único por página en la sección (raíz) | semanal | pendiente ·  |
 | 31 | h2_presente_diario | Jefa de SEO | Subtitulos H2 presentes en la seccion diario | semanal | pendiente ·  |
-| 32 | h2_presente_picks | Jefa de SEO | Subtitulos H2 presentes en la seccion picks | semanal | pendiente ·  |
-| 33 | h2_presente_pronosticos | Jefa de SEO | Subtitulos H2 presentes en la seccion pronosticos | semanal | pendiente ·  |
+| 32 | h2_presente_picks | Jefa de SEO | Subtitulos H2 presentes en la seccion picks | semanal | ok · Subtitulos H2 presentes en picks |
+| 33 | h2_presente_pronosticos | Jefa de SEO | Subtitulos H2 presentes en la seccion pronosticos | semanal | ok · Subtitulos H2 presentes en pronosticos |
 | 34 | h2_presente_raiz | Jefa de SEO | Subtitulos H2 presentes en la seccion (raíz) | semanal | pendiente ·  |
 | 35 | heading_orden_diario | Jefa de SEO | Orden de encabezados sin saltos en la seccion diario | semanal | pendiente ·  |
 | 36 | heading_orden_picks | Jefa de SEO | Orden de encabezados sin saltos en la seccion picks | semanal | pendiente ·  |
@@ -57,10 +57,10 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 51 | jsonld_diario | Jefa de SEO | Datos estructurados (schema.org) en la sección diario | semanal | pendiente ·  |
 | 52 | jsonld_picks | Jefa de SEO | Datos estructurados (schema.org) en la sección picks | semanal | pendiente ·  |
 | 53 | jsonld_pronosticos | Jefa de SEO | Datos estructurados (schema.org) en la sección pronosticos | semanal | pendiente ·  |
-| 54 | jsonld_raiz | Jefa de SEO | Datos estructurados (schema.org) en la sección (raíz) | semanal | pendiente ·  |
+| 54 | jsonld_raiz | Jefa de SEO | Datos estructurados (schema.org) en la sección (raíz) | semanal | aviso · 14 páginas sin datos estructurados en (raíz) |
 | 55 | lang_html | Cumplimiento y Transparencia | Atributo lang en <html> de todas las páginas | mensual | pendiente ·  |
-| 56 | logo_marca_diario | Ingeniería Web | Logo o nombre de marca visible en la seccion diario | semanal | ok · Marca o logo presente en diario |
-| 57 | logo_marca_picks | Ingeniería Web | Logo o nombre de marca visible en la seccion picks | semanal | ok · Marca o logo presente en picks |
+| 56 | logo_marca_diario | Ingeniería Web | Logo o nombre de marca visible en la seccion diario | semanal | pendiente ·  |
+| 57 | logo_marca_picks | Ingeniería Web | Logo o nombre de marca visible en la seccion picks | semanal | pendiente ·  |
 | 58 | logo_marca_pronosticos | Ingeniería Web | Logo o nombre de marca visible en la seccion pronosticos | semanal | pendiente ·  |
 | 59 | logo_marca_raiz | Ingeniería Web | Logo o nombre de marca visible en la seccion (raíz) | semanal | pendiente ·  |
 | 60 | meta_charset_diario | Ingeniería Web | Codificacion <meta charset> en la seccion diario | mensual | pendiente ·  |
@@ -75,8 +75,8 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 69 | og_imagen_diario | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion diario | semanal | pendiente ·  |
 | 70 | og_imagen_picks | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion picks | semanal | pendiente ·  |
 | 71 | og_imagen_pronosticos | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion pronosticos | semanal | pendiente ·  |
-| 72 | og_imagen_raiz | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion (raíz) | semanal | aviso · 1 paginas con og:image ausente o rota en (raíz) |
-| 73 | open_graph_diario | Jefa de SEO | Open Graph para compartir en redes en la sección diario | semanal | pendiente ·  |
+| 72 | og_imagen_raiz | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion (raíz) | semanal | pendiente ·  |
+| 73 | open_graph_diario | Jefa de SEO | Open Graph para compartir en redes en la sección diario | semanal | ok · Open Graph completo en diario |
 | 74 | open_graph_picks | Jefa de SEO | Open Graph para compartir en redes en la sección picks | semanal | pendiente ·  |
 | 75 | open_graph_pronosticos | Jefa de SEO | Open Graph para compartir en redes en la sección pronosticos | semanal | pendiente ·  |
 | 76 | open_graph_raiz | Jefa de SEO | Open Graph para compartir en redes en la sección (raíz) | semanal | pendiente ·  |
@@ -88,16 +88,16 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 82 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
 | 83 | seo_titulos_diario | Jefa de SEO | Títulos <title> mejorables en la sección diario | semanal | pendiente ·  |
 | 84 | seo_titulos_picks | Jefa de SEO | Títulos <title> mejorables en la sección picks | semanal | pendiente ·  |
-| 85 | seo_titulos_pronosticos | Jefa de SEO | Títulos <title> mejorables en la sección pronosticos | semanal | aviso · 11 páginas con el título mejorable en pronosticos |
+| 85 | seo_titulos_pronosticos | Jefa de SEO | Títulos <title> mejorables en la sección pronosticos | semanal | pendiente ·  |
 | 86 | seo_titulos_raiz | Jefa de SEO | Títulos <title> mejorables en la sección (raíz) | semanal | pendiente ·  |
 | 87 | sin_placeholder_diario | Jefa de SEO | Sin texto de relleno en la seccion diario | semanal | pendiente ·  |
 | 88 | sin_placeholder_picks | Jefa de SEO | Sin texto de relleno en la seccion picks | semanal | pendiente ·  |
-| 89 | sin_placeholder_pronosticos | Jefa de SEO | Sin texto de relleno en la seccion pronosticos | semanal | pendiente ·  |
+| 89 | sin_placeholder_pronosticos | Jefa de SEO | Sin texto de relleno en la seccion pronosticos | semanal | ok · Sin texto de relleno en pronosticos |
 | 90 | sin_placeholder_raiz | Jefa de SEO | Sin texto de relleno en la seccion (raíz) | semanal | pendiente ·  |
 | 91 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | pendiente ·  |
 | 92 | sitemap_huerfanos | Jefa de SEO | URLs del sitemap que ya no tienen página | semanal | pendiente ·  |
-| 93 | texto_pobre_diario | Analista de Conversión | Páginas con poco contenido en la sección diario | semanal | ok · Contenido suficiente en diario |
-| 94 | texto_pobre_picks | Analista de Conversión | Páginas con poco contenido en la sección picks | semanal | pendiente ·  |
+| 93 | texto_pobre_diario | Analista de Conversión | Páginas con poco contenido en la sección diario | semanal | pendiente ·  |
+| 94 | texto_pobre_picks | Analista de Conversión | Páginas con poco contenido en la sección picks | semanal | ok · Contenido suficiente en picks |
 | 95 | texto_pobre_pronosticos | Analista de Conversión | Páginas con poco contenido en la sección pronosticos | semanal | pendiente ·  |
 | 96 | texto_pobre_raiz | Analista de Conversión | Páginas con poco contenido en la sección (raíz) | semanal | pendiente ·  |
 | 97 | titulos_duplicados | Jefa de SEO | Títulos repetidos en varias páginas | semanal | pendiente ·  |
@@ -105,8 +105,8 @@ Equipo **Equipo de Motores · SportEVLab**. Total: **106 motores reales** de la 
 | 99 | titulos_unicos_picks | Jefa de SEO | Titulos unicos dentro de la seccion picks | semanal | pendiente ·  |
 | 100 | titulos_unicos_pronosticos | Jefa de SEO | Titulos unicos dentro de la seccion pronosticos | semanal | pendiente ·  |
 | 101 | titulos_unicos_raiz | Jefa de SEO | Titulos unicos dentro de la seccion (raíz) | semanal | pendiente ·  |
-| 102 | twitter_card_diario | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion diario | semanal | ok · twitter:card en todas las paginas de diario |
+| 102 | twitter_card_diario | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion diario | semanal | pendiente ·  |
 | 103 | twitter_card_picks | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion picks | semanal | pendiente ·  |
-| 104 | twitter_card_pronosticos | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion pronosticos | semanal | ok · twitter:card en todas las paginas de pronosticos |
+| 104 | twitter_card_pronosticos | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion pronosticos | semanal | pendiente ·  |
 | 105 | twitter_card_raiz | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion (raíz) | semanal | pendiente ·  |
 | 106 | viewport | Ingeniería Web | Meta viewport para móvil en todas las páginas | mensual | pendiente ·  |
