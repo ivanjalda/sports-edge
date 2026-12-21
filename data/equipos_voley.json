@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-20 13:08 UTC",
+ "actualizado": "2026-12-21 01:35 UTC",
  "liga": "NCAA",
- "datos_hasta": "2026-12-18T02:00:00Z",
- "dias_desde_datos": 2,
+ "datos_hasta": "2026-12-20T20:30:00Z",
+ "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-20T20:30:00Z",
- "predicciones": [
+ "proximo": null,
+ "predicciones": [],
+ "recientes": [
   {
    "id": "401933362",
    "fecha": "2026-12-20T20:30:00Z",
@@ -30,11 +31,9 @@
     4
    ],
    "creada": "2026-12-19 01:36 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "3-1"
+  },
   {
    "id": "401933360",
    "fecha": "2026-12-18T02:00:00Z",
@@ -471,41 +470,18 @@
    "creada": "2026-12-05 03:49 UTC",
    "resultado": "L",
    "marcador": "3-1"
-  },
-  {
-   "id": "401933342",
-   "fecha": "2026-12-05T23:00:00Z",
-   "local": "Penn State Nittany Lions",
-   "visitante": "Yale Bulldogs",
-   "neutral": false,
-   "playoff": true,
-   "pl": 0.7345,
-   "pv": 0.2655,
-   "elo_l": 1882,
-   "elo_v": 1744,
-   "bal_l": [
-    24,
-    6
-   ],
-   "bal_v": [
-    20,
-    5
-   ],
-   "creada": "2026-12-05 03:49 UTC",
-   "resultado": "L",
-   "marcador": "3-0"
   }
  ],
  "directo": {
   "total": 613,
-  "resueltas": 609,
-  "aciertos": 478,
-  "acierto": 0.7849,
+  "resueltas": 610,
+  "aciertos": 479,
+  "acierto": 0.7852,
   "ic": [
-   0.7505,
-   0.8157
+   0.7509,
+   0.816
   ],
-  "brier": 0.1488,
+  "brier": 0.1487,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -519,15 +495,15 @@
   },
   {
    "equipo": "Pittsburgh Panthers",
-   "elo": 2048,
-   "g": 34,
+   "elo": 2062,
+   "g": 35,
    "p": 1
   },
   {
    "equipo": "Louisville Cardinals",
-   "elo": 1990,
+   "elo": 1975,
    "g": 33,
-   "p": 4
+   "p": 5
   },
   {
    "equipo": "Wisconsin Badgers",

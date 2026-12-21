@@ -1,1708 +1,6 @@
 {
- "actualizado": "2026-12-20 13:03 UTC",
+ "actualizado": "2026-12-21 01:30 UTC",
  "predicciones": [
-  {
-   "id": 558798,
-   "liga": "Eredivisie",
-   "fecha": "2026-12-20T11:15:00Z",
-   "local": "NEC",
-   "visitante": "ADO Den Haag",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.6337,
-   "p_empate": 0.1953,
-   "p_visitante": 0.171,
-   "xg_local": 2.48,
-   "xg_visitante": 1.26,
-   "n_partidos": 14,
-   "mercados": {
-    "over15": 0.895,
-    "over25": 0.7216,
-    "over35": 0.5144,
-    "btts": 0.6638,
-    "marcador": "2-1",
-    "p_marcador": 0.0921,
-    "ht_local": 0.4876,
-    "ht_empate": 0.3263,
-    "ht_visitante": 0.186,
-    "ht_gol": 0.8099
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Tjaronn Chery",
-      "g": 4,
-      "p": 0.3275
-     },
-     {
-      "n": "Bryan Linssen",
-      "g": 3,
-      "p": 0.2574
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Yannick Eduardo",
-      "g": 5,
-      "p": 0.2822
-     },
-     {
-      "n": "Nigel Thomas",
-      "g": 4,
-      "p": 0.233
-     },
-     {
-      "n": "Evan Rottier",
-      "g": 3,
-      "p": 0.1804
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 1.51,
-    "X": 5.2,
-    "2": 6.2
-   },
-   "razon_es": "Goles esperados: 2.48 - 1.26. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 2.48 - 1.26. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558484,
-   "liga": "Serie A",
-   "fecha": "2026-12-20T11:30:00Z",
-   "local": "ACF Fiorentina",
-   "visitante": "Bologna FC 1909",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3326,
-   "p_empate": 0.2895,
-   "p_visitante": 0.3779,
-   "xg_local": 1.25,
-   "xg_visitante": 1.34,
-   "n_partidos": 166,
-   "mercados": {
-    "over15": 0.7427,
-    "over25": 0.4783,
-    "over35": 0.2611,
-    "btts": 0.5385,
-    "marcador": "1-1",
-    "p_marcador": 0.1383,
-    "ht_local": 0.2699,
-    "ht_empate": 0.4328,
-    "ht_visitante": 0.2973,
-    "ht_gol": 0.6795
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Mateo Pellegrino",
-      "g": 6,
-      "p": 0.3127
-     },
-     {
-      "n": "Franco Mastantuono",
-      "g": 4,
-      "p": 0.2212
-     },
-     {
-      "n": "Alieu Njie",
-      "g": 3,
-      "p": 0.171
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Federico Bernardeschi",
-      "g": 3,
-      "p": 0.1907
-     },
-     {
-      "n": "Tommaso Pobega",
-      "g": 3,
-      "p": 0.1907
-     },
-     {
-      "n": "Samuel Mbangula",
-      "g": 3,
-      "p": 0.1907
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.42,
-    "X": 3.45,
-    "2": 3.25
-   },
-   "razon_es": "Goles esperados: 1.25 - 1.34. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.25 - 1.34. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564795,
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T13:00:00Z",
-   "local": "Rayo Vallecano de Madrid",
-   "visitante": "Málaga CF",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.6183,
-   "p_empate": 0.2313,
-   "p_visitante": 0.1504,
-   "xg_local": 1.97,
-   "xg_visitante": 0.88,
-   "n_partidos": 15,
-   "mercados": {
-    "over15": 0.7862,
-    "over25": 0.5407,
-    "over35": 0.3176,
-    "btts": 0.5122,
-    "marcador": "2-0",
-    "p_marcador": 0.1126,
-    "ht_local": 0.4485,
-    "ht_empate": 0.3953,
-    "ht_visitante": 0.1562,
-    "ht_gol": 0.7066
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Sergio Camello",
-      "g": 7,
-      "p": 0.5352
-     },
-     {
-      "n": "Álvaro García",
-      "g": 4,
-      "p": 0.3545
-     },
-     {
-      "n": "Jorge de Frutos",
-      "g": 4,
-      "p": 0.3545
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Adrián",
-      "g": 7,
-      "p": 0.3774
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 1.68,
-    "X": 4.21,
-    "2": 5.6
-   },
-   "razon_es": "Goles esperados: 1.97 - 0.88. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.97 - 0.88. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558792,
-   "liga": "Eredivisie",
-   "fecha": "2026-12-20T13:30:00Z",
-   "local": "SC Cambuur-Leeuwarden",
-   "visitante": "FC Groningen",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4101,
-   "p_empate": 0.2302,
-   "p_visitante": 0.3597,
-   "xg_local": 1.94,
-   "xg_visitante": 1.82,
-   "n_partidos": 49,
-   "mercados": {
-    "over15": 0.8975,
-    "over25": 0.7248,
-    "over35": 0.5185,
-    "btts": 0.7259,
-    "marcador": "1-1",
-    "p_marcador": 0.0904,
-    "ht_local": 0.3437,
-    "ht_empate": 0.3442,
-    "ht_visitante": 0.312,
-    "ht_gol": 0.8114
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Rafik el Arguioui",
-      "g": 8,
-      "p": 0.3843
-     },
-     {
-      "n": "Ilyes Hamache",
-      "g": 7,
-      "p": 0.3458
-     },
-     {
-      "n": "Nicolas Binder",
-      "g": 6,
-      "p": 0.3049
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Brynjolfur Darri Willumsson",
-      "g": 12,
-      "p": 0.4371
-     },
-     {
-      "n": "Thom van Bergen",
-      "g": 12,
-      "p": 0.4371
-     },
-     {
-      "n": "Jacob Ondrejka",
-      "g": 4,
-      "p": 0.1743
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 2.8,
-    "X": 4.0,
-    "2": 2.52
-   },
-   "razon_es": "Goles esperados: 1.94 - 1.82. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.94 - 1.82. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558797,
-   "liga": "Eredivisie",
-   "fecha": "2026-12-20T13:30:00Z",
-   "local": "Feyenoord Rotterdam",
-   "visitante": "FC Twente '65",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4425,
-   "p_empate": 0.2541,
-   "p_visitante": 0.3034,
-   "xg_local": 1.74,
-   "xg_visitante": 1.41,
-   "n_partidos": 151,
-   "mercados": {
-    "over15": 0.8328,
-    "over25": 0.6098,
-    "over35": 0.3866,
-    "btts": 0.6341,
-    "marcador": "1-1",
-    "p_marcador": 0.1156,
-    "ht_local": 0.3524,
-    "ht_empate": 0.3818,
-    "ht_visitante": 0.2658,
-    "ht_gol": 0.7528
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Anis Moussa",
-      "g": 8,
-      "p": 0.2712
-     },
-     {
-      "n": "Luciano Valente",
-      "g": 6,
-      "p": 0.2112
-     },
-     {
-      "n": "Gjivai Zechiël",
-      "g": 6,
-      "p": 0.2112
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Wout Weghorst",
-      "g": 9,
-      "p": 0.3041
-     },
-     {
-      "n": "Marko Pjaca",
-      "g": 4,
-      "p": 0.1488
-     },
-     {
-      "n": "Daouda Weidmann",
-      "g": 3,
-      "p": 0.1138
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 2.25,
-    "X": 4.1,
-    "2": 3.04
-   },
-   "razon_es": "Goles esperados: 1.74 - 1.41. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.74 - 1.41. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 560693,
-   "liga": "Premier League",
-   "fecha": "2026-12-20T14:00:00Z",
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Ipswich Town FC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.6947,
-   "p_empate": 0.1903,
-   "p_visitante": 0.1151,
-   "xg_local": 2.36,
-   "xg_visitante": 0.88,
-   "n_partidos": 52,
-   "mercados": {
-    "over15": 0.8424,
-    "over25": 0.6287,
-    "over35": 0.4066,
-    "btts": 0.5389,
-    "marcador": "2-0",
-    "p_marcador": 0.1089,
-    "ht_local": 0.5168,
-    "ht_empate": 0.3465,
-    "ht_visitante": 0.1368,
-    "ht_gol": 0.7607
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Pascal Groß",
-      "g": 5,
-      "p": 0.3439
-     },
-     {
-      "n": "Charalampos Kostoulas",
-      "g": 4,
-      "p": 0.2862
-     },
-     {
-      "n": "Jack Hinshelwood",
-      "g": 3,
-      "p": 0.2234
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Emersonn",
-      "g": 3,
-      "p": 0.1364
-     },
-     {
-      "n": "Leif Davis",
-      "g": 3,
-      "p": 0.1364
-     },
-     {
-      "n": "Jack Clarke",
-      "g": 2,
-      "p": 0.0931
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 1.4,
-    "X": 5.8,
-    "2": 9.4
-   },
-   "razon_es": "Goles esperados: 2.36 - 0.88. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 2.36 - 0.88. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 560694,
-   "liga": "Premier League",
-   "fecha": "2026-12-20T14:00:00Z",
-   "local": "Nottingham Forest FC",
-   "visitante": "Everton FC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4264,
-   "p_empate": 0.2991,
-   "p_visitante": 0.2746,
-   "xg_local": 1.35,
-   "xg_visitante": 1.04,
-   "n_partidos": 166,
-   "mercados": {
-    "over15": 0.7012,
-    "over25": 0.4265,
-    "over35": 0.2182,
-    "btts": 0.4906,
-    "marcador": "1-1",
-    "p_marcador": 0.1416,
-    "ht_local": 0.3203,
-    "ht_empate": 0.4509,
-    "ht_visitante": 0.2288,
-    "ht_gol": 0.6507
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Liam Delap",
-      "g": 4,
-      "p": 0.3023
-     },
-     {
-      "n": "Dan Ndoye",
-      "g": 3,
-      "p": 0.2366
-     },
-     {
-      "n": "Morgan Gibbs-White",
-      "g": 3,
-      "p": 0.2366
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Thierno Barry",
-      "g": 7,
-      "p": 0.3483
-     },
-     {
-      "n": "Kiernan Dewsbury Hall",
-      "g": 4,
-      "p": 0.2171
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.13,
-    "X": 3.58,
-    "2": 3.95
-   },
-   "razon_es": "Goles esperados: 1.35 - 1.04. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.35 - 1.04. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 560697,
-   "liga": "Premier League",
-   "fecha": "2026-12-20T14:00:00Z",
-   "local": "Sunderland AFC",
-   "visitante": "Crystal Palace FC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4188,
-   "p_empate": 0.2989,
-   "p_visitante": 0.2823,
-   "xg_local": 1.34,
-   "xg_visitante": 1.06,
-   "n_partidos": 52,
-   "mercados": {
-    "over15": 0.7047,
-    "over25": 0.4306,
-    "over35": 0.2215,
-    "btts": 0.4954,
-    "marcador": "1-1",
-    "p_marcador": 0.1417,
-    "ht_local": 0.3164,
-    "ht_empate": 0.4496,
-    "ht_visitante": 0.234,
-    "ht_gol": 0.6531
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Wilson Isidor",
-      "g": 3,
-      "p": 0.2847
-     },
-     {
-      "n": "Enzo Le Fée",
-      "g": 3,
-      "p": 0.2847
-     },
-     {
-      "n": "Brian Brobbey",
-      "g": 3,
-      "p": 0.2847
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Jean-Philippe Mateta",
-      "g": 5,
-      "p": 0.2328
-     },
-     {
-      "n": "Jørgen Strand Larsen",
-      "g": 3,
-      "p": 0.147
-     },
-     {
-      "n": "Yeremi Pino",
-      "g": 3,
-      "p": 0.147
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.32,
-    "X": 3.51,
-    "2": 3.45
-   },
-   "razon_es": "Goles esperados: 1.34 - 1.06. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.34 - 1.06. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558487,
-   "liga": "Serie A",
-   "fecha": "2026-12-20T14:00:00Z",
-   "local": "Torino FC",
-   "visitante": "Cagliari Calcio",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.449,
-   "p_empate": 0.2939,
-   "p_visitante": 0.2572,
-   "xg_local": 1.41,
-   "xg_visitante": 1.01,
-   "n_partidos": 128,
-   "mercados": {
-    "over15": 0.7083,
-    "over25": 0.4352,
-    "over35": 0.2252,
-    "btts": 0.493,
-    "marcador": "1-1",
-    "p_marcador": 0.1393,
-    "ht_local": 0.3345,
-    "ht_empate": 0.4468,
-    "ht_visitante": 0.2186,
-    "ht_gol": 0.6549
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Che Adams",
-      "g": 6,
-      "p": 0.3316
-     },
-     {
-      "n": "Giovanni Simeone",
-      "g": 3,
-      "p": 0.1824
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Daniel Maldini",
-      "g": 5,
-      "p": 0.3681
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.18,
-    "X": 3.45,
-    "2": 4.21
-   },
-   "razon_es": "Goles esperados: 1.41 - 1.01. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.41 - 1.01. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558488,
-   "liga": "Serie A",
-   "fecha": "2026-12-20T14:00:00Z",
-   "local": "Venezia FC",
-   "visitante": "AC Monza",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3689,
-   "p_empate": 0.2846,
-   "p_visitante": 0.3465,
-   "xg_local": 1.36,
-   "xg_visitante": 1.31,
-   "n_partidos": 52,
-   "mercados": {
-    "over15": 0.7577,
-    "over25": 0.4983,
-    "over35": 0.2787,
-    "btts": 0.5546,
-    "marcador": "1-1",
-    "p_marcador": 0.1358,
-    "ht_local": 0.2941,
-    "ht_empate": 0.4253,
-    "ht_visitante": 0.2805,
-    "ht_gol": 0.6906
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [],
-    "visitante": [
-     {
-      "n": "Gustavo Varela",
-      "g": 12,
-      "p": 0.5106
-     },
-     {
-      "n": "Jay Robinson",
-      "g": 3,
-      "p": 0.1636
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.4,
-    "X": 3.65,
-    "2": 3.2
-   },
-   "razon_es": "Goles esperados: 1.36 - 1.31. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.36 - 1.31. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 565897,
-   "liga": "Bundesliga",
-   "fecha": "2026-12-20T14:30:00Z",
-   "local": "SC Freiburg",
-   "visitante": "VfB Stuttgart",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4199,
-   "p_empate": 0.2526,
-   "p_visitante": 0.3275,
-   "xg_local": 1.72,
-   "xg_visitante": 1.5,
-   "n_partidos": 148,
-   "mercados": {
-    "over15": 0.8418,
-    "over25": 0.6245,
-    "over35": 0.4021,
-    "btts": 0.6483,
-    "marcador": "1-1",
-    "p_marcador": 0.1134,
-    "ht_local": 0.3402,
-    "ht_empate": 0.3772,
-    "ht_visitante": 0.2826,
-    "ht_gol": 0.7611
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Igor Matanovic",
-      "g": 8,
-      "p": 0.4364
-     },
-     {
-      "n": "Yuito Suzuki",
-      "g": 6,
-      "p": 0.3495
-     },
-     {
-      "n": "Maximilian Eggestein",
-      "g": 4,
-      "p": 0.2492
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Ermedin Demirovic",
-      "g": 5,
-      "p": 0.3003
-     },
-     {
-      "n": "Bilal El Khannouss",
-      "g": 3,
-      "p": 0.1929
-     },
-     {
-      "n": "Josha Vagnoman",
-      "g": 2,
-      "p": 0.1331
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 2.02,
-    "X": 4.1,
-    "2": 3.85
-   },
-   "razon_es": "Goles esperados: 1.72 - 1.50. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.72 - 1.50. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564794,
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T15:15:00Z",
-   "local": "RC Celta de Vigo",
-   "visitante": "Club Atlético de Madrid",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.2801,
-   "p_empate": 0.2771,
-   "p_visitante": 0.4428,
-   "xg_local": 1.18,
-   "xg_visitante": 1.53,
-   "n_partidos": 167,
-   "mercados": {
-    "over15": 0.7648,
-    "over25": 0.5083,
-    "over35": 0.2876,
-    "btts": 0.5541,
-    "marcador": "1-1",
-    "p_marcador": 0.1321,
-    "ht_local": 0.2388,
-    "ht_empate": 0.4243,
-    "ht_visitante": 0.3369,
-    "ht_gol": 0.689
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Ferran Jutglà",
-      "g": 3,
-      "p": 0.2384
-     },
-     {
-      "n": "Pablo Duran",
-      "g": 3,
-      "p": 0.2384
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Alejandro Grimaldo",
-      "g": 8,
-      "p": 0.2817
-     },
-     {
-      "n": "Álex Baena",
-      "g": 7,
-      "p": 0.2513
-     },
-     {
-      "n": "Giuliano Simeone",
-      "g": 5,
-      "p": 0.1868
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 4.3,
-    "X": 3.71,
-    "2": 1.98
-   },
-   "razon_es": "Goles esperados: 1.18 - 1.53. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.18 - 1.53. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 567390,
-   "liga": "Primeira Liga",
-   "fecha": "2026-12-20T15:30:00Z",
-   "local": "CD Nacional",
-   "visitante": "Moreirense FC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.398,
-   "p_empate": 0.2946,
-   "p_visitante": 0.3074,
-   "xg_local": 1.34,
-   "xg_visitante": 1.15,
-   "n_partidos": 81,
-   "mercados": {
-    "over15": 0.7239,
-    "over25": 0.4542,
-    "over35": 0.2408,
-    "btts": 0.5177,
-    "marcador": "1-1",
-    "p_marcador": 0.1405,
-    "ht_local": 0.3052,
-    "ht_empate": 0.4441,
-    "ht_visitante": 0.2508,
-    "ht_gol": 0.6624
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Miguel Baeza",
-      "g": 2,
-      "p": 0.1742
-     },
-     {
-      "n": "Matchoi Djaló",
-      "g": 2,
-      "p": 0.1742
-     },
-     {
-      "n": "Abdel Kader Njoya",
-      "g": 2,
-      "p": 0.1742
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Nile John",
-      "g": 3,
-      "p": 0.1837
-     },
-     {
-      "n": "Leonardo Vonic",
-      "g": 3,
-      "p": 0.1837
-     },
-     {
-      "n": "Tiago Andrade",
-      "g": 3,
-      "p": 0.1837
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.45,
-    "X": 3.15,
-    "2": 3.12
-   },
-   "razon_es": "Goles esperados: 1.34 - 1.15. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.34 - 1.15. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558796,
-   "liga": "Eredivisie",
-   "fecha": "2026-12-20T15:45:00Z",
-   "local": "Go Ahead Eagles",
-   "visitante": "AFC Ajax",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.2423,
-   "p_empate": 0.2345,
-   "p_visitante": 0.5232,
-   "xg_local": 1.33,
-   "xg_visitante": 2.01,
-   "n_partidos": 151,
-   "mercados": {
-    "over15": 0.8561,
-    "over25": 0.6493,
-    "over35": 0.4292,
-    "btts": 0.6469,
-    "marcador": "1-1",
-    "p_marcador": 0.104,
-    "ht_local": 0.2297,
-    "ht_empate": 0.3632,
-    "ht_visitante": 0.4071,
-    "ht_gol": 0.7731
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Søren Tengstedt",
-      "g": 9,
-      "p": 0.3581
-     },
-     {
-      "n": "Stefán Ingi Sigurðarson",
-      "g": 4,
-      "p": 0.1788
-     },
-     {
-      "n": "Victor Edvardsen",
-      "g": 4,
-      "p": 0.1788
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Julian Brandt",
-      "g": 9,
-      "p": 0.35
-     },
-     {
-      "n": "Toluwalas Arokodare",
-      "g": 9,
-      "p": 0.35
-     },
-     {
-      "n": "Davy Klaassen",
-      "g": 5,
-      "p": 0.2128
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 5.0,
-    "X": 4.8,
-    "2": 1.63
-   },
-   "razon_es": "Goles esperados: 1.33 - 2.01. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.33 - 2.01. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 560699,
-   "liga": "Premier League",
-   "fecha": "2026-12-20T16:30:00Z",
-   "local": "Arsenal FC",
-   "visitante": "Manchester United FC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.6557,
-   "p_empate": 0.2158,
-   "p_visitante": 0.1285,
-   "xg_local": 2.09,
-   "xg_visitante": 0.83,
-   "n_partidos": 166,
-   "mercados": {
-    "over15": 0.7969,
-    "over25": 0.5571,
-    "over35": 0.3333,
-    "btts": 0.5022,
-    "marcador": "2-0",
-    "p_marcador": 0.1182,
-    "ht_local": 0.4804,
-    "ht_empate": 0.3776,
-    "ht_visitante": 0.142,
-    "ht_gol": 0.7233
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Kai Havertz",
-      "g": 5,
-      "p": 0.3416
-     },
-     {
-      "n": "Martin Ødegaard",
-      "g": 5,
-      "p": 0.3416
-     },
-     {
-      "n": "Bukayo Saka",
-      "g": 3,
-      "p": 0.2218
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Bruno Fernandes",
-      "g": 5,
-      "p": 0.1962
-     },
-     {
-      "n": "Bryan Mbeumo",
-      "g": 5,
-      "p": 0.1962
-     },
-     {
-      "n": "Matheus Cunha",
-      "g": 3,
-      "p": 0.1228
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 1.48,
-    "X": 5.5,
-    "2": 8.0
-   },
-   "razon_es": "Goles esperados: 2.09 - 0.83. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 2.09 - 0.83. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 565900,
-   "liga": "Bundesliga",
-   "fecha": "2026-12-20T16:30:00Z",
-   "local": "1. FC Union Berlin",
-   "visitante": "TSG 1899 Hoffenheim",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3387,
-   "p_empate": 0.2652,
-   "p_visitante": 0.3961,
-   "xg_local": 1.43,
-   "xg_visitante": 1.56,
-   "n_partidos": 148,
-   "mercados": {
-    "over15": 0.8111,
-    "over25": 0.5754,
-    "over35": 0.3513,
-    "btts": 0.6127,
-    "marcador": "1-1",
-    "p_marcador": 0.1233,
-    "ht_local": 0.2849,
-    "ht_empate": 0.3947,
-    "ht_visitante": 0.3204,
-    "ht_gol": 0.7357
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Janik Haberer",
-      "g": 3,
-      "p": 0.3229
-     },
-     {
-      "n": "Tim Skarke",
-      "g": 2,
-      "p": 0.2289
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Adam Hložek",
-      "g": 4,
-      "p": 0.3072
-     },
-     {
-      "n": "Adam Daghim",
-      "g": 3,
-      "p": 0.2407
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 4.1,
-    "X": 4.54,
-    "2": 1.84
-   },
-   "razon_es": "Goles esperados: 1.43 - 1.56. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.43 - 1.56. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558485,
-   "liga": "Serie A",
-   "fecha": "2026-12-20T17:00:00Z",
-   "local": "Genoa CFC",
-   "visitante": "Udinese Calcio",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4299,
-   "p_empate": 0.2992,
-   "p_visitante": 0.2709,
-   "xg_local": 1.35,
-   "xg_visitante": 1.02,
-   "n_partidos": 128,
-   "mercados": {
-    "over15": 0.6996,
-    "over25": 0.4245,
-    "over35": 0.2167,
-    "btts": 0.4883,
-    "marcador": "1-1",
-    "p_marcador": 0.1415,
-    "ht_local": 0.3218,
-    "ht_empate": 0.4522,
-    "ht_visitante": 0.2261,
-    "ht_gol": 0.6486
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Milutin Osmajić",
-      "g": 6,
-      "p": 0.4173
-     },
-     {
-      "n": "Junior Messias",
-      "g": 3,
-      "p": 0.2366
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Jurgen Ekkelenkamp",
-      "g": 3,
-      "p": 0.1741
-     },
-     {
-      "n": "Nicolò Zaniolo",
-      "g": 3,
-      "p": 0.1741
-     },
-     {
-      "n": "Hassane Kamara",
-      "g": 2,
-      "p": 0.1197
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.28,
-    "X": 3.44,
-    "2": 3.6
-   },
-   "razon_es": "Goles esperados: 1.35 - 1.02. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.35 - 1.02. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564789,
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30:00Z",
-   "local": "Getafe CF",
-   "visitante": "Levante UD",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3939,
-   "p_empate": 0.3184,
-   "p_visitante": 0.2876,
-   "xg_local": 1.19,
-   "xg_visitante": 0.98,
-   "n_partidos": 53,
-   "mercados": {
-    "over15": 0.6506,
-    "over25": 0.3684,
-    "over35": 0.1742,
-    "btts": 0.4472,
-    "marcador": "1-1",
-    "p_marcador": 0.1465,
-    "ht_local": 0.29,
-    "ht_empate": 0.4824,
-    "ht_visitante": 0.2276,
-    "ht_gol": 0.6072
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Martin Satriano",
-      "g": 3,
-      "p": 0.36
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Brugui",
-      "g": 5,
-      "p": 0.1997
-     },
-     {
-      "n": "Iván Romero",
-      "g": 4,
-      "p": 0.1632
-     },
-     {
-      "n": "Petar Ratkov",
-      "g": 3,
-      "p": 0.1251
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.48,
-    "X": 3.38,
-    "2": 3.23
-   },
-   "razon_es": "Goles esperados: 1.19 - 0.98. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.19 - 0.98. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564790,
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30:00Z",
-   "local": "Deportivo Alavés",
-   "visitante": "Elche CF",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4908,
-   "p_empate": 0.2751,
-   "p_visitante": 0.2341,
-   "xg_local": 1.58,
-   "xg_visitante": 1.03,
-   "n_partidos": 91,
-   "mercados": {
-    "over15": 0.7471,
-    "over25": 0.4849,
-    "over35": 0.2669,
-    "btts": 0.5227,
-    "marcador": "1-1",
-    "p_marcador": 0.1314,
-    "ht_local": 0.3626,
-    "ht_empate": 0.4299,
-    "ht_visitante": 0.2075,
-    "ht_gol": 0.676
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Lucas Boyé",
-      "g": 7,
-      "p": 0.3575
-     },
-     {
-      "n": "Toni Martínez",
-      "g": 5,
-      "p": 0.2709
-     },
-     {
-      "n": "Mariano Díaz",
-      "g": 4,
-      "p": 0.2234
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Fer Niño",
-      "g": 6,
-      "p": 0.3048
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 1.84,
-    "X": 3.94,
-    "2": 4.9
-   },
-   "razon_es": "Goles esperados: 1.58 - 1.03. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.58 - 1.03. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 567386,
-   "liga": "Primeira Liga",
-   "fecha": "2026-12-20T18:00:00Z",
-   "local": "CF Estrela da Amadora",
-   "visitante": "CS Marítimo",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.477,
-   "p_empate": 0.263,
-   "p_visitante": 0.2599,
-   "xg_local": 1.69,
-   "xg_visitante": 1.2,
-   "n_partidos": 46,
-   "mercados": {
-    "over15": 0.7939,
-    "over25": 0.55,
-    "over35": 0.3264,
-    "btts": 0.5798,
-    "marcador": "1-1",
-    "p_marcador": 0.1243,
-    "ht_local": 0.3641,
-    "ht_empate": 0.4048,
-    "ht_visitante": 0.2311,
-    "ht_gol": 0.7151
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Leandro Antonetti",
-      "g": 5,
-      "p": 0.3313
-     },
-     {
-      "n": "Ianis Stoica",
-      "g": 5,
-      "p": 0.3313
-     },
-     {
-      "n": "Abraham Marcus",
-      "g": 4,
-      "p": 0.2752
-     }
-    ],
-    "visitante": []
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.1,
-    "X": 3.4,
-    "2": 3.64
-   },
-   "razon_es": "Goles esperados: 1.69 - 1.20. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.69 - 1.20. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 565893,
-   "liga": "Bundesliga",
-   "fecha": "2026-12-20T18:30:00Z",
-   "local": "FC Schalke 04",
-   "visitante": "Borussia Mönchengladbach",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3636,
-   "p_empate": 0.2857,
-   "p_visitante": 0.3507,
-   "xg_local": 1.34,
-   "xg_visitante": 1.31,
-   "n_partidos": 46,
-   "mercados": {
-    "over15": 0.7546,
-    "over25": 0.4942,
-    "over35": 0.275,
-    "btts": 0.5515,
-    "marcador": "1-1",
-    "p_marcador": 0.1364,
-    "ht_local": 0.2918,
-    "ht_empate": 0.4243,
-    "ht_visitante": 0.2839,
-    "ht_gol": 0.6921
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [],
-    "visitante": [
-     {
-      "n": "Joseph Scally",
-      "g": 4,
-      "p": 0.2526
-     },
-     {
-      "n": "Wael Mohya",
-      "g": 4,
-      "p": 0.2526
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 2.25,
-    "X": 3.97,
-    "2": 3.25
-   },
-   "razon_es": "Goles esperados: 1.34 - 1.31. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.34 - 1.31. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558795,
-   "liga": "Eredivisie",
-   "fecha": "2026-12-20T19:00:00Z",
-   "local": "PSV",
-   "visitante": "PEC Zwolle",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.813,
-   "p_empate": 0.1191,
-   "p_visitante": 0.0679,
-   "xg_local": 3.3,
-   "xg_visitante": 0.96,
-   "n_partidos": 117,
-   "mercados": {
-    "over15": 0.9298,
-    "over25": 0.7964,
-    "over35": 0.6133,
-    "btts": 0.5985,
-    "marcador": "3-0",
-    "p_marcador": 0.0852,
-    "ht_local": 0.6334,
-    "ht_empate": 0.2609,
-    "ht_visitante": 0.1057,
-    "ht_gol": 0.849
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Sven Mijnans",
-      "g": 10,
-      "p": 0.4573
-     },
-     {
-      "n": "Guus Til",
-      "g": 8,
-      "p": 0.3867
-     },
-     {
-      "n": "Ruben van Bommel",
-      "g": 7,
-      "p": 0.348
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Koen Kostons",
-      "g": 4,
-      "p": 0.2022
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-17 14:03 UTC",
-    "valor": [],
-    "1": 1.16,
-    "X": 11.5,
-    "2": 20.0
-   },
-   "razon_es": "Goles esperados: 3.30 - 0.96. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 3.30 - 0.96. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 558483,
-   "liga": "Serie A",
-   "fecha": "2026-12-20T19:45:00Z",
-   "local": "Atalanta BC",
-   "visitante": "SSC Napoli",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.3531,
-   "p_empate": 0.2867,
-   "p_visitante": 0.3603,
-   "xg_local": 1.31,
-   "xg_visitante": 1.33,
-   "n_partidos": 166,
-   "mercados": {
-    "over15": 0.752,
-    "over25": 0.4906,
-    "over35": 0.2719,
-    "btts": 0.5488,
-    "marcador": "1-1",
-    "p_marcador": 0.1369,
-    "ht_local": 0.2837,
-    "ht_empate": 0.4283,
-    "ht_visitante": 0.2881,
-    "ht_gol": 0.6863
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Nikola Krstović",
-      "g": 9,
-      "p": 0.376
-     },
-     {
-      "n": "Franck Kessié",
-      "g": 3,
-      "p": 0.1455
-     },
-     {
-      "n": "Eljif Elmas",
-      "g": 3,
-      "p": 0.1455
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Kevin De Bruyne",
-      "g": 4,
-      "p": 0.2336
-     },
-     {
-      "n": "Scott McTominay",
-      "g": 4,
-      "p": 0.2336
-     },
-     {
-      "n": "Rasmus Højlund",
-      "g": 3,
-      "p": 0.1809
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 3.05,
-    "X": 4.04,
-    "2": 2.36
-   },
-   "razon_es": "Goles esperados: 1.31 - 1.33. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.31 - 1.33. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 564796,
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T20:00:00Z",
-   "local": "RC Deportivo La Coruña",
-   "visitante": "Real Madrid CF",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.1723,
-   "p_empate": 0.2273,
-   "p_visitante": 0.6004,
-   "xg_local": 1.02,
-   "xg_visitante": 2.05,
-   "n_partidos": 15,
-   "mercados": {
-    "over15": 0.8214,
-    "over25": 0.5932,
-    "over35": 0.3693,
-    "btts": 0.5683,
-    "marcador": "1-1",
-    "p_marcador": 0.1068,
-    "ht_local": 0.176,
-    "ht_empate": 0.3799,
-    "ht_visitante": 0.4441,
-    "ht_gol": 0.7345
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Pierre-Emerick Aubameyang",
-      "g": 7,
-      "p": 0.3002
-     },
-     {
-      "n": "Nsongo Tonfack",
-      "g": 3,
-      "p": 0.1419
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Kylian Mbappé",
-      "g": 15,
-      "p": 0.5029
-     },
-     {
-      "n": "Jude Bellingham",
-      "g": 5,
-      "p": 0.2078
-     },
-     {
-      "n": "Arda Guler",
-      "g": 5,
-      "p": 0.2078
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 10.0,
-    "X": 6.6,
-    "2": 1.34
-   },
-   "razon_es": "Goles esperados: 1.02 - 2.05. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.02 - 2.05. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
-  {
-   "id": 567389,
-   "liga": "Primeira Liga",
-   "fecha": "2026-12-20T20:30:00Z",
-   "local": "CD Santa Clara",
-   "visitante": "Vitória SC",
-   "creada": "2026-12-13T22:37:16Z",
-   "resultado": null,
-   "marcador": null,
-   "p_local": 0.4362,
-   "p_empate": 0.3208,
-   "p_visitante": 0.243,
-   "xg_local": 1.22,
-   "xg_visitante": 0.85,
-   "n_partidos": 115,
-   "mercados": {
-    "over15": 0.6263,
-    "over25": 0.3429,
-    "over35": 0.1562,
-    "btts": 0.4167,
-    "marcador": "1-1",
-    "p_marcador": 0.1438,
-    "ht_local": 0.3123,
-    "ht_empate": 0.4893,
-    "ht_visitante": 0.1984,
-    "ht_gol": 0.5946
-   },
-   "modelo": "SE",
-   "goleadores": {
-    "local": [
-     {
-      "n": "Gonçalo Paciência",
-      "g": 5,
-      "p": 0.2629
-     },
-     {
-      "n": "Brenner",
-      "g": 3,
-      "p": 0.1672
-     },
-     {
-      "n": "Tiago Ribeiro",
-      "g": 2,
-      "p": 0.1149
-     }
-    ],
-    "visitante": [
-     {
-      "n": "Samu",
-      "g": 2,
-      "p": 0.1143
-     },
-     {
-      "n": "Gustavo Silva",
-      "g": 2,
-      "p": 0.1143
-     },
-     {
-      "n": "Goncalo Nogueira",
-      "g": 2,
-      "p": 0.1143
-     }
-    ]
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-13 22:41 UTC",
-    "valor": [],
-    "1": 2.73,
-    "X": 3.18,
-    "2": 2.73
-   },
-   "razon_es": "Goles esperados: 1.22 - 0.85. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
-   "razon_en": "Expected goals: 1.22 - 0.85. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
-  },
   {
    "id": 567383,
    "liga": "Primeira Liga",
@@ -2386,6 +684,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 1.94,
+    "X": 3.7,
+    "2": 4.9
+   },
    "razon_es": "Goles esperados: 1.34 - 0.88. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.34 - 0.88. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -2443,6 +748,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 3.9,
+    "X": 3.71,
+    "2": 2.08
+   },
    "razon_es": "Goles esperados: 1.18 - 1.38. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.18 - 1.38. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -2499,6 +811,13 @@
       "p": 0.1693
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 2.22,
+    "X": 3.75,
+    "2": 3.49
    },
    "razon_es": "Goles esperados: 1.46 - 1.36. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.46 - 1.36. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
@@ -2566,6 +885,13 @@
       "p": 0.1801
      }
     ]
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 4.37,
+    "X": 4.2,
+    "2": 1.86
    },
    "razon_es": "Goles esperados: 1.16 - 1.92. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.16 - 1.92. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
@@ -3229,6 +1555,13 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 5.9,
+    "X": 4.7,
+    "2": 1.61
+   },
    "razon_es": "Goles esperados: 1.28 - 1.37. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.28 - 1.37. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   },
@@ -3291,8 +1624,278 @@
      }
     ]
    },
+   "cuota_guardada": {
+    "fecha": "2026-12-20 13:07 UTC",
+    "valor": [],
+    "1": 4.0,
+    "X": 4.2,
+    "2": 1.92
+   },
    "razon_es": "Goles esperados: 1.29 - 1.73. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
    "razon_en": "Expected goals: 1.29 - 1.73. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
+  },
+  {
+   "id": 560706,
+   "liga": "Premier League",
+   "fecha": "2026-12-27T14:00:00Z",
+   "local": "Coventry City FC",
+   "visitante": "Chelsea FC",
+   "creada": "2026-12-21T01:30:25Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.264,
+   "p_empate": 0.2375,
+   "p_visitante": 0.4985,
+   "xg_local": 1.4,
+   "xg_visitante": 1.97,
+   "n_partidos": 15,
+   "mercados": {
+    "over15": 0.8595,
+    "over25": 0.655,
+    "over35": 0.4356,
+    "btts": 0.6583,
+    "marcador": "1-1",
+    "p_marcador": 0.1042,
+    "ht_local": 0.2442,
+    "ht_empate": 0.3643,
+    "ht_visitante": 0.3914,
+    "ht_gol": 0.7746
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jack Rudoni",
+      "g": 4,
+      "p": 0.2807
+     },
+     {
+      "n": "Tatsuhiro Sakamoto",
+      "g": 3,
+      "p": 0.2189
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Morgan Rogers",
+      "g": 6,
+      "p": 0.3256
+     },
+     {
+      "n": "João Pedro",
+      "g": 5,
+      "p": 0.2799
+     },
+     {
+      "n": "Cole Palmer",
+      "g": 4,
+      "p": 0.231
+     }
+    ]
+   },
+   "razon_es": "Goles esperados: 1.40 - 1.97. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
+   "razon_en": "Expected goals: 1.40 - 1.97. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
+  },
+  {
+   "id": 567395,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-27T15:30:00Z",
+   "local": "CD Santa Clara",
+   "visitante": "CF Estrela da Amadora",
+   "creada": "2026-12-21T01:30:25Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.5278,
+   "p_empate": 0.2844,
+   "p_visitante": 0.1877,
+   "xg_local": 1.51,
+   "xg_visitante": 0.81,
+   "n_partidos": 116,
+   "mercados": {
+    "over15": 0.685,
+    "over25": 0.4084,
+    "over35": 0.2041,
+    "btts": 0.443,
+    "marcador": "1-0",
+    "p_marcador": 0.137,
+    "ht_local": 0.3756,
+    "ht_empate": 0.454,
+    "ht_visitante": 0.1703,
+    "ht_gol": 0.635
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Gonçalo Paciência",
+      "g": 5,
+      "p": 0.302
+     },
+     {
+      "n": "Brenner",
+      "g": 3,
+      "p": 0.194
+     },
+     {
+      "n": "Luis Fernando",
+      "g": 3,
+      "p": 0.194
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Leandro Antonetti",
+      "g": 6,
+      "p": 0.1982
+     },
+     {
+      "n": "Ianis Stoica",
+      "g": 5,
+      "p": 0.1681
+     },
+     {
+      "n": "Abraham Marcus",
+      "g": 4,
+      "p": 0.1369
+     }
+    ]
+   },
+   "razon_es": "Goles esperados: 1.51 - 0.81. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
+   "razon_en": "Expected goals: 1.51 - 0.81. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
+  },
+  {
+   "id": 560703,
+   "liga": "Premier League",
+   "fecha": "2026-12-27T16:30:00Z",
+   "local": "Manchester United FC",
+   "visitante": "Nottingham Forest FC",
+   "creada": "2026-12-21T01:30:25Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.4568,
+   "p_empate": 0.2662,
+   "p_visitante": 0.2771,
+   "xg_local": 1.64,
+   "xg_visitante": 1.24,
+   "n_partidos": 167,
+   "mercados": {
+    "over15": 0.7931,
+    "over25": 0.5486,
+    "over35": 0.3252,
+    "btts": 0.5834,
+    "marcador": "1-1",
+    "p_marcador": 0.1256,
+    "ht_local": 0.3538,
+    "ht_empate": 0.4032,
+    "ht_visitante": 0.243,
+    "ht_gol": 0.7193
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Bruno Fernandes",
+      "g": 7,
+      "p": 0.4211
+     },
+     {
+      "n": "Bryan Mbeumo",
+      "g": 5,
+      "p": 0.3233
+     },
+     {
+      "n": "Matheus Cunha",
+      "g": 3,
+      "p": 0.2089
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Liam Delap",
+      "g": 5,
+      "p": 0.3056
+     },
+     {
+      "n": "Dan Ndoye",
+      "g": 4,
+      "p": 0.2531
+     },
+     {
+      "n": "Morgan Gibbs-White",
+      "g": 3,
+      "p": 0.1965
+     }
+    ]
+   },
+   "razon_es": "Goles esperados: 1.64 - 1.24. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
+   "razon_en": "Expected goals: 1.64 - 1.24. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
+  },
+  {
+   "id": 560704,
+   "liga": "Premier League",
+   "fecha": "2026-12-27T19:00:00Z",
+   "local": "Crystal Palace FC",
+   "visitante": "Arsenal FC",
+   "creada": "2026-12-21T01:30:25Z",
+   "resultado": null,
+   "marcador": null,
+   "p_local": 0.1487,
+   "p_empate": 0.2397,
+   "p_visitante": 0.6116,
+   "xg_local": 0.82,
+   "xg_visitante": 1.88,
+   "n_partidos": 167,
+   "mercados": {
+    "over15": 0.7616,
+    "over25": 0.5062,
+    "over35": 0.2857,
+    "btts": 0.4857,
+    "marcador": "0-2",
+    "p_marcador": 0.1183,
+    "ht_local": 0.153,
+    "ht_empate": 0.4022,
+    "ht_visitante": 0.4448,
+    "ht_gol": 0.6965
+   },
+   "modelo": "SE",
+   "goleadores": {
+    "local": [
+     {
+      "n": "Jean-Philippe Mateta",
+      "g": 5,
+      "p": 0.17
+     },
+     {
+      "n": "Jørgen Strand Larsen",
+      "g": 3,
+      "p": 0.1058
+     },
+     {
+      "n": "Yeremi Pino",
+      "g": 3,
+      "p": 0.1058
+     }
+    ],
+    "visitante": [
+     {
+      "n": "Kai Havertz",
+      "g": 6,
+      "p": 0.3316
+     },
+     {
+      "n": "Martin Ødegaard",
+      "g": 5,
+      "p": 0.2852
+     },
+     {
+      "n": "Bukayo Saka",
+      "g": 3,
+      "p": 0.1824
+     }
+    ]
+   },
+   "razon_es": "Goles esperados: 0.82 - 1.88. Motor propio SportEVLab: combina la fuerza en goles de cada equipo (con mas peso a lo reciente), la calidad de sus ocasiones (tiros a puerta) y su rating Elo, ajustado con temporadas pasadas y comprobado con partidos que no habia visto.",
+   "razon_en": "Expected goals: 0.82 - 1.88. SportEVLab's own engine: it blends each team's goal strength (weighted towards recent games), the quality of its chances (shots on target) and its Elo rating, tuned on past seasons and checked on games it had not seen."
   }
  ]
 }

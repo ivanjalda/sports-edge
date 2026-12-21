@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-20 13:08 UTC",
+ "actualizado": "2026-12-21 01:35 UTC",
  "liga": "Premiership",
- "datos_hasta": "2026-12-19T15:05:00Z",
+ "datos_hasta": "2026-12-20T15:00:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
  },
  "con_cuotas": false,
- "proximo": "2026-12-20T15:00:00Z",
- "predicciones": [
+ "proximo": "2026-12-26T15:05:00Z",
+ "predicciones": [],
+ "recientes": [
   {
    "id": "604648",
    "fecha": "2026-12-20T15:00:00Z",
@@ -30,11 +31,9 @@
     4
    ],
    "creada": "2026-12-16 17:53 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
+   "resultado": "L",
+   "marcador": "27-15"
+  },
   {
    "id": "604647",
    "fecha": "2026-12-19T17:30:00Z",
@@ -245,14 +244,14 @@
  ],
  "directo": {
   "total": 10,
-  "resueltas": 9,
-  "aciertos": 4,
-  "acierto": 0.4444,
+  "resueltas": 10,
+  "aciertos": 5,
+  "acierto": 0.5,
   "ic": [
-   0.1888,
-   0.7334
+   0.2366,
+   0.7634
   ],
-  "brier": 0.2287,
+  "brier": 0.2098,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -284,8 +283,8 @@
   },
   {
    "equipo": "Bristol Rugby",
-   "elo": 1561,
-   "g": 4,
+   "elo": 1569,
+   "g": 5,
    "p": 2
   },
   {
@@ -314,9 +313,9 @@
   },
   {
    "equipo": "Harlequins",
-   "elo": 1445,
+   "elo": 1438,
    "g": 2,
-   "p": 4
+   "p": 5
   },
   {
    "equipo": "Newcastle Falcons",

@@ -1,75 +1,75 @@
 {
- "actualizado": "2026-12-20 13:07 UTC",
+ "actualizado": "2026-12-21 01:34 UTC",
  "total": {
-  "n": 1194,
-  "aciertos": 605,
-  "acierto": 0.5067,
+  "n": 1221,
+  "aciertos": 622,
+  "acierto": 0.5094,
   "ic": [
-   0.4784,
-   0.535
+   0.4814,
+   0.5374
   ],
-  "brier": 0.6134,
+  "brier": 0.6114,
   "brier_azar": 0.6667,
-  "siempre_local": 0.4548,
-  "over25": 0.5595,
-  "btts": 0.5503
+  "siempre_local": 0.4537,
+  "over25": 0.5627,
+  "btts": 0.552
  },
  "ligas": {
   "Premier League": {
-   "n": 105,
-   "aciertos": 51,
-   "acierto": 0.4857,
+   "n": 109,
+   "aciertos": 54,
+   "acierto": 0.4954,
    "ic": [
-    0.3923,
-    0.5801
+    0.4033,
+    0.5878
    ],
-   "brier": 0.6396,
+   "brier": 0.6304,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4571,
-   "over25": 0.581,
-   "btts": 0.4571
+   "siempre_local": 0.4679,
+   "over25": 0.5872,
+   "btts": 0.4587
   },
   "LaLiga": {
-   "n": 115,
-   "aciertos": 59,
-   "acierto": 0.513,
+   "n": 120,
+   "aciertos": 63,
+   "acierto": 0.525,
    "ic": [
-    0.4228,
-    0.6025
+    0.4363,
+    0.6122
    ],
-   "brier": 0.5782,
+   "brier": 0.5707,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3913,
-   "over25": 0.6261,
-   "btts": 0.5565
+   "siempre_local": 0.4,
+   "over25": 0.6333,
+   "btts": 0.5583
   },
   "Serie A": {
-   "n": 105,
-   "aciertos": 61,
-   "acierto": 0.581,
+   "n": 110,
+   "aciertos": 64,
+   "acierto": 0.5818,
    "ic": [
-    0.4854,
-    0.6708
+    0.4884,
+    0.6697
    ],
-   "brier": 0.5653,
+   "brier": 0.5658,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4857,
-   "over25": 0.581,
-   "btts": 0.5619
+   "siempre_local": 0.4727,
+   "over25": 0.5909,
+   "btts": 0.5727
   },
   "Bundesliga": {
-   "n": 78,
-   "aciertos": 41,
-   "acierto": 0.5256,
+   "n": 81,
+   "aciertos": 44,
+   "acierto": 0.5432,
    "ic": [
-    0.4162,
-    0.6326
+    0.4352,
+    0.6473
    ],
-   "brier": 0.6176,
+   "brier": 0.607,
    "brier_azar": 0.6667,
-   "siempre_local": 0.4872,
-   "over25": 0.6538,
-   "btts": 0.6026
+   "siempre_local": 0.4938,
+   "over25": 0.6543,
+   "btts": 0.6173
   },
   "Ligue 1": {
    "n": 81,
@@ -86,32 +86,32 @@
    "btts": 0.5926
   },
   "Primeira Liga": {
-   "n": 79,
+   "n": 84,
    "aciertos": 40,
-   "acierto": 0.5063,
+   "acierto": 0.4762,
    "ic": [
-    0.3984,
-    0.6137
+    0.3728,
+    0.5817
    ],
-   "brier": 0.5749,
+   "brier": 0.5891,
    "brier_azar": 0.6667,
-   "siempre_local": 0.3924,
-   "over25": 0.5316,
-   "btts": 0.5823
+   "siempre_local": 0.369,
+   "over25": 0.5357,
+   "btts": 0.5833
   },
   "Eredivisie": {
-   "n": 100,
-   "aciertos": 49,
-   "acierto": 0.49,
+   "n": 105,
+   "aciertos": 53,
+   "acierto": 0.5048,
    "ic": [
-    0.3942,
-    0.5865
+    0.4107,
+    0.5985
    ],
-   "brier": 0.6431,
+   "brier": 0.6377,
    "brier_azar": 0.6667,
    "siempre_local": 0.4,
-   "over25": 0.62,
-   "btts": 0.61
+   "over25": 0.619,
+   "btts": 0.6
   },
   "Championship": {
    "n": 204,
@@ -145,32 +145,32 @@
  "tramos": [
   {
    "min": 0.45,
-   "n": 795,
-   "conf": 0.5795,
-   "acierto": 0.5421,
+   "n": 817,
+   "conf": 0.5792,
+   "acierto": 0.5471,
    "ic": [
-    0.5074,
-    0.5765
+    0.5128,
+    0.581
    ]
   },
   {
    "min": 0.55,
-   "n": 419,
-   "conf": 0.6535,
-   "acierto": 0.6181,
+   "n": 427,
+   "conf": 0.6545,
+   "acierto": 0.6206,
    "ic": [
-    0.5707,
-    0.6634
+    0.5737,
+    0.6654
    ]
   },
   {
    "min": 0.65,
-   "n": 174,
-   "conf": 0.7311,
-   "acierto": 0.6322,
+   "n": 180,
+   "conf": 0.7317,
+   "acierto": 0.6389,
    "ic": [
-    0.5584,
-    0.7003
+    0.5665,
+    0.7055
    ]
   }
  ],
@@ -178,58 +178,58 @@
   {
    "desde": 0,
    "hasta": 10,
-   "n": 77,
-   "prometido": 0.0768,
-   "real": 0.1429
+   "n": 80,
+   "prometido": 0.077,
+   "real": 0.1375
   },
   {
    "desde": 10,
    "hasta": 20,
-   "n": 518,
-   "prometido": 0.1637,
-   "real": 0.2066
+   "n": 529,
+   "prometido": 0.1633,
+   "real": 0.2042
   },
   {
    "desde": 20,
    "hasta": 30,
-   "n": 1377,
-   "prometido": 0.2478,
-   "real": 0.2476
+   "n": 1409,
+   "prometido": 0.2479,
+   "real": 0.247
   },
   {
    "desde": 30,
    "hasta": 40,
-   "n": 589,
-   "prometido": 0.3486,
-   "real": 0.3447
+   "n": 599,
+   "prometido": 0.3485,
+   "real": 0.3422
   },
   {
    "desde": 40,
    "hasta": 50,
-   "n": 441,
-   "prometido": 0.4497,
-   "real": 0.4649
+   "n": 454,
+   "prometido": 0.45,
+   "real": 0.4692
   },
   {
    "desde": 50,
    "hasta": 60,
-   "n": 288,
-   "prometido": 0.5472,
-   "real": 0.5035
+   "n": 294,
+   "prometido": 0.547,
+   "real": 0.5068
   },
   {
    "desde": 60,
    "hasta": 70,
-   "n": 184,
-   "prometido": 0.6419,
-   "real": 0.6087
+   "n": 185,
+   "prometido": 0.6421,
+   "real": 0.6108
   },
   {
    "desde": 70,
    "hasta": 80,
-   "n": 82,
-   "prometido": 0.7428,
-   "real": 0.6463
+   "n": 87,
+   "prometido": 0.744,
+   "real": 0.6552
   },
   {
    "desde": 80,
@@ -248,253 +248,253 @@
  ],
  "ejemplos": [
   {
-   "liga": "Eredivisie",
-   "fecha": "2026-12-19T20:00:00Z",
-   "local": "FC Utrecht",
-   "visitante": "SC Heerenveen",
-   "marcador": "0-0",
-   "pick": "2",
-   "pp": 0.7306,
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-20T20:30:00Z",
+   "local": "CD Santa Clara",
+   "visitante": "Vitória SC",
+   "marcador": "1-1",
+   "pick": "1",
+   "pp": 0.432,
    "res": "X"
   },
   {
    "liga": "LaLiga",
-   "fecha": "2026-12-19T20:00:00Z",
-   "local": "FC Barcelona",
-   "visitante": "Real Sociedad de Fútbol",
-   "marcador": "3-0",
-   "pick": "1",
-   "pp": 0.9039,
-   "res": "1"
-  },
-  {
-   "liga": "Serie A",
-   "fecha": "2026-12-19T19:45:00Z",
-   "local": "AS Roma",
-   "visitante": "Juventus FC",
+   "fecha": "2026-12-20T20:00:00Z",
+   "local": "RC Deportivo La Coruña",
+   "visitante": "Real Madrid CF",
    "marcador": "0-3",
-   "pick": "1",
-   "pp": 0.6308,
-   "res": "2"
-  },
-  {
-   "liga": "Eredivisie",
-   "fecha": "2026-12-19T17:45:00Z",
-   "local": "Fortuna Sittard",
-   "visitante": "Sparta Rotterdam",
-   "marcador": "1-2",
-   "pick": "1",
-   "pp": 0.4848,
-   "res": "2"
-  },
-  {
-   "liga": "Bundesliga",
-   "fecha": "2026-12-19T17:30:00Z",
-   "local": "RB Leipzig",
-   "visitante": "Borussia Dortmund",
-   "marcador": "2-0",
-   "pick": "1",
-   "pp": 0.4694,
-   "res": "1"
-  },
-  {
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T17:30:00Z",
-   "local": "CA Osasuna",
-   "visitante": "Villarreal CF",
-   "marcador": "1-3",
    "pick": "2",
-   "pp": 0.5419,
+   "pp": 0.6737,
    "res": "2"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-19T17:30:00Z",
-   "local": "Liverpool FC",
-   "visitante": "Tottenham Hotspur FC",
-   "marcador": "2-1",
-   "pick": "1",
-   "pp": 0.4596,
-   "res": "1"
   },
   {
    "liga": "Serie A",
-   "fecha": "2026-12-19T17:00:00Z",
-   "local": "AC Milan",
-   "visitante": "Como 1907",
-   "marcador": "1-1",
-   "pick": "1",
-   "pp": 0.438,
-   "res": "X"
-  },
-  {
-   "liga": "Eredivisie",
-   "fecha": "2026-12-19T15:30:00Z",
-   "local": "SBV Excelsior",
-   "visitante": "AZ",
-   "marcador": "1-3",
-   "pick": "2",
-   "pp": 0.6044,
-   "res": "2"
-  },
-  {
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T15:15:00Z",
-   "local": "Valencia CF",
-   "visitante": "RCD Espanyol de Barcelona",
-   "marcador": "0-2",
-   "pick": "2",
-   "pp": 0.3859,
-   "res": "2"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Southampton FC",
-   "visitante": "Blackburn Rovers FC",
-   "marcador": "3-2",
-   "pick": "1",
-   "pp": 0.5901,
-   "res": "1"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Wrexham AFC",
-   "visitante": "Queens Park Rangers FC",
-   "marcador": "2-1",
-   "pick": "1",
-   "pp": 0.3784,
-   "res": "1"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Derby County FC",
-   "visitante": "Lincoln City FC",
-   "marcador": "1-1",
-   "pick": "1",
-   "pp": 0.4121,
-   "res": "X"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Burnley FC",
-   "visitante": "Stoke City FC",
-   "marcador": "3-3",
-   "pick": "2",
-   "pp": 0.4708,
-   "res": "X"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Norwich City FC",
-   "visitante": "Wolverhampton Wanderers FC",
-   "marcador": "3-1",
-   "pick": "2",
-   "pp": 0.385,
-   "res": "1"
-  },
-  {
-   "liga": "Championship",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Middlesbrough FC",
-   "visitante": "Portsmouth FC",
-   "marcador": "1-0",
-   "pick": "1",
-   "pp": 0.5681,
-   "res": "1"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "AFC Bournemouth",
-   "visitante": "Coventry City FC",
-   "marcador": "1-1",
-   "pick": "1",
-   "pp": 0.6496,
-   "res": "X"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Manchester City FC",
-   "visitante": "Hull City AFC",
-   "marcador": "2-1",
-   "pick": "1",
-   "pp": 0.4457,
-   "res": "1"
-  },
-  {
-   "liga": "Premier League",
-   "fecha": "2026-12-19T15:00:00Z",
-   "local": "Leeds United FC",
-   "visitante": "Fulham FC",
-   "marcador": "3-0",
-   "pick": "1",
-   "pp": 0.5462,
-   "res": "1"
-  },
-  {
-   "liga": "Bundesliga",
-   "fecha": "2026-12-19T14:30:00Z",
-   "local": "FC Augsburg",
-   "visitante": "SC Paderborn 07",
-   "marcador": "3-2",
-   "pick": "1",
-   "pp": 0.6535,
-   "res": "1"
-  },
-  {
-   "liga": "Bundesliga",
-   "fecha": "2026-12-19T14:30:00Z",
-   "local": "1. FSV Mainz 05",
-   "visitante": "1. FC Köln",
+   "fecha": "2026-12-20T19:45:00Z",
+   "local": "Atalanta BC",
+   "visitante": "SSC Napoli",
    "marcador": "2-2",
    "pick": "1",
-   "pp": 0.4668,
+   "pp": 0.3766,
    "res": "X"
   },
   {
-   "liga": "Bundesliga",
-   "fecha": "2026-12-19T14:30:00Z",
-   "local": "Bayer 04 Leverkusen",
-   "visitante": "Eintracht Frankfurt",
-   "marcador": "4-1",
+   "liga": "Eredivisie",
+   "fecha": "2026-12-20T19:00:00Z",
+   "local": "PSV",
+   "visitante": "PEC Zwolle",
+   "marcador": "1-0",
    "pick": "1",
-   "pp": 0.7281,
+   "pp": 0.7791,
    "res": "1"
   },
   {
    "liga": "Bundesliga",
-   "fecha": "2026-12-19T14:30:00Z",
-   "local": "SV 07 Elversberg",
-   "visitante": "Hamburger SV",
+   "fecha": "2026-12-20T18:30:00Z",
+   "local": "FC Schalke 04",
+   "visitante": "Borussia Mönchengladbach",
+   "marcador": "2-1",
+   "pick": "1",
+   "pp": 0.4686,
+   "res": "1"
+  },
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-20T18:00:00Z",
+   "local": "CF Estrela da Amadora",
+   "visitante": "CS Marítimo",
    "marcador": "1-1",
    "pick": "1",
-   "pp": 0.7189,
+   "pp": 0.5343,
    "res": "X"
   },
   {
-   "liga": "Serie A",
-   "fecha": "2026-12-19T14:00:00Z",
-   "local": "US Sassuolo Calcio",
-   "visitante": "Parma Calcio 1913",
-   "marcador": "4-1",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T17:30:00Z",
+   "local": "Deportivo Alavés",
+   "visitante": "Elche CF",
+   "marcador": "2-0",
    "pick": "1",
-   "pp": 0.4629,
+   "pp": 0.5312,
    "res": "1"
   },
   {
    "liga": "LaLiga",
-   "fecha": "2026-12-19T13:00:00Z",
-   "local": "Sevilla FC",
-   "visitante": "Real Racing Club de Santander",
+   "fecha": "2026-12-20T17:30:00Z",
+   "local": "Getafe CF",
+   "visitante": "Levante UD",
+   "marcador": "1-0",
+   "pick": "2",
+   "pp": 0.4838,
+   "res": "1"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-20T17:00:00Z",
+   "local": "Genoa CFC",
+   "visitante": "Udinese Calcio",
+   "marcador": "0-2",
+   "pick": "1",
+   "pp": 0.4767,
+   "res": "2"
+  },
+  {
+   "liga": "Bundesliga",
+   "fecha": "2026-12-20T16:30:00Z",
+   "local": "1. FC Union Berlin",
+   "visitante": "TSG 1899 Hoffenheim",
+   "marcador": "1-5",
+   "pick": "2",
+   "pp": 0.4563,
+   "res": "2"
+  },
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-20T16:30:00Z",
+   "local": "Arsenal FC",
+   "visitante": "Manchester United FC",
+   "marcador": "3-2",
+   "pick": "1",
+   "pp": 0.7612,
+   "res": "1"
+  },
+  {
+   "liga": "Eredivisie",
+   "fecha": "2026-12-20T15:45:00Z",
+   "local": "Go Ahead Eagles",
+   "visitante": "AFC Ajax",
+   "marcador": "0-0",
+   "pick": "2",
+   "pp": 0.7687,
+   "res": "X"
+  },
+  {
+   "liga": "Primeira Liga",
+   "fecha": "2026-12-20T15:30:00Z",
+   "local": "CD Nacional",
+   "visitante": "Moreirense FC",
+   "marcador": "1-1",
+   "pick": "2",
+   "pp": 0.4086,
+   "res": "X"
+  },
+  {
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T15:15:00Z",
+   "local": "RC Celta de Vigo",
+   "visitante": "Club Atlético de Madrid",
+   "marcador": "0-2",
+   "pick": "2",
+   "pp": 0.5201,
+   "res": "2"
+  },
+  {
+   "liga": "Bundesliga",
+   "fecha": "2026-12-20T14:30:00Z",
+   "local": "SC Freiburg",
+   "visitante": "VfB Stuttgart",
+   "marcador": "2-1",
+   "pick": "1",
+   "pp": 0.7137,
+   "res": "1"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-20T14:00:00Z",
+   "local": "Venezia FC",
+   "visitante": "AC Monza",
+   "marcador": "1-2",
+   "pick": "2",
+   "pp": 0.4849,
+   "res": "2"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-20T14:00:00Z",
+   "local": "Torino FC",
+   "visitante": "Cagliari Calcio",
+   "marcador": "1-0",
+   "pick": "1",
+   "pp": 0.4932,
+   "res": "1"
+  },
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-20T14:00:00Z",
+   "local": "Sunderland AFC",
+   "visitante": "Crystal Palace FC",
+   "marcador": "2-2",
+   "pick": "1",
+   "pp": 0.4503,
+   "res": "X"
+  },
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-20T14:00:00Z",
+   "local": "Nottingham Forest FC",
+   "visitante": "Everton FC",
+   "marcador": "2-1",
+   "pick": "1",
+   "pp": 0.4036,
+   "res": "1"
+  },
+  {
+   "liga": "Premier League",
+   "fecha": "2026-12-20T14:00:00Z",
+   "local": "Brighton & Hove Albion FC",
+   "visitante": "Ipswich Town FC",
    "marcador": "4-0",
    "pick": "1",
-   "pp": 0.6166,
+   "pp": 0.7979,
+   "res": "1"
+  },
+  {
+   "liga": "Eredivisie",
+   "fecha": "2026-12-20T13:30:00Z",
+   "local": "Feyenoord Rotterdam",
+   "visitante": "FC Twente '65",
+   "marcador": "1-4",
+   "pick": "2",
+   "pp": 0.5042,
+   "res": "2"
+  },
+  {
+   "liga": "Eredivisie",
+   "fecha": "2026-12-20T13:30:00Z",
+   "local": "SC Cambuur-Leeuwarden",
+   "visitante": "FC Groningen",
+   "marcador": "1-2",
+   "pick": "2",
+   "pp": 0.4687,
+   "res": "2"
+  },
+  {
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T13:00:00Z",
+   "local": "Rayo Vallecano de Madrid",
+   "visitante": "Málaga CF",
+   "marcador": "3-2",
+   "pick": "1",
+   "pp": 0.5801,
+   "res": "1"
+  },
+  {
+   "liga": "Serie A",
+   "fecha": "2026-12-20T11:30:00Z",
+   "local": "ACF Fiorentina",
+   "visitante": "Bologna FC 1909",
+   "marcador": "1-3",
+   "pick": "2",
+   "pp": 0.4583,
+   "res": "2"
+  },
+  {
+   "liga": "Eredivisie",
+   "fecha": "2026-12-20T11:15:00Z",
+   "local": "NEC",
+   "visitante": "ADO Den Haag",
+   "marcador": "3-0",
+   "pick": "1",
+   "pp": 0.4801,
    "res": "1"
   }
  ]

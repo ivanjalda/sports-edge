@@ -1,15 +1,131 @@
 {
- "actualizado": "2026-12-20 13:08 UTC",
+ "actualizado": "2026-12-21 01:35 UTC",
  "liga": "Euroliga",
  "datos_hasta": "2026-12-18T19:45:00Z",
- "dias_desde_datos": 1,
+ "dias_desde_datos": 2,
  "fuente": {
   "nombre": "Euroleague Basketball",
   "url": "https://www.euroleaguebasketball.net"
  },
  "con_cuotas": true,
  "proximo": "2026-12-22T17:00:00Z",
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": "E2026_181",
+   "fecha": "2026-12-22T17:00:00Z",
+   "local": "Besiktas Fuzul Istanbul",
+   "visitante": "Fenerbahce Tarfin Istanbul",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4554,
+   "pv": 0.5446,
+   "elo_l": 1437,
+   "elo_v": 1568,
+   "bal_l": [
+    6,
+    12
+   ],
+   "bal_v": [
+    13,
+    5
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_182",
+   "fecha": "2026-12-22T18:45:00Z",
+   "local": "Hapoel IBI Tel Aviv",
+   "visitante": "Partizan Mozzart Bet Belgrade",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.6445,
+   "pv": 0.3555,
+   "elo_l": 1516,
+   "elo_v": 1512,
+   "bal_l": [
+    8,
+    10
+   ],
+   "bal_v": [
+    10,
+    8
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_184",
+   "fecha": "2026-12-22T19:00:00Z",
+   "local": "FC Bayern Munich",
+   "visitante": "Olympiacos Piraeus",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.2618,
+   "pv": 0.7382,
+   "elo_l": 1420,
+   "elo_v": 1700,
+   "bal_l": [
+    5,
+    13
+   ],
+   "bal_v": [
+    14,
+    4
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_183",
+   "fecha": "2026-12-22T19:00:00Z",
+   "local": "LDLC ASVEL Villeurbanne",
+   "visitante": "FC Barcelona",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.4045,
+   "pv": 0.5955,
+   "elo_l": 1337,
+   "elo_v": 1504,
+   "bal_l": [
+    4,
+    14
+   ],
+   "bal_v": [
+    8,
+    10
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "E2026_185",
+   "fecha": "2026-12-22T19:30:00Z",
+   "local": "Virtus Bologna",
+   "visitante": "Real Madrid",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.434,
+   "pv": 0.566,
+   "elo_l": 1473,
+   "elo_v": 1619,
+   "bal_l": [
+    9,
+    9
+   ],
+   "bal_v": [
+    10,
+    8
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  }
+ ],
  "recientes": [
   {
    "id": "E2026_178",
@@ -589,7 +705,7 @@
   }
  ],
  "directo": {
-  "total": 80,
+  "total": 85,
   "resueltas": 80,
   "aciertos": 47,
   "acierto": 0.5875,

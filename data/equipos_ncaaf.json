@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20 13:08 UTC",
+ "actualizado": "2026-12-21 01:35 UTC",
  "liga": "NCAA",
  "datos_hasta": "2026-12-20T00:30:00Z",
- "dias_desde_datos": 0,
+ "dias_desde_datos": 1,
  "fuente": {
   "nombre": "ESPN",
   "url": "https://www.espn.com"
@@ -214,6 +214,52 @@
     2
    ],
    "creada": "2026-12-20 13:08 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874415",
+   "fecha": "2026-12-24T19:30:00Z",
+   "local": "Tulane Green Wave",
+   "visitante": "Wyoming Cowboys",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.4593,
+   "pv": 0.5407,
+   "elo_l": 1471,
+   "elo_v": 1476,
+   "bal_l": [
+    6,
+    6
+   ],
+   "bal_v": [
+    6,
+    5
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null
+  },
+  {
+   "id": "401874416",
+   "fecha": "2026-12-25T00:00:00Z",
+   "local": "UNLV Rebels",
+   "visitante": "San Diego State Aztecs",
+   "neutral": true,
+   "playoff": true,
+   "pl": 0.7517,
+   "pv": 0.2483,
+   "elo_l": 1612,
+   "elo_v": 1467,
+   "bal_l": [
+    8,
+    4
+   ],
+   "bal_v": [
+    6,
+    7
+   ],
+   "creada": "2026-12-21 01:35 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -681,7 +727,7 @@
   }
  ],
  "directo": {
-  "total": 224,
+  "total": 226,
   "resueltas": 215,
   "aciertos": 156,
   "acierto": 0.7256,
