@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 01:35 UTC",
+ "actualizado": "2026-12-21 16:45 UTC",
  "liga": "Euroliga",
  "datos_hasta": "2026-12-18T19:45:00Z",
  "dias_desde_datos": 2,
@@ -122,6 +122,58 @@
     8
    ],
    "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.52,
+      "casa": "1xBet"
+     },
+     "L": {
+      "c": 2.74,
+      "casa": "BetOnline.ag"
+     }
+    },
+    "mercado": {
+     "L": 0.3626,
+     "V": 0.6374
+    },
+    "casas": 18,
+    "ev": {
+     "L": 0.1892,
+     "V": -0.1397
+    },
+    "valor": [],
+    "actualizado": "2026-12-21 16:45 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-21 16:45 UTC",
+    "valor": [],
+    "L": 2.74,
+    "V": 1.52
+   }
+  },
+  {
+   "id": "E2026_187",
+   "fecha": "2026-12-23T16:00:00Z",
+   "local": "Dubai Basketball",
+   "visitante": "Panathinaikos AKTOR Athens",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.59,
+   "pv": 0.41,
+   "elo_l": 1568,
+   "elo_v": 1604,
+   "bal_l": [
+    12,
+    6
+   ],
+   "bal_v": [
+    13,
+    5
+   ],
+   "creada": "2026-12-21 16:45 UTC",
    "resultado": null,
    "marcador": null
   }
@@ -705,7 +757,7 @@
   }
  ],
  "directo": {
-  "total": 85,
+  "total": 86,
   "resueltas": 80,
   "aciertos": 47,
   "acierto": 0.5875,

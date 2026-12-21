@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-21 01:35 UTC",
+ "actualizado": "2026-12-21 16:45 UTC",
  "liga": "NFL",
- "datos_hasta": "2026-12-20T21:25:00Z",
+ "datos_hasta": "2026-12-21T01:20:00Z",
  "dias_desde_datos": 0,
  "fuente": {
   "nombre": "ESPN",
@@ -10,6 +10,112 @@
  "con_cuotas": true,
  "proximo": "2026-12-22T01:15:00Z",
  "predicciones": [
+  {
+   "id": "401873139",
+   "fecha": "2026-12-22T01:15:00Z",
+   "local": "Kansas City Chiefs",
+   "visitante": "New England Patriots",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.5866,
+   "pv": 0.4134,
+   "elo_l": 1602,
+   "elo_v": 1570,
+   "bal_l": [
+    9,
+    4
+   ],
+   "bal_v": [
+    7,
+    6
+   ],
+   "creada": "2026-12-18 01:45 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "L": {
+      "c": 1.18,
+      "casa": "Marathon Bet"
+     },
+     "V": {
+      "c": 6.0,
+      "casa": "Betfair"
+     }
+    },
+    "mercado": {
+     "L": 0.8249,
+     "V": 0.1751
+    },
+    "casas": 20,
+    "ev": {
+     "L": -0.3078,
+     "V": 1.4804
+    },
+    "valor": [],
+    "actualizado": "2026-12-21 16:45 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-18 13:45 UTC",
+    "valor": [],
+    "L": 1.2,
+    "V": 6.5
+   }
+  },
+  {
+   "id": "401873140",
+   "fecha": "2026-12-25T01:15:00Z",
+   "local": "Philadelphia Eagles",
+   "visitante": "Houston Texans",
+   "neutral": false,
+   "playoff": false,
+   "pl": 0.3,
+   "pv": 0.7,
+   "elo_l": 1312,
+   "elo_v": 1488,
+   "bal_l": [
+    4,
+    10
+   ],
+   "bal_v": [
+    5,
+    9
+   ],
+   "creada": "2026-12-21 01:35 UTC",
+   "resultado": null,
+   "marcador": null,
+   "cuota": {
+    "mejor": {
+     "V": {
+      "c": 1.35,
+      "casa": "Unibet (SE)"
+     },
+     "L": {
+      "c": 4.0,
+      "casa": "888sport"
+     }
+    },
+    "mercado": {
+     "L": 0.2646,
+     "V": 0.7354
+    },
+    "casas": 19,
+    "ev": {
+     "L": 0.2,
+     "V": -0.055
+    },
+    "valor": [],
+    "actualizado": "2026-12-21 16:45 UTC"
+   },
+   "cuota_guardada": {
+    "fecha": "2026-12-21 16:45 UTC",
+    "valor": [],
+    "L": 4.0,
+    "V": 1.35
+   }
+  }
+ ],
+ "recientes": [
   {
    "id": "401873138",
    "fecha": "2026-12-21T01:20:00Z",
@@ -30,8 +136,8 @@
     3
    ],
    "creada": "2026-12-17 02:47 UTC",
-   "resultado": null,
-   "marcador": null,
+   "resultado": "V",
+   "marcador": "24-27",
    "cuota": {
     "mejor": {
      "V": {
@@ -62,83 +168,6 @@
     "V": 2.94
    }
   },
-  {
-   "id": "401873139",
-   "fecha": "2026-12-22T01:15:00Z",
-   "local": "Kansas City Chiefs",
-   "visitante": "New England Patriots",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.5866,
-   "pv": 0.4134,
-   "elo_l": 1602,
-   "elo_v": 1570,
-   "bal_l": [
-    9,
-    4
-   ],
-   "bal_v": [
-    7,
-    6
-   ],
-   "creada": "2026-12-18 01:45 UTC",
-   "resultado": null,
-   "marcador": null,
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 1.18,
-      "casa": "Betfair"
-     },
-     "V": {
-      "c": 6.2,
-      "casa": "Betfair"
-     }
-    },
-    "mercado": {
-     "L": 0.8306,
-     "V": 0.1694
-    },
-    "casas": 21,
-    "ev": {
-     "L": -0.3078,
-     "V": 1.5631
-    },
-    "valor": [],
-    "actualizado": "2026-12-20 13:08 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-18 13:45 UTC",
-    "valor": [],
-    "L": 1.2,
-    "V": 6.5
-   }
-  },
-  {
-   "id": "401873140",
-   "fecha": "2026-12-25T01:15:00Z",
-   "local": "Philadelphia Eagles",
-   "visitante": "Houston Texans",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.3,
-   "pv": 0.7,
-   "elo_l": 1312,
-   "elo_v": 1488,
-   "bal_l": [
-    4,
-    10
-   ],
-   "bal_v": [
-    5,
-    9
-   ],
-   "creada": "2026-12-21 01:35 UTC",
-   "resultado": null,
-   "marcador": null
-  }
- ],
- "recientes": [
   {
    "id": "401873137",
    "fecha": "2026-12-20T21:25:00Z",
@@ -1126,70 +1155,18 @@
     "L": 1.71,
     "V": 2.4
    }
-  },
-  {
-   "id": "401873119",
-   "fecha": "2026-12-13T18:00:00Z",
-   "local": "Cincinnati Bengals",
-   "visitante": "Kansas City Chiefs",
-   "neutral": false,
-   "playoff": false,
-   "pl": 0.4487,
-   "pv": 0.5513,
-   "elo_l": 1575,
-   "elo_v": 1640,
-   "bal_l": [
-    8,
-    4
-   ],
-   "bal_v": [
-    9,
-    3
-   ],
-   "creada": "2026-12-09 22:09 UTC",
-   "resultado": "L",
-   "marcador": "30-20",
-   "cuota": {
-    "mejor": {
-     "L": {
-      "c": 2.3,
-      "casa": "BetAnything"
-     },
-     "V": {
-      "c": 1.77,
-      "casa": "Matchbook"
-     }
-    },
-    "mercado": {
-     "L": 0.4335,
-     "V": 0.5665
-    },
-    "casas": 20,
-    "ev": {
-     "L": 0.032,
-     "V": -0.0242
-    },
-    "valor": [],
-    "actualizado": "2026-12-12 23:01 UTC"
-   },
-   "cuota_guardada": {
-    "fecha": "2026-12-09 22:09 UTC",
-    "valor": [],
-    "L": 2.4,
-    "V": 1.71
-   }
   }
  ],
  "directo": {
   "total": 88,
-  "resueltas": 85,
+  "resueltas": 86,
   "aciertos": 55,
-  "acierto": 0.6471,
+  "acierto": 0.6395,
   "ic": [
-   0.5411,
-   0.7403
+   0.5341,
+   0.733
   ],
-  "brier": 0.1952,
+  "brier": 0.1962,
   "apuestas": 0,
   "ganadas": 0,
   "roi": null
@@ -1220,28 +1197,28 @@
    "p": 5
   },
   {
+   "equipo": "Detroit Lions",
+   "elo": 1677,
+   "g": 11,
+   "p": 3
+  },
+  {
    "equipo": "Jacksonville Jaguars",
    "elo": 1675,
    "g": 10,
    "p": 4
   },
   {
-   "equipo": "Detroit Lions",
-   "elo": 1656,
-   "g": 10,
-   "p": 3
-  },
-  {
-   "equipo": "Minnesota Vikings",
-   "elo": 1652,
-   "g": 10,
-   "p": 3
-  },
-  {
    "equipo": "Denver Broncos",
    "elo": 1639,
    "g": 11,
    "p": 3
+  },
+  {
+   "equipo": "Minnesota Vikings",
+   "elo": 1631,
+   "g": 10,
+   "p": 4
   },
   {
    "equipo": "Los Angeles Rams",

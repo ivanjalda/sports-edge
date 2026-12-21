@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-21 01:35 UTC",
+ "actualizado": "2026-12-21 16:45 UTC",
  "liga": "NFL",
  "desde": "20250905",
- "datos_hasta": "2026-12-20T21:25:00Z",
+ "datos_hasta": "2026-12-21T01:20:00Z",
  "total": {
-  "n": 504,
+  "n": 505,
   "aciertos": 327,
-  "acierto": 0.6488,
+  "acierto": 0.6475,
   "ic": [
-   0.6062,
-   0.6892
+   0.6049,
+   0.6879
   ],
-  "brier": 0.2167
+  "brier": 0.2169
  },
  "base_local": {
-  "n": 504,
-  "acierto": 0.5298
+  "n": 505,
+  "acierto": 0.5287
  },
  "base_balance": {
   "n": 308,
@@ -58,9 +58,9 @@
   {
    "desde": 50,
    "hasta": 60,
-   "n": 173,
-   "prometido": 0.5507,
-   "real": 0.5434
+   "n": 174,
+   "prometido": 0.5506,
+   "real": 0.5402
   },
   {
    "desde": 60,
@@ -103,26 +103,26 @@
    "brier": 0.2211
   },
   "2026": {
-   "n": 220,
+   "n": 221,
    "aciertos": 141,
-   "acierto": 0.6409,
+   "acierto": 0.638,
    "ic": [
-    0.5756,
-    0.7014
+    0.5728,
+    0.6985
    ],
-   "brier": 0.2111
+   "brier": 0.2115
   }
  },
  "fases": {
   "regular": {
-   "n": 491,
+   "n": 492,
    "aciertos": 318,
-   "acierto": 0.6477,
+   "acierto": 0.6463,
    "ic": [
-    0.6044,
-    0.6886
+    0.6031,
+    0.6873
    ],
-   "brier": 0.2177
+   "brier": 0.2178
   },
   "playoff": {
    "n": 13,
@@ -137,14 +137,14 @@
  },
  "elige": {
   "local": {
-   "n": 286,
+   "n": 287,
    "aciertos": 188,
-   "acierto": 0.6573,
+   "acierto": 0.6551,
    "ic": [
-    0.6006,
-    0.7099
+    0.5983,
+    0.7077
    ],
-   "brier": 0.2102
+   "brier": 0.2105
   },
   "visitante": {
    "n": 218,
@@ -158,6 +158,15 @@
   }
  },
  "ejemplos": [
+  {
+   "fecha": "2026-12-21T01:20:00Z",
+   "local": "Minnesota Vikings",
+   "visitante": "Detroit Lions",
+   "marcador": "24-27",
+   "fav": "Minnesota Vikings",
+   "pp": 0.5353,
+   "ok": false
+  },
   {
    "fecha": "2026-12-20T21:25:00Z",
    "local": "Los Angeles Rams",
@@ -373,15 +382,6 @@
    "fav": "Chicago Bears",
    "pp": 0.9221,
    "ok": true
-  },
-  {
-   "fecha": "2026-12-13T18:00:00Z",
-   "local": "Detroit Lions",
-   "visitante": "Tennessee Titans",
-   "marcador": "31-24",
-   "fav": "Detroit Lions",
-   "pp": 0.897,
-   "ok": true
   }
  ],
  "motor": {
@@ -394,18 +394,18 @@
    "c_micro": 0.0,
    "c_sede": 0.0
   },
-  "sd": 14.204,
+  "sd": 14.198,
   "motor": {
-   "n": 504,
-   "acierto": 0.6488,
-   "brier": 0.2167,
-   "logloss": 0.6211
+   "n": 505,
+   "acierto": 0.6475,
+   "brier": 0.2169,
+   "logloss": 0.6213
   },
   "elo_basico": {
-   "n": 504,
-   "acierto": 0.6389,
-   "brier": 0.2183,
-   "logloss": 0.6242
+   "n": 505,
+   "acierto": 0.6376,
+   "brier": 0.2185,
+   "logloss": 0.6245
   },
   "escalas": {
    "temporada": true,
@@ -415,8 +415,8 @@
    "descanso": false
   },
   "local": {
-   "n": 504,
-   "acierto": 0.5298
+   "n": 505,
+   "acierto": 0.5287
   },
   "temporadas_prueba": [
    2025,
