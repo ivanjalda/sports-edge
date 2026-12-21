@@ -6,8 +6,7 @@ on:
       seco:
         description: "Prueba en seco (no guarda, no envia, no publica)"
         default: "true"
-  schedule:
-    - cron: "*/30 * * * *"
+  # Sin horario: la publicacion diaria con veto la hace redes.yml (scripts/redes.py). Este queda solo a mano.
 
 permissions:
   contents: write
